@@ -9,7 +9,7 @@
 | [`RECORD_LOG.md`](RECORD_LOG.md) | 평가 기록 일지. 커밋마다 한 항목 | 갱신 중 |
 | [`DEVIATIONS.md`](DEVIATIONS.md) | 계획서를 고정한 뒤 달라진 점. 각 README는 표의 행 번호로 가리킨다(제목 줄 아래 첫 줄이 1행). 새 줄은 맨 아래에만 더한다 | 갱신 중 |
 | [`_protocol/`](_protocol/README.md) | 실행 계획서(`PROTOCOL.md`), 계획서 변경(`AMENDMENT-01.md`), 문항 표본, 조건별 작업자 규칙 | 고정 |
-| [`AB/`](AB/README.md) | 대조 실험 AB-01, AB-02, AB-03, AB-07(6문항)과 AB-13(단일 호출 답은 20문항, 조건 A와의 짝 비교는 6문항)의 설명. [`_judging/`](AB/_judging/README.md)은 심사 방법, [`STATUS.md`](AB/STATUS.md)는 실행 현황 | 방법 고정, 실행 중, 결과 없음 |
+| [`AB/`](AB/README.md) | 대조 실험 AB-01, AB-02, AB-03, AB-07(6문항)과 AB-13(단일 호출 답은 20문항, 조건 A와의 짝 비교는 6문항)의 설명. [`_judging/`](AB/_judging/README.md)은 심사 방법, [`STATUS.md`](AB/STATUS.md)는 실행 현황 | 실행 26건 끝. Q-004, Q-001, Q-003은 심사와 분석 끝(2027-01-01), 예비 결과. 세 문항은 보류 |
 | [`MA/`](MA/README.md) | 모듈별 정확도 MA-01 ~ MA-06 | 심사와 분석 끝(2027-01-01), 예비 결과. 병합은 형식을 가린 MA-04b를 앞세움 |
 | [`E-13/`](E-13/README.md) | 리포트에 적힌 DOI의 실재 여부 | 측정 끝, 정정(2027-01-01), 사람의 확인 전 |
 | [`CT-01/`](CT-01/README.md) | 비용과 시간의 별도 측정(`claude-haiku-5-5`, 계획은 20문항). 대조 실험의 비용도 운영 서버의 비용도 아니다 | 계획 고정. 9문항 시작, 11문항은 시작하지 않음. 결과 없음 |

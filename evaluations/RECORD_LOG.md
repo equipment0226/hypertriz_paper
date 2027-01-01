@@ -239,7 +239,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `TRACK-COUNTS/README.md`.
 - **다시 검증하는 방법**: 저장소만으로는 로그에서 다시 셀 수 없다(원문 비공개, 서버 보존 7일). 표 안의 검산은 된다: `per_question.csv`에서 Q-018을 뺀 `raw_ideas`의 합이 43,273, `unique_after_merge`의 합이 1,644이고, 모든 행의 `sum_equals_merge_input`이 `yes`다.
 
-### 22. "Add MA-04b, the masked re-judging of the merge pairs, with the comparison to MA-04" 2027-01-01 22:50 무렵
+### 22. `8d1b236` "Add MA-04b, the masked re-judging of the merge pairs, with the comparison to MA-04" 2027-01-01 22:50 무렵
 
 - **평가 번호**: MA-04b(형식을 가린 병합 심사). 작성 도구: Claude Opus 5.6.
 - **더한 것**: `MA/ma04b/`의 `README.md`, `verdicts/`(판정 파일 141개), `key_map.jsonl`, `verdict_tables/`, `merged/`, `results/`, `audit/`, `scripts/`. 고친 것: `MA/METHOD.md`(5절의 상태, 9절을 더함), `DEVIATIONS.md` 한 행, README의 MA 상태 칸. `manifest.json`, `mask_report.csv`, `mask_check*.csv`는 커밋 `c0db5fb`에서 그대로다.
@@ -259,6 +259,29 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **다시 검증하는 방법**: `MA/METHOD.md` 9절의 명령. `compare_ma04.py`의 마지막 줄이 `pairs 1160, with three votes in both 1160`이고 세 번의 `diff`에 출력이 없다.
 - **검토(Claude Fable 5.2)**: 회차별 판정 표(`verdict_tables/`)에서 쌍마다 다수결을 따로 다시 세어 대조표 네 줄(다른 버전 43, 121, 236. 가까운 이웃 17, 172, 211. 무작위 0, 2, 58. 함께 담은 것 21, 111, 168)과 세 표가 모두 같은 쌍 1,055/1,160을 확인했다. 저장소 사본에서 `compare_ma04.py`를 다시 돌린 결과는 마지막 줄이 `pairs 1160, with three votes in both 1160`이었다. `python -I evaluations/tools/eval_privacy_check.py evaluations/MA`는 `901 files checked, 9 rules, 0 server sentences compared, 2 findings`을 냈고, 두 건은 셸 스크립트 첫 줄의 `#!/usr/bin/env`다.
 - **알아 둘 점**: 판정과 이름표 대응표(`key_map.jsonl`)를 함께 올렸다. 사람이 같은 쌍을 판정할 때는 이름표를 새로 매긴 판정지를 써야 한다.
+
+### 23. "Add the AB judging of three questions: verdicts, grouping, audit and analysis" 2027-01-01 23:00 무렵
+
+- **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13 가운데 Q-004, Q-001, Q-003 세 문항의 심사와 분석. 작성 도구: Claude Fable 5.2(진행, 점검, 기록). 심사자는 `claude-sonnet-5-6`.
+- **더한 것**: `AB/_judging/main/work/<문항>/v1/`(묶음 `judge/`, 판정 `verdicts/`, 묶기 자료 `group/`, 묶기 답 `groups/`, 표 `tables/`, 입력의 사본 `inputs/`, 출처 대응과 잠금 `private/`), `AB/_judging/main/audit/`(감사 표 넷), `AB/_judging/main/analysis_Q004v1_Q001v1_Q003v1/`(분석 표와 `report.md`), `AB/_judging/main/.gitattributes`. 고친 것: `AB/_judging/main/batch_manifest.csv`(묶기 9줄을 더함), `AB/README.md`, `AB/_judging/README.md`(상태, 5~9절, 10절을 더함), `AB/STATUS.md`(6절), `DEVIATIONS.md`(두 행), `README.md` 둘, 이 일지(22번 항목의 커밋 번호).
+- **만든 방법**:
+  - 대상: 세 문항의 실행 17건, 해법 415건. 입력은 `work/<문항>/v1/inputs/`의 사본이고 해시는 `private/lock.json`에 있다.
+  - 유용성 심사: 세 회차, 회차마다 17묶음(한 묶음은 25개 이하). 회차마다 진행 세션 하나(`claude-sonnet-5-6`)가 `ab-judge-s56` 심사자를 열 개씩 띄웠다. 지시문은 두 줄(묶음 파일, 답을 쓸 파일)이다. 13:23:19Z~13:32:59Z.
+  - 합치기: `python -I evaluations/tools/judge/merge_verdicts.py <work>/manifest.json <문항> <work>`(커밋 `c044515`의 판).
+  - 원리 묶기: 세 회차, 문항마다 한 묶음(9묶음). 진행 세션 없이 총괄 세션이 같은 두 줄 지시문으로 `ab-judge-s56` 아홉을 띄웠다. 13:39:46Z~13:40:21Z.
+  - 분석: `python -I evaluations/tools/judge/analyze.py main/manifest.json main/work <out> --layout-questions Q-004,Q-001,Q-003 --exclusions evaluations/tools/judge/exclusions.json`.
+- **점검과 결과**:
+  - `check_verdicts.py`: 유용성 세 회차 모두 `done 17, open 0, given up 0, all 17`, 원리 묶기 `done 9, open 0, given up 0, all 9`.
+  - `audit_judges.py`: 유용성 세 회차 모두 `judges 17: clean 17, flagged 0`과 `given once 17, given more than once 0, not given 0`, 원리 묶기 `judges 9: clean 9, flagged 0`과 `given once 9`. 진행 세션은 `read a batch or verdict file: none found`. 1회차와 3회차의 진행 세션이 앱의 세션 메모 폴더를 한 번 목록 조회했고 결과는 비어 있었다.
+  - `merge_verdicts.py`: Q-004 `149 solutions, 46 useful, 0 verdicts missing, 0 reply problems, 3 grouping files`, Q-001 `124 solutions, 37 useful`, Q-003 `142 solutions, 33 useful`(뒤는 같다).
+  - 묶음 파일 60개의 SHA-256이 `batch_manifest.csv`와 같고, 유용성 묶음 51줄은 첫 판정 전의 커밋 `c044515`에 실린 줄과 같다.
+  - 심사자 60명 모두의 문맥에 작업 폴더의 메모 색인이 있었다(세션 기록에서 확인). 조건, 가설, 출처, 기대하는 답은 없다.
+  - 저장소 사본에서 다시 돌린 결과: `analyze.py`의 출력 폴더와 올린 분석 폴더 사이에 `diff -r`의 출력이 없었고, 세 문항의 `merge_verdicts.py`도 올린 `work/<문항>/v1`과 차이가 없었다.
+  - 개인정보 점검: `python -I evaluations/tools/eval_privacy_check.py evaluations/AB`가 `317 files checked, 9 rules, 0 server sentences compared, 9 findings`을 냈다.
+  - 결과: 실행별 유용 원리 수와 대비는 `AB/_judging/README.md` 10절과 `report.md`에 있다. 세 문항에서 두 구조의 주효과 평균(2.00, 1.00)은 반복 실행의 차이(6, 2)와 구별되지 않았고, 조건 A는 세 문항 모두에서 단일 호출보다 유용 원리가 많았다(평균 차이 4.67).
+- **방법이 적힌 곳**: `AB/_judging/JUDGE_PROTOCOL.md`(개정 1), `AB/_judging/README.md` 10절, `DEVIATIONS.md`의 마지막 두 행.
+- **다시 검증하는 방법**: `AB/_judging/README.md` 10절의 명령.
+- **알아 둘 점**: 세 문항만의 예비 결과다. Q-007, Q-013, Q-006은 보류 중이다. 해법의 출처 대응(`private/`)을 함께 올렸으므로 사람이 같은 해법을 심사할 때는 번호를 새로 매긴 판정지를 써야 한다.
 
 ---
 

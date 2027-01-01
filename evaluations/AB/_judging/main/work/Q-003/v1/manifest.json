@@ -1,0 +1,38 @@
+{
+ "questions": {
+  "Q-003": {
+   "input": "inputs/question.json",
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ],
+   "solutions": {
+    "A": "inputs/A/solutions.jsonl",
+    "B": "inputs/B/solutions.jsonl",
+    "C": "inputs/C/solutions.jsonl",
+    "D": "inputs/D/solutions.jsonl",
+    "BASE": "inputs/BASE/solutions.jsonl"
+   },
+   "runs": {
+    "A": "inputs/A",
+    "B": "inputs/B",
+    "C": "inputs/C",
+    "D": "inputs/D"
+   },
+   "tokens": {
+    "A": "inputs/A/tokens.json",
+    "B": "inputs/B/tokens.json",
+    "C": "inputs/C/tokens.json",
+    "D": "inputs/D/tokens.json"
+   },
+   "verification": "inputs/BASE/verification.csv",
+   "locked": [
+    "inputs/BASE/verification.csv",
+    "inputs/sources.json"
+   ]
+  }
+ }
+}

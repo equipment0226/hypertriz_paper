@@ -1,0 +1,198 @@
+﻿ref,track,row,status,solutions
+U1,표준해 발상,S1,merged,S1-U1
+U2,표준해 발상,S1,merged,S1-U1
+U3,표준해 발상,S1,merged,S1-U3
+U4,표준해 발상,S1,merged,S1-U4
+U5,표준해 발상,S1,merged,S1-U3
+U6,표준해 발상,S1,merged,S1-U2
+U7,표준해 발상,S1-IFR1,merged,S1-IFR1-U2
+U8,표준해 발상,S1-IFR1,merged,S1-IFR1-U1
+U9,표준해 발상,S1-IFR1,merged,S1-U1
+U10,표준해 발상,S1-IFR1,merged,S1-U2
+U11,표준해 발상,S2,merged,S2-U1
+U12,표준해 발상,S2,merged,S2-U1
+U13,표준해 발상,S2,merged,S2-U2
+U14,표준해 발상,S2-IFR1,merged,S2-U1
+U15,표준해 발상,S2-IFR1,merged,S2-IFR1-U2
+U16,표준해 발상,S2-IFR1,merged,S1-U8
+U17,표준해 발상,S2-IFR1,merged,S2-IFR1-U2
+U18,표준해 발상,S2-IFR1,merged,S2-IFR1-U2
+U19,표준해 발상,S2-IFR1,merged,S2-IFR1-U3
+U20,표준해 발상,S4,merged,S2-IFR1-U3
+U21,표준해 발상,S4,merged,S2-IFR1-U2
+U22,표준해 발상,S4,merged,S1-U8
+U23,표준해 발상,S4,merged,S1-U8
+U24,표준해 발상,S4-IFR1,merged,S2-IFR1-U3
+U25,표준해 발상,S4-IFR1,merged,S2-IFR1-U3
+U26,표준해 발상,S4-IFR1,merged,S4-IFR1-U2
+U27,표준해 발상,S4-IFR1,merged,S1-U8
+U28,표준해 발상,S6,merged,S6-U1
+U29,표준해 발상,S6,merged,S1-U1
+U30,표준해 발상,S6,merged,S6-U1
+U31,표준해 발상,S6,merged,S2-U1
+U32,표준해 발상,S6,merged,S6-U1
+U33,표준해 발상,S6-IFR1,merged,S10-U1
+U34,표준해 발상,S6-IFR1,merged,S6-U1
+U35,표준해 발상,S6-IFR1,merged,S6-IFR1-U1
+U36,표준해 발상,S6-IFR1,merged,S6-IFR1-U3
+U37,표준해 발상,S8,merged,S8-U1
+U38,표준해 발상,S8,merged,S1-U1
+U39,표준해 발상,S8,merged,S8-U1
+U40,표준해 발상,S8,merged,S8-U1
+U41,표준해 발상,S8-IFR1,merged,S8-IFR1-U2
+U42,표준해 발상,S8-IFR1,merged,S8-IFR1-U1
+U43,표준해 발상,S8-IFR1,merged,S1-U1
+U44,표준해 발상,S10,merged,S2-U1
+U45,표준해 발상,S10,merged,S6-U1
+U46,표준해 발상,S10,merged,S1-U8
+U47,표준해 발상,S10,merged,S1-U8
+U48,표준해 발상,S10-IFR1,merged,S1-U10
+U49,표준해 발상,S10-IFR1,merged,S1-U10
+U50,표준해 발상,S10-IFR1,merged,S10-IFR1-U2
+U51,표준해 발상,S10-IFR1,merged,S1-U10
+U52,표준해 발상,S10-IFR1,merged,S1-U10
+U53,표준해 발상,S10-IFR1,merged,S6-U1
+U54,트리밍 발상,S8-IFR1,merged,S1-U3
+U55,트리밍 발상,S10,merged,S10-U1
+U56,트리밍 발상,S10-IFR1,merged,S1-U8
+U57,트리밍 발상,S10-IFR1,merged,S1-U10
+U58,분리원리 발상,S1,merged,S1-U6
+U59,분리원리 발상,S1,merged,S8-U2
+U60,분리원리 발상,S1,merged,S1-U6
+U61,분리원리 발상,S2,not grouped,S2-U1
+U62,분리원리 발상,S2,merged,S2-U1
+U63,분리원리 발상,S2,merged,S1-U8
+U64,분리원리 발상,S2,merged,S1-U8
+U65,분리원리 발상,S2,merged,S2-U1
+U66,분리원리 발상,S2,not grouped,S2-U1
+U67,분리원리 발상,S2,merged,S2-U2
+U68,분리원리 발상,S2,not grouped,S1-U8
+U69,분리원리 발상,S2-IFR1,merged,S1-U8
+U70,분리원리 발상,S2-IFR1,merged,S2-U1
+U71,분리원리 발상,S2-IFR1,merged,S1-U8
+U72,분리원리 발상,S2-IFR1,merged,S1-U8
+U73,분리원리 발상,S2-IFR1,merged,S2-IFR1-U1
+U74,분리원리 발상,S2-IFR1,merged,S2-IFR1-U4
+U75,분리원리 발상,S2-IFR1,not grouped,S1-U8
+U76,분리원리 발상,S2-IFR1,merged,S2-IFR1-U3
+U77,분리원리 발상,S2-IFR1,merged,S2-IFR1-U3
+U78,분리원리 발상,S4,merged,S1-U8
+U79,분리원리 발상,S4,merged,S4-U1
+U80,분리원리 발상,S4-IFR1,merged,S2-IFR1-U4
+U81,분리원리 발상,S4-IFR1,merged,S1-U8
+U82,분리원리 발상,S4-IFR1,merged,S1-U8
+U83,분리원리 발상,S4-IFR1,not grouped,S4-IFR1-U3
+U84,분리원리 발상,S6-IFR1,merged,S10-U1
+U85,분리원리 발상,S6-IFR1,merged,S10-U1
+U86,분리원리 발상,S6-IFR1,merged,S6-IFR1-U2
+U87,분리원리 발상,S6-IFR1,merged,S6-IFR1-U2
+U88,분리원리 발상,S8,merged,S8-U1
+U89,분리원리 발상,S8,merged,S1-U1
+U90,분리원리 발상,S8,not grouped,S8-U2
+U91,분리원리 발상,S8-IFR1,merged,S1-U3
+U92,분리원리 발상,S8-IFR1,merged,S1-U3
+U93,분리원리 발상,S8-IFR1,merged,S8-IFR1-U1
+U94,분리원리 발상,S8-IFR1,merged,S8-IFR1-U2
+U95,분리원리 발상,S10,merged,S6-U1
+U96,분리원리 발상,S10,merged,S2-U1
+U97,분리원리 발상,S10,not grouped,S10-U2
+U98,분리원리 발상,S10,merged,S1-U8
+U99,분리원리 발상,S10-IFR1,merged,S2-IFR1-U4
+U100,분리원리 발상,S10-IFR1,merged,S1-U11
+U101,분리원리 발상,S10-IFR1,merged,S1-U11
+U102,모순행렬 발상,S1,merged,S1-U10
+U103,모순행렬 발상,S1,merged,S1-U7
+U104,모순행렬 발상,S1-IFR1,merged,S2-U2
+U105,모순행렬 발상,S1-IFR1,merged,S2-IFR1-U2
+U106,모순행렬 발상,S1-IFR1,merged,S10-U1
+U107,모순행렬 발상,S1-IFR1,merged,S2-IFR1-U2
+U108,모순행렬 발상,S2,merged,S1-U8
+U109,모순행렬 발상,S2,merged,S1-U8
+U110,모순행렬 발상,S2,merged,S2-U1
+U111,모순행렬 발상,S2,merged,S2-IFR1-U4
+U112,모순행렬 발상,S2-IFR1,merged,S2-U1
+U113,모순행렬 발상,S2-IFR1,merged,S2-U2
+U114,모순행렬 발상,S2-IFR1,merged,S2-IFR1-U4
+U115,모순행렬 발상,S2-IFR1,merged,S2-IFR1-U2
+U116,모순행렬 발상,S2-IFR1,merged,S2-IFR1-U3
+U117,모순행렬 발상,S2-IFR1,merged,S2-IFR1-U3
+U118,모순행렬 발상,S4,merged,S1-U8
+U119,모순행렬 발상,S4,merged,S2-IFR1-U1
+U120,모순행렬 발상,S4,merged,S1-U8
+U121,모순행렬 발상,S4-IFR1,merged,S2-IFR1-U4
+U122,모순행렬 발상,S4-IFR1,merged,S2-IFR1-U4
+U123,모순행렬 발상,S4-IFR1,merged,S2-IFR1-U4
+U124,모순행렬 발상,S6-IFR1,merged,S1-IFR1-U1
+U125,모순행렬 발상,S6-IFR1,merged,S1-IFR1-U2
+U126,모순행렬 발상,S6-IFR1,merged,S10-IFR1-U2
+U127,모순행렬 발상,S8,merged,S8-U1
+U128,모순행렬 발상,S8,merged,S8-U2
+U129,모순행렬 발상,S8-IFR1,merged,S1-U3
+U130,모순행렬 발상,S8-IFR1,merged,S1-U1
+U131,모순행렬 발상,S10,merged,S2-U1
+U132,모순행렬 발상,S10,merged,S2-IFR1-U3
+U133,모순행렬 발상,S10,merged,S6-U1
+U134,모순행렬 발상,S10-IFR1,merged,S1-U11
+U135,모순행렬 발상,S10-IFR1,merged,S1-U10
+U136,모순행렬 발상,S10-IFR1,merged,S1-U10
+U137,진화경향 발상,S1,merged,S1-U4
+U138,진화경향 발상,S1,merged,S1-U5
+U139,진화경향 발상,S1,merged,S10-IFR1-U2
+U140,진화경향 발상,S1-IFR1,merged,S1-U8
+U141,진화경향 발상,S1-IFR1,merged,S1-U8
+U142,진화경향 발상,S2,merged,S2-U2
+U143,진화경향 발상,S2,merged,S2-U1
+U144,진화경향 발상,S2,merged,S2-U1
+U145,진화경향 발상,S2-IFR1,merged,S1-U8
+U146,진화경향 발상,S2-IFR1,merged,S1-U12
+U147,진화경향 발상,S4,merged,S4-U1
+U148,진화경향 발상,S4,merged,S4-U2
+U149,진화경향 발상,S4-IFR1,merged,S4-IFR1-U1
+U150,진화경향 발상,S4-IFR1,not grouped,S2-IFR1-U4
+U151,진화경향 발상,S6,merged,S2-U1
+U152,진화경향 발상,S6,merged,S2-U1
+U153,진화경향 발상,S6-IFR1,merged,S2-IFR1-U1
+U154,진화경향 발상,S6-IFR1,merged,S6-IFR1-U3
+U155,진화경향 발상,S8,merged,S8-U1
+U156,진화경향 발상,S8,merged,S8-U3
+U157,진화경향 발상,S8,merged,S1-U3
+U158,진화경향 발상,S8-IFR1,not grouped,S8-IFR1-U4
+U159,진화경향 발상,S8-IFR1,merged,S8-IFR1-U1
+U160,진화경향 발상,S8-IFR1,merged,S8-IFR1-U3
+U161,진화경향 발상,S10,merged,S2-U1
+U162,진화경향 발상,S10,merged,S2-U1
+U163,진화경향 발상,S10,merged,S6-IFR1-U3
+U164,진화경향 발상,S10-IFR1,merged,S1-U11
+U165,진화경향 발상,S10-IFR1,merged,S2-U2
+U166,진화경향 발상,S10-IFR1,not grouped,S10-IFR1-U1
+U167,알려진 해법 모으기,S1,merged,S10-U1
+U168,알려진 해법 모으기,S1,merged,S6-IFR1-U1
+U169,알려진 해법 모으기,S1,merged,S2-IFR1-U1
+U170,알려진 해법 모으기,S1,not grouped,S1-U1
+U171,알려진 해법 모으기,S1,merged,S1-U8
+U172,알려진 해법 모으기,S1,merged,S1-U8
+U173,알려진 해법 모으기,S1,merged,S1-U9
+U174,알려진 해법 모으기,S1,merged,S2-IFR1-U4
+U175,알려진 해법 모으기,S1,merged,S1-U10
+U176,알려진 해법 모으기,S1,merged,S1-U3
+U177,알려진 해법 모으기,S1,not grouped,S8-IFR1-U3
+U178,알려진 해법 모으기,S1,merged,S4-IFR1-U2
+U179,알려진 해법 모으기,S1,merged,S1-U12
+U180,알려진 해법 모으기,S1,merged,S1-U2
+U181,알려진 해법 모으기,S1,merged,S1-U11
+U182,알려진 해법 모으기,S10,merged,S10-U1
+U183,알려진 해법 모으기,S10,merged,S1-IFR1-U1
+U184,알려진 해법 모으기,S10,not grouped,S1-IFR1-U2
+U185,알려진 해법 모으기,S10,merged,S1-U5
+U186,알려진 해법 모으기,S10,merged,S1-U3
+U187,알려진 해법 모으기,S10,merged,S1-U1
+U188,알려진 해법 모으기,S10,merged,S1-U1
+U189,알려진 해법 모으기,S10,merged,S1-U8
+U190,알려진 해법 모으기,S10,merged,S1-U9
+U191,알려진 해법 모으기,S10,merged,S1-U8
+U192,알려진 해법 모으기,S10,merged,S2-IFR1-U4
+U193,알려진 해법 모으기,S10,merged,S1-U10
+U194,알려진 해법 모으기,S10,merged,S1-U4
+U195,알려진 해법 모으기,S10,merged,S8-IFR1-U4
+U196,알려진 해법 모으기,S10,merged,S2-IFR1-U1
+U197,알려진 해법 모으기,S10,merged,S1-IFR1-U2

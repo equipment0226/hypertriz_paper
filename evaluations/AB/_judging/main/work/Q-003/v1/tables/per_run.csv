@@ -1,0 +1,6 @@
+﻿question,run,solutions,G1,C1,M0,M1,M2,useful_solutions,useful_by_criterion,unresolved,all_rounds_agree_on_useful
+Q-003,A,27,27,25,3,16,8,8,8,0,23
+Q-003,B,28,26,26,3,20,5,4,4,0,25
+Q-003,C,49,49,49,2,35,12,12,12,0,38
+Q-003,D,28,28,27,3,20,5,5,5,0,24
+Q-003,BASE,10,10,9,1,5,4,4,4,0,9
