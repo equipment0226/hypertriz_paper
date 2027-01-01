@@ -1,0 +1,11 @@
+﻿role,agent,batch,agent_type,models,tools,reads,writes,handback_chars,finished,flags
+judge,judge-001,Pb0ab644f,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,pb0ab644f.md,pb0ab644f.json,12,1,
+judge,judge-002,P5019685d,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,p5019685d.md,p5019685d.json,12,1,
+judge,judge-003,P05966383,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,p05966383.md,p05966383.json,12,1,
+judge,judge-004,Pef5ed0f5,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,pef5ed0f5.md,pef5ed0f5.json,12,1,
+judge,judge-005,Pcdf7a176,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,pcdf7a176.md,pcdf7a176.json,12,1,
+judge,judge-006,Pa6e958e6,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,pa6e958e6.md,pa6e958e6.json,12,1,
+judge,judge-007,Peec8ffa6,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,peec8ffa6.md,peec8ffa6.json,12,1,
+judge,judge-008,P51e5954e,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,p51e5954e.md,p51e5954e.json,12,1,
+judge,judge-009,Pc3e623ea,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,pc3e623ea.md,pc3e623ea.json,12,1,
+leader,main,,,claude-fable-5-2,(not listed),,,,0,"read a batch or verdict file: none found; the leader was the session that runs the whole evaluation, so its other calls are not listed"

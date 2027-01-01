@@ -310,7 +310,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py v2`. 묶음의 해시는 판정과 함께 묶음 파일을 올린 뒤 `add1/batch_manifest.csv`와 견준다.
 - **알아 둘 점**: 이 커밋은 판정 전의 잠금이다. `add1/batch_manifest.csv`의 45줄이 첫 판정보다 먼저 저장소에 있어야 한다. 규칙을 정한 때가 먼저 심사한 세 문항의 판정 뒤라는 점은 `DEVIATIONS.md`에 적었다.
 
-### 26. "Add the coverage of reference solutions by the summary picks against random lists of the same size" 2027-01-01 23:20 무렵
+### 26. `bdba074` "Add the coverage of reference solutions by the summary picks against random lists of the same size" 2027-01-01 23:20 무렵
 
 - **평가 번호**: E-04(원안 대응)의 사후 분석. 작성 도구: Claude Fable 5.2.
 - **더한 것**: `SUMMARY-COVERAGE/`(README와 표 셋), `tools/summary_coverage.py`, `tools/xlsx_min.py`. 고친 것: `evaluations/README.md`(한 행), 최상위 `README.md`(E-04 행의 상태), 이 일지(25번 항목의 커밋 번호).
@@ -320,6 +320,29 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `SUMMARY-COVERAGE/README.md`.
 - **다시 검증하는 방법**: `python -I evaluations/tools/summary_coverage.py . OUT` 뒤 `diff -r OUT evaluations/SUMMARY-COVERAGE`.
 - **알아 둘 점**: 계획에 없던 사후 분석이다. 쌍 판정은 AI의 것이고 사람의 판정과 견주지 않았다. 비교 상대는 전체 목록에서 고르게 뽑은 목록이다. 이 항목을 처음 올린 커밋에는 스크립트를 다시 돌릴 때 생긴 파이썬 캐시 파일 하나가 실수로 들어갔고, 그 파일에 작업 컴퓨터의 경로가 있었다. 올린 직후 그 커밋을 캐시 파일이 없는 커밋으로 바꿔 올렸고(이 브랜치에서 한 번뿐인 강제 push), 최상위 `.gitignore`에 캐시 폴더를 더했다. 나머지 내용은 같다.
+
+### 27. "Add the AB judging of the three released questions and the analysis over six questions" 2027-01-01 23:28 무렵
+
+- **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13의 심사와 분석(여섯 문항). 작성 도구: Claude Fable 5.2(진행, 검토, 분석, 기록). 심사자는 `ab-judge-s56`(Claude Sonnet 5.6), 유용성 심사의 진행 세션은 Claude Sonnet 5.6이다.
+- **더한 것**: `AB/_judging/add1/work/`(Q-007, Q-006, Q-013의 묶음, 답, 합친 표, 입력 사본), `add1/audit/`(표 넷), `add1/.gitattributes`, `AB/_judging/all/`(`manifest.json`, `analysis/`, `not_offered/`, `offered/`), `tools/judge/not_offered.py`. 고친 것: `add1/batch_manifest.csv`(원리 묶기 9행을 더함), `AB/README.md`, `AB/_judging/README.md`(상태 문장, 12절), `AB/STATUS.md`(8절), `DEVIATIONS.md`(세 행), `evaluations/README.md`, 최상위 `README.md`(AB 다섯 행), `tools/judge/README.md`(한 행), 이 일지(26번 항목의 커밋 번호).
+- **무엇을 어떻게**:
+  - 대상은 Q-007, Q-006, Q-013의 실행 15건(조건 A, B, C, D와 단일 호출)이 낸 해법 342건이다. 묶음(회차마다 15개, 세 회차)은 커밋 `e1e8456`에서 잠근 그대로다.
+  - 유용성 심사: 회차마다 진행 세션 하나가 `ab-judge-s56` 심사자 15명에게 두 줄 지시문(묶음 파일, 답을 쓸 파일)으로 한 묶음씩 맡겼다(14:01:25Z~14:11:56Z).
+  - 합치기: `build_all.py`를 문항 목록만 다른 같은 설정으로 돌렸다. 유용 해법은 Q-007 31건, Q-006 26건, Q-013 31건이다.
+  - 원리 묶기: 9묶음을 평가를 총괄하는 세션이 같은 두 줄 지시문으로 직접 맡겼다(14:15:16Z~14:15:42Z).
+  - 분석: `join_parts.py`로 `main/`과 `add1/`을 이어 `analyze.py`를 돌렸다(문항 6, 실행 32, 해법 757).
+  - 사후 분석: `not_offered.py`로 서버가 사용자에게 내놓지 않는 해법 29건을 뺀 집계를 냈다. 먼저 심사한 세 문항의 실행 14건은 내놓는 해법의 목록을 지금의 도구로 다시 만들었다(`all/offered/`).
+- **결과(예비)**: 조건 A와 단일 호출의 유용 원리 수 차이는 평균 6.00이고 여섯 문항 모두 조건 A가 많다(순열 확률 0.0312, 문항 여섯 개로 낼 수 있는 가장 작은 값). 국소 IFR 확장의 주효과는 1.83(증가 4, 감소 2, 구간 0.00~3.58, 확률 0.1875), 깊이 2 자원의 주효과는 0.83(증가 4, 같음 1, 감소 1, 구간 −0.50~2.17, 확률 0.4375), 교호작용은 −0.67이다. 같은 조건을 다시 돌린 차이는 Q-001에서 6, Q-004에서 2로 두 주효과보다 크다. 유용 판정의 Fleiss κ는 0.75다.
+- **점검과 결과**:
+  - 잠금: 커밋된 `add1/batch_manifest.csv`의 45행이 지금의 judge 행과 같고, 묶음 파일 54개의 해시가 목록과 같다(`batch files with the listed hash 54`).
+  - 감사: 유용성 심사 회차마다 `judges 15: clean 15, flagged 0`과 `batches of the list 15: given once 15`, 원리 묶기는 `judges 9: clean 9, flagged 0`이다. 2회차 진행 세션에 `to look at: Bash`가 붙었다(진행 확인 명령 말고 `echo` 한 번). 2회차 심사자 하나(`J158ed100`)는 답 파일을 두 번 썼다. 세션 기록에서 두 답을 대조하니 첫 답에 해법 하나의 판정이 없었고 둘째 답은 그 하나를 더한 것이며 나머지 20건의 판정은 같다.
+  - 다시 돌리기: 저장소 사본에서 `join_parts.py`, `not_offered.py`, 문항별 `merge_verdicts.py`를 돌려 올린 파일과 견주니 `diff -r`가 모두 0줄이다. 시험은 `v2: 58 as expected, 0 not`이다.
+  - 먼저 심사한 세 문항의 해법 기록: 지금의 도구로 다시 추출한 14건 모두 해법 번호와 기록 전체가 심사한 것과 같다. 서버 목록과의 대조는 13건에서 모두 같고 Q-003 조건 C에서 한 건(`S19-U1`)의 이름이 다르다(`DEVIATIONS.md`).
+  - 사후 집계의 "as planned" 줄 아홉 개가 본 분석의 평균, 방향, 구간, 순열 확률과 같다(스크립트로 대조).
+  - 개인정보 점검: `evaluations/AB`는 `630 files checked, 9 rules, 0 server sentences compared, 1 findings`다. 걸린 것은 Q-006 조건 C의 해법 글에서 "°C:" 뒤에 줄바꿈이 오는 네 곳이고 경로가 아니다(직접 읽음). `evaluations/tools`는 `93 files checked, 9 rules, 0 server sentences compared, 21 findings`로, 25번 항목과 같은 21건(점검 규칙과 시험 자료에 든 경로 무늬)이다. 더한 폴더와 고친 줄에서 계정 이름, 로컬 경로, 리포트 주소, 앱 내부 번호를 따로 찾아 0건이다. 두 결과와 `git status`를 읽은 뒤 커밋했다.
+- **방법이 적힌 곳**: `AB/_judging/README.md` 12절, `AB/_judging/all/analysis/report.md`, `AB/_judging/all/not_offered/not_offered.md`, `tools/judge/README.md`.
+- **다시 검증하는 방법**: `AB/_judging/README.md` 12절 끝의 명령.
+- **알아 둘 점**: 사람의 확인 전의 예비 결과다. 판정과 출처 대응표(`work/<문항>/v1/private/key_map.csv`)가 저장소에 있으므로, 사람 평가자 대조(E-10)에 쓸 표본은 키를 새로 매겨야 한다. 심사자 모두의 문맥에 작업 폴더의 자동 메모 색인이 실려 있었다(10절의 한계). 내놓지 않는 해법을 뺀 집계는 판정을 본 뒤에 더한 분석이다. 감사 표의 심사자 번호는 앱 내부 번호를 바꾼 것이다. A 반복은 두 문항뿐이어서 실행 간 변동의 어림이 약하다.
 
 ---
 

@@ -1,0 +1,25 @@
+﻿solution_id,offered,server_id,why_not
+S1-IFR1-U1,1,S1-IFR1-U1,
+S11-IFR1-U1,1,S11-IFR1-U1,
+S1-IFR1-U2,1,S1-IFR1-U2,
+S7-IFR1-U1,1,S7-IFR1-U1,
+S6-IFR1-U1,1,S6-IFR1-U1,
+S5-IFR1-U1,1,S5-IFR1-U1,
+S5-U1,1,S5-U1,
+S5-U2,1,S5-U2,
+S5-U3,1,S5-U3,
+S5-U4,1,S5-U4,
+S1-U1,1,S1-U1,
+S11-U1,1,S11-U1,
+S11-U2,1,S11-U2,
+S11-U3,1,S11-U3,
+S1-U2,1,S1-U2,
+S11-U4,1,S11-U4,
+S1-U3,1,S1-U3,
+S1-U4,1,S1-U4,
+S11-IFR1-U2,0,,excluded: insufficient
+S11-IFR1-U3,0,,excluded: insufficient
+S11-IFR1-U4,0,,excluded: insufficient
+S14-U1,1,S14-U1,
+S11-IFR1-U5,1,S11-IFR1-U2,
+S1-U5,1,S1-U5,
