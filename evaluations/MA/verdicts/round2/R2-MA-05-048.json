@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-048", "verdicts": [
+{"key": "k860141", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "냉각 중 석출과 저온 재가열로는 립 미세화 안 됨"},
+{"key": "k44e0a6", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과가 아니라 이 해법의 임시 동선 운영안"},
+{"key": "kc4e20f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "블래더 팽창으로 접촉압 형성, 쓰임 일치"},
+{"key": "kb757c5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각 응답 감시로 점화 시점 판단, 방향 맞음"},
+{"key": "k990640", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "시간대 운영은 체절 형성 원리와 무관"},
+{"key": "k078b8e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "모세관 장벽은 마른 모래 입자를 막지 못함"},
+{"key": "kfa0c1c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "미세공 도형층이 용탕은 막고 가스는 배출"},
+{"key": "k5d2ea1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "경도비 쓰임은 맞으나 헤르츠 응력식이 틀림"},
+{"key": "kc15a40", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "감쇠비만으로 5~20Hz 감쇠를 기대함"},
+{"key": "k9056ee", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "차단주파수 2배 표본화는 대역제한 조건 위반"},
+{"key": "k5af87c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 압축과 부분 회복이 순침하 판단 근거"},
+{"key": "k863292", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "외란 변화율 외삽은 스미스 보상 기능이 아님"},
+{"key": "kbbb6fa", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "설계안에 이름 붙인 것, 쓰임 자체는 맞음"},
+{"key": "kb98054", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "10~30Hz 진동은 초음파 마찰 저감과 무관"},
+{"key": "kc008fd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "PTFE 필름 해법에 DLC 효과는 대상 불일치"},
+{"key": "kd89004", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "보행로 다짐에는 출구 막힘 아치가 없음"},
+{"key": "ke9881d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 주 흐름과 사각지대 한계 설명에 필요"},
+{"key": "k272ed8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압축기 제습의 핵심 순환, 쓰임 일치"},
+{"key": "k0d9a34", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "필터 습기 탈착 설명에는 필요 없음"},
+{"key": "k808dd9", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "천이로 저Re 양력 급증을 기대해 어긋남"},
+{"key": "k46aaba", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "열순환 박리라는 적층 구조 한계와 연결"}
+]}

@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-012", "verdicts": [
+  {"key": "k57998e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "SMA 가압은 같으나 300℃ 니티놀·작동 지연이 불성립"},
+  {"key": "k81f1db", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "취약도별 차등 통제 동일, 유적 관리라 인접"},
+  {"key": "k3a74c4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 표준시간·점검은 가이드 투어에도 가능"},
+  {"key": "kc5a360", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "3자 위원회와 결정 기록 공개가 그대로 대응"},
+  {"key": "k964490", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "스타 접지 분리는 규모가 달라도 성립"},
+  {"key": "k34bb26", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "부하 감지 후 배터리·슈퍼캡 경로 전환 동일"},
+  {"key": "kaf153a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 시각 기록과 편차 분석이 그대로 성립"},
+  {"key": "k5576fa", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 피드백 적응 보정은 트랙터 유압에도 성립"},
+  {"key": "kca1096", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층별 다짐 차등은 주물사에도 성립"},
+  {"key": "ke5d3b8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초기 배치 검증·범위 관리는 실장 공정에도 성립"},
+  {"key": "k176a8f", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "사례는 동작 연동, 해법은 타이머라 이점 불성립"},
+  {"key": "kb0835e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다층 식생 차폐 원리를 기존 식생에 적용"},
+  {"key": "kd67a4a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "공기음 흡음은 1~10Hz 고체 하중에 안 맞음"},
+  {"key": "k7885be", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미립화는 같으나 도포 뒤 표면적 이득 불성립"},
+  {"key": "k8eb002", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비대칭 두께로 무게중심 보정하는 원리 동일"},
+  {"key": "k1c0cf0", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "유도 국부가열 조건이 아크 용접 열전도와 불일치"},
+  {"key": "kc86d49", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "압력 센서 폐루프 제어는 연마에도 성립"},
+  {"key": "k8842b1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "전지 반응 시상수 논리가 반응기 온도장에 안 맞음"},
+  {"key": "k70e00f", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "확대부·벌집·격자 없이 직관만, 목적만 유사"},
+  {"key": "k428a58", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "쐐기 잠금과 스프링 텐션 동일, 인접 착용품"}
+]}

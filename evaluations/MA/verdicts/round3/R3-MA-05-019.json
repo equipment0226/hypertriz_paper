@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-019", "verdicts": [
+  {"key": "k19ccdb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가동 전 센서 초기화 원리가 장력 제어에도 성립"},
+  {"key": "k470ff1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "완충 라이닝 원리 유효, 분체 취급 인접 분야"},
+  {"key": "k806769", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "라이너를 관 바깥면에 붙여 입자가 닿지 않음"},
+  {"key": "k70cdc9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "한 동작 다점 체결과 경사 슬릿 활용 가능"},
+  {"key": "kbd81e3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열수지 역산으로 발열 추정해 단계 제어"},
+  {"key": "k38069f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "감시 후 단계 추가 동일, 라인 자동화 분야"},
+  {"key": "k4cda17", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계층 기동 동일, 전지식 보안기기로 인접"},
+  {"key": "k29786c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "일회용 밀폐기구와 달리 누설·이상 상존"},
+  {"key": "kbb0803", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "압력·간격 조절은 같으나 힘·속도 조건 상이"},
+  {"key": "kc82708", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "아날로그 축소 후 디지털 순차 필터 성립"},
+  {"key": "k2b1ef2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기준선 학습형 임계값 설정이 그대로 적용"},
+  {"key": "k02ecdc", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "판화·옛 사진으론 기준색 불가, 보존 분야"},
+  {"key": "k496c93", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "접합은 열·유동 고정, 금속관 복원엔 안 통함"},
+  {"key": "k6ac4e6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "초지는 재생하나 판축 성벽은 쉬어도 회복 못함"},
+  {"key": "kc28713", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "닫힌 트랩 속 분체에 실내 가습이 안 닿음"},
+  {"key": "kb2519a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저전력 감시 후 고속 샘플링 계층화 성립"},
+  {"key": "keeaff6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "가벼운 양초 적체는 접촉응력 문제가 아님"},
+  {"key": "k199ef8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거칠기로 경계층 제어, 해당 Re에서도 성립"},
+  {"key": "k4f6be8", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "풍식 방치는 보호층 효과와 어긋남, 보존 분야"},
+  {"key": "k546c1b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "파장보다 얕은 국부층이라 감쇠 조건 불성립"}
+]}

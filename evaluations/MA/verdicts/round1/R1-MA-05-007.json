@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-007", "verdicts": [
+  {"key": "k92dd5e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "임계값에 따른 단계 전개뿐, 오차 피드백 없음"},
+  {"key": "k05d5b1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 대전을 줄일 뿐 전기장 집진을 안 씀"},
+  {"key": "k8c230f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "1~2초 뒤엔 마르텐사이트 미생성, 뜨임 조건 불일치"},
+  {"key": "k341df6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "카트리지 교체 설명에 접촉압 분산은 무관"},
+  {"key": "k353ca0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "측정 위치 표준화는 일반 품질관리 관행"},
+  {"key": "kbe7cd6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "2차 필터의 케이크 형성과 저항 증가에 해당"},
+  {"key": "kd6e611", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "계산상 손실은 36%로 줄어 약 64% 감소임"},
+  {"key": "k931375", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "결정립·뜨임 위주이고 응력 완화는 안 씀"},
+  {"key": "ke3733d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "일반 효과가 아니라 앱 기능 설계를 적음"},
+  {"key": "kcd8796", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "히스테리시스 압력 제어가 오차 피드백에 해당"},
+  {"key": "k7d6236", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "1㎛ 입자는 감속해도 안 가라앉고 항력 설명 오류"},
+  {"key": "kd00189", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "특정 도시 사례 서술이며 격자 가로 등 사실 의심"},
+  {"key": "kc1fc28", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "필지 소득안에 브랜드 신뢰 경로는 안 쓰임"},
+  {"key": "k6746a7", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "압축 잔류응력은 절삭 중 탄성 처짐을 못 줄임"},
+  {"key": "k19f15d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "구멍은 응력집중을 만드는데 감소한다고 적음"},
+  {"key": "k1815a2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "알고리즘 합의 선정에 예측 결합이 그대로 쓰임"},
+  {"key": "kdaf064", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "설계 내용에 정적 안정 이름만 붙임"},
+  {"key": "kc8f541", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "TCO 비교안에 AI 위임·공동심의는 안 쓰임"},
+  {"key": "ke07ba7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "AI 추천 실험 결과로 경로 분산 설명에 불필요"},
+  {"key": "kfc5b20", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "액체 속 기체층 효과라 기고 유동에는 안 맞음"},
+  {"key": "k817200", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "내부 모형 없는 PID라 스미스 보상은 안 씀"}
+]}

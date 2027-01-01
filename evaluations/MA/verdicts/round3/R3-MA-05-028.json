@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-028", "verdicts": [
+  {"key": "k78174b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "신호 패턴으로 PID 조정, 반응기 온도제어와 같은 영역"},
+  {"key": "k3dc881", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "혼잡 시 보호 강화가 동일, 박물관은 인접 분야"},
+  {"key": "k700124", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "FEM 열이력 예측 동일, 용접과 이웃한 용융 공정"},
+  {"key": "k8e7d01", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "습도 보정 증량은 같으나 플라즈마 원리는 플럭스에 안 맞음"},
+  {"key": "kbf8f58", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기적 회의·결정 게이트가 같고 제품 개발에 통함"},
+  {"key": "k9c0ca8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다조성 병렬 선별이 같고 배합 개발에 적용 가능"},
+  {"key": "kbf46a5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계별 단가 양식 동일, 원료 조달은 인접 영역"},
+  {"key": "ke0834d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정지·이동별 GPS 주기 전환 동일, 이웃 제품"},
+  {"key": "k2e8efa", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "감쇠 작용은 같으나 파장·건조 매질 조건이 안 맞음"},
+  {"key": "k3a959b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "신호 패턴 추론과 적응 제어가 같음, 반도체 분야"},
+  {"key": "k5c1a11", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고정 윙 절충 단면 설계 동일, 같은 모터스포츠"},
+  {"key": "k0af435", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "포화로 모세관 상승을 막는다는 전제가 벽 기초에 부적합"},
+  {"key": "ke621a0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "교정한 1차 열모델 활용이 같고 소형 반응기에도 성립"},
+  {"key": "k474fd0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "풍향 직각 능선은 같으나 m급과 mm급 규모 불일치"},
+  {"key": "k30c3e4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "색 띠 경계로 동선 유도, 같은 유산 분야"},
+  {"key": "k68cc3c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기본·상위 기준별 판로 분리 동일, 같은 유산 관광"},
+  {"key": "kd9736d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "알려진 각도 편향을 반대 각으로 상쇄하는 작용 동일"},
+  {"key": "k3bf1b9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거리별 단계 안내 동일, 상업시설 길찾기 분야"},
+  {"key": "k62a2b2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 다팀 조율이 이어지며 공사에도 성립"},
+  {"key": "kc2e1d1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준편 대조 구역별 판정 동일, 강 연마면에도 가능"},
+  {"key": "k7a9213", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "혼잡 정보 제공으로 선택 분산, 음식점 분야"}
+]}

@@ -47,7 +47,7 @@ run('make_batches.py', p('sample', 'sample.jsonl'), ctx, p('judging'))
 check('a second run gives the same sample and batches', first == C.sha(p('judging', 'manifest.json')))
 sample = {x['id']: x for x in C.read_jsonl(p('sample', 'sample.jsonl'))}
 keys = C.read_jsonl(p('judging', 'key_map.jsonl'))
-check('every sampled item is in each of the three rounds once', collections.Counter((k['id'], k['round']) for k in keys) == collections.Counter((i, r) for i in sample for r in (1, 2, 3)))
+check('every sampled item is in each of the three rounds once', collections.Counter((k['id'], k['round']) for k in keys) == collections.Counter((i, r) for i in sample if C.criteria_of(sample[i]) for r in (1, 2, 3)))
 check('keys are never reused across rounds', len({(k['key'], k['round']) for k in keys}) == len(keys))
 man = json.load(open(p('judging', 'manifest.json'), encoding='utf-8'))
 check('no batch is larger than %d' % C.MAX_BATCH, max(b['n'] for b in man['batches']) <= C.MAX_BATCH)
@@ -85,8 +85,6 @@ for bid in bids:
         continue
     if bid == broken:
         text = text[:len(text) // 2]
-    elif len(bid) and int(bid[-1]) % 3 == 0:
-        text = '판정 결과다.\n```json\n' + text + '\n```\n'
     os.makedirs(p('verdicts_synthetic', 'round' + bid[1]), exist_ok=True)
     with open(p('verdicts_synthetic', 'round' + bid[1], bid + '.json'), 'w', encoding='utf-8') as f:
         f.write(text)
@@ -127,7 +125,7 @@ def sound(path):
 
 
 names = [sorted(f for f in os.listdir(d)) for d in (p('results', 'tables'), p('layout'))]
-check('every LaTeX table is well formed, and the layout has the same files', names[0] == names[1] and all(sound(os.path.join(d, f)) for d in (p('results', 'tables'), p('layout')) for f in names[0]))
+check('every LaTeX table is well formed, and the layout has the same files', [f for f in names[0] if not f.endswith('_stage.tex')] == names[1] and all(sound(os.path.join(d, f)) for d, fs in zip((p('results', 'tables'), p('layout')), names) for f in fs))
 C.write_csv(p('low.csv'), [{**r, 'low_agreement': 'yes' if r['criterion'] == 'same' else ''} for r in csv.DictReader(open(p('merged', 'reliability.csv'), encoding='utf-8-sig'))])
 run('analyze.py', p('sample', 'sample.jsonl'), p('merged', 'merged.jsonl'), p('low.csv'), p('results_low'), '--synthetic')
 dag = {f for f in names[0] if 'dagger' in open(p('results_low', 'tables', f), encoding='utf-8').read()}
@@ -144,6 +142,60 @@ check('the task list names every batch file, and the checker finds missing and u
 for r in (1, 2, 3):
     os.remove(p('judging', 'round%d_tasks.tsv' % r))
     os.remove(p('judging', 'leader_round%d.txt' % r))
+# one rule for the check and for the merge: eight answers with a wrong form, each refused by both
+tasks = [[x['batch_id'], '', p('form', 'round' + x['batch_id'][1], x['batch_id'] + '.json')] for x in man['batches'][:9]]
+body = lambda b, **more: json.dumps({'batch_id': b, 'verdicts': [], **more})
+bad = [lambda b: 'text ' + body(b), lambda b: body(b) + ' text', lambda b: '```json\n' + body(b) + '\n```', lambda b: json.dumps({'verdicts': []}), lambda b: body('R9-MA-01-001'),
+       lambda b: json.dumps([json.loads(body(b))]), lambda b: json.dumps({'batch_id': b, 'verdicts': {}}), lambda b: body(b)[:-3], body]
+os.makedirs(p('form', 'round1'))
+for (b, _, path), make in zip(tasks, bad):
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(make(b))
+with open(p('judging', 'form_tasks.tsv'), 'w', encoding='utf-8') as f:
+    f.write('batch_id\tbatch_path\tverdict_path\n' + ''.join('\t'.join(t) + '\n' for t in tasks))
+said = run('check_verdicts.py', p('judging', 'form_tasks.tsv'))
+run('merge_verdicts.py', p('judging'), p('form'), p('sample', 'sample.jsonl'), p('form', 'merged'))
+with open(p('form', 'merged', 'problems.csv'), encoding='utf-8-sig') as f:
+    refused = {r['batch_id'] for r in csv.DictReader(f) if r['problem'] in ('unreadable', 'answer of another batch')}
+check('eight answers of a wrong form are refused by the check and by the merge alike', 'verdict files: 1 of 9' in said and 'unreadable (8)' in said and refused == {t[0] for t in tasks[:8]})
+os.remove(p('judging', 'form_tasks.tsv'))
+man_path = p('judging', 'key_map.jsonl')
+saved = open(man_path, encoding='utf-8').read()
+open(man_path, 'w', encoding='utf-8', newline='\n').write(saved + '\n')
+stopped = [subprocess.run([sys.executable, '-I', os.path.join(HERE, a), *b], capture_output=True).returncode for a, b in
+           (('merge_verdicts.py', (p('judging'), p('form'), p('sample', 'sample.jsonl'), p('form', 'merged'))), ('check_verdicts.py', (p('judging', 'round2_tasks.tsv'),)))]
+open(man_path, 'w', encoding='utf-8', newline='\n').write(saved)
+check('a key map that differs from the manifest stops the check and the merge', all(stopped))
+
+# stage records: a made-up run with a parent that does not exist, a resource that is not in the list, and one IFR text in two scopes
+q0 = sorted(json.load(open(ctx, encoding='utf-8')))[0]
+fold = p('mock', q0 + '_A')
+os.makedirs(os.path.join(fold, 'answers'))
+res = lambda i, up, d: {'resource_id': i, 'parent_id': up, 'depth': d, 'name': 'name ' + i, 'basis': 'stated'}
+sc = lambda n, prob, ids: {'scope_level': 'SUB', 'scope_definition': 'scope ' + n, 'operative_zone': '', 'ifr': 'the same ideal', 'key_problem': prob, 'resource_ids': ids}
+first = {'resource_catalog': [res('R1', '', 0), res('R2', 'R1', 1), res('R3', 'R2', 2), res('R4', 'R99', 2)],
+         'problem_sets': [{'is_original': True, 'target': 't', 'key_problem': 'k', 'ifr': 'i', 'scopes': [sc('one', 'first', ['R3']), sc('two', 'second', ['R4', 'R98'])]}]}
+local = lambda i, prob: {'scope_id': i, 'resource_mappings': [], 'local_problems': [{'local_problem_id': i + '-IFR0', 'is_original_ifr': True, 'key_problem': prob, 'ifr': 'the same ideal', 'mapping_ids': []},
+                                                                                    {'local_problem_id': i + '-IFR1', 'key_problem': 'more', 'ifr': 'other', 'mapping_ids': []}]}
+for name, d in (('P1~a', first), ('S1~b', local('S1', 'first')), ('S2~c', local('S2', 'second'))):
+    C.write_json(os.path.join(fold, 'answers', name + '.json'), d)
+C.write_csv(os.path.join(fold, 'orders.csv'), [{'order_id': n, 'stage': s, 'outcome': 'accepted'} for n, s in (('P1~a', '자원과 범위 분석'), ('S1~b', '문제 확장 분석'), ('S2~c', '문제 확장 분석'))])
+run('extract_stage_records.py', ctx, p('mock', 'items', 'MA-stage.jsonl'), fold)
+got = {x['id'].split('|')[0] + '|' + x['id'].split('|')[2]: x for x in C.read_jsonl(p('mock', 'items', 'MA-stage.jsonl'))}
+check('an IFR text that stands in two scopes keeps its own scope', [got['local_record|S%d/0' % i]['payload']['scope'] for i in (1, 2)] == ['scope one', 'scope two'])
+stage = [{**x, 'group': 'stage', 'frame_q': 1, 'sample_q': 1} for x in got.values()]
+C.write_jsonl(p('mock', 'sample.jsonl'), stage)
+C.write_jsonl(p('mock', 'merged.jsonl'), [{'id': x['id'], 'verdict': {c: s[-1] for c, s in C.criteria_of(x).items()}} for x in stage])
+C.write_csv(p('mock', 'reliability.csv'), [{'group': '', 'type': '', 'criterion': '', 'low_agreement': ''}])
+run('analyze.py', p('mock', 'sample.jsonl'), p('mock', 'merged.jsonl'), p('mock', 'reliability.csv'), p('mock', 'results'), '--synthetic')
+with open(p('mock', 'results', 'precision.csv'), encoding='utf-8-sig') as f:
+    mock = {(r['kind'], r['outcome']): (int(r['yes']), int(r['n'])) for r in csv.DictReader(f)}
+check('a parent or a resource that does not exist counts as wrong, a root does not', mock[('depth_0', 'all right')] == (1, 1) and mock[('depth_1', 'parent right')] == (1, 1) and mock[('depth_2', 'parent right')] == (1, 2)
+      and mock[('depth_2', 'all right')] == (1, 2) and mock[('scope_link', 'resource belongs to scope')] == (2, 3) and ('depth_0', 'parent right') not in mock)
+made = os.listdir(p('mock', 'results', 'tables'))
+check('stage-only input gives stage tables and no others', len(made) >= 8 and all(f.endswith('_stage.tex') for f in made) and all(sound(p('mock', 'results', 'tables', f)) for f in made))
+for d in ('mock', 'form'):
+    shutil.rmtree(p(d))
 # the synthetic batches repeat the real ones and are large
 shutil.rmtree(p('judging', 'batches'))
 os.remove(p('sample', 'sample.jsonl'))

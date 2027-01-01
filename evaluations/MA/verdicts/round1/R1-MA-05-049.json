@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-049", "verdicts": [
+  {"key": "k900e70", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조례 예산 배분 해법에 현장 권한 위임은 없음"},
+  {"key": "ka02ecb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "윙렛 피치 추종에 디퓨저 압력 회복은 안 쓰임"},
+  {"key": "k14c95b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉 위치 분산으로 누적 손상을 줄이는 쓰임"},
+  {"key": "k613bb9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 증속이 유동을 키우는 원리로 쓰임"},
+  {"key": "k9ccd42", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "PTFE 필름 해법이라 DLC 코팅은 안 쓰임"},
+  {"key": "kde50ab", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "작동은 클러치·연료·플라이휠, 컨버터 무관"},
+  {"key": "k5320e6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계층 프리셋 선택의 작동 근거로 그대로 쓰임"},
+  {"key": "k529e9f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성층으로 접촉 면적을 넓혀 압력을 낮춤"},
+  {"key": "ke9f782", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵심은 충격 흡수, 열응력은 접착 부수 사항"},
+  {"key": "kb5921e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "배분 규칙 사전 공시의 작동 근거"},
+  {"key": "k53a861", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "펠티어는 열전 효과로 장 유도 열량 효과 아님"},
+  {"key": "k15db3e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가중치 재조정 해법에 권한 위임은 없음"},
+  {"key": "k870217", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "백업 후 초기화는 캐시 검증 재사용이 아님"},
+  {"key": "k5aa138", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "함수율 유지 작동에 균근 양분 교환은 안 쓰임"},
+  {"key": "k269a5f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다층 순차 에너지 흡수 원리를 해법이 사용"},
+  {"key": "k79f774", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "매립 슬릿은 일사·바람을 깊이 들이지 못함"},
+  {"key": "k809caf", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "앞전 돌기로 천이를 당겨 박리 거품 억제"},
+  {"key": "k1025e9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "오리피스·디퓨저 감압에 미로 밀봉은 무관"},
+  {"key": "kf80319", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "중간안 포함 선택지 제시와 타협효과가 부합"},
+  {"key": "k762216", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 위원회 설계를 이름 붙여 적은 것"},
+  {"key": "k91f187", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "차폐 쌍선·금속관 배선의 간섭 억제에 해당"}
+]}

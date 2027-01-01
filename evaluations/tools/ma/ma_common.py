@@ -40,11 +40,41 @@ TYPES = {
 
 
 def criteria_of(item):
-    """Criteria that apply to this item (some do not apply to roots or to original pairs)."""
+    """Criteria that apply to this item (some do not apply to roots or to original pairs; 'settled' ones are decided by the records, not by a judge)."""
     c = dict(TYPES[item['type']][1])
-    for name in item.get('not_applicable', []):
+    for name in [*item.get('not_applicable', []), *item.get('settled', {})]:
         c.pop(name)
     return c
+
+
+# ---------- the judges' answer files: one rule for the completeness check and for the merge ----------
+def load_manifest(folder):
+    """{batch id: entry}. Stops when key_map.jsonl or a batch file that is present differs from the manifest."""
+    with open(os.path.join(folder, 'manifest.json'), encoding='utf-8') as f:
+        man = json.load(f)
+    if sha(os.path.join(folder, 'key_map.jsonl')) != man['key_map_sha256']:
+        raise SystemExit('key_map.jsonl differs from the manifest')
+    for b in man['batches']:
+        p = os.path.join(folder, 'batches', 'round%d' % b['round'], b['batch_id'] + '.md')
+        if os.path.exists(p) and sha(p) != b['sha256']:
+            raise SystemExit('batch file differs from the manifest: ' + b['batch_id'])
+    return {b['batch_id']: b for b in man['batches']}
+
+
+def read_answer(path, bid, manifest):
+    """(answer, None) or (None, reason). The whole file is one JSON object with this batch id and a list of verdicts; nothing around it."""
+    if bid not in manifest:
+        return None, 'batch not in the manifest'
+    if not os.path.exists(path):
+        return None, 'no answer file'
+    try:
+        with open(path, encoding='utf-8-sig') as f:
+            d = json.load(f)
+    except ValueError:  # also text that is not UTF-8
+        return None, 'unreadable'
+    if not isinstance(d, dict) or not isinstance(d.get('verdicts'), list):
+        return None, 'unreadable'
+    return (d, None) if d.get('batch_id') == bid else (None, 'answer of another batch')
 
 
 # ---------- files ----------

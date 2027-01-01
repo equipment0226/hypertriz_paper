@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-047", "verdicts": [
+  {"key": "k21a337", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "순서 복원이 아니라 고정 순서·시간창 검사임"},
+  {"key": "k4b0616", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "배합 설명에 생물막은 불필요, 분해 방향은 맞음"},
+  {"key": "k614cfd", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "치밀한 GFRP는 다공 흡음 조건에 안 맞음"},
+  {"key": "kafc46e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가표 설계를 효과처럼 적음"},
+  {"key": "k33b759", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계에 의료 명칭을 붙임, 텐션 방향도 어긋남"},
+  {"key": "kb601c5", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "흙 곡면에 진자식 주기 설계는 조건 불일치"},
+  {"key": "k009c4c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건식 역진 펄스라 역류 다단 세척과 무관"},
+  {"key": "k2fe55d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다자 협의와 계약 정렬 설명에 부합"},
+  {"key": "k24ae90", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "FET 1개뿐이라 동시 도통 방지 대상 없음"},
+  {"key": "k981658", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "0.5도 상태 전이 검출이 문턱 교차와 같음"},
+  {"key": "kbba4e6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "순응 형상과 접촉 면적 증대 설명에 필요"},
+  {"key": "k0f53b1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "가압력 PID 제어의 바탕인 액추에이터 특성"},
+  {"key": "k2c09c6", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵심은 DGPS 보정이고 평균화는 부수적"},
+  {"key": "kf49fbf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "체 선별과 탈착 방식이라 침강 분리와 무관"},
+  {"key": "kc21bcb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "경계 인식용 조명이라 이동 행동 조절과 무관"},
+  {"key": "k9baecd", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "제어 출력의 미분 감지는 피드백이라 조건 불일치"},
+  {"key": "kbe0fa6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "슬롯·버시 정렬 설명에 접촉역학은 불필요"},
+  {"key": "k94ca62", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "고정 클램프는 갭 증가를 추적·보상하지 못함"},
+  {"key": "keeee36", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "이송 입자 충돌은 마모라 피닝 효과 기대 곤란"},
+  {"key": "k64ae0f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고정 효과는 성장 억제일 뿐 조대립 미세화 못함"},
+  {"key": "k7f1dd8", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "노즐 배치의 설계 가정을 효과로 적음"}
+]}

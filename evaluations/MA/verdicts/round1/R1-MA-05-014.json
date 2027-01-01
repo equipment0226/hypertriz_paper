@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-014", "verdicts": [
+  {"key": "ke7d7d5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층상 발포재의 압력 분산 작용을 패드에 그대로 씀"},
+  {"key": "k38b412", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역할 분담 정기 협의 작용 일치, 마을재생은 같은 분야"},
+  {"key": "kbbc31b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정량 기준 판정 작용 일치, 역사지구 보행로라 인접"},
+  {"key": "k5b958d", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "층별 다짐은 같으나 파동 반사 효과로는 이어지지 않음"},
+  {"key": "k5b7732", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "시멘트 화학경화식 기공 형성은 도형 현탁액에 불성립"},
+  {"key": "k9788fd", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "압축탄·가열재생은 주름 필터·차압 추적과 다른 작용"},
+  {"key": "k0acba0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "짧은 주기의 검토·결정 방식이 주간 조율에 쓰임"},
+  {"key": "k94827a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "선행 신호로 미리 명령하고 잔차 보정하는 구조 동일"},
+  {"key": "k8df785", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "흙 천장의 단계적 국부 보강은 토굴에도 성립"},
+  {"key": "kcb9db1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "보호 외관과 상업 공간 분리 일치, 같은 유산 분야"},
+  {"key": "k64ffd0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "익명 평균 대비 자기 위치를 파악하는 작용이 같음"},
+  {"key": "k838b9b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천공 피복으로 수분 확보 후 근계 고정하는 작용 활용"},
+  {"key": "k91cdc6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저속 액체 미세채널 조건이 고속 기고 유동과 어긋남"},
+  {"key": "k4010c7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계절별 인원 제한·동선 분산 일치, 같은 관광 분야"},
+  {"key": "k401bd0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "포화 매질 카트리지의 슬라이드 교체 작용이 같음"},
+  {"key": "k4a7cc4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간대 차등 가격으로 수요를 옮기는 작용 일치"},
+  {"key": "kd7eb20", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "범위·고착 감지 로직 동일, 같은 산업 자동화"},
+  {"key": "ka7fa84", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공개 지표로 기간 성과를 평가해 지속 결정하는 점 일치"},
+  {"key": "k0dea4a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고정익 절충 단면 설계 작용 일치, 같은 제품군"},
+  {"key": "k9f77f3", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "초지는 휴식 중 재생하나 판축 흙은 회복되지 않음"}
+]}

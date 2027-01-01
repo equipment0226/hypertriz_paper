@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-049", "verdicts": [
+{"key": "ka7fd3b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "입자 절삭 원리가 압력 제어 연마의 핵심"},
+{"key": "ke6411e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "냉각 중 석출 핀닝으로 조립립 미세화 기대는 틀림"},
+{"key": "kb38b2f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "플랫폼 기록 기능을 효과처럼 적은 설계 서술"},
+{"key": "kfd7bfa", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "노즐 배치 설계 가정에 이름을 붙인 것"},
+{"key": "kfe0400", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "체크밸브가 축압기 방출을 막아 압력 보상 불가"},
+{"key": "k66aeef", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일 서술, 협상 작동에는 주변적"},
+{"key": "kde2b19", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "건조 수축 균열이 기제의 핵심이며 방향 맞음"},
+{"key": "k985d98", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 센서 피드백 제어에 그대로 쓰임"},
+{"key": "kcdde48", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "액체 계면 장벽으로 모래 입자를 막는다는 오용"},
+{"key": "k75f96c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "영상 블록 평활은 장력 필터 제어와 무관"},
+{"key": "k5ab9f1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "해법에 초음파 없음, 기체 중 공동화는 틀림"},
+{"key": "k051c26", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "윙렛 피치 추종과 디퓨저 압력 회복은 무관"},
+{"key": "k5ca166", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "위험 등급 공시는 두루 쓰는 관행이며 핵심"},
+{"key": "k7bbab1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "상태 머신 구조 설명에 신호 복원은 불필요"},
+{"key": "k2ebb52", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PSM 절전이 활성 비율 조절 원리 그대로"},
+{"key": "ke287d7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수동 받음각 변화 설명에 강성 증가는 불필요"},
+{"key": "k38f4d7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "표면 거칠기 효과는 함수량 유지에 안 쓰임"},
+{"key": "k2f4126", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 측정 평균이 오프셋 산정에 쓰임"},
+{"key": "k1ee3a5", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "토크 변동은 판 축압축을 만들지 못함"},
+{"key": "kdaaea0", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "센서 2개 비교로는 고장 센서 특정 불가"},
+{"key": "k1c56a8", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "산출물 변경속도 탐지는 위원회 작동과 무관"}
+]}

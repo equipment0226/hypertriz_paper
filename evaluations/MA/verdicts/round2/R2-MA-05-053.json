@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-053", "verdicts": [
+{"key": "k8d6dfc", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "TDM은 실재하나 행동패턴 자동추론은 TDM 성질 아님"},
+{"key": "kab702f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과명이 기금 운영 설계 그대로라 일반 원리 아님"},
+{"key": "k978f49", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다기관 합의 원리가 체크리스트 협약 설계에 부합"},
+{"key": "k52115c", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "제너 고정은 성장 억제뿐 조대조직을 세립화 못 함"},
+{"key": "kf1f803", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "핵생성 장벽 원리가 해법 설명에 쓰이지 않음"},
+{"key": "k227c29", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "TiN 제너 고정으로 입성장 억제, f 누락은 단순화"},
+{"key": "k5d2104", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "품질원가는 실재하나 타임스탬프 매칭과 무관"},
+{"key": "k496714", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉면적 증가로 압력 감소, 연질 완충재에 부합"},
+{"key": "kff75dc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "습기 불균일이 강도 기공 편차 유발, 습기제어와 일치"},
+{"key": "k035e9d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단립 모세관 보습 원리가 단계적 감수와 부합, 수치 근거 약함"},
+{"key": "k7d6613", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조정주기 불일치 탐지는 위원회 설계 설명에 불필요"},
+{"key": "kad776e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과 내용이 플랫폼 기능 자체라 일반 원리 아님"},
+{"key": "k439f14", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "ARQ 원리가 CRC 검증과 재전송 단계에 정확히 일치"},
+{"key": "k7717da", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "염에 의한 미셀 성장과 염석 원리가 탄산나트륨 도입 위험에 부합"},
+{"key": "k480c61", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지표 투명화 위임 원리는 단계 승급 모델과 무관"},
+{"key": "kb45458", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연속식 유속 감소 원리가 감속 챔버 설계와 부합"},
+{"key": "kb46b32", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 복원 원리가 슬리브 재고정 작동과 부합"},
+{"key": "kffc0c0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "넛지 기본값과 알림은 도착 상한 경로순환 설명에 불필요"},
+{"key": "kcc89a3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "브랜드 신뢰와 구전 재방문 경로는 필지 임대안과 무관"},
+{"key": "k07e4d7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "입도 균일이 공극 압축 균등을 낳는 원리가 선별모래와 부합"},
+{"key": "k1d3436", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "미생물 분비물의 입단 결합 원리가 접종 처방과 부합"}
+]}

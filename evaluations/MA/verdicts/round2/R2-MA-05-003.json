@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-003", "verdicts": [
+  {"key": "k82e77b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "명시 기준 체크리스트로 개인차 줄이는 작용 동일"},
+  {"key": "kfc8c32", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "함수량 기준 단계적 급수 감축이 동일"},
+  {"key": "k32e5dd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 변화 기울기로 종료 판정하는 작용 동일"},
+  {"key": "kefd868", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "사례는 곡면 밀착, 해법은 걸림식 위치잡기"},
+  {"key": "k14c0d3", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "사례는 흡습 완충, 해법은 균열 충전"},
+  {"key": "kbf22b4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "판 간 냉각 채널 동일, 같은 습식 클러치"},
+  {"key": "k8f00de", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연속 컨베이어 전용라인이라 기판별 감속 곤란"},
+  {"key": "k803bc0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필수·선택 처리 분리 동일, 같은 IoT 영역"},
+  {"key": "k7a38be", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "재가열 작용은 같으나 후판 대입열에 안 맞음"},
+  {"key": "k6ec032", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "방풍림 풍식 저감을 해법 구성에 활용"},
+  {"key": "k411bd4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "타임스탬프 편차로 병목 찾는 작용 동일"},
+  {"key": "k85112f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "하중 피드백 정압 연마 활용, 같은 금속 연삭"},
+  {"key": "kf6b3d9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "구역 차등은 같으나 덩어리 접촉면 제어 불가"},
+  {"key": "k01dc3a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "탄성층이 빠지고 모래 막힘, 진동저감 근거 약함"},
+  {"key": "kb78dd4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "걸림부와 스프링 보정 동일, 이웃 착용품"},
+  {"key": "k30f9fe", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "스프링 프리텐션으로 장력 보상하는 작용 동일"},
+  {"key": "ke0e6f8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기준·기한 사전 명시 동일, 문화재 허가 영역"},
+  {"key": "k4132cf", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "핀닝 언급뿐, 용접재 변경은 CGHAZ에 못 미침"},
+  {"key": "kf87855", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 시간 배분과 점검을 관람 흐름에 적용"},
+  {"key": "k12c7fd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "누르며 돌리는 아동 잠금 작용 동일"}
+]}

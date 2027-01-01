@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-052", "verdicts": [
+  {"key": "kac5cac", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 포트 매니폴드 집적이 같고 진공계에도 성립"},
+  {"key": "kb863f7", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "노출 판축벽은 쉬어도 회복 안 됨, 유산 이웃 분야"},
+  {"key": "k2932aa", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "쐐기 증폭 작용은 해법에 없음, 클램프 목적만 같음"},
+  {"key": "kacec2d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "흙의 조습 작용이 같고 토벽에 성립, 흙건축 이웃"},
+  {"key": "k237db1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "절삭유 마찰 저감이 기구에 포함, 같은 항공 절삭"},
+  {"key": "k859cf7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서로 탄성 거동 보고 장력 보정하는 작용 동일"},
+  {"key": "ka4d8b1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역할별 순차 배치와 무게중심 관리 동일, 항공우주"},
+  {"key": "k57ac0a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "기공 점성감쇠는 고체 속 보행 하중에 성립 안 함"},
+  {"key": "k0dc54c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "PSM 대기 작용 동일, IoT 기기 자체의 통신 기술"},
+  {"key": "k82f072", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "층류 액체 미세혼합 조건이 난류 기고 유동과 어긋남"},
+  {"key": "ka67a88", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조건 충족 시 다음 단계 진행 규칙을 협약에 사용"},
+  {"key": "k72cd44", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열처리는 같으나 스테인리스 조직 근거는 안 맞음"},
+  {"key": "k5d974e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공진 대역 사전 노치 필터를 텐션 신호에 적용"},
+  {"key": "k336098", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "동력 교반과 정지 안내깃은 작용이 다름, 화학공정"},
+  {"key": "keb81c0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "수중 선체 간극 효과가 윙렛에 성립하기 어려움"},
+  {"key": "kdd24d8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "데드밴드 작용 동일, 같은 온도 제어 영역"},
+  {"key": "kbc76bf", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계별 콘텐츠로 관람객 이동 유도, 유산 전시 이웃"},
+  {"key": "kaa6ddf", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "대입열은 이미 서냉이라 슬래그 보온 이득 불성립"},
+  {"key": "kf4cb5d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열수지 역산으로 발열 단계 판별하는 작용 동일"},
+  {"key": "kce7358", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상대 토크 변화율 기준 선제 분사 작용이 동일"}
+]}

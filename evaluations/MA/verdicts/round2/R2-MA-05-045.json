@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-045", "verdicts": [
+  {"key": "k9a82cb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "진동 소산은 안 씀. 해법은 횡마찰력 증대"},
+  {"key": "k5d6ac6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계적 선택으로 인지 부하를 줄이는 원리"},
+  {"key": "k5f6376", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "좌굴·소성 붕괴 구조는 해법에 없음"},
+  {"key": "k5de574", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "일반 효과가 아닌 해법의 칸막이 설계"},
+  {"key": "k98c215", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "3단 위치 변경은 반복 늘림·접기가 아님"},
+  {"key": "kce75cb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표층 건조 뒤 모세관 보충·평준화에 씀"},
+  {"key": "kc2c72e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건조 수축은 충격 탈토 작동과 무관"},
+  {"key": "ka780bb", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "혼잡 분산 설명에 선택지 수 효과는 불필요"},
+  {"key": "kb430fa", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "초발수는 물 부착 저감, 공기 천이 조절 아님"},
+  {"key": "k6641a6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉점·면적 증가로 압력 저감, 방향 맞음"},
+  {"key": "k744431", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고마찰 구간의 덩어리 고정·운반을 설명"},
+  {"key": "k1beecb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 센서 오차 피드백 제어에 그대로 씀"},
+  {"key": "k7f4ef2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "예측한 외란을 히터 출력으로 미리 보상"},
+  {"key": "k22807e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "팬 송풍으로 열을 운반, 쓰임이 맞음"},
+  {"key": "kdacca9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "공차 보정은 접촉면적 분산과 거의 무관"},
+  {"key": "k4be3d0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "등급 공시로 자발적 행동 유도가 핵심 작용"},
+  {"key": "k44d817", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "해법 서술 자체. 휴지로 압축 회복은 틀림"},
+  {"key": "kc93fa4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "황토·모래 배합의 충전율 증가에 맞게 씀"},
+  {"key": "k7596d7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "무선 부하 변조는 DMA 버퍼링과 무관"},
+  {"key": "kebd8be", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "윙렛 받음각 해법에 디퓨저 작용 없음"},
+  {"key": "k03e4e7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "절연 세라믹 에폭시라 차폐 작용을 안 씀"}
+]}

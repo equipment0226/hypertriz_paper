@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-020", "verdicts": [
+  {"key": "kfdd166", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "습도 완충재 삽입과 균열 충전은 다른 작용"},
+  {"key": "kbd6e84", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "작업점 국소 흡입으로 입자 제거, 같은 작용"},
+  {"key": "kcc8d69", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경계값과 조건부 대응 사전 합의가 같음"},
+  {"key": "kac13c4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "등급 기준과 사전 검토, 같은 보존 분야"},
+  {"key": "k94e953", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "리블렛 마찰 저감과 튜버클 천이 유도는 다름"},
+  {"key": "ke2dbf0", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "사례는 가격·정원 통제, 해법은 울타리 우회"},
+  {"key": "k1c7c6a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 동체 안 질량 배치로 무게중심 조정"},
+  {"key": "kc1f835", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가격 유인으로 피크 수요를 옮기는 같은 작용"},
+  {"key": "k2245d0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "거품 측정 병행 배합 최적화, 같은 세제 분야"},
+  {"key": "ked3a7f", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "주입 속도 단계화와 분사각 절환은 다름"},
+  {"key": "k886fb9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "개구부 결합체로 비산 막고 호스 연결"},
+  {"key": "kbfa707", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "시멘트 반응 기공 제어는 건조 도포층과 어긋남"},
+  {"key": "k8117a5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정상 범위 감시·고착 판정·기록이 같음"},
+  {"key": "k78aea2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 사업 실적을 정책 근거화, 같은 분야"},
+  {"key": "kd4cf22", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고유진동수를 피해 가진해 손상을 줄임"},
+  {"key": "k752960", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "운전 전 신호 측정과 임계값 설정이 같음"},
+  {"key": "k7a34fa", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "대입열에선 냉각 지연이 조대화를 키움"},
+  {"key": "k9ed98e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세가공 표면은 점토·마모 환경에 안 맞음"},
+  {"key": "k35fcb8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "나노 레지스트 방출 조건이 마모 접촉과 어긋남"},
+  {"key": "k745783", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "사형 살수는 가스 결함을 늘려 이전 불가"}
+]}

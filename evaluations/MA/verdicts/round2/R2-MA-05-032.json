@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-032", "verdicts": [
+{"key": "k493b32", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "냉각가스로 플라즈마에서 이탈시키는 작용 동일"},
+{"key": "k5b1b38", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "알려진 각도 편향을 역각도로 미리 상쇄"},
+{"key": "kdc55d7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 3단계 참여 절차, 계획·정책 분야 동일"},
+{"key": "k8e5a31", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단절 시 버퍼 저장 후 우선 전송이 동일"},
+{"key": "kdc255e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "위치별 무게중심 사전계산 동일, 항공우주 동종"},
+{"key": "kbe64ad", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "직선·제동이 같은 속도라 하중으로 구분 어려움"},
+{"key": "kff4aa2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "V홈 리블렛의 난류 항력 저감을 활용"},
+{"key": "kf17246", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "반응기 공간 온도차는 PWM 주파수로 안 풀림"},
+{"key": "k86be93", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "LAS가 SLES보다 잘 분해된다는 전제가 틀림"},
+{"key": "kaf674f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "건식 이송엔 모세관 작용 없고 다공층 마모 취약"},
+{"key": "k1f4d48", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "소량 슬러지 예비 생분해 평가가 동일"},
+{"key": "ke92a76", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간 측정·표준화는 수리 공정에도 성립"},
+{"key": "k886a2e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "대면 그룹학습·경험공유를 교육에 활용"},
+{"key": "k36aa5c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공질 주형에서도 수분 재분배는 가능"},
+{"key": "k236187", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반대편 배치로 모멘트 상쇄하는 작용 동일"},
+{"key": "k3970be", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "간섭 채널 회피 동일, 같은 스마트홈 분야"},
+{"key": "k704924", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 진척 공개를 SNS 홍보에 활용"},
+{"key": "k770c65", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "교정 후 저장 임계값으로 디지털 판정 동일"},
+{"key": "k721ce8", "relevant": 0, "transfer_ok": 1, "cross_field": 0, "note": "사례는 토양 물성 측정·검증, 작동 작용과 다름"},
+{"key": "k5afe15", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "세포 부착 제어는 흙 긁어내기와 작용·크기 다름"}
+]}

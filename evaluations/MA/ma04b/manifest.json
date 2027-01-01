@@ -1,0 +1,1312 @@
+{
+ "seed": 20270101,
+ "rounds": 3,
+ "max_items": 25,
+ "max_item_chars": 40000,
+ "items": 1160,
+ "sample_sha256": "f4dab606017feea074ab12b1d6eca0bcb6148102c6807913c270ad96bc74ab2e",
+ "key_map_sha256": "8ea037707440f3307752c0727107c688371da28bffdfe141e5235b9791486680",
+ "prompts_sha256": {
+  "MA-04b.md": "a8cfe394f6f0ac37bfc535cec9e12a42b251dc90559f62f10382cb536e528a8b"
+ },
+ "scripts_sha256": {
+  "analyze.py": "b386ae0cf4f7fd4de937de0cbd040ec8463d389a2d5fbc0a643dd2c894ce76ac",
+  "check_masking.py": "8f7522e048751782bb3f143955f40f279af9bc0717b57e4b1253e2d5c017132f",
+  "check_verdicts.py": "32b57434f5e22c47fcaeb2a3395c2189daaf8300f3f2abe1434277102dda4c73",
+  "extract_reports.py": "a058ccb016935802f87e934d5c11035818530ad34dc41563a8510b000d73df58",
+  "extract_stage_records.py": "5c6cf78f26799403ed14234f1829c2ee3f8ccfb9b21d354e64030146a0856be6",
+  "latex_tables.py": "c77eccc0d7a6b8efc215d80ce43f1f71943b283a069a3092c0fc7cc196b3d9ee",
+  "ma_common.py": "f69c45955e4321e51d5e0d09c680697f69f71bd0b03518043744aac6f9103f13",
+  "make_batches.py": "87bea3b064c1544db0d8c95a5bd8bc2a91d8bfab0fab3eec806fe2d46036c075",
+  "make_label_sheets.py": "18e44fcdef245bce906286ba845b40621ef4e354bc313a2eb4651b727df657b3",
+  "make_tasks.py": "e37e3f52ed0f1a8498e621b67e76b5e1755e7a243067d7ee4eb27714b7ede19e",
+  "mask_pairs.py": "9a46ab8d7564bf921076e797030969de2994ddae482a0cb0d7e2cc81f00b0757",
+  "merge_verdicts.py": "feeda70b49ebc4c708c9b74049111b123a6b450d8c1f65f3ea941a315a6ba709",
+  "sample_items.py": "ef4b5ef8c70bbb3224e5dfe00bddd9782fecf97201d8952c7716af5835e20a53",
+  "selftest.py": "8a1af585abbabc549c09e47b948dda854fd609ec683f10e6d3caef0275b474eb",
+  "write_docs.py": "c1fd5a8a54e5fee107b170d1ef93ac073384ee6ad6b6571fb917319d1f3ecdb8",
+  "sampling_plan.json": "8846757e84675d97a1dc47713058b5d9914e22f2642bee3b5d9341b8113af338"
+ },
+ "batches_per_round": {
+  "1": {
+   "MA-04b": 47
+  },
+  "2": {
+   "MA-04b": 47
+  },
+  "3": {
+   "MA-04b": 47
+  }
+ },
+ "batches": [
+  {
+   "batch_id": "R1-MA-04b-001",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 14466,
+   "sha256": "302aee1abc2db1caed0a2fdee8a3ec04406c0be855256f8cb4a7ec30fffa1c57"
+  },
+  {
+   "batch_id": "R1-MA-04b-002",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13237,
+   "sha256": "edd0b03df4255cb308dd403df36d1530c2792825c1af35f9023f988d62b885a1"
+  },
+  {
+   "batch_id": "R1-MA-04b-003",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12854,
+   "sha256": "3cb676c51401ce8a9a7f84ce0c69ac3796cc88e0cf939abc46ec1bb63a72fab9"
+  },
+  {
+   "batch_id": "R1-MA-04b-004",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12366,
+   "sha256": "9564664bf8b9f7fd6fa1f11704e7041cd83e914fa0018806bb2a248ac9a4581e"
+  },
+  {
+   "batch_id": "R1-MA-04b-005",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 14728,
+   "sha256": "25050375f171217b488900d87f66914dc166055071f0a06cf23e0e20ffc60532"
+  },
+  {
+   "batch_id": "R1-MA-04b-006",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13900,
+   "sha256": "dfc52335086cc4ec08014102ad3388e31a4489b42d030f4c5777214f08b5a1c2"
+  },
+  {
+   "batch_id": "R1-MA-04b-007",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12327,
+   "sha256": "400b5fc3e18efd630a1d815dd2c9c681a6ed1074e3a7f9c9672c490f73c6438d"
+  },
+  {
+   "batch_id": "R1-MA-04b-008",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13314,
+   "sha256": "15a8b075f05215b87282b296e3300bce13ffc89d6822e4ba057a877683c4890c"
+  },
+  {
+   "batch_id": "R1-MA-04b-009",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11874,
+   "sha256": "389b4393331e0374660c051511e968e59de390cf75963f33badb433a43d64f71"
+  },
+  {
+   "batch_id": "R1-MA-04b-010",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12170,
+   "sha256": "9322f8164911ef330edf8097638a26cbb92b9e8d6f0206e151f781b398ed80fa"
+  },
+  {
+   "batch_id": "R1-MA-04b-011",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 14295,
+   "sha256": "822eb1aff844e6ec35a510c1d346157b40b5f75e21c82af2489e9d17dbb838a8"
+  },
+  {
+   "batch_id": "R1-MA-04b-012",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13114,
+   "sha256": "9243f3cd404ec776ed29f9e7849fe04d742f8d3bb7c897dbb136fccb615701ce"
+  },
+  {
+   "batch_id": "R1-MA-04b-013",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 13177,
+   "sha256": "bde159c14731ced0164f6dfd35f328c7156a8199171a595bbf50897417364f93"
+  },
+  {
+   "batch_id": "R1-MA-04b-014",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12571,
+   "sha256": "7cd249f8aad98b172230f22c55505aef324db6b01546667b5bc45667723449fc"
+  },
+  {
+   "batch_id": "R1-MA-04b-015",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13315,
+   "sha256": "3ba0deae2b418c3aa298c18fe81e836a02b5d60d0d7b25f9f2c3c34844716b10"
+  },
+  {
+   "batch_id": "R1-MA-04b-016",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12477,
+   "sha256": "e242869dbc29dea2eff2217722bab75104282f3c4234a6476a9b94c5645d93c7"
+  },
+  {
+   "batch_id": "R1-MA-04b-017",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13534,
+   "sha256": "e2bb5f3716c587a4518c82a2841a1ee8853b50d9dd9cfb552a910514c6639e7f"
+  },
+  {
+   "batch_id": "R1-MA-04b-018",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13193,
+   "sha256": "db0e39331acd5b0419e8171699fe9cacd92724208496cd3a2f611c4b65ef3f55"
+  },
+  {
+   "batch_id": "R1-MA-04b-019",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 13086,
+   "sha256": "923c479d9de4fe6527ced3dae29f4a50e98b86ce24907348e944f421839088c6"
+  },
+  {
+   "batch_id": "R1-MA-04b-020",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12107,
+   "sha256": "02d4f82b43773a94a4e1f3b2c39999583b554fb12f48106526f3ddfc1b367bb4"
+  },
+  {
+   "batch_id": "R1-MA-04b-021",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11529,
+   "sha256": "5cdd502fe552c5ca4dc6564e044eb246b80db7e04fbb811350131cd36ee59059"
+  },
+  {
+   "batch_id": "R1-MA-04b-022",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12896,
+   "sha256": "abc78f44d5dbe3d118efab07eb53c605b206120ae53755cf445291a8ffa854d9"
+  },
+  {
+   "batch_id": "R1-MA-04b-023",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11065,
+   "sha256": "31c6998e44584dc649d0b0ef2e29d08e476f875b393254a22c80414447f48633"
+  },
+  {
+   "batch_id": "R1-MA-04b-024",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 13286,
+   "sha256": "6470910d3e669ce048e6939dc773a9026a8705a693ea3fb932969310c70dce1c"
+  },
+  {
+   "batch_id": "R1-MA-04b-025",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12896,
+   "sha256": "86dbc3eb63ad58dd10dbd4a9d1cb271779b42d364e9f5ab632e3945bc14d52f9"
+  },
+  {
+   "batch_id": "R1-MA-04b-026",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11861,
+   "sha256": "faaef1108e2932c21f2742d037f4e446e742a59cdd2930f721508a17a631ca94"
+  },
+  {
+   "batch_id": "R1-MA-04b-027",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12650,
+   "sha256": "f8004155de8606512ae3baba1a0a87b9c0d5ad0cabf29a153d48b0f426249ec3"
+  },
+  {
+   "batch_id": "R1-MA-04b-028",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13897,
+   "sha256": "11db550e52cbdb52f357ac0a549f61d3d902e80ed33a3492cea8942756fda659"
+  },
+  {
+   "batch_id": "R1-MA-04b-029",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13715,
+   "sha256": "d54944c7307c7633198dbc85641f7e78f31c5306c8d71bea998a7919e914cb71"
+  },
+  {
+   "batch_id": "R1-MA-04b-030",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12870,
+   "sha256": "f257c8ee3cddde149793d98199f1475fc40155802596b4205533c61250dc95bd"
+  },
+  {
+   "batch_id": "R1-MA-04b-031",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13818,
+   "sha256": "950168a7fdd816c1df737cfae5a2907b96726b9d7e4fa2587550a18dc98a0e59"
+  },
+  {
+   "batch_id": "R1-MA-04b-032",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12702,
+   "sha256": "2c74ea492b903770cf241406c83df79197427c191dbc0edcd8533ccc3f8866b0"
+  },
+  {
+   "batch_id": "R1-MA-04b-033",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12776,
+   "sha256": "cdc23205040fb4cd2ab38fe1d2d0d345a57ff0f69d5852e675f5a753106bb9b1"
+  },
+  {
+   "batch_id": "R1-MA-04b-034",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 14356,
+   "sha256": "a8b50d25cefd180fe1cfff1bda085f2a96dc0e5caa4b6485cbb2b1354f4bfeee"
+  },
+  {
+   "batch_id": "R1-MA-04b-035",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12162,
+   "sha256": "ca7e43d5bb6f8643c2035ced29e2af030564280e7ce476c112842305f2516ac3"
+  },
+  {
+   "batch_id": "R1-MA-04b-036",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 13379,
+   "sha256": "39c9ff4d87d9cd2c50d62ea941743e5c7bcb43f2c52c91dc3dd52058957805e0"
+  },
+  {
+   "batch_id": "R1-MA-04b-037",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12770,
+   "sha256": "539ba59512a816d76b1f4dcc6f18f1904bc6cfd2a7bc80a52869f5652c50f360"
+  },
+  {
+   "batch_id": "R1-MA-04b-038",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12836,
+   "sha256": "811f905ff3213445cdf8bd5ec1f9b6ff20a2c4d58c9413d82b06674fdceb15c2"
+  },
+  {
+   "batch_id": "R1-MA-04b-039",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12829,
+   "sha256": "f0821502a9c42e6df0e6307ed3c5594bedc7d9813735db033d451a2f1d61685d"
+  },
+  {
+   "batch_id": "R1-MA-04b-040",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12457,
+   "sha256": "e1b251083e47203bd1183f3c6890c8faab31037c99c13f2cbe5a8a0d35fb2711"
+  },
+  {
+   "batch_id": "R1-MA-04b-041",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 13142,
+   "sha256": "542952b1d1635f817d36b4fa8d0c2ab536cddc4890253b654f6a31f83b0cb746"
+  },
+  {
+   "batch_id": "R1-MA-04b-042",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11378,
+   "sha256": "a5c9d6ec5cafc4a0ebeebf63c7f374a582df41b50793ba37370b330fcc7dc116"
+  },
+  {
+   "batch_id": "R1-MA-04b-043",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 12751,
+   "sha256": "a83c5c6dabcba10740441ab05e7b6d172dbe5851943659bb71127d6512dbd4d2"
+  },
+  {
+   "batch_id": "R1-MA-04b-044",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12454,
+   "sha256": "bbf2e819d4e3acfb65de654ae4fccc57d3efd6e10598f0c02ae2f70081e30724"
+  },
+  {
+   "batch_id": "R1-MA-04b-045",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 12425,
+   "sha256": "4d1ab7a2f151e4315cd0b9f0c9f51315c80b8479971fed8f26e92b749126f034"
+  },
+  {
+   "batch_id": "R1-MA-04b-046",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 14377,
+   "sha256": "852e1abd4606f40e002b8e75e6481b275446c208546590ecefc5ffe2b8c8382e"
+  },
+  {
+   "batch_id": "R1-MA-04b-047",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 11842,
+   "sha256": "20a9430a50cc83dde4632bf4c8d4c9e77b033c005a1c7eda73a1a9db7c84758a"
+  },
+  {
+   "batch_id": "R2-MA-04b-001",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12952,
+   "sha256": "fe0f5073d42f7cfc2231d13a3700ff794b667fbf43f4e92ee1495118514265df"
+  },
+  {
+   "batch_id": "R2-MA-04b-002",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 11931,
+   "sha256": "009dfcbb2de8374608c1e48521339fbe31aefa773f4ec34d3a083d699d968403"
+  },
+  {
+   "batch_id": "R2-MA-04b-003",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 12477,
+   "sha256": "5c2766198f2b49ac2099d31c6c662e6a1970a6d27834cbe9df99f480b208cade"
+  },
+  {
+   "batch_id": "R2-MA-04b-004",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 14404,
+   "sha256": "50138c8879a01535e7847bf419eacb922ddc439c36958376ad61ae20465d0477"
+  },
+  {
+   "batch_id": "R2-MA-04b-005",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12598,
+   "sha256": "b288a2b1a224d3dcba785dd656c34a68e8cba7ef65c9367d7a01b41f53994c64"
+  },
+  {
+   "batch_id": "R2-MA-04b-006",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13876,
+   "sha256": "74123e47e42006547a3ffa2b10ae73dec1d36b147b313bc5e7e247ded845b02e"
+  },
+  {
+   "batch_id": "R2-MA-04b-007",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13535,
+   "sha256": "0195132a737e7ff0d7b42ab342073b1c8097486405011a1d588c42edf06546e8"
+  },
+  {
+   "batch_id": "R2-MA-04b-008",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 13472,
+   "sha256": "009d6c0860c29b7c4f163939711c8fa96f2cd45414c156132711cb6d2c6223a7"
+  },
+  {
+   "batch_id": "R2-MA-04b-009",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 13196,
+   "sha256": "62a728f4b4e3e5be84fb8420880f1f4c0925b90b751dc91df17158db8687e278"
+  },
+  {
+   "batch_id": "R2-MA-04b-010",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 14641,
+   "sha256": "bfd5eb45c6c92e9625e4942eb59373e81427382b330508732f729ab57abe50bf"
+  },
+  {
+   "batch_id": "R2-MA-04b-011",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13132,
+   "sha256": "e5595a43ae847c06134a633531def751e55ed49efba38dc8efc7e4d520b6805a"
+  },
+  {
+   "batch_id": "R2-MA-04b-012",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12585,
+   "sha256": "5d764dc402cc6cc74b09e3475a598f8c4381ceb8f8d82b5dba1986bb94ca5ed6"
+  },
+  {
+   "batch_id": "R2-MA-04b-013",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12883,
+   "sha256": "355b9dfc2111d16eb2a8a91c7b88353054069fd02193696572b14363120e62f1"
+  },
+  {
+   "batch_id": "R2-MA-04b-014",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13671,
+   "sha256": "022163578febd6c14885f4c1390d415d63cc9c2c00ce8c484ccdc2fc5fd45eb6"
+  },
+  {
+   "batch_id": "R2-MA-04b-015",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 12183,
+   "sha256": "c2a47dd480c4216a96f588f7eb931e42ad47115fbcca6d5f97f97984a8bf0853"
+  },
+  {
+   "batch_id": "R2-MA-04b-016",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13351,
+   "sha256": "76824210c68f4254f2d365ecea9a082b50ec7c8cc97766b427351d99ebcf65b8"
+  },
+  {
+   "batch_id": "R2-MA-04b-017",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11429,
+   "sha256": "7f524fe6c51fccfc7b03662223797d83f1058b08b402bf2a5b32161c86bb85a0"
+  },
+  {
+   "batch_id": "R2-MA-04b-018",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12266,
+   "sha256": "86423b73f05ca34e14ac201e1414b9d7862a77056225723c92ffe3db5197669b"
+  },
+  {
+   "batch_id": "R2-MA-04b-019",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12665,
+   "sha256": "6a64b0f24be023d3b54df018d929a1ac34f102038fc53614c46de8fda1525acc"
+  },
+  {
+   "batch_id": "R2-MA-04b-020",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 11759,
+   "sha256": "7f879c3ea4d3d6156e78263d47c526105108b9772d55efbf29a9f78d03680241"
+  },
+  {
+   "batch_id": "R2-MA-04b-021",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 12405,
+   "sha256": "11f71278ccacb97fc5720bbe0a6560eaf4f842b8b6bcacbb486b3a50b26eeee4"
+  },
+  {
+   "batch_id": "R2-MA-04b-022",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13361,
+   "sha256": "084de1b3f58bf99a4e11229a624952c189ef20224d9994e8ae6a2120e3807ab9"
+  },
+  {
+   "batch_id": "R2-MA-04b-023",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 12758,
+   "sha256": "faf7757adc73814463879b05aad0408836d2a97e67e29cd50e9bb6a0f555f396"
+  },
+  {
+   "batch_id": "R2-MA-04b-024",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 11582,
+   "sha256": "6b04f8d596cf25243c75f8b19419b7f9d65e8ea84a84c47e9eb964573321fbd6"
+  },
+  {
+   "batch_id": "R2-MA-04b-025",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13371,
+   "sha256": "3637b6dbf87aeca10407df94734cbfe1d6c7947323ea286e4ba3a5cf213a65a6"
+  },
+  {
+   "batch_id": "R2-MA-04b-026",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12004,
+   "sha256": "1840e14499f8f52a6c9ff58705c1227b81fdae2e09f2a58e5043552d106659b7"
+  },
+  {
+   "batch_id": "R2-MA-04b-027",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11608,
+   "sha256": "d13898ca441a5b4baf3ecbb770a650bf709ada6beda383408ea7a9cbf3f4f487"
+  },
+  {
+   "batch_id": "R2-MA-04b-028",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 13398,
+   "sha256": "7ead3de9465165c6ef77d73732cd78bf5d9c3671d7e21a8631239c896356db86"
+  },
+  {
+   "batch_id": "R2-MA-04b-029",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12727,
+   "sha256": "778ec33d404fe0033af02a51a5d3450dcda63b9b484b74af76082e35ff350b48"
+  },
+  {
+   "batch_id": "R2-MA-04b-030",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13208,
+   "sha256": "d03f00504411e6c14a1a7af6f91acabd608b72dccf4e57eea278c6cc9292e71d"
+  },
+  {
+   "batch_id": "R2-MA-04b-031",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12929,
+   "sha256": "a212fbddebd2754b612173b9881de4894224140b721b70aa0a17ba59af7b601d"
+  },
+  {
+   "batch_id": "R2-MA-04b-032",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13308,
+   "sha256": "9abb2fffd592f22643b5792565de13a8f559484d76a3aa787b9a04703f13a561"
+  },
+  {
+   "batch_id": "R2-MA-04b-033",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11350,
+   "sha256": "83759217f4db26430e52c5ef6db786582a7101dfa1c229f88d5d7ef8dd5a78bd"
+  },
+  {
+   "batch_id": "R2-MA-04b-034",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12267,
+   "sha256": "a5fb5c1981d43076f75a548ecd1acf1bbdd3c5658fff13a82961175f48572cee"
+  },
+  {
+   "batch_id": "R2-MA-04b-035",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12687,
+   "sha256": "b4c77f21c736e2674ba0380559faf3d1475bba2092fed3dddfb2baa83600db41"
+  },
+  {
+   "batch_id": "R2-MA-04b-036",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12719,
+   "sha256": "c915a6af88d313f2d76076a1bacdf1ca8b05f0aceff287787ebbf16ae0f9dff8"
+  },
+  {
+   "batch_id": "R2-MA-04b-037",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12379,
+   "sha256": "b4f87438f740ba4eb7d91fd204325c6f52b1928d9a67c567eeaffd475fd6ac68"
+  },
+  {
+   "batch_id": "R2-MA-04b-038",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 15012,
+   "sha256": "334314d090b25a87e5a5c24aaa3d3653cd594fb58d77b946d0edfc6373489899"
+  },
+  {
+   "batch_id": "R2-MA-04b-039",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11863,
+   "sha256": "7069fa70a6bbcee480d22e3418de8218eb552821c445636953abc099c115f762"
+  },
+  {
+   "batch_id": "R2-MA-04b-040",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 11562,
+   "sha256": "292eb8dd191aa4d63cac5b253e95e3a3a84959155d514a8ea21cf1e8f9d9dfaa"
+  },
+  {
+   "batch_id": "R2-MA-04b-041",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13896,
+   "sha256": "09af626ca13a7adf67dc4c7eaad062b3c61dc01c9bf1262cd90cc557fce993b4"
+  },
+  {
+   "batch_id": "R2-MA-04b-042",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11650,
+   "sha256": "e931fcb11b5f2d1e985b8ff2348d3fd1e89f5d731bd7039e5e7baa13e8962f0a"
+  },
+  {
+   "batch_id": "R2-MA-04b-043",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 12751,
+   "sha256": "b627fa4adb19cc4d953fe3aef32f680b22ffbb297cc696300d7eeecdec0a19f9"
+  },
+  {
+   "batch_id": "R2-MA-04b-044",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 13131,
+   "sha256": "996319a5a35472f51a9f77172f24d741a975bf97fbef256ef1a299921be81eaf"
+  },
+  {
+   "batch_id": "R2-MA-04b-045",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 13790,
+   "sha256": "4f885029c3d6284d274b90bc8ee37d46112168fc2c2b633981281c1497d04609"
+  },
+  {
+   "batch_id": "R2-MA-04b-046",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 11237,
+   "sha256": "715f5a63f210babe0fa90da137e4cf1835898448135e19ec2e0e7173011eb695"
+  },
+  {
+   "batch_id": "R2-MA-04b-047",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 13401,
+   "sha256": "a77d8b2cf173d5205a8ad08899579d9b84878eb810c70bf123c59c830d038fdd"
+  },
+  {
+   "batch_id": "R3-MA-04b-001",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 14911,
+   "sha256": "9dd6ac570e02cd7792d9466ec93dc3caeba9156908f783364671211126c45175"
+  },
+  {
+   "batch_id": "R3-MA-04b-002",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12395,
+   "sha256": "3454daff254127fc90dc72761834eb5dc3edb33e25173bc4289914e8a60a021d"
+  },
+  {
+   "batch_id": "R3-MA-04b-003",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13833,
+   "sha256": "6d4d6f4e0aec5c8b835e801ecba25d21ad175329e7b43dc1418f96d1920c3301"
+  },
+  {
+   "batch_id": "R3-MA-04b-004",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 11329,
+   "sha256": "96432587bd05da7fbf8fe248f377d51f59b5cd5cd413780b746d89ee52da3d14"
+  },
+  {
+   "batch_id": "R3-MA-04b-005",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 14533,
+   "sha256": "ae5e137228df92743075f4401c0bc935683e10bdebfb92686df3c2278e726fac"
+  },
+  {
+   "batch_id": "R3-MA-04b-006",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 11355,
+   "sha256": "154aab57ea7feb74d441f4c06921affa2253a08fbbcaab23577b9ecbafafda6e"
+  },
+  {
+   "batch_id": "R3-MA-04b-007",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 11645,
+   "sha256": "c99b07b60367833767e8de52298fe37abadcdfa112d9ba491a7c93f7b11d9368"
+  },
+  {
+   "batch_id": "R3-MA-04b-008",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12596,
+   "sha256": "4b00b5e991e9eb255647c25808939da0d39b79a834478ccdd04f9bf4a99a43bf"
+  },
+  {
+   "batch_id": "R3-MA-04b-009",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12486,
+   "sha256": "c58c436cfb8d548b5fa0df48f2f6157effc84175bd07853910df1fac722bb79e"
+  },
+  {
+   "batch_id": "R3-MA-04b-010",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 11873,
+   "sha256": "3b3ab565a3224907c80873ddcb833440ab421b0b7f63b61c272d013d66282164"
+  },
+  {
+   "batch_id": "R3-MA-04b-011",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12135,
+   "sha256": "931a216145b6253c638cbb41b12c4cd7a0384318ca23bb72b28858a0a4c82c86"
+  },
+  {
+   "batch_id": "R3-MA-04b-012",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12968,
+   "sha256": "60cd997bedd4882bc9b3ff604a9e8b0b3c04e98ab0a9d5ae4dd4804aa9c18f8b"
+  },
+  {
+   "batch_id": "R3-MA-04b-013",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 11767,
+   "sha256": "0544a95606dcfa8531a88050a2bfe7ecc1c2c71908f3bcfb224938b2c37e5924"
+  },
+  {
+   "batch_id": "R3-MA-04b-014",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12434,
+   "sha256": "e17233f7f1c9b8f68fcfc2f39c54d274abfe3f774a1faf5f9a8f4e8cad0b20e7"
+  },
+  {
+   "batch_id": "R3-MA-04b-015",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13233,
+   "sha256": "fb1d8d53ad7f01ab332c18eacfce32086410eb6963733a27b7f8fe99ebb0abc8"
+  },
+  {
+   "batch_id": "R3-MA-04b-016",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12302,
+   "sha256": "780dc31f852e93afc4881ed27133c978b2daae23544db7b9c13ab8e5835d2d5c"
+  },
+  {
+   "batch_id": "R3-MA-04b-017",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 11626,
+   "sha256": "915fdbe4453874ce3ac0374e67b31458f0dafed20a0b537f2d458842fef0c7c7"
+  },
+  {
+   "batch_id": "R3-MA-04b-018",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12589,
+   "sha256": "08d4bb70fd754bc2f470b33be6d884e55853cc58d3a7430849d25eebe9c83088"
+  },
+  {
+   "batch_id": "R3-MA-04b-019",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12596,
+   "sha256": "6ca0c4c06d88a3ebe40e88b240dd665dc1881460e822e5e88dce42b63568a2ed"
+  },
+  {
+   "batch_id": "R3-MA-04b-020",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12988,
+   "sha256": "ee290aa30bec6f9fe2039e8b1a3bd2f4f62ddca82bbd47f572c845869803e820"
+  },
+  {
+   "batch_id": "R3-MA-04b-021",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 11374,
+   "sha256": "2f591eafd3e5716336b5e0125510e03ee9160e09de150b3ca69b707d88c9fa72"
+  },
+  {
+   "batch_id": "R3-MA-04b-022",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 13266,
+   "sha256": "dac2f2211a48e4856679b775178909c60902c9e470299f5da5e936addcd0cbec"
+  },
+  {
+   "batch_id": "R3-MA-04b-023",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13535,
+   "sha256": "a3b5289db8c96b4c63b3656ac514773a3f07485b7f4b45b3d9b5c2ee0c1ec27e"
+  },
+  {
+   "batch_id": "R3-MA-04b-024",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12835,
+   "sha256": "61ba91127aa9db3aeeb9673fed0efe3c93bb3bc8cb930a815f12da975f6051cf"
+  },
+  {
+   "batch_id": "R3-MA-04b-025",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 11713,
+   "sha256": "75fa029311ee2ee89269a8f7f88a85311ae00046a786a7a61e504882de27739d"
+  },
+  {
+   "batch_id": "R3-MA-04b-026",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12813,
+   "sha256": "e649cf45ca7db33aceaeb18e53ff5f2748b5dfd75843bcdec29ba6b46684fe6b"
+  },
+  {
+   "batch_id": "R3-MA-04b-027",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 11502,
+   "sha256": "8a69c5844824853686489b8034f99386185759fdb5425b888733906cce553935"
+  },
+  {
+   "batch_id": "R3-MA-04b-028",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12675,
+   "sha256": "505271f1e9c74cbd4ddd20574399d33b86d396eeb4ab473cc2c28a5a2ac9afbc"
+  },
+  {
+   "batch_id": "R3-MA-04b-029",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 14622,
+   "sha256": "53855661f97a24e1c237a1e90c343085ad917838b98fc3f477fc97c0fa74ff67"
+  },
+  {
+   "batch_id": "R3-MA-04b-030",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12966,
+   "sha256": "9507718c36247417d7f14d372ae52408da8e19f78b69d1fca8eda783260ff4e4"
+  },
+  {
+   "batch_id": "R3-MA-04b-031",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12213,
+   "sha256": "6b591281a7d514f7151840109ecfd2ce047972e9dbc1a28f0a93c554a369b244"
+  },
+  {
+   "batch_id": "R3-MA-04b-032",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12862,
+   "sha256": "c2e0687dc3704a087c2a9c5bd65d81405dec0a5ddf2b2a831178fadefa841b97"
+  },
+  {
+   "batch_id": "R3-MA-04b-033",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12843,
+   "sha256": "c7ccc70fabd7ea784e90055488f8fdf8397b09ec08ac99d9578dad2ba1d27fcf"
+  },
+  {
+   "batch_id": "R3-MA-04b-034",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12761,
+   "sha256": "06ab199960b2c33ddd1ac5a16c0417b2a34fa3983820c3000f55cff2b941d516"
+  },
+  {
+   "batch_id": "R3-MA-04b-035",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 13026,
+   "sha256": "4138a3aae717e646ffd3f64a32ebc49ca5a075378e8ee6c266c44be3034ebd95"
+  },
+  {
+   "batch_id": "R3-MA-04b-036",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13127,
+   "sha256": "9ec949b824c9b44aa8de94eff2efdb03aa2f4e276ddb06764261bd07c1ccc476"
+  },
+  {
+   "batch_id": "R3-MA-04b-037",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12026,
+   "sha256": "118dc0b1487c63fbdb29ee152f1b272e23807e26e6e7c77dde27459b09628552"
+  },
+  {
+   "batch_id": "R3-MA-04b-038",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 14542,
+   "sha256": "09771d6dbcfc9ef7e3e88d6aed8ece91c1fb064aea92321fc391d2e851c6fee0"
+  },
+  {
+   "batch_id": "R3-MA-04b-039",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12730,
+   "sha256": "86b1930881de5a7192e01395a95ad15488aee7fe404e5c2f2f4c3f6b29568562"
+  },
+  {
+   "batch_id": "R3-MA-04b-040",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 12835,
+   "sha256": "36db29ec262467227951889c36960b4a1423675b2560de8906572eb85e503b84"
+  },
+  {
+   "batch_id": "R3-MA-04b-041",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12045,
+   "sha256": "981f9063311fd16d03bf60f4c61c55edfb2a29992d6acdc1262de8f89afa5089"
+  },
+  {
+   "batch_id": "R3-MA-04b-042",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 13450,
+   "sha256": "efbdabdfef15472282b218b5f00992cf482a0ed5e2b65fc55c0decafe6a3ab16"
+  },
+  {
+   "batch_id": "R3-MA-04b-043",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12696,
+   "sha256": "58a4745abbcaee433eb415b3e39a3449f8da3109afef8e8e1e2e5fa4f35a3d89"
+  },
+  {
+   "batch_id": "R3-MA-04b-044",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13216,
+   "sha256": "331b2ba375b75c7cc3d4f8ad061279379e1f9318cd3166ebbcaea9758f1096d5"
+  },
+  {
+   "batch_id": "R3-MA-04b-045",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 13552,
+   "sha256": "0a507db4dde56ce1107a38ee2d8f74d4bb059edb3c2dadc8d87f5e921587478b"
+  },
+  {
+   "batch_id": "R3-MA-04b-046",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12022,
+   "sha256": "b54866a5429d3d65f4a8179f2ad87caec220c541c2705576c1f486e35c099446"
+  },
+  {
+   "batch_id": "R3-MA-04b-047",
+   "module": "MA-04b",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 12604,
+   "sha256": "fd54c21222f7c13673e68885b0338a9bbfe6c6eedde389d96f84174c3d9f3082"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-044", "verdicts": [
+  {"key": "k584a0a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "고Re에서 δ가 얇아져 h/δ는 커짐. 방향 반대"},
+  {"key": "k98fcfb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계층형 길찾기 안내가 해법의 핵심 작용"},
+  {"key": "k88812e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 접촉 차단이며 지각 혼잡 완화와 무관"},
+  {"key": "k91d149", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "자체 판정 행렬에 UNESCO 이름을 붙임"},
+  {"key": "ke34a60", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각 완화로 저온균열 저감, 방향 맞음"},
+  {"key": "kec97b3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "제어기 전환이 없어 상태 정합과 무관"},
+  {"key": "k57b85d", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "감쇠량은 고유진동수에 좌우, 얇은 쿠션 불가"},
+  {"key": "kbc978a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "균일 입도가 공극과 통기성에 작용"},
+  {"key": "k15409e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "지지 조합 확인 없이 고정 임계값으로 제거"},
+  {"key": "k42b7bf", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 측정·운영 할 일에 이름을 붙임"},
+  {"key": "k9929f4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "꼬임선의 간섭 상쇄를 맞게 적용"},
+  {"key": "k79768f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다자 협의·계약의 목표 정렬을 설명"},
+  {"key": "k6d496f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 마운트의 진동 절연이 핵심 작용"},
+  {"key": "k1f4802", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "직선·곡선을 별도 점으로 봐 피로 적용 오류"},
+  {"key": "k5c632b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "단계 중첩 처리를 하지 않아 무관"},
+  {"key": "kadbbd0", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 임시 울타리 설계를 그대로 적음"},
+  {"key": "kd362cd", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "토크 제한기는 이동거리별 자동 전환 못 함"},
+  {"key": "k744eb9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "콜백 기반 비동기 처리가 해법의 골격"},
+  {"key": "kc9014c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "감각 주성 반응은 역사 경계 인식과 다름"},
+  {"key": "kc051e0", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "측정을 기존 업무에 넣는 할 일을 적음"},
+  {"key": "k524e42", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "입도 혼합으로 공극 조정, 원리 맞음"}
+]}

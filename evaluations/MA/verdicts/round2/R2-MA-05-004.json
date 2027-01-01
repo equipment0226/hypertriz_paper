@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-004", "verdicts": [
+  {"key": "k30c66f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "구속된 열팽창이 체결력을 내는 부분 설명"},
+  {"key": "k37c847", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "초음파 국부 처리인데 해법은 저주파 진동대"},
+  {"key": "k27a3ea", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "승온 속도 초과 시 입열 감절, 쓰임 맞음"},
+  {"key": "k5636dd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "습도 변화율 계산에 필요, 원리 맞음"},
+  {"key": "kc66b95", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "텐션·위상 폐루프 제어 설명에 필요"},
+  {"key": "k1ca9d3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "기류 항력이 입자 이송·분산 설명에 쓰임"},
+  {"key": "k6f0696", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "건조 기류에선 젖음 상태가 거칠기 못 바꿈"},
+  {"key": "k0d17ca", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수분 증발의 흡열을 그대로 이용"},
+  {"key": "kf821a0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "사전 배분 규칙 공시의 작동 근거"},
+  {"key": "k052e12", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 센서 1개, 오리피스 차압은 안 씀"},
+  {"key": "k40c1d2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법에 시간 슬롯 다중화 작동이 없음"},
+  {"key": "k3e209a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "엘라스토머 진동 감쇠 설명에 필요"},
+  {"key": "kce22c7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계약성립 법리는 협상·검증 병렬화와 무관"},
+  {"key": "kba7bcd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "파단 위치 유도는 응력 분산 해법에 안 쓰임"},
+  {"key": "k13ef03", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "롤러 간격 피드백 제어 설명에 필요"},
+  {"key": "k3776d5", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "핵심은 DGPS 계통오차 보정, 평균 조건 안 맞음"},
+  {"key": "k3ac23a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "표층은 건조 유지라 응집 작용 없음, 수치 과장"},
+  {"key": "k1837fe", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 슬롯 예약 설계를 이름 붙여 적음"},
+  {"key": "k0f673b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 예압 타이밍, 누설 감지는 안 씀"},
+  {"key": "k5d27c6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "전하 중화로 정전 부착력 감소, 방향 맞음"},
+  {"key": "ke73b45", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 분기별 운영 계획을 그대로 적음"}
+]}

@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-011", "verdicts": [
+  {"key": "k3b8b8f", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "날개로 저속역 가속은 유사, 회전 교반 조건은 불일치"},
+  {"key": "k174e28", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "압력 변화율 누출 감지 그대로, 같은 공압 계통"},
+  {"key": "ke1bd40", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다층 필터 배수층 원리를 성벽 기저에 적용"},
+  {"key": "k26b093", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 합의로 의사결정·배분 규칙 확정"},
+  {"key": "k96e296", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "홈·나선 혼합은 유사, 미세유로 층류와 조건 불일치"},
+  {"key": "k4d395a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "결정 전 병행 준비로 기간 단축, 같은 작용"},
+  {"key": "kcf17ad", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적·선택적 지보를 흙 천장 보강에 사용"},
+  {"key": "kf68f7a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "방문 한도·계절 조정 동일, 같은 관광지 운영"},
+  {"key": "ka25cd6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "부하 감응 압력 조절 동일, 중장비는 이웃 제품군"},
+  {"key": "k5a5553", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "방풍림 풍식 저감이 해법에 그대로 쓰임"},
+  {"key": "kde2cfd", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "시간대 분산은 유사, 예약·체류제한 수단 없음"},
+  {"key": "k83d709", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "보조망 조기분리 동일하나 점착 점질토엔 부적합"},
+  {"key": "kc27ca5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "모드별 토크 분담 사전설정 동일, 자동차 분야"},
+  {"key": "k3cf555", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "채널별 보정·정규화가 그대로 적용됨"},
+  {"key": "k55c153", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "쐐기 증력은 해법에 없고 체결력 목적만 유사"},
+  {"key": "k81424f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "교환주기 단축 동일, 공기 필터와 액상 플럭스 다름"},
+  {"key": "kdae231", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서·비례밸브 폐루프 압력제어 동일"},
+  {"key": "kc43a32", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "폐쇄셀 발포체 경량·충격 충전 동일, 항공 겹침"},
+  {"key": "kdd58ab", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "자력 정렬 미사용, 위치결정 핀 낱말만 유사"},
+  {"key": "kbb212c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 조명 촬영과 기준 명도 비교가 동일"},
+  {"key": "k2fd496", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "토출·경로 동기화와 압력 감시가 같은 작용"}
+]}

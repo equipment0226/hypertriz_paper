@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-023", "verdicts": [
+  {"key": "k57c4d5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조립 후 성능검증 대체가 동일, 계약에 적용 가능"},
+  {"key": "k50d2a4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "가격 감시·임계값 협상 동일, 같은 화학산업"},
+  {"key": "kd52e28", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "요구에서 펌프·배관 역산과 센서 감시 동일"},
+  {"key": "k2cb31e", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "저받음각 비관통 홈이라 슬롯 효과 성립 안 됨"},
+  {"key": "k34e186", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "출력 단계 감소 동일, 히터 제어는 같은 분야"},
+  {"key": "k8c039a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "중력 배수로 간극수 제거, 흙구조물에 적용 가능"},
+  {"key": "k27ce1a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "계절별 출입 제한으로 지반 보호하는 작용 동일"},
+  {"key": "kb79087", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "RSM 다목적 배합 최적화가 그대로 적용됨"},
+  {"key": "kda571f", "relevant": 0, "transfer_ok": 1, "cross_field": 0, "note": "측정·임계값 확정 사례라 탈토 작용과는 다름"},
+  {"key": "k38e334", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "계절별 임시 용도 전환 작용이 동일"},
+  {"key": "kd756ec", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "민감구역 분할 감시·접근 제한 동일, 유산 분야"},
+  {"key": "k707cf6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "무게중심 고려 순차 배치 동일, 항공우주 인접"},
+  {"key": "k5487c8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "암석 픽 형상은 연약 점질토에 옮기기 어려움"},
+  {"key": "kabafed", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "순차 흐름 제어와 공간 분리는 작용이 다름"},
+  {"key": "k4429cb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 지표로 평가해 지속 여부 결정, 동일"},
+  {"key": "k78b0f5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "절삭유 마찰 감소가 해법에 포함, 같은 가공"},
+  {"key": "k0c2276", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 기반 보정 피드백 작용이 해법과 같음"},
+  {"key": "k1d3f50", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "V자 고정 가이드로 소형물 측방 제어 동일"},
+  {"key": "ke9286a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "같은 설비를 시간 분할로 공유하는 작용 동일"},
+  {"key": "kfb38ac", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "고속화는 곡관 마모를 키워 성립 어려움"}
+]}

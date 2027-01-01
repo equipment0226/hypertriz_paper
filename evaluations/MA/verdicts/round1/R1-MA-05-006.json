@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-006", "verdicts": [
+  {"key": "k9d6594", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "FEM 냉각곡선으로 조직·경도 예측, 용접 이웃 공정"},
+  {"key": "kfd0221", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 V형 가이드로 측방 편향을 구속함"},
+  {"key": "k7e0d98", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "현장 인력 겸용 관찰과 주기 집계가 동일"},
+  {"key": "kfa5631", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "편향의 반대 각도를 미리 주는 작용이 동일"},
+  {"key": "k175148", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 조명·카메라 명도 비교가 그대로 쓰임"},
+  {"key": "k06fee8", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "흡습제 첨가는 해법에 없음, 목적만 유사"},
+  {"key": "k6474ff", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계별 단가 양식 동일, 화학 원료 조달"},
+  {"key": "kf1c8f4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천연섬유 가역 덮개를 흙벽 보호에 사용"},
+  {"key": "k7114b6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 인터럽트로 불필요한 활성 제거"},
+  {"key": "k39716e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "착수 전 의사결정·배분 규칙 합의가 동일"},
+  {"key": "kda48db", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "피부 밀착 리브와 돌기-오목 맞물림은 다름"},
+  {"key": "k6aa132", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "실시간 혼잡 정보로 수요를 여러 곳에 분산"},
+  {"key": "kbb1504", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다점 반복 측정 후 허용범위 확인이 동일"},
+  {"key": "k224ed4", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "가변 샘플링 동일하나 짧은 충격엔 안 맞음"},
+  {"key": "kcbcec6", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "자유 이동 정렬과 탄성 클립 고정은 다름"},
+  {"key": "k871ad5", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "엇갈림은 같으나 단일 기기엔 채널 혼잡 없음"},
+  {"key": "k078109", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "채널별 감도 정규화·보정 작용이 동일"},
+  {"key": "ke75ea8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "권취 장력 폐루프 제어와 반경 보정이 동일"},
+  {"key": "kbc5807", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "액중 캐비테이션 세척과 진동 연삭은 다름"},
+  {"key": "k708d83", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "개구부 결합체로 호스 연결하며 비산 차단"}
+]}

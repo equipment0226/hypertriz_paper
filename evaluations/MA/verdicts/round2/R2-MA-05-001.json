@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-001", "verdicts": [
+  {"key": "kc6b010", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 경고 설계에 이름만 붙임. 작동 핵심"},
+  {"key": "k46bb2a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다공성 흡음은 일반 원리, 흡음재 작용과 맞음"},
+  {"key": "k449e82", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "설계 서술. 지지면 정적 안정은 비행체와 무관"},
+  {"key": "k168c4d", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "완충 패드 사양 서술. 조립 단순화와 무관"},
+  {"key": "k355de3", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "1~2초 뒤엔 마르텐사이트가 없어 뜨임 불가"},
+  {"key": "k50f22c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단면 2차 모멘트로 단면 증감과 응력을 설명"},
+  {"key": "k000c00", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "산학협력 매트릭스는 주민 차등지도와 무관"},
+  {"key": "k1d979a", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "가중치 근거 제시라는 할 일. 협상 기전엔 주변적"},
+  {"key": "kea00fc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기에 따른 산란 변화로 명도 판정을 설명"},
+  {"key": "k5f1114", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "테이프 차폐 작업에 이름만 붙임. 기전의 일부"},
+  {"key": "k008533", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "메시 슬리브 설계 서술. 보호와 대류는 타당"},
+  {"key": "k1e4586", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉 압력 분산으로 절삭점 하중 저하를 설명"},
+  {"key": "k074300", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "절전 원리는 관광 시간대 운영과 무관"},
+  {"key": "k7564a4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성파 파형 분석이 절단 신호 판정을 설명"},
+  {"key": "kf2eadc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "잔류응력 원인 대응의 냉각 조정 방향과 맞음"},
+  {"key": "kaed506", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 냉각의 응력 완화 설명에 필요, 방향 맞음"},
+  {"key": "k4b3a4c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가공경화는 절삭 중 탄성 변형을 줄이지 못함"},
+  {"key": "kfa8edb", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "차폐 배선은 부수 요소. 쓰임과 원리는 맞음"},
+  {"key": "k1aa108", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "곡선부 옆경사에는 마찰각 흐름 조건이 안 맞음"},
+  {"key": "kea8d4e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "패드 접촉 압력과 텐션 한계 설명에 필요"},
+  {"key": "k78d7c3", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "모래 탄성 복원은 즉시라 휴지 효과 근거 없음"}
+]}

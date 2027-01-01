@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-032", "verdicts": [
+  {"key": "kb60a2b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "지지 강성으로 공진을 낮추는 격리 설계와 맞음"},
+  {"key": "k93dd2e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "모세관 장벽은 고체 모래를 막는 작용이 아님"},
+  {"key": "ka8742a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과가 아니라 대시보드 표시 설계를 적은 것"},
+  {"key": "kfea481", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "젖는 물의 침투는 모세관압이 감속시키지 않음"},
+  {"key": "kcc3df9", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "패드 12~16개로는 대량생산 절감 기대 어려움"},
+  {"key": "k118307", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고정 강성 설계 사양을 효과로 이름 붙임"},
+  {"key": "k76e3b0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "듀티 사이클 절전이 상태 머신의 핵심"},
+  {"key": "kb98392", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "학습은 사용자 평가 표지, 예측 표지 안 씀"},
+  {"key": "kd76505", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "브랜드 신뢰 경로는 수요 분산 설명에 불필요"},
+  {"key": "k723429", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "추천 주체 효과는 옵션 선택 절차에 불필요"},
+  {"key": "kc6cbe0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압축식 제습의 기반 원리를 그대로 사용"},
+  {"key": "k2c537d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "공개 기준 체크리스트 평가가 판정 절차의 핵심"},
+  {"key": "kefcfb9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계별 감량 관수는 검증 관행이자 해법 골격"},
+  {"key": "k9a65dc", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "2단계 검사 설계를 그대로 효과로 적음"},
+  {"key": "k940128", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "10~30 Hz는 초음파 조건이 아니고 쓰임도 다름"},
+  {"key": "kbd71d4", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "해법 행렬에 근거 없는 UNESCO 명칭을 붙임"},
+  {"key": "kd9f21f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다공 종이의 가스 통과·입자 차단 설명에 쓰임"},
+  {"key": "kd06bfd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 임피던스 판정의 근거 원리로 맞음"},
+  {"key": "k9abb77", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 게이트 관행을 시험 의뢰 관문에 맞게 사용"},
+  {"key": "kdd5996", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 의뢰 개수 결정 절차를 일반화해 적음"},
+  {"key": "k12d194", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "케이크 축적이 압력차 기동 역류 세정을 설명"}
+]}

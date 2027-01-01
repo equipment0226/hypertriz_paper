@@ -2,23 +2,21 @@
 usage: python -I check_verdicts.py <round tasks tsv> [--set-aside]
 --set-aside renames an unreadable file to <name>.unreadable, so that the batch can be issued again and the first answer is kept.
 """
-import json
 import os
 import sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ma_common as C
+
+manifest = C.load_manifest(os.path.dirname(os.path.abspath(sys.argv[1])))
 with open(sys.argv[1], encoding='utf-8') as f:
     tasks = [x.rstrip('\n').split('\t') for x in f][1:]
 missing, bad = [], []
 for bid, _, path in tasks:
-    if not os.path.exists(path):
+    _, problem = C.read_answer(path, bid, manifest)  # the rule merge_verdicts.py applies
+    if problem == 'no answer file':
         missing.append(bid)
-        continue
-    try:
-        with open(path, encoding='utf-8-sig') as f:
-            d = json.load(f)
-        ok = isinstance(d, dict) and d.get('batch_id') == bid and isinstance(d.get('verdicts'), list)
-    except ValueError:
-        ok = False
-    if not ok:
+    elif problem:
         bad.append(bid)
         if '--set-aside' in sys.argv:
             os.replace(path, path + '.unreadable')

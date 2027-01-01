@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-046", "verdicts": [
+  {"key": "k9584c1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "부하 피크를 병렬 보조구동이 보충하는 작용 동일"},
+  {"key": "k847edd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사이클론 원심 분리를 흡입 라인에 그대로 적용"},
+  {"key": "kb0ace7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "감김 장력을 감지해 공급 속도를 조절함"},
+  {"key": "k2f32f3", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "세척조 캐비테이션 조건이 휠 연마에는 없음"},
+  {"key": "kdbabe0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "투과성 울타리 감속과 수분 보유 작용 동일"},
+  {"key": "k49b30a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 측정 공진 대역의 노치 필터를 그대로 씀"},
+  {"key": "k994608", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "수중 BAC와 조건이 다르고 분해는 살균에 역행"},
+  {"key": "k9fefa4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "순환 운반이 필수라 선형화 전제가 어긋남"},
+  {"key": "k691c30", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "유산 성벽을 방치해 풍식시키는 적용은 부적합"},
+  {"key": "ka1f354", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표층만 가열 건조하는 원리가 생형에도 성립"},
+  {"key": "k88e520", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "혼잡 시 보호 강화 작용 동일, 유산 관람 분야"},
+  {"key": "ka66b65", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "파장 정합은 입자 충돌에 옮겨지지 않음"},
+  {"key": "k787ca2", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "실내 보존실 습도제어는 노천 토벽에 안 맞음"},
+  {"key": "k19219c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정치 중 모세관 수분 균등화가 주물사에도 성립"},
+  {"key": "kee87eb", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "건조한 불포화 황토라 중력 배수 전제가 약함"},
+  {"key": "kba4270", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "사례는 무코팅 단일 합금, 적층 흡수와 다름"},
+  {"key": "k30293f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 식별한 1차 열모델을 제어에 쓰는 점 동일"},
+  {"key": "kb83cb8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기준 명시·자가점검·표본검증 구조가 동일"},
+  {"key": "k7f0127", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기적 재가공으로 절삭력을 복원하는 점 동일"},
+  {"key": "ke8ad70", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "연마점 국소 흡입과 필터로 입자 제거가 동일"},
+  {"key": "kb4a9d3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천공 망 모래 고정과 식생 활착 작용 동일"}
+]}

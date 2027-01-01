@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-036", "verdicts": [
+  {"key": "k648651", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "조건별 토크분담 사전모드가 동일, 차량 동력계"},
+  {"key": "k9c57d9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "규산염 침투 목재 처리를 해법이 그대로 사용"},
+  {"key": "kccac46", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "조기 분리는 같으나 점착 점토는 가는 망이 막힘"},
+  {"key": "k36b444", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "DoE·공정능력으로 공정범위 정하는 작용 동일"},
+  {"key": "k74f70b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "보행하중과 소형 다공층에선 파동 감쇠 불성립"},
+  {"key": "k81d7d3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경로 순환으로 접촉 분산, 같은 유산관리 분야"},
+  {"key": "k20f976", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초기배치 검증·편차 추적·조정범위 설정 동일"},
+  {"key": "k2d5fb1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "경로 균등화는 같으나 준정압 공기엔 효과 미미"},
+  {"key": "k80f695", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 조명 촬영과 명도 기준비교가 동일"},
+  {"key": "kc1bb3e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "구역 세분·감시·접근제한 동일, 유산보존 분야"},
+  {"key": "k38b66a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거품 사양 기준으로 기포제 최소량 찾기 동일"},
+  {"key": "kb13132", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "순차 구속은 닮았으나 용접 열변형 조건과 다름"},
+  {"key": "k088dbd", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다층 필터 역세 동일, 같은 분진 여과 제품군"},
+  {"key": "kfc726b", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "쐐기 배력 작용이 해법의 작동 방식에 없음"},
+  {"key": "k626596", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "구간 순환은 같으나 흙벽은 초지처럼 회복 안 됨"},
+  {"key": "keac6b6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열수지 역산 발열 추정과 단계별 제어가 동일"},
+  {"key": "k5f5c80", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "불포화 점토에 표면 분사로는 분산 조건 불성립"},
+  {"key": "k0f52e0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "프리팹은 같으나 토벽 삽입은 큰 굴착 필요"},
+  {"key": "k6539f1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 테이퍼로 편차·편심 흡수 후 고정 동일"},
+  {"key": "k9ddbac", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "기공 저장·방출은 같으나 노광 조건과 동떨어짐"},
+  {"key": "k2a4d41", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "요구조건에서 펌프·배관을 역설계하는 방식 동일"}
+]}

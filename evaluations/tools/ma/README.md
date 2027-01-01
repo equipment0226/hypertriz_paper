@@ -15,6 +15,7 @@ Python 3 표준 라이브러리만 쓴다. 저장소의 기록을 읽기만 하�
 | `merge_verdicts.py` | 다수결, 항목별 일치, Fleiss의 카파, 읽지 못한 답의 목록 |
 | `analyze.py` | 비율과 구간, 대조표, 나누어 본 값, 순위 지표, `REPORT.md` |
 | `latex_tables.py` | 대조표와 비율 표를 LaTeX `array`로 쓴다. 혼자 돌리면 칸을 비운 배치만 만든다 |
+| `mask_pairs.py`, `check_masking.py` | MA-04의 쌍을 이름 한 줄씩으로 다시 낸다(MA-04b). 형식만으로 시스템의 결정을 가려낼 수 있는지 시험한다 |
 | `selftest.py` | 실제 항목에 난수 판정을 넣어 끝까지 돌려 본다 |
 | `write_docs.py` | `INVENTORY.md`, `PROTOCOL.md`를 표에서 만든다 |
 
@@ -52,16 +53,16 @@ python -I analyze.py OUT/sample/sample.jsonl OUT/merged/merged.jsonl OUT/merged/
 ## 평가의 자리와 조건
 
 - MA-01 ~ MA-06에 쓴다. 논문의 절, 연구 질문, 대상과 표본, 심사 모델, 산출물의 열 이름은 [`../../MA/README.md`](../../MA/README.md)에 있다.
-- **지금 상태: 스크립트와 지시문을 고정했다(커밋 `bc8fe22`). 심사는 진행 중이고 결과는 아직 없다.**
+- **지금 상태: MA-01 ~ MA-06의 심사와 분석이 끝났다(`../../MA/METHOD.md`). 사전 등록한 판은 커밋 `bc8fe22`이고, 외부 검토 뒤에 스크립트 8개를 고쳤다.**
 
 ## 점검, 달라진 점, 다시 검증하는 방법
 
-- 해시: 이 폴더의 스크립트와 `sampling_plan.json`, `prompts/`의 SHA-256이 `../../MA/manifest.json`의 값과 같아야 한다(줄바꿈은 LF로 맞춤). 2027-01-01에 모두 같은 것을 확인했다.
-- 자체 점검: `selftest.py`의 마지막 줄이 `17 of 17 checks passed`여야 한다. 2027-01-01에 그렇게 나왔다. 난수 판정이므로 평가 결과가 아니다.
-- 재현: "순서"의 첫 세 명령으로 만든 `OUT/judging/manifest.json`이 `../../MA/manifest.json`과 같아야 한다.
+- 해시: `sampling_plan.json`과 `prompts/MA-01.md` ~ `MA-06.md`의 SHA-256이 `../../MA/manifest.json`의 값과 같아야 한다(줄바꿈은 LF로 맞춤). 스크립트는 커밋 `bc8fe22`의 것과 견준다.
+- 자체 점검: `selftest.py`의 마지막 줄이 `22 of 22 checks passed`여야 한다. 2027-01-01에 그렇게 나왔다. 난수 판정이므로 평가 결과가 아니다.
+- 재현: "순서"의 첫 세 명령으로 만든 `OUT/judging/manifest.json`이 `scripts_sha256`만 빼고 `../../MA/manifest.json`과 같아야 한다.
 - 달라진 점: [`../../DEVIATIONS.md`](../../DEVIATIONS.md) 17행. 한 번에 띄우는 심사자가 20으로 늘었으나 `make_tasks.py`가 만드는 지시문은 고치지 않았다. 회차를 이끄는 세션에 준 실제 지시문: 기록 없음.
-- 심사자 감사는 `../judge/audit_judges.py`로 한다. 아직 돌린 기록 없음.
+- 심사자 감사는 `../judge/audit_judges.py`로 했다. 결과는 `../../MA/audit/`에 있다.
 
 ## 한계와 아직 하지 않은 것
 
-`write_docs.py`로 `INVENTORY.md`를 다시 만들면 효과 이름 대조 문장 하나가 빠진다. 그 문장의 근거인 목록은 공개하지 않는다. `extract_stage_records.py`는 조건 A 실행이 끝난 뒤에 쓰며 아직 실제 자료에 돌린 기록 없음.
+`write_docs.py`로 `INVENTORY.md`를 다시 만들면 효과 이름 대조 문장 하나가 빠진다. 그 문장의 근거인 목록은 공개하지 않는다. `extract_stage_records.py`는 끝난 조건 A 실행 8건에 시험으로 돌렸다. 그 표본은 아직 뽑지 않았고 심사하지 않았다.

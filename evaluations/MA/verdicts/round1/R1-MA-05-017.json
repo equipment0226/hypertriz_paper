@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-017", "verdicts": [
+  {"key": "k9dca8b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "위치별 독립 유량 프로그램 제어가 같음"},
+  {"key": "k308b60", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성·감쇠로 토크 급증을 완화하는 작용을 씀"},
+  {"key": "ke7e039", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "흐름 신호를 쓰나 주민 적고 시간 분리로 성립 어려움"},
+  {"key": "ked9cd7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "자동 분류·배정·상태 추적이 그대로 대응"},
+  {"key": "kd68e8b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "로컬 필터+차동 전송 동일, 차량 제어 인접"},
+  {"key": "kb20cf8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경질층+중간층 마모 대응 동일, 수송관 계열"},
+  {"key": "k9bc103", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "성능 편차를 센서 피드백 적응제어로 보정"},
+  {"key": "kccb0b3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "압력 센서와 비례밸브 폐루프가 동일"},
+  {"key": "kf08b84", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "미리 버퍼에 준비해 즉시 송신, IoT 통신 영역"},
+  {"key": "k26224c", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "정보 밀도 차등화는 안 쓰고 동선 증설이 핵심"},
+  {"key": "k8500de", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "2단 경사와 감세 풀의 유수 감속을 적용"},
+  {"key": "ke18a24", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사이클론 원심 전분리 작용이 동일"},
+  {"key": "kb7e873", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필요할 때만 여는 가역 운용, 유산 시설 분야"},
+  {"key": "k520c5c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "순응 작용은 같으나 절삭 강성 조건이 어긋남"},
+  {"key": "k09ce6c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기술 담당과 판매 담당의 분업이 동일"},
+  {"key": "kf54f34", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "묽은 수계라 발열 미미, 강발열 전제 불성립"},
+  {"key": "kce76b5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반월 웅덩이 집수·침투를 반건조지에 적용"},
+  {"key": "ka8c188", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "직선과 제동이 같은 속도라 하중 구분 곤란"},
+  {"key": "k3272b8", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "임팩터는 충돌 포집 장치라 감속 완화와 다름"},
+  {"key": "k8f3dc1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "회전수 피드백 안정화 동일, 이웃 가공 공정"}
+]}

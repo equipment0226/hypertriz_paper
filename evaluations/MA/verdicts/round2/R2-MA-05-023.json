@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-023", "verdicts": [
+  {"key": "k5991bc", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "2단 압력전환은 안 씀. 같은 가공 고정 분야"},
+  {"key": "k8b1163", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 초과 시 보수 제어로 오버슈트 억제 동일"},
+  {"key": "kfe1541", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "전극 비대칭은 하류 탈대전 근거가 못 됨"},
+  {"key": "kecc612", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "직관 가속은 같으나 입자속도 증가로 마모 악화"},
+  {"key": "k7b097f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계별 단가 양식이 동일, 화학 원료 조달"},
+  {"key": "k64b130", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "OECD 301 선별 동일, 세제 개발 자체 영역"},
+  {"key": "k377a26", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "칼만 예측은 안 쓰고 단순 저역필터만 사용"},
+  {"key": "k790253", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "겔과 폼 층으로 압력 분산하는 작용이 같음"},
+  {"key": "ka6b0ea", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "적응 역위상은 같으나 토양·이동원엔 불가"},
+  {"key": "k0b4b6f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "테마 경로 분산 동일, 인접한 문화관람 분야"},
+  {"key": "kf34ddd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "성능검사 전환은 같으나 유압 공차 완화 불가"},
+  {"key": "kb44d87", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "객관 지표 평가로 지속 여부 결정이 동일"},
+  {"key": "k36f31e", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "흡습제 첨가 작용이 해법에 없음"},
+  {"key": "k7da8de", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상대 토크 정규화 선제 분사가 같음"},
+  {"key": "k11a216", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열팽창 적층은 쓰나 상온 배관엔 효과 미미"},
+  {"key": "ka5ed86", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "부동 자동정렬과 클립 탄성 체결은 다른 작용"},
+  {"key": "k98f754", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "순환 버퍼 원리가 동일하고 이식 가능"},
+  {"key": "k0aabab", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "홈 분산은 같으나 모래 충돌·도료엔 불성립"},
+  {"key": "k5dd698", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "진동 감마찰은 같으나 대형 프레임엔 불가"},
+  {"key": "k6e0103", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "내열 섬유지 삽입은 옮겨짐, 주조 인접 분야"},
+  {"key": "k8be920", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "포화 차단은 같으나 황토 성벽엔 붕괴 위험"}
+]}

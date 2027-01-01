@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-033", "verdicts": [
+  {"key": "kd333e4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "순환 버퍼 저장 후 우선 재전송이 동일"},
+  {"key": "ka31a8e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "정렬은 같으나 정밀 강체 노즐과 탄성 뭉치는 다름"},
+  {"key": "k484e7c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표층만 가열 건조하는 작용이 주형에도 성립"},
+  {"key": "k127b54", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "액체 미세채널 음향 효과는 기체 속 분말에 안 통함"},
+  {"key": "k08070a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "데드밴드 동일, 온도 제어라는 같은 분야"},
+  {"key": "ka763c2", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "노즐 각도·거리 배치는 같으나 도장 조건과 다름"},
+  {"key": "k495953", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "교체형 마모부 동일, 포장기계는 이웃 공정"},
+  {"key": "k0e7f62", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "DoE로 공정 선택권 주는 방식이 동일"},
+  {"key": "k46c87f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저주파 진동 탈진은 트랩 필터에도 성립"},
+  {"key": "kef8692", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "이벤트 기반 샘플링·송신 전환이 동일"},
+  {"key": "kf208b2", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "얇은 코팅의 미끄럼 삽입은 발포 완충과 조건 다름"},
+  {"key": "k71c512", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저속 액체 혈류 텍스처는 고속 분립류에 부적합"},
+  {"key": "kce6f8f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 피드백 텐션 보정 작용이 동일"},
+  {"key": "k5181fe", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "순환 동선 동일, 같은 유산 보존 분야"},
+  {"key": "kc8884c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "흙의 조습 작용 동일, 흙건축은 이웃 분야"},
+  {"key": "k1f6b92", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필터-이득 테이블 전환이 텐션 제어에 성립"},
+  {"key": "k45599e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "3단계 수렴 동일, 계획·정책은 이웃 분야"},
+  {"key": "k084f10", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "중력 분리는 같으나 습식 선별은 기체 미분과 다름"},
+  {"key": "k2b661d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "글·사진 역할 분담이 관람객에게도 성립"},
+  {"key": "k753faa", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "판 간 냉각 채널 동일, 같은 습식 클러치 제품군"}
+]}

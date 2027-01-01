@@ -14,7 +14,8 @@ import latex_tables as L
 args = [a for a in sys.argv[1:] if a != '--synthetic']
 synthetic = '--synthetic' in sys.argv
 sample, out = C.read_jsonl(args[0]), args[3]
-verdict = {r['id']: r['verdict'] for r in C.read_jsonl(args[1])}
+settled = {x['id']: x['settled'] for x in sample if x.get('settled')}  # decided by the records: a parent or a resource that does not exist is wrong
+verdict = {**settled, **{r['id']: {**r['verdict'], **settled.get(r['id'], {})} for r in C.read_jsonl(args[1])}}
 with open(args[2], encoding='utf-8-sig') as f:
     rel = list(csv.DictReader(f))
 low = {(r['group'], r['type'], r['criterion']) for r in rel if r['low_agreement']}
@@ -81,7 +82,7 @@ OUTCOMES = {
                ('all three', every(yes('relevant'), yes('consistent'), yes('principle_ok')))],
     'solution': [('useful (G1 C1 M2)', useful), ('goal', yes('G')), ('conditions', yes('C')), ('mechanism sound', yes('M', 2))],
 }
-BREAK = ['solved', 'depth', 'basis', 'level', 'lane', 'group_size', 'similarity', 'original_target']
+BREAK = ['solved', 'depth', 'basis', 'level', 'lane', 'group_size', 'similarity', 'original_target', 'whole_names']
 pct = lambda x: '' if x is None else round(100 * x, 1)
 
 
@@ -147,8 +148,14 @@ for name, outcome, one, two in (('MA-03 additional vs original pairs minus same-
     g = [cell[q] for q in sorted(cell)]
     if g and gap(g) is not None:
         lo, hi = C.bootstrap(g, gap, name)
+        both = [c for c in g if c[1] and c[3]]
+        each = lambda g: sum(c[0] / c[1] - c[2] / c[3] for c in g) / len(g)
+        lo2, hi2 = C.bootstrap(both, each, name + '/per question')
+        only = lambda i, j: ' '.join(q for q in sorted(cell) if cell[q][i] and not cell[q][j])
         contrasts.append({'contrast': name, 'n_first': sum(c[1] for c in g), 'n_second': sum(c[3] for c in g), 'difference_pp': pct(gap(g)),
                           'boot_low': pct(lo), 'boot_high': pct(hi), 'questions': len(g),
+                          'mean_of_question_differences_pp': pct(each(both)), 'mean_boot_low': pct(lo2), 'mean_boot_high': pct(hi2), 'questions_in_both': len(both),
+                          'n_first_in_both': sum(c[1] for c in both), 'n_second_in_both': sum(c[3] for c in both), 'only_in_first': only(1, 3), 'only_in_second': only(3, 1),
                           'low_agreement': 'yes' if any(p['low_agreement'] for p in precision if p['group'] == 'regular' and p['outcome'] == outcome and p['kind'] in (one, two)) else ''})
 
 confusion = collections.Counter((it['group'], it['meta']['lane'], verdict.get(it['id'], {}).get('lane')) for it in sample if it['type'] == 'problem' and it['meta'].get('lane'))
@@ -157,21 +164,24 @@ confusion = [{'group': g, 'system_lane': a, 'judge_lane': b or 'no result', 'n':
 
 # ---------- MA-06: does the system's order put useful solutions first ----------
 # All key picks are judged, the others are a sample: every judged solution stands for w = frame / sample solutions of its question.
-def pairs(rows, value):
-    """Weight of concordant, discordant and tied pairs (useful, not useful) inside each problem card, and their number. A lower value is shown earlier."""
+def pairs(rows, value, drawn=None):
+    """drawn = (N, n): two not-picked solutions of one question were drawn together without replacement, so their pair stands for N(N-1)/[n(n-1)] pairs, not (N/n)^2.
+    Weight of concordant, discordant and tied pairs (useful, not useful) inside each problem card, and their number. A lower value is shown earlier."""
     con = dis = tie = n = 0
     cards = collections.defaultdict(list)
     for m, u, w in rows:
         if value(m) is not None:
-            cards[m['card']].append((value(m), u, w))
+            cards[m['card']].append((value(m), u, w, not m['key_rank']))
+    fix = 1 if not drawn else drawn[0] * (drawn[0] - 1) / (drawn[1] * (drawn[1] - 1)) / (drawn[0] / drawn[1]) ** 2
     for xs in cards.values():
-        for a, ua, wa in xs:
-            for b, ub, wb in xs:
+        for a, ua, wa, sa in xs:
+            for b, ub, wb, sb in xs:
                 if ua and not ub:
                     n += 1
-                    con += wa * wb * (a < b)
-                    dis += wa * wb * (a > b)
-                    tie += wa * wb * (a == b)
+                    w = wa * wb * (fix if sa and sb else 1)
+                    con += w * (a < b)
+                    dis += w * (a > b)
+                    tie += w * (a == b)
     return con, dis, tie, n
 
 
@@ -192,6 +202,7 @@ def spearman(rows, grades):
 
 
 rank_q, cells = [], []
+drawn = {it['q']: (it['frame_q'], it['sample_q']) for it in sample if it['kind'] == 'not_picked'}
 by_q = collections.defaultdict(list)
 for it in sample:
     if it['type'] == 'solution' and it['group'] == 'regular':
@@ -208,6 +219,7 @@ for q, rows in sorted(by_q.items()):
          'front': share3([r for r in mu if r[0]['front']]), 'off': share3([r for r in mu if not r[0]['front']]),
          'auc_all': pairs(mu, lambda m: m['place']), 'auc_later': pairs(later, lambda m: m['place']), 'auc_tier': pairs(later, lambda m: m['tier']),
          'rho': spearman(mu, [g for _, _, _, g in rows])}
+    c.update({k + '_pair': pairs(r, v, drawn.get(q)) for k, r, v in (('auc_all', mu, lambda m: m['place']), ('auc_later', later, lambda m: m['place']), ('auc_tier', later, lambda m: m['tier']))})
     cells.append(c)
     share = lambda k: pct(c[k][0] / c[k][1]) if c[k][1] else ''
     three = lambda x: None if x is None else round(x, 3)
@@ -261,6 +273,8 @@ if cells:
     line('AUC of display order inside a problem', lambda g: auc([c['auc_all'] for c in g]), npairs('auc_all'), 'pairs')
     line('AUC without the key picks', lambda g: auc([c['auc_later'] for c in g]), npairs('auc_later'), 'pairs')
     line('AUC of inferred review tier', lambda g: auc([c['auc_tier'] for c in g]), npairs('auc_tier'), 'pairs')
+    for k, name in (('auc_all', 'AUC of display order inside a problem'), ('auc_later', 'AUC without the key picks'), ('auc_tier', 'AUC of inferred review tier')):
+        line(name + ', pair weight N(N-1)/[n(n-1)]', lambda g, k=k: auc([c[k + '_pair'] for c in g]), npairs(k), 'pairs')
     line('mean Spearman, early place and graded verdict (weighted)', mean_rho, sum(c['rho'] is not None for c in cells), 'questions')
 
 P = lambda f: os.path.join(out, f)
@@ -281,7 +295,7 @@ def md(rows, cols):
     return '\n'.join(['| ' + ' | '.join(h for _, h in cols) + ' |', '|' + ' --- |' * len(cols)] + ['| ' + ' | '.join(show(r.get(c)) for c, _ in cols) + ' |' for r in rows])
 
 
-NAMES = {'MA-01': '문제 재정의', 'MA-02': '자원과 범위', 'MA-03': '추가 국소 문제', 'MA-04': '병합', 'MA-05': '다른 분야 사례와 효과', 'MA-06': '상위 해법 선별'}
+NAMES = {'MA-01': '문제 재정의', 'MA-02': '자원과 범위', 'MA-03': '추가 국소 문제', 'MA-04': '병합', 'MA-04b': '병합(형식을 가린 확인 심사)', 'MA-05': '다른 분야 사례와 효과', 'MA-06': '상위 해법 선별'}
 GROUP = {'regular': '정규 20문항', 'exception': 'Q-018(본문에서 따라가는 예, 따로 냄)', 'stage': 'MCP 경로의 표준 깊이 실행(조건 A), 따로 냄'}
 MAIN = [('kind', '항목'), ('outcome', '판정'), ('n', 'n'), ('yes', '그렇다'), ('precision_pct', '비율 %'), ('wilson_low', 'Wilson 하한'), ('wilson_high', 'Wilson 상한'),
         ('questions', '문항 수'), ('boot_low', '문항 부트스트랩 하한'), ('boot_high', '문항 부트스트랩 상한'), ('weighted_pct', '모집단 가중 %'), ('no_result', '대상 아님·판정 없음'), ('low_agreement', '낮은 일치')]
@@ -300,9 +314,9 @@ for mod in sorted({p['module'] for p in precision}):
     rows = [b for b in breakdown if b['module'] == mod]
     if rows:
         text += ['### 나누어 본 값', '', md(rows, [('group', '묶음')] + MAIN[:2] + [('by', '기준'), ('value', '값')] + MAIN[2:10] + LOW), '']
-    rows = [c for c in contrasts if c['contrast'].startswith(mod)]
+    rows = [c for c in contrasts if c['contrast'].startswith(mod[:5])]
     if rows:
-        text += ['### 두 묶음의 차이(정규 20문항)', '', md(rows, [('contrast', '비교'), ('difference_pp', '차이(퍼센트포인트)'), ('boot_low', '문항 부트스트랩 하한'), ('boot_high', '문항 부트스트랩 상한'), ('n_first', 'n(앞)'), ('n_second', 'n(뒤)'), ('questions', '문항 수')] + LOW), '']
+        text += ['### 두 묶음의 차이(정규 20문항)', '', md(rows, [('contrast', '비교'), ('difference_pp', '차이(퍼센트포인트)'), ('boot_low', '문항 부트스트랩 하한'), ('boot_high', '문항 부트스트랩 상한'), ('n_first', 'n(앞)'), ('n_second', 'n(뒤)'), ('questions', '문항 수'), ('mean_of_question_differences_pp', '문항별 차이의 평균'), ('mean_boot_low', '하한'), ('mean_boot_high', '상한'), ('questions_in_both', '두 묶음에 다 있는 문항'), ('only_in_first', '앞에만 있는 문항'), ('only_in_second', '뒤에만 있는 문항')] + LOW), '']
     if mod == 'MA-01':
         text += ['### 경로 분류의 대조표', '', md(confusion, [('group', '묶음'), ('system_lane', '시스템'), ('judge_lane', '심사자'), ('n', 'n')] + LOW), '']
     if mod == 'MA-06' and summary:

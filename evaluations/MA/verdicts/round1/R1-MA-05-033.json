@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-033", "verdicts": [
+  {"key": "k8cdef7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "3단계 수렴·환류 작용 동일, 계획 분야로 같은 영역"},
+  {"key": "kee84a6", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "무코팅 단일 합금 사례라 적층 단계 흡수와 다름"},
+  {"key": "k41a65c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "세포 접착 제어라 흙 전단 탈리와 작용·규모 다름"},
+  {"key": "k93a457", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "발열 단계 증속이 그대로 같고 같은 중합 공정"},
+  {"key": "kcc690d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "응력 합산 후 최소 직경 역산은 벨트에도 적용 가능"},
+  {"key": "k9f855e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "구역 분할·감시·접근 제한 동일, 같은 유산 분야"},
+  {"key": "k3351cf", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "중력 분리는 같으나 습식 요동 조건이 건식 분말과 다름"},
+  {"key": "k126b47", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거품 사양을 정해 기포 성분을 최소화하는 작용 동일"},
+  {"key": "k0531dc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "글과 사진의 역할 분담으로 이해를 돕는 작용 동일"},
+  {"key": "kce4a6d", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "극저온 재경화는 드레싱과 작용이 다르고 연결 없음"},
+  {"key": "k1f07b1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "덕트 단열·역류 밸브의 응축 방지를 그대로 사용"},
+  {"key": "k06f120", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "함수 응집은 같으나 판축 성벽 하부 급수는 부적합"},
+  {"key": "kebf66b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 거칠기로 경계층을 제어하는 원리가 성립"},
+  {"key": "ka643ce", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "핵심부에만 고정밀 공정을 배분하는 작용 동일"},
+  {"key": "ke2dd0b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "작용은 같으나 건조·물 부족에서 함수량 유지 곤란"},
+  {"key": "k6c6ba0", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "라이너 작용 같으나 관 외표면 부착이라 입자 미접촉"},
+  {"key": "k83b2f6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "SMA 수축은 같으나 주조 현장의 작동 온도 조건 불일치"},
+  {"key": "k0448fe", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "변화율 임계값을 넘을 때만 조정하는 작용 동일"},
+  {"key": "k14c0a2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "권한·이익 배분 협약 동일, 같은 유산·관광 분야"},
+  {"key": "k42e615", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "완화곡선은 같으나 저속 벨트 컨베이어 구조에 부적합"}
+]}

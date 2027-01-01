@@ -1,0 +1,5 @@
+﻿contrast,n_first,n_second,difference_pp,boot_low,boot_high,questions,mean_of_question_differences_pp,mean_boot_low,mean_boot_high,questions_in_both,n_first_in_both,n_second_in_both,only_in_first,only_in_second,low_agreement,note
+MA-03 additional vs original pairs minus same-row control,118,142,21.5,8.6,33.2,18,8.0,-6.8,22.5,13,115,139,Q-001 Q-012 Q-030,Q-008 Q-032,,
+MA-03 grounded: additional minus original,346,175,-5.0,-12.0,0.6,20,-12.8,-25.2,0.1,19,341,175,Q-008,,,
+MA-04 same solution: other version minus nearest neighbour,400,400,0.7,-3.7,5.2,20,0.8,-3.9,5.3,20,400,400,,,,"unmasked layout, not final"
+MA-04 same solution: nearest neighbour minus random pair,400,60,9.5,6.4,12.8,20,9.5,6.3,12.8,20,400,60,,,,"unmasked layout, not final"

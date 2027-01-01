@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-006", "verdicts": [
+  {"key": "kf5377a", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "실행안은 공압 실린더이고 막·주머니는 안 씀"},
+  {"key": "k4deb65", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "설계 수치 나열이며 45도 완화는 흐름을 해침"},
+  {"key": "k7125bd", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "설계 서술이며 층별 차등은 해법에 없음"},
+  {"key": "k5f6608", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "비행체 무게중심 맞춤에 지지면 안정은 무관"},
+  {"key": "kb71e2e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "점검과 선택표라는 할 일을 적은 것"},
+  {"key": "k10fac1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "혼잡 측정 후 경로를 보정하는 되먹임 구조"},
+  {"key": "k1e6419", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "로봇 음성명령 연구로 가이드 배치와 무관"},
+  {"key": "kbee523", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발열 가속을 읽어 입열을 미리 줄이는 구조"},
+  {"key": "kba36c3", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "단열은 중앙 저수조의 부수 사항일 뿐"},
+  {"key": "k7f8bef", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "구멍은 응력집중을 키우므로 감소 주장은 틀림"},
+  {"key": "k3c26ae", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "함수율 유지에 균근 영양 교환은 안 쓰임"},
+  {"key": "k2fbf39", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "침강실 작동 설명에 케이크층은 불필요"},
+  {"key": "kd61afd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "광학 센서의 거칠기 도달 판정을 설명함"},
+  {"key": "k95f1bc", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "일회성 붕괴 흡수는 반복 충돌에 안 맞음"},
+  {"key": "k7db97d", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "행정 편입이라는 할 일 서술이며 부수적"},
+  {"key": "kd8d9f0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "앞전 돌기로 천이를 고정하는 해법의 근거"},
+  {"key": "kb4c478", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "운영 절차에 이름 붙인 것이나 핵심 작동"},
+  {"key": "k531915", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "낮은 표면에너지와 요철로 부착을 줄임"},
+  {"key": "kce95d9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용해·팽윤은 탄성 복원을 주지 않음"},
+  {"key": "kf9b189", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "병렬 경로는 압력손실이 같아 서술이 틀림"},
+  {"key": "k74194f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "사례 기법 서술이나 내부 보강 방식은 일치"}
+]}

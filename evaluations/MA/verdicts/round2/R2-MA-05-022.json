@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-022", "verdicts": [
+  {"key": "k09a480", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천연섬유 임시 보호막 작용이 해법에 쓰임"},
+  {"key": "k48890c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고무층 충격흡수 동일, 광석 취급은 인접 분야"},
+  {"key": "k126632", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "의도적 여유분 확보가 과다 설계로 쓰임"},
+  {"key": "k385878", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "미리 버퍼에 준비해 즉시 송신하는 작용 동일"},
+  {"key": "k35cba0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "신호 범위·고착 감시와 시각 기록이 동일"},
+  {"key": "k2ed824", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "도핑 확산 제어와 결정립 미세화는 단계화만 유사"},
+  {"key": "k2b0dec", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "움직임 기반 GPS 주기 전환 동일, 인접 제품"},
+  {"key": "k84b7b6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "장인과 판매 담당의 역할 분리가 그대로 쓰임"},
+  {"key": "k9ccaf5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 피드백 적응 보정으로 유압 편차 보상"},
+  {"key": "ke13a00", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고습 환경의 필터 교환 주기 단축 동일"},
+  {"key": "k1c62ae", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공압으로 조를 조이는 작용 공유, 같은 분야"},
+  {"key": "kb1c485", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거동 감지로 텐션 프로파일을 보정함"},
+  {"key": "kf20689", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "임계값 단계 하향과 신호 증대 동일, 인접 잠금장치"},
+  {"key": "kdbedcc", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "리블렛 마찰저감과 박리 고정 돌기는 다른 작용"},
+  {"key": "ke03469", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기적 작업 전환으로 피로 누적 지연"},
+  {"key": "k8f0d82", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "마모부만 교체하는 구조 동일, 포장 인접 공정"},
+  {"key": "kbab4f2", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "정류 격자·확대부 없이 직관만 둠, 목적만 유사"},
+  {"key": "k1c1555", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "음파 박리는 같으나 메가소닉 이점은 못 씀"},
+  {"key": "k76b0ea", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "사례의 핵심인 학습·예측 가동이 해법에 없음"},
+  {"key": "k94fbab", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "오리피스 분사는 같으나 좁은 틈 조건이 없음"}
+]}

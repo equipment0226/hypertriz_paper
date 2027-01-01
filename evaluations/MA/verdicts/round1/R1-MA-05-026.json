@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-026", "verdicts": [
+  {"key": "kcae959", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "방학 공사 관행, 부재기 집중 시공과 같은 방향"},
+  {"key": "k9e315a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "차단주파수의 2배로 표본화해 조건 어김"},
+  {"key": "kbd939a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "주형 전체가 미리 팽창한다는 갭 설정은 어긋남"},
+  {"key": "ke58e2c", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "치과 특정 절차의 사례, 단계 토크는 대응"},
+  {"key": "k7523d6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "공극 크기 여과가 포집의 바탕"},
+  {"key": "k4fcec7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 굽힘 피로 한계 판정에 쓰임"},
+  {"key": "k851587", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 증강으로 마찰 토크 용량 증가"},
+  {"key": "k423201", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "양압 추가와 흡착 증가로 토크 감소 기대는 틀림"},
+  {"key": "kf0403d", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "2계 차분값을 장력 변화율로 잘못 환산"},
+  {"key": "k234017", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "시분할로 시설 위치가 추론된다는 주장은 틀림"},
+  {"key": "kc8bc4b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기에 따른 산란 명도 비교로 맞게 씀"},
+  {"key": "k5e77a7", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "저온 재가열로 조대립 미세화는 고정 작용 아님"},
+  {"key": "ka7566e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전율 증가는 저수·모세관 목적과 어긋남"},
+  {"key": "kfdd887", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기 측정 오차로 압력을 보정함"},
+  {"key": "kb459ed", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표준 기호로 직관적 경로 안내, 방향 맞음"},
+  {"key": "k987070", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "일회성 붕괴 흡수를 연속 마모 방지에 기대"},
+  {"key": "kf492ca", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "응력 분산 설계라 파단 유도와 방향이 반대"},
+  {"key": "kbf467e", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "유사 설계를 효과로 적음, 호퍼 원리도 틀림"},
+  {"key": "k033177", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "액막 유지로 마찰·접촉면 증가 기대는 어긋남"},
+  {"key": "k40820a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "복사 저항 발열 해법이라 유도가열은 안 씀"},
+  {"key": "k55ae95", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "염 있는 액상에서 정전 반발로 침강 방지 기대"}
+]}

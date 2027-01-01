@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-053", "verdicts": [
+  {"key": "ke1792f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "밀봉 작용으로는 모래면 거칠기 전사를 못 막음"},
+  {"key": "k596426", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "위상 펼침은 측정 복원 기법, 권취 동기화와 무관"},
+  {"key": "k572a5d", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계를 효과로 명명, 균열 속 팽창은 균열을 벌림"},
+  {"key": "kbf31c8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "헤르츠 충돌 응력 비례식의 지수가 틀림"},
+  {"key": "kc91f61", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "토크 제한·리브 설계안을 효과로 적음"},
+  {"key": "k31e391", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "개스킷 접촉면 확대로 압력 저감, 정합"},
+  {"key": "ke162df", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "필터 대역 선택·위상 보상 설명에 필요"},
+  {"key": "k9589a3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "절단 충격 파형 분석 감지에 부합"},
+  {"key": "k4387b1", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 대응 절차 자체를 효과로 적음"},
+  {"key": "kfc34b2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "광고주기 조절·일괄전송은 TDM과 무관"},
+  {"key": "k010ebf", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "작업기억 부하 증가는 판단을 돕지 않고 방해"},
+  {"key": "k39fce3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건조 수축 현상은 충격 탈토와 무관"},
+  {"key": "k38e73c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "병렬 경로는 압력손실이 같음, 비례 서술 오류"},
+  {"key": "k6d85dd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "승온속도 초과 시 감열 보정에 해당"},
+  {"key": "ke47865", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로프 설치 설계를 효과로 이름 붙임"},
+  {"key": "k5e2d74", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PID 적응·변화율 감열 설명에 필요"},
+  {"key": "kaa43a2", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "액체 없는 고속 입자 마모에 젖음성 효과 기대"},
+  {"key": "kf21b35", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "느슨한 입자만 불어내는 용도로 정합"},
+  {"key": "k8289c3", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법은 열경로 설계, 전기 절연은 부수적"},
+  {"key": "kb78473", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "지지 조합 확인 없이 단독 임계값으로 후보 제거"},
+  {"key": "k59e7ca", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "등급 공시로 자발적 접근 조절, 정합"}
+]}

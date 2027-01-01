@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import ma_common as C
 
-sample, ctx, out = C.read_jsonl(sys.argv[1]), json.load(open(sys.argv[2], encoding='utf-8')), sys.argv[3]
+sample, ctx, out = [x for x in C.read_jsonl(sys.argv[1]) if C.criteria_of(x)], json.load(open(sys.argv[2], encoding='utf-8')), sys.argv[3]
 root = os.path.join(out, 'batches')
 if os.path.isdir(root):
     shutil.rmtree(root)
@@ -94,6 +94,6 @@ count = {str(r): dict(sorted(collections.Counter(b['module'] for b in batches if
 C.write_json(os.path.join(out, 'manifest.json'), {
     'seed': C.SEED, 'rounds': C.ROUNDS, 'max_items': C.MAX_BATCH, 'max_item_chars': C.MAX_CHARS, 'items': len(sample), 'sample_sha256': C.sha(sys.argv[1]),
     'key_map_sha256': C.sha(os.path.join(out, 'key_map.jsonl')),
-    'prompts_sha256': files(os.path.join(HERE, 'prompts'), '.md'), 'scripts_sha256': {**files(HERE, '.py'), **files(HERE, '.json')},
+    'prompts_sha256': {m + '.md': C.sha(os.path.join(HERE, 'prompts', m + '.md')) for m in prompt}, 'scripts_sha256': {**files(HERE, '.py'), **files(HERE, '.json')},
     'batches_per_round': count, 'batches': batches})
 print('items', len(sample), 'batches per round', count['1'], 'total', len(batches), 'longest', max(b['chars'] for b in batches), 'chars', sum(b['chars'] for b in batches))

@@ -1,0 +1,46 @@
+﻿module,group,type,criterion,items,items_with_3_votes,unanimous_share,pairwise_agreement,fleiss_kappa,low_agreement,items_without_result,two_votes_differ
+MA-01,exception,frame,coverage,1,1,1.0,1.0,undefined (one value only),,0,0
+MA-01,exception,frame,fixed_kept,1,1,1.0,1.0,undefined (one value only),,0,0
+MA-01,exception,frame,goal_kept,1,1,1.0,1.0,undefined (one value only),,0,0
+MA-01,exception,frame,no_added,1,1,1.0,1.0,undefined (one value only),,0,0
+MA-01,exception,problem,faithful,12,12,1.0,1.0,1.0,,0,0
+MA-01,exception,problem,lane,12,12,1.0,1.0,1.0,,0,0
+MA-01,exception,problem_pair,distinct,66,66,0.9848,0.9899,0.7948,,0,0
+MA-01,regular,frame,coverage,20,20,0.95,0.9667,0.93,,0,0
+MA-01,regular,frame,fixed_kept,20,20,1.0,1.0,1.0,,0,0
+MA-01,regular,frame,goal_kept,20,20,1.0,1.0,undefined (one value only),,0,0
+MA-01,regular,frame,no_added,20,20,0.95,0.9667,0.9018,,0,0
+MA-01,regular,problem,faithful,63,63,0.9206,0.9471,0.7963,,0,0
+MA-01,regular,problem,lane,63,63,1.0,1.0,1.0,,0,0
+MA-01,regular,problem_pair,distinct,89,89,0.9775,0.985,0.8255,,0,0
+MA-02,exception,scope,level,130,130,0.8615,0.9077,0.8282,,0,0
+MA-02,exception,scope,region,130,130,0.9462,0.9641,0.817,,0,0
+MA-02,exception,scope,relevant,130,130,0.9692,0.9795,0.9408,,0,0
+MA-02,regular,scope,level,300,300,0.9167,0.9422,0.9058,,2,0
+MA-02,regular,scope,region,300,300,0.95,0.9667,0.7321,,0,0
+MA-02,regular,scope,relevant,300,300,0.9667,0.9778,0.9032,,0,0
+MA-03,exception,local_trace,grounded,127,127,0.9213,0.9475,0.8048,,0,0
+MA-03,exception,local_trace,ideal_ok,127,127,0.9134,0.9423,0.826,,0,0
+MA-03,exception,trace_pair,distinct,40,40,0.95,0.9667,0.9179,,0,0
+MA-03,regular,local_trace,grounded,521,521,0.9251,0.9501,0.7975,,0,0
+MA-03,regular,local_trace,ideal_ok,521,521,0.9463,0.9642,0.8607,,0,0
+MA-03,regular,trace_pair,distinct,260,260,0.9654,0.9769,0.9489,,0,0
+MA-04,exception,solution_pair,same,460,460,0.8978,0.9319,0.8709,,0,0
+MA-04,regular,solution_pair,same,1160,1160,0.8655,0.9103,0.8462,,0,0
+MA-05,exception,case,cross_field,150,135,0.9407,0.9605,0.9168,,0,0
+MA-05,exception,case,relevant,150,135,0.9778,0.9852,0.8558,,0,0
+MA-05,exception,case,transfer_ok,150,135,0.9259,0.9506,0.8644,,0,0
+MA-05,exception,effect,consistent,150,140,0.8571,0.9048,0.805,,1,1
+MA-05,exception,effect,is_effect,150,140,0.9214,0.9476,0.8794,,1,1
+MA-05,exception,effect,principle_ok,150,140,0.9357,0.9571,0.82,,0,0
+MA-05,exception,effect,relevant,150,140,0.9714,0.981,0.9585,,1,1
+MA-05,regular,case,cross_field,400,359,0.9471,0.9647,0.9129,,5,2
+MA-05,regular,case,relevant,400,359,0.9694,0.9796,0.8595,,6,3
+MA-05,regular,case,transfer_ok,400,359,0.883,0.922,0.833,,9,6
+MA-05,regular,effect,consistent,400,389,0.8458,0.8972,0.7929,,1,1
+MA-05,regular,effect,is_effect,400,389,0.9614,0.9743,0.9024,,0,0
+MA-05,regular,effect,principle_ok,400,389,0.9794,0.9863,0.9163,,0,0
+MA-05,regular,effect,relevant,400,389,0.91,0.94,0.8659,,0,0
+MA-06,regular,solution,C,400,400,0.9775,0.985,0.9322,,0,0
+MA-06,regular,solution,G,400,400,0.94,0.96,0.7473,,0,0
+MA-06,regular,solution,M,400,400,0.875,0.9167,0.8381,,0,0

@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-004", "verdicts": [
+  {"key": "kd94dc5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "일반 임계 전환 원리를 히터 감량에 그대로 씀"},
+  {"key": "k8db83e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "압력 분산 효과에 미끄럼 억제까지 기대함"},
+  {"key": "k46707f", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "쌍대비교 다기준 평가는 해법 작동에 없음"},
+  {"key": "k07ff1a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일을 효과 이름으로 다시 적음"},
+  {"key": "kffade3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "나사홀 반복 손상, 토크 제한과 리브에 반영"},
+  {"key": "kee1671", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계면활성제 비율 최적화의 작용 근거"},
+  {"key": "k4c1082", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "직렬 체크밸브에 완만한 감압을 기대함"},
+  {"key": "k751b83", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "부분 충방전 열화 설명의 바탕 현상"},
+  {"key": "ke7b36c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전재는 무게중심 조정·고정용, 절연 아님"},
+  {"key": "k12c4f6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "팬으로 로터에 공기를 보내 열을 운반"},
+  {"key": "k5b55d8", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건조 작용이 없고 고습에서 운전함"},
+  {"key": "k7976bc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "엘라스토머 돌기의 탄성 변형 완충에 해당"},
+  {"key": "k98f687", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 능동 역위상 제어, 션트 감쇠 아님"},
+  {"key": "k9deb7e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "단계별 임계 선별일 뿐 로그 장벽 미사용"},
+  {"key": "ka439a6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계별 선택 제한이 해법의 핵심 작동"},
+  {"key": "k5908ff", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초과 관광객을 대기 구간에 두었다 수용"},
+  {"key": "k6a8ae2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "텐션·속도 폐루프 피드백에 그대로 사용"},
+  {"key": "k9c14a8", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "니티놀은 가열 시 강해지는데 연화를 기대"},
+  {"key": "k336090", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "중간안 포함 옵션 제시의 선택 설명에 맞음"},
+  {"key": "k1116c3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "미세공극의 금속 침투 억제를 설명함"},
+  {"key": "kc04f8b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "AI 위임과 공동심의는 해법에 전혀 없음"}
+]}

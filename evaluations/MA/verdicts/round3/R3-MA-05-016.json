@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-016", "verdicts": [
+  {"key": "kc87824", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "입자 고정은 성장 억제일 뿐 조대립 세립화는 못 함"},
+  {"key": "k2a2e31", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법 설명에 피로 균열 성장이 쓰이지 않음"},
+  {"key": "kddd71c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 PTFE 필름이며 DLC 막을 쓰지 않음"},
+  {"key": "k4ec352", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "배치 설계에 이름 붙임, 방풍림 수치 전이 부당"},
+  {"key": "k12953b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연마 입자의 재료 제거가 해법의 바탕"},
+  {"key": "kf21f9b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "모세관 진입 장벽은 거침 타격 탈토와 무관"},
+  {"key": "k1e17c4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발열 되먹임에 맞서 냉각 강화, 방향 맞음"},
+  {"key": "kdefe79", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "방향 반전 유격은 이음부 단차 문제와 무관"},
+  {"key": "k962e21", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단열재로 열손실을 줄이는 쓰임이 맞음"},
+  {"key": "k849e44", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 예약 슬롯 설계를 이름만 붙여 적음"},
+  {"key": "k9d9137", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉 위치 분산으로 국부 누적을 줄이는 쓰임"},
+  {"key": "k456c57", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고정 분업 해법이라 교차훈련 재배치 안 씀"},
+  {"key": "k04eeb0", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "병렬 분기에 연속식 오용, 단면과 압력 관계 틀림"},
+  {"key": "keb2d79", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 고정 경사판, 회전 디스크를 안 씀"},
+  {"key": "k372002", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발판으로 하중 면적 넓혀 압력을 낮추는 쓰임"},
+  {"key": "k12dc47", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "표면 안정화 설명에 예약·분산은 불필요"},
+  {"key": "k30d3ff", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "클립 설계 서술, 수동 클립은 갭 추적 못 함"},
+  {"key": "k4bd5bc", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 2단계 검사 설계를 이름만 붙여 적음"},
+  {"key": "ke30877", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "드문 깊이 변경은 반복 늘림·접기가 아님"},
+  {"key": "k853ee4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 증강으로 마찰 전달 용량을 키움"},
+  {"key": "k298818", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "UT·단면 분석 해법에 회절 분석이 없음"}
+]}

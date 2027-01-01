@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-014", "verdicts": [
+  {"key": "k857219", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "균열 충전 작용 동일, 토벽 보수라 같은 분야"},
+  {"key": "k6f41ad", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "섬유 인장 보강 동일, 흙 재료 이웃 분야"},
+  {"key": "k495309", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "센서 피드백 제어 동일, 금속 가공 이웃 공정"},
+  {"key": "k502572", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "입상층 감쇠는 같으나 배치·파장 조건 불일치"},
+  {"key": "k4f560d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세유로 층류 혼합은 난류 분체 유동과 불일치"},
+  {"key": "k42b679", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 UR 협동로봇의 타이머 압력 단계 제어"},
+  {"key": "kf9f8e4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "바닥 띠 경계 신호 동일, 유산 관광 분야"},
+  {"key": "k35b4fb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 고용·분산 운영 동일, 유산 관광 분야"},
+  {"key": "k305a67", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반응표면 배합 최적화 그대로 적용 가능"},
+  {"key": "k7c13bf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초기 집중 관수 후 감량, 황토고원 조건 부합"},
+  {"key": "ke9dbd6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "접수 건 자동 분류·담당 배정 작용 동일"},
+  {"key": "k1f93f0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "이중 센서 편차 비교 진단 작용 동일"},
+  {"key": "ka4d6f5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "구역별 기준 카드 비교 판정 작용 동일"},
+  {"key": "ke3cba1", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "입열 구간 조절은 유사, 용융 제어 조건 불일치"},
+  {"key": "k8a5d48", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "용수 현황 공개 작용 동일, 수자원 행정 분야"},
+  {"key": "k8709cd", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "압연 냉각 제어라 조성비 설계와 작용이 다름"},
+  {"key": "k436706", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "부하 판정 후 모드·토크 한계 선택 동일"},
+  {"key": "k2a4c00", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "클립 맞물림 동일, 같은 착용형 IMU 분야"},
+  {"key": "ka8e28c", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "직렬 다중익 원리는 스팬 분할에 안 옮겨짐"},
+  {"key": "k075d67", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기준선 학습 후 임계값 설정 작용 동일"},
+  {"key": "k1acdbf", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "형상기억 수축은 같으나 온도·비용 조건 불일치"}
+]}

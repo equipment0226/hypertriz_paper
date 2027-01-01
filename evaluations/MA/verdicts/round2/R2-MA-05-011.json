@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-011", "verdicts": [
+  {"key": "ka5a302", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저항 상승 감시는 같으나 광촉매 포화는 저항과 무관"},
+  {"key": "ka658f3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 포트 매니폴드 집적이 그대로 쓰임"},
+  {"key": "k58adea", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 반경 압박으로 튜브 형상 고정이 동일"},
+  {"key": "k3cbb66", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "편차 고려 해석과 실측 검증 절차가 같음"},
+  {"key": "k49e0ba", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 거칠기로 경계층을 제어하는 원리 공통"},
+  {"key": "k9170d6", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "저점도 수계라 사전 교반 효과가 안 옮겨짐"},
+  {"key": "k6fbbe4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "완충 패드와 위치 가이드를 실제로 사용"},
+  {"key": "ka9e843", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "압축 성형과 건조 재생은 해법에 쓰이지 않음"},
+  {"key": "kcb013a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정량 한계값 판정 동일, 역사지구 정비로 인접"},
+  {"key": "k58150f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "드론 반복 센싱으로 변화 추적하는 작용 동일"},
+  {"key": "k77ad9b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 래치의 순차 고정 원리를 사용"},
+  {"key": "ke1207b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 인터럽트로 절전하는 작용 동일"},
+  {"key": "kc6a2cc", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "해법은 수동 중력식이라 IoT 자동제어가 없음"},
+  {"key": "kcdceae", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 신호로 PID 이득을 조정하는 작용 동일"},
+  {"key": "k1568fc", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "수축 기공은 유사, 시멘트 수화 조건과 다름"},
+  {"key": "k58c8fd", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "보강층 하중 분산 동일, 같은 도로 포장 기술"},
+  {"key": "kdc52d2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다점 지지로 응력을 분산하는 작용 동일"},
+  {"key": "kf408a8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "첨가로 상 제어는 유사, 세라믹 조건 불일치"},
+  {"key": "k12d895", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비대칭 두께로 무게중심을 보정하는 것이 동일"},
+  {"key": "kf2cd46", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 커플링의 충격 흡수를 그대로 사용"}
+]}

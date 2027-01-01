@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-042", "verdicts": [
+{"key": "k48433e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기적 작업 전환으로 피로 차단, 자동차 제조"},
+{"key": "k1e99a1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "접합 후 검사·단면분석·조정 반복 동일, 전자 분야"},
+{"key": "k87d2c0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "플럭스 산화물로 조직 제어 동일, 같은 SAW 분야"},
+{"key": "k36773d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "비수기 유도 가격차등 동일, 같은 관광 산업"},
+{"key": "k03a4e6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 참여 계약과 수익배분 동일, 같은 관광·보호지"},
+{"key": "k66bdb7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "센서 노이즈로 판정 여유도 설정 동일, 같은 센서류"},
+{"key": "k32e805", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 칸 질량배치로 무게중심 조정 동일, 항공물류"},
+{"key": "kd019f0", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "연삭은 해법에 없고 모래주형엔 불가, 주형 인접"},
+{"key": "ka2d679", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "습도로 분체 정전기 조절 동일, 세라믹 분말 분야"},
+{"key": "k433efe", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "막 투과 아닌 산소전달 해법, 반응기 규모 어긋남"},
+{"key": "kcd821b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고 Tg 소재로 허용온도 상향 동일, 전자부품 인접"},
+{"key": "k3d0546", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡면 접촉 압력 분산 동일, 고무 성형은 타 분야"},
+{"key": "k2484b6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필터 저항 증가로 교체 신호 동일, 자동차 분야"},
+{"key": "k9f1e55", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "제어 전 센서 영점·게인 사전설정 동일, 타 분야"},
+{"key": "ke19b86", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "OECD301 외부 병렬 선별 동일, 같은 계면활성제"},
+{"key": "k9a5faa", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비동기 콜백·버퍼 분리 동일, 로봇 분야"},
+{"key": "k6d2c3a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "식물섬유 흙 보강 동일, 같은 흙 구조물 분야"},
+{"key": "kc1183e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "TiN 미세석출 세립화 동일, 같은 강재 분야"},
+{"key": "k9a3010", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "래칫 톱니 미사용, 목적만 유사, 하중 조건 다름"},
+{"key": "k95cadd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "순환버퍼 저장 후 재전송 동일, 항공 계기 분야"}
+]}

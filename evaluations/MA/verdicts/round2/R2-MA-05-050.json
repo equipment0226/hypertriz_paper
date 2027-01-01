@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-050", "verdicts": [
+  {"key": "k4dda23", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "장력 변화 감지 후 감속, 피드백 원리에 대체로 부합"},
+  {"key": "k611ddd", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고정 받음각은 직선과 제동에서 같은 양력을 냄"},
+  {"key": "kf36b8e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "집진 작동에 모세관 진입 장벽은 쓰이지 않음"},
+  {"key": "k1b8a1d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "일반 원리가 아닌 이 해법의 평가 절차 서술"},
+  {"key": "k836c78", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "근권 효과로 입단 형성, 해법 핵심에 맞게 사용"},
+  {"key": "k1340c3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "보수력 증대로 건조 지연, 풍식 저감 방향 맞음"},
+  {"key": "k1e7600", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "백업·초기화는 캐시 유효성 재사용과 무관"},
+  {"key": "kae816c", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "너트 압착은 나선산이 필요, 마모 없음은 틀림"},
+  {"key": "k1f20cc", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "확대 유로 설계가 없고 선단 형상·가속에 의존"},
+  {"key": "ke70617", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "실명 인증·평판이 직거래 신뢰를 뒷받침"},
+  {"key": "k205549", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이동평균 필터의 잡음 감소를 그대로 설명"},
+  {"key": "ke66b27", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임계 초과 시 입열을 줄이는 논리와 일치"},
+  {"key": "k1e4ed9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조례 예산 배분에는 현장 권한 위임이 없음"},
+  {"key": "kc10d0c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "미로 밀봉 구조도 누설 저감 목적도 없음"},
+  {"key": "k2ad832", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 측정·공개 절차에 이름을 붙인 것"},
+  {"key": "k899b97", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "타협 효과는 알려진 현상, 옵션 제시에 맞음"},
+  {"key": "k69e8f6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "혼잡 분산은 표면 안정화 작동에 쓰이지 않음"},
+  {"key": "k56aa8f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성체 거침의 충격 완충을 설명함"},
+  {"key": "ka96290", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거품 유지·붕괴 사양의 바탕 원리"},
+  {"key": "ke6ee95", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "작동 방식에 안 쓰이고 선택사항 언급뿐"},
+  {"key": "k2ec5c6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 증강으로 마찰 용량을 높여 슬립 억제"}
+]}

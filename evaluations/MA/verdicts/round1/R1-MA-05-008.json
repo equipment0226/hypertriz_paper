@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-008", "verdicts": [
+  {"key": "kdfdacc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "캐비테이션 세척이 작동의 핵심, 원리 맞음"},
+  {"key": "k37c9c9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "방향은 맞으나 엘라스토머 경도 GPa는 오류"},
+  {"key": "kccbf8c", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법의 행정 할 일을 적은 것, 작동과 무관"},
+  {"key": "k793481", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "열용량 차로 가열 지연, 방향과 원리 맞음"},
+  {"key": "k7551fe", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "Ni·Mo 첨가로 경화성 감소를 기대해 방향 반대"},
+  {"key": "k676004", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "전도 안정은 비행체 무게중심 맞춤과 무관"},
+  {"key": "k7216e0", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법은 탈착·습도 억제, 열살균 설명 불필요"},
+  {"key": "ka0b36e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "팬 송풍으로 열을 운반, 원리 맞음"},
+  {"key": "k760db6", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "외란 선행 예측은 스미스 보상이 못 하는 일"},
+  {"key": "kcbf983", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "광학 거칠기 감지의 근거, 원리 맞음"},
+  {"key": "k5dea90", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "휴지 중 탄성 복원 주장은 근거 없고 틀림"},
+  {"key": "kc74192", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발열 되먹임이 과열 억제 필요를 설명"},
+  {"key": "kd5393b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이동평균 잡음 저감에 맞게 사용"},
+  {"key": "k1a4c3f", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "설계안 서술, 160~200도로는 무연납 안 녹음"},
+  {"key": "k21cb5c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "체결면 마찰로 수평 하중 전달, 맞음"},
+  {"key": "kea15b3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각·패스간 온도 조절의 응력 완화 설명"},
+  {"key": "k5f66fb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용사 피막 원리는 웨이브 납땜과 무관"},
+  {"key": "k8fd5d0", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계를 원리로 적음, 응력집중 주장 근거 없음"},
+  {"key": "kb2a8f4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "기체 중 공동화는 불가, 해법에 초음파 없음"},
+  {"key": "k1a4162", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법은 중력 침강, 케이크층 설명은 불필요"},
+  {"key": "kee65f3", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "안료·패턴 추가는 최소 개입에 어긋남"}
+]}

@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-031", "verdicts": [
+  {"key": "k15a9e8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "지중 점적 급수 작용이 같고 건조지에 적용 가능"},
+  {"key": "k458bb1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "자물쇠 절단은 프레임 강성을 바꾸지 않음"},
+  {"key": "kfb9f08", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "질량 배치 맵 CG 계산 동일, 같은 항공우주"},
+  {"key": "kc4dc14", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연속 투입이라 덩어리별 단계 속도가 불가"},
+  {"key": "k5b01f1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 폐루프 압력 제어가 같고 성립 가능"},
+  {"key": "k78ff71", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "드론 반복 계측으로 변화 추적, 적용 가능"},
+  {"key": "k6d5187", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "대안별 경제성 비교로 고르는 작용이 같음"},
+  {"key": "k5e7a05", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "압박은 같으나 열수축은 방사선·큰 복원력에 불리"},
+  {"key": "k0ea3cd", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "펄스 역세 작용 동일, 같은 반도체 산업"},
+  {"key": "k66cb03", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "모드별 분담비 선택 동일, 차량 동력계로 인접"},
+  {"key": "k3f77d7", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "액체 슬러리의 다일레이턴시는 기류 이송에 없음"},
+  {"key": "ka4f8bf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 드리프트 선형 보정 작용이 같음"},
+  {"key": "k7c2fac", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기준 명문화로 방법을 정함, 같은 유산 분야"},
+  {"key": "kf7abf7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "작동 전 기준점·보상값 사전 설정이 같음"},
+  {"key": "k3afe0f", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "pH 방출 제어는 효소 보호와 다른 작용"},
+  {"key": "k332572", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "선저장 후 비동기 갱신, 주차 중 위치는 유효"},
+  {"key": "k9c748d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 테이퍼로 편차 흡수·정렬하는 작용 동일"},
+  {"key": "ke0d030", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경로별 압력강하 균등화가 같고 기체에서 성립"},
+  {"key": "k8427fc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 계약서·품질 기준으로 협상 단순화"},
+  {"key": "keeb144", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 시간 기록·편차 분석 작용이 같음"},
+  {"key": "k09760b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 규칙 합의·문서화가 같고 마을에도 성립"}
+]}

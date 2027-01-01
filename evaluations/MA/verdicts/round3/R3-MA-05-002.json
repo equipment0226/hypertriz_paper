@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-002", "verdicts": [
+  {"key": "kb3c1d6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조건별 플랩각 전환 작용 동일, 원리 성립"},
+  {"key": "k9c1ecc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공압 클램핑압 설정 유지 동일, 같은 가공 고정"},
+  {"key": "k4b114f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "감지 후 실린더 조절은 동일, 지름 이하 축소라 막힘"},
+  {"key": "kf2d96a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공체 윤활제 방출 동일, 간헐 접촉에도 가능"},
+  {"key": "kde7efa", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "패드 완충·가이드 정렬 작용이 해법에 쓰임"},
+  {"key": "kbc38d5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "핵심부에만 고정밀 적용하는 원리 동일"},
+  {"key": "kbd8f45", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "모델 예측 필터는 안 쓰고 단순 저역필터뿐"},
+  {"key": "kedc5de", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기록·공개·정기회의 피드백 고리 동일"},
+  {"key": "k426ebc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표지 없는 공간 단서 유도 작용 동일"},
+  {"key": "kda52be", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "보정값 저장 호출은 동일, 절삭 하중엔 강성 부족"},
+  {"key": "kc94b46", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필요할 때만 제습제 가열 재생하는 작용 동일"},
+  {"key": "k469a8b", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "부위별 열 차등은 같으나 영구금형 조건 불일치"},
+  {"key": "k29361c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "국면별 샘플링 가변 동일, 같은 비행체 분야"},
+  {"key": "kcf69b3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기본값 복귀 fail-safe 동일, 같은 의료기기"},
+  {"key": "k2c1809", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "순간 분사 급냉과 감온 혼합밸브는 작용·조건 다름"},
+  {"key": "k4e966c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "높이별 다른 정보로 분산 유도, 전시는 이웃 분야"},
+  {"key": "k62c1b8", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "재료는 같으나 얇은 층은 계절 습도 완충 어려움"},
+  {"key": "ka2d39e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반대편 배치로 모멘트 상쇄, 정역학 그대로 성립"},
+  {"key": "kfcdcd9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "버퍼·콜백 비동기 처리 작용 동일"},
+  {"key": "k4dcabb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "변화율 임계값으로 동작 빈도 조절, 동일 작용"}
+]}

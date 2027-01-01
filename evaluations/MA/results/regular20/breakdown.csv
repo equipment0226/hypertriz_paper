@@ -1,0 +1,182 @@
+﻿module,group,kind,outcome,by,value,n,yes,precision_pct,wilson_low,wilson_high,questions,boot_low,boot_high,low_agreement,note
+MA-01,regular,problem,faithful,solved,False,7,6,85.7,48.7,97.4,7,57.1,100.0,,
+MA-01,regular,problem,faithful,solved,True,56,47,83.9,72.2,91.3,20,68.5,96.4,,
+MA-01,regular,problem,faithful,lane,biz,10,10,100.0,72.2,100.0,4,100.0,100.0,,
+MA-01,regular,problem,faithful,lane,eng,53,43,81.1,68.6,89.4,20,65.5,94.5,,
+MA-01,regular,problem,lane = judge,solved,False,7,6,85.7,48.7,97.4,7,57.1,100.0,,
+MA-01,regular,problem,lane = judge,solved,True,56,48,85.7,74.3,92.6,20,74.5,96.3,,
+MA-01,regular,problem,lane = judge,lane,biz,10,1,10.0,1.8,40.4,4,0.0,27.3,,
+MA-01,regular,problem,lane = judge,lane,eng,53,53,100.0,93.2,100.0,20,100.0,100.0,,
+MA-01,regular,problem,lane = judge or both,solved,False,7,6,85.7,48.7,97.4,7,57.1,100.0,,
+MA-01,regular,problem,lane = judge or both,solved,True,56,48,85.7,74.3,92.6,20,74.5,96.3,,
+MA-01,regular,problem,lane = judge or both,lane,biz,10,1,10.0,1.8,40.4,4,0.0,27.3,,
+MA-01,regular,problem,lane = judge or both,lane,eng,53,53,100.0,93.2,100.0,20,100.0,100.0,,
+MA-02,regular,scope_label,coherent and relevant,level,SUB,131,112,85.5,78.5,90.5,20,77.0,92.2,,
+MA-02,regular,scope_label,coherent and relevant,level,SUPER,56,36,64.3,51.2,75.5,17,46.3,80.6,,
+MA-02,regular,scope_label,coherent and relevant,level,TARGET,113,100,88.5,81.3,93.2,20,81.4,94.4,,
+MA-02,regular,scope_label,coherent and relevant,lane,biz,35,24,68.6,52.0,81.4,4,40.0,90.0,,
+MA-02,regular,scope_label,coherent and relevant,lane,eng,265,224,84.5,79.7,88.4,20,78.4,90.3,,
+MA-02,regular,scope_label,coherent region,level,SUB,131,127,96.9,92.4,98.8,20,93.1,100.0,,
+MA-02,regular,scope_label,coherent region,level,SUPER,56,43,76.8,64.2,85.9,17,63.0,88.5,,
+MA-02,regular,scope_label,coherent region,level,TARGET,113,111,98.2,93.8,99.5,20,95.4,100.0,,
+MA-02,regular,scope_label,coherent region,lane,biz,35,30,85.7,70.6,93.7,4,74.2,94.1,,
+MA-02,regular,scope_label,coherent region,lane,eng,265,251,94.7,91.3,96.8,20,92.0,97.3,,
+MA-02,regular,scope_label,relevant,level,SUB,131,114,87.0,80.2,91.7,20,80.0,93.2,,
+MA-02,regular,scope_label,relevant,level,SUPER,56,45,80.4,68.2,88.7,17,66.7,91.7,,
+MA-02,regular,scope_label,relevant,level,TARGET,113,102,90.3,83.4,94.5,20,83.8,95.6,,
+MA-02,regular,scope_label,relevant,lane,biz,35,27,77.1,61.0,87.9,4,46.7,100.0,,
+MA-02,regular,scope_label,relevant,lane,eng,265,234,88.3,83.9,91.6,20,82.9,93.4,,
+MA-02,regular,scope_label,level = judge,level,SUB,131,94,71.8,63.5,78.8,20,59.4,82.1,,
+MA-02,regular,scope_label,level = judge,level,SUPER,55,39,70.9,57.9,81.2,17,54.7,87.2,,
+MA-02,regular,scope_label,level = judge,level,TARGET,112,41,36.6,28.3,45.8,20,27.5,47.2,,
+MA-02,regular,scope_label,level = judge,lane,biz,35,18,51.4,35.6,67.0,4,36.7,60.0,,
+MA-02,regular,scope_label,level = judge,lane,eng,263,156,59.3,53.3,65.1,20,51.4,66.4,,
+MA-02,regular,scope_label,level = judge or unclear,level,SUB,131,94,71.8,63.5,78.8,20,59.3,81.7,,
+MA-02,regular,scope_label,level = judge or unclear,level,SUPER,55,39,70.9,57.9,81.2,17,54.8,87.2,,
+MA-02,regular,scope_label,level = judge or unclear,level,TARGET,112,41,36.6,28.3,45.8,20,27.5,47.1,,
+MA-02,regular,scope_label,level = judge or unclear,lane,biz,35,18,51.4,35.6,67.0,4,36.7,60.0,,
+MA-02,regular,scope_label,level = judge or unclear,lane,eng,263,156,59.3,53.3,65.1,20,51.6,66.4,,
+MA-03,regular,additional,grounded,level,SUB,139,113,81.3,74.0,86.9,18,72.0,88.6,,
+MA-03,regular,additional,grounded,level,SUPER,71,61,85.9,76.0,92.2,17,75.4,93.7,,
+MA-03,regular,additional,grounded,level,TARGET,136,117,86.0,79.2,90.9,20,77.5,91.6,,
+MA-03,regular,additional,grounded,lane,biz,59,44,74.6,62.2,83.9,4,68.0,86.7,,
+MA-03,regular,additional,grounded,lane,eng,287,247,86.1,81.6,89.6,20,78.5,90.7,,
+MA-03,regular,additional,ideal fits problem,level,SUB,139,110,79.1,71.6,85.1,18,69.2,86.0,,
+MA-03,regular,additional,ideal fits problem,level,SUPER,71,60,84.5,74.3,91.1,17,75.4,90.8,,
+MA-03,regular,additional,ideal fits problem,level,TARGET,136,118,86.8,80.0,91.5,20,83.0,91.2,,
+MA-03,regular,additional,ideal fits problem,lane,biz,59,51,86.4,75.5,93.0,4,78.6,92.0,,
+MA-03,regular,additional,ideal fits problem,lane,eng,287,237,82.6,77.8,86.5,20,77.8,86.0,,
+MA-03,regular,additional,both,level,SUB,139,89,64.0,55.8,71.5,18,52.4,72.7,,
+MA-03,regular,additional,both,level,SUPER,71,52,73.2,61.9,82.1,17,57.1,84.3,,
+MA-03,regular,additional,both,level,TARGET,136,103,75.7,67.9,82.2,20,68.4,81.9,,
+MA-03,regular,additional,both,lane,biz,59,38,64.4,51.7,75.4,4,61.4,73.3,,
+MA-03,regular,additional,both,lane,eng,287,206,71.8,66.3,76.7,20,62.5,77.9,,
+MA-03,regular,original,grounded,level,SUB,75,70,93.3,85.3,97.1,17,88.1,98.3,,
+MA-03,regular,original,grounded,level,SUPER,30,28,93.3,78.7,98.2,13,82.1,100.0,,
+MA-03,regular,original,grounded,level,TARGET,70,58,82.9,72.4,89.9,18,71.7,93.4,,
+MA-03,regular,original,grounded,lane,biz,30,28,93.3,78.7,98.2,4,90.0,100.0,,
+MA-03,regular,original,grounded,lane,eng,145,128,88.3,82.0,92.5,19,78.8,95.0,,
+MA-03,regular,original,ideal fits problem,level,SUB,75,66,88.0,78.7,93.6,17,80.0,94.1,,
+MA-03,regular,original,ideal fits problem,level,SUPER,30,28,93.3,78.7,98.2,13,82.1,100.0,,
+MA-03,regular,original,ideal fits problem,level,TARGET,70,60,85.7,75.7,92.1,18,76.8,95.6,,
+MA-03,regular,original,ideal fits problem,lane,biz,30,23,76.7,59.1,88.2,4,50.0,89.6,,
+MA-03,regular,original,ideal fits problem,lane,eng,145,131,90.3,84.4,94.2,19,87.3,94.6,,
+MA-03,regular,original,both,level,SUB,75,62,82.7,72.6,89.6,17,74.7,90.4,,
+MA-03,regular,original,both,level,SUPER,30,26,86.7,70.3,94.7,13,71.4,97.1,,
+MA-03,regular,original,both,level,TARGET,70,48,68.6,57.0,78.2,18,58.7,79.6,,
+MA-03,regular,original,both,lane,biz,30,22,73.3,55.6,85.8,4,50.0,83.3,,
+MA-03,regular,original,both,lane,eng,145,114,78.6,71.3,84.5,19,71.1,85.5,,
+MA-03,regular,additional_vs_original,distinct,lane,biz,24,20,83.3,64.1,93.3,3,73.3,100.0,,
+MA-03,regular,additional_vs_original,distinct,lane,eng,94,71,75.5,66.0,83.1,16,61.1,89.4,,
+MA-03,regular,same_row_control,distinct,lane,biz,30,19,63.3,45.5,78.1,4,47.4,76.2,,
+MA-03,regular,same_row_control,distinct,lane,eng,112,60,53.6,44.4,62.5,13,48.8,64.9,,
+MA-04,regular,also_covers,same solution,lane,biz,37,8,21.6,11.4,37.2,4,9.1,40.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,lane,eng,263,28,10.6,7.5,15.0,16,5.4,15.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,group_size,1-2,2,0,0.0,0.0,65.8,2,0.0,0.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,group_size,11+,241,29,12.0,8.5,16.7,15,7.2,17.4,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,group_size,3-5,5,1,20.0,3.6,62.4,3,0.0,50.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,group_size,6-10,52,6,11.5,5.4,23.0,13,2.2,21.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,lane,biz,37,22,59.5,43.5,73.7,4,50.0,75.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,lane,eng,263,139,52.9,46.8,58.8,16,45.2,60.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,group_size,1-2,2,1,50.0,9.5,90.5,2,0.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,group_size,11+,241,128,53.1,46.8,59.3,15,46.5,59.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,group_size,3-5,5,3,60.0,23.1,88.2,3,0.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,group_size,6-10,52,29,55.8,42.3,68.4,13,43.1,75.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,lane,biz,37,15,40.5,26.3,56.5,4,25.0,50.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,lane,eng,263,124,47.1,41.2,53.2,16,39.6,54.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,group_size,1-2,2,1,50.0,9.5,90.5,2,0.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,group_size,11+,241,113,46.9,40.7,53.2,15,39.8,53.4,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,group_size,3-5,5,2,40.0,11.8,76.9,3,0.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,group_size,6-10,52,23,44.2,31.6,57.7,13,25.0,56.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,lane,biz,37,29,78.4,62.8,88.6,4,60.0,90.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,lane,eng,263,235,89.4,85.0,92.5,16,84.1,94.5,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,group_size,1-2,2,2,100.0,34.2,100.0,2,100.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,group_size,11+,241,212,88.0,83.3,91.5,15,82.7,92.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,group_size,3-5,5,4,80.0,37.6,96.4,3,50.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,group_size,6-10,52,46,88.5,77.0,94.6,13,78.4,97.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,lane,biz,50,9,18.0,9.8,30.8,4,8.0,28.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,lane,eng,350,29,8.3,5.8,11.6,20,5.4,11.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,similarity,0.3-0.5,1,0,0.0,0.0,79.3,1,,,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,similarity,<0.3,399,38,9.5,7.0,12.8,20,6.4,12.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,lane,biz,50,38,76.0,62.6,85.7,4,54.3,93.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,lane,eng,350,195,55.7,50.5,60.8,20,48.8,62.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,similarity,0.3-0.5,1,0,0.0,0.0,79.3,1,,,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,similarity,<0.3,399,233,58.4,53.5,63.1,20,51.4,65.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,lane,biz,50,12,24.0,14.3,37.4,4,7.0,45.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,lane,eng,350,155,44.3,39.2,49.5,20,37.3,51.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,similarity,0.3-0.5,1,1,100.0,20.7,100.0,1,,,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,similarity,<0.3,399,166,41.6,36.9,46.5,20,34.3,48.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,lane,biz,50,41,82.0,69.2,90.2,4,71.9,92.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,lane,eng,350,321,91.7,88.4,94.2,20,88.7,94.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,similarity,0.3-0.5,1,1,100.0,20.7,100.0,1,,,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,similarity,<0.3,399,361,90.5,87.2,93.0,20,87.2,93.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,lane,biz,54,7,13.0,6.4,24.4,4,7.1,19.2,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,lane,eng,346,34,9.8,7.1,13.4,20,6.7,13.3,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,group_size,1-2,44,6,13.6,6.4,26.7,17,4.0,25.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,group_size,11+,113,7,6.2,3.0,12.2,19,1.1,10.9,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,group_size,3-5,163,15,9.2,5.7,14.6,20,4.0,15.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,group_size,6-10,80,13,16.2,9.7,25.8,17,10.1,21.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,lane,biz,54,37,68.5,55.3,79.3,4,55.0,79.7,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,lane,eng,346,180,52.0,46.8,57.2,20,45.3,58.8,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,group_size,1-2,44,27,61.4,46.6,74.3,17,47.2,75.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,group_size,11+,113,45,39.8,31.3,49.0,19,29.3,52.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,group_size,3-5,163,101,62.0,54.3,69.1,20,53.1,70.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,group_size,6-10,80,44,55.0,44.1,65.4,17,44.7,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different,lane,biz,54,17,31.5,20.7,44.7,4,20.3,45.0,,"unmasked layout, not final"
+MA-04,regular,other_version,different,lane,eng,346,166,48.0,42.8,53.2,20,41.3,54.6,,"unmasked layout, not final"
+MA-04,regular,other_version,different,group_size,1-2,44,17,38.6,25.7,53.4,17,25.0,52.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,group_size,11+,113,68,60.2,51.0,68.7,19,47.6,70.6,,"unmasked layout, not final"
+MA-04,regular,other_version,different,group_size,3-5,163,62,38.0,30.9,45.7,20,29.5,46.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,group_size,6-10,80,36,45.0,34.6,55.9,17,34.2,55.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,lane,biz,54,47,87.0,75.6,93.6,4,80.8,92.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,lane,eng,346,312,90.2,86.6,92.9,20,86.6,93.3,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,group_size,1-2,44,38,86.4,73.3,93.6,17,74.5,95.7,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,group_size,11+,113,106,93.8,87.8,97.0,19,89.0,99.0,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,group_size,3-5,163,148,90.8,85.4,94.3,20,84.7,96.0,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,group_size,6-10,80,67,83.8,74.2,90.3,17,78.6,89.9,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,lane,biz,8,0,0.0,0.0,32.4,4,0.0,0.0,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,lane,eng,52,0,0.0,0.0,6.9,20,0.0,0.0,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,lane,biz,8,0,0.0,0.0,32.4,4,0.0,0.0,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,lane,eng,52,5,9.6,4.2,20.6,20,1.9,19.2,,"unmasked layout, not final"
+MA-04,regular,random_control,different,lane,biz,8,8,100.0,67.6,100.0,4,100.0,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,lane,eng,52,47,90.4,79.4,95.8,20,80.8,98.1,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,lane,biz,8,8,100.0,67.6,100.0,4,100.0,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,lane,eng,52,52,100.0,93.1,100.0,20,100.0,100.0,,"unmasked layout, not final"
+MA-05,regular,case,relevant and transfer sound,lane,biz,47,40,85.1,72.3,92.6,4,71.4,96.2,,
+MA-05,regular,case,relevant and transfer sound,lane,eng,344,206,59.9,54.6,64.9,20,49.0,70.0,,
+MA-05,regular,case,relevant,lane,biz,47,47,100.0,92.4,100.0,4,100.0,100.0,,
+MA-05,regular,case,relevant,lane,eng,347,316,91.1,87.6,93.6,20,87.7,94.5,,
+MA-05,regular,case,transfer sound,lane,biz,47,40,85.1,72.3,92.6,4,71.4,96.2,,
+MA-05,regular,case,transfer sound,lane,eng,344,207,60.2,54.9,65.2,20,50.0,69.9,,
+MA-05,regular,case,really another field,lane,biz,47,40,85.1,72.3,92.6,4,75.0,96.4,,
+MA-05,regular,case,really another field,lane,eng,348,248,71.3,66.3,75.8,20,64.0,78.7,,
+MA-05,regular,case,all three,lane,biz,47,34,72.3,58.2,83.1,4,57.9,83.9,,
+MA-05,regular,case,all three,lane,eng,345,139,40.3,35.2,45.5,20,30.2,50.4,,
+MA-05,regular,effect,relevant and used consistently,lane,biz,41,22,53.7,38.7,67.9,4,44.8,63.0,,
+MA-05,regular,effect,relevant and used consistently,lane,eng,359,177,49.3,44.2,54.5,20,41.8,57.1,,
+MA-05,regular,effect,"a general effect, not a design step",lane,biz,41,18,43.9,29.9,59.0,4,40.0,48.0,,
+MA-05,regular,effect,"a general effect, not a design step",lane,eng,359,321,89.4,85.8,92.2,20,85.1,93.3,,
+MA-05,regular,effect,relevant,lane,biz,41,27,65.9,50.5,78.4,4,57.9,76.2,,
+MA-05,regular,effect,relevant,lane,eng,359,240,66.9,61.8,71.5,20,60.6,73.2,,
+MA-05,regular,effect,used consistently,lane,biz,41,25,61.0,45.7,74.3,4,52.3,70.6,,
+MA-05,regular,effect,used consistently,lane,eng,358,193,53.9,48.7,59.0,20,46.4,61.9,,
+MA-05,regular,effect,principle stated correctly,lane,biz,41,34,82.9,68.7,91.5,4,69.0,95.1,,
+MA-05,regular,effect,principle stated correctly,lane,eng,359,329,91.6,88.3,94.1,20,87.8,95.2,,
+MA-05,regular,effect,all three,lane,biz,41,20,48.8,34.3,63.5,4,32.0,61.0,,
+MA-05,regular,effect,all three,lane,eng,359,166,46.2,41.1,51.4,20,38.5,54.7,,
+MA-06,regular,key_pick,useful (G1 C1 M2),lane,biz,3,0,0.0,0.0,56.1,2,0.0,0.0,,
+MA-06,regular,key_pick,useful (G1 C1 M2),lane,eng,57,4,7.0,2.8,16.7,20,0.0,15.8,,
+MA-06,regular,key_pick,goal,lane,biz,3,3,100.0,43.9,100.0,2,100.0,100.0,,
+MA-06,regular,key_pick,goal,lane,eng,57,55,96.5,88.1,99.0,20,91.4,100.0,,
+MA-06,regular,key_pick,conditions,lane,biz,3,3,100.0,43.9,100.0,2,100.0,100.0,,
+MA-06,regular,key_pick,conditions,lane,eng,57,51,89.5,78.9,95.1,20,80.4,96.6,,
+MA-06,regular,key_pick,mechanism sound,lane,biz,3,0,0.0,0.0,56.1,2,0.0,0.0,,
+MA-06,regular,key_pick,mechanism sound,lane,eng,57,4,7.0,2.8,16.7,20,0.0,15.8,,
+MA-06,regular,not_picked,useful (G1 C1 M2),lane,biz,46,4,8.7,3.4,20.3,4,0.0,26.7,,
+MA-06,regular,not_picked,useful (G1 C1 M2),lane,eng,294,14,4.8,2.9,7.8,20,1.8,8.2,,
+MA-06,regular,not_picked,goal,lane,biz,46,34,73.9,59.7,84.4,4,47.8,100.0,,
+MA-06,regular,not_picked,goal,lane,eng,294,274,93.2,89.7,95.6,20,89.3,96.8,,
+MA-06,regular,not_picked,conditions,lane,biz,46,43,93.5,82.5,97.8,4,80.9,100.0,,
+MA-06,regular,not_picked,conditions,lane,eng,294,254,86.4,82.0,89.8,20,76.8,93.8,,
+MA-06,regular,not_picked,mechanism sound,lane,biz,46,5,10.9,4.7,23.0,4,0.0,27.1,,
+MA-06,regular,not_picked,mechanism sound,lane,eng,294,16,5.4,3.4,8.7,20,2.3,8.9,,

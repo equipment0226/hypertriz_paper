@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-020", "verdicts": [
+  {"key": "k7f2ec6", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "2차 아크 도달 때 미변태라 뜨임 조건 불성립"},
+  {"key": "ke2d747", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 주흐름이 중첩 혼합 설명의 한 축"},
+  {"key": "k2cf458", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "인터럽트 웨이크업이 핵심이며 방향 맞음"},
+  {"key": "k47e1ac", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 서술이며 벽 격자화는 강성을 낮춤"},
+  {"key": "k17c260", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건조 단계 없이 고습 유지, 효과 미사용"},
+  {"key": "kc9b604", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "나사 이송으로 가동 조 전진, 원리 정확"},
+  {"key": "kec4f84", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "PTFE 해법이라 DLC 효과는 쓰이지 않음"},
+  {"key": "k7032fe", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "항력 이송과 편향 완화 설명에 필요"},
+  {"key": "kef3c45", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "해법 거동 서술, 같은 Re에서 다른 성능 기대"},
+  {"key": "k51de11", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기본 예약과 알림이 해법 작동에 없음"},
+  {"key": "kdc4502", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "교반 증속으로 사각지대 감소, 방향 맞음"},
+  {"key": "k8166cf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기술이전 시차 추적은 조례 해법과 무관"},
+  {"key": "kf9a253", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 하중 압축·회복이 순침하 판단 근거"},
+  {"key": "k867f4c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "모세관 진입장벽은 전단 탈토에 안 쓰임"},
+  {"key": "k779d46", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "부서별 순차교육·감사 구조가 해법에 없음"},
+  {"key": "k9cde6e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "멘토 방문·사례기록 점검이 해법에 없음"},
+  {"key": "k10e804", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "건조 모세관 음압으로 균열 형성, 방향 맞음"},
+  {"key": "k47fe2b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "소성붕괴 흡수는 클러치·댐핑 해법에 미사용"},
+  {"key": "k3a3f52", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "I 증가로 응력 감소, 단면 재배분 설명에 필요"},
+  {"key": "k6666f6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "경쟁기업 협력 구조는 주민 합의 설명에 불필요"},
+  {"key": "k4bcf75", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "설계 서술, 3m 이격에서 접촉 분산은 무리"}
+]}

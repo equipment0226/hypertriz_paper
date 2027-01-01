@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-01-002", "verdicts": [
+  {"key": "k8930bf", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "공간·질량·형상·동작 조건과 문제 모두 반영"},
+  {"key": "k6afd4a", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "석탄 입자 파손이 문제 목록에 없음"},
+  {"key": "keccca6", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "COP 3.0·소음 45dB를 필수 조건으로 새로 더함"},
+  {"key": "k3114c4", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "목표 수치·고정 조건·주요 피해 모두 담김"},
+  {"key": "kb4c72d", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "사용자의 조립 힘 부담이 문제에서 빠짐"},
+  {"key": "k705cc3", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "네 목표와 원문의 피해를 모두 담음"},
+  {"key": "k015696", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "원문에 없는 품질 기준·공장 조건을 더함"},
+  {"key": "k3424cb", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "치수·재밍 목표와 고정 조건 모두 유지"},
+  {"key": "k23f5f3", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "두 목표 유지, 원문의 피해 모두 담음"},
+  {"key": "kd63eeb", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "작업 시간·인력·PM 비용 피해가 빠짐"},
+  {"key": "k140f66", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "한 문제로 뭉쳐 일부 세부 요구·피해 빠짐"},
+  {"key": "k961e19", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "네 결함과 저비용 조건 모두 반영"},
+  {"key": "ka03803", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 0, "note": "좌표 설정·공구 정렬 25분 손실이 빠짐"},
+  {"key": "k63dc33", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "착용 요구·고정 조건·피해 모두 반영"},
+  {"key": "kbf6f02", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "목표·고정 조건·피해를 모두 담음"},
+  {"key": "kb0a9e9", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "원문에 없는 예열 금지를 조건으로 더함"},
+  {"key": "k00ff22", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "목표·고정 조건·주요 피해 모두 반영"},
+  {"key": "kd4f088", "goal_kept": 1, "fixed_kept": 0, "no_added": 0, "coverage": 2, "note": "과도한을 빼 중량·비용 증가를 전면 금지함"},
+  {"key": "kabc6c0", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 1, "note": "판매가·마진 조건 더함, 기존 기능 부재 누락"},
+  {"key": "ka75d69", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "오염물 부착 문제가 문제 목록에 없음"},
+  {"key": "k145f1e", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "목표·손상률 조건·주요 피해 모두 반영"}
+]}

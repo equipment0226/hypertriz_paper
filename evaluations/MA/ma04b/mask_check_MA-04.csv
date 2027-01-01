@@ -1,0 +1,5 @@
+﻿rule,pairs,larger_class,accuracy,auc,auc_shuffled_low,auc_shuffled_high
+always the larger class,1160,,0.603,0.5,,
+line break in b,1160,,1.0,1.0,,
+"lengths, other questions",1160,0.603,0.772,0.844,0.464,0.533
+"lengths and surface marks, other questions",1160,0.603,0.825,0.907,0.467,0.532

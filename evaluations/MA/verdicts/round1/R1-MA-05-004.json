@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-004", "verdicts": [
+  {"key": "k1bad86", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "임계 판정은 같으나 즉시·가역 증감 조건 없음"},
+  {"key": "kb9c5e8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "우선순위 공시·역순 감량 원리가 해법과 동일"},
+  {"key": "kc6917f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "이동 수확기에는 대량 고압수 공급이 불성립"},
+  {"key": "k1a0590", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "판화·흑백사진에는 기준색이 없어 ΔE 불성립"},
+  {"key": "k78675e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "핀·클립 급속 체결 원리를 해법이 활용"},
+  {"key": "kd46ea3", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "밀링 절삭력에선 고무 순응이 고정 강성 해침"},
+  {"key": "k1e6785", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "진동으로 분진을 떼는 원리는 건식 필터에 유효"},
+  {"key": "kae1ff5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "풍사 환경에서 망 고정·식생 유도 원리 유효"},
+  {"key": "k7c4e03", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 운영 서비스와 동선 분산, 같은 촌락 관광"},
+  {"key": "kcfe278", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "관로 내 수동 체는 막히고 원료를 잃음"},
+  {"key": "k332a9a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "단계식 온도라는 말만 유사, 현상이 다름"},
+  {"key": "k25446b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "유기물 섞은 흙층의 조습·상용성 원리 동일"},
+  {"key": "k7b11ba", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "PCM을 끝단에 두어 전지 밀착 조건이 깨짐"},
+  {"key": "k7ee3ff", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "스프링 장력 보상은 착용 띠에도 성립"},
+  {"key": "k476fdf", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "실시간 센서 감시·자동 조정은 해법에 없음"},
+  {"key": "k215f40", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "분리된 두 벨트의 이음 틈에는 맞지 않음"},
+  {"key": "k15f08b", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "연압→고압 2단 전환을 해법이 쓰지 않음"},
+  {"key": "k0012a0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "목재 섬유 방향이라는 성립 조건이 없음"},
+  {"key": "k307fe2", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "반응 말기는 발열이 적어 조건 불성립"},
+  {"key": "k7c15c4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "덕트 강제 흡입 조건이 개방 대기에는 없음"}
+]}

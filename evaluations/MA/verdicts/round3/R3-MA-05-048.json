@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-048", "verdicts": [
+  {"key": "k4d9c76", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초음파 검사 후 용접조건 환류, 용접 이웃 공정"},
+  {"key": "k8efa4a", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "열분산 작용 동일하나 APS 수용액·겔에 다공금속 부적합"},
+  {"key": "kfce0d9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "적층 설계로 하중 변형 유도 동일, 경주 공력"},
+  {"key": "k81aa93", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외경 가이드 구속과 단계 완화 동일, 통신 케이블"},
+  {"key": "k3637f6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "발열기 교반 증속 동일, 같은 중합 반응기"},
+  {"key": "kdd9037", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "적응필터는 같으나 지반 매질 역위상 제어 불가"},
+  {"key": "k9d5f12", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간연구·병렬화 동일, 수작업 수리에도 성립"},
+  {"key": "k1c8ebb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "보존 건물 외부 판매 활용 동일, 유산관광 분야"},
+  {"key": "kae070a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외부 전송 후 로컬 메모리 초기화 동일"},
+  {"key": "kdb9034", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "칼만 융합 동일하나 맵·LiDAR 절대보정 없음"},
+  {"key": "k2871a9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "오존 분해는 같으나 수중 생물막 조건이 다름"},
+  {"key": "k017333", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 테이퍼로 편차 흡수·중심 정렬 동일"},
+  {"key": "kc31c06", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 캐시 후 비동기 갱신, 주차 중 위치 불변"},
+  {"key": "k5850ca", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "시차 배치는 같으나 단일 기기엔 채널혼잡 없음"},
+  {"key": "keeb73e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 계약서·품질기준으로 협상 부담 축소"},
+  {"key": "kd4e4fe", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "분지 감압 분사 동일하나 밭 수확기 급수 곤란"},
+  {"key": "k90a715", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "센서 연동 분사 동일하나 상방 분사로 부양 불가"},
+  {"key": "kf85bca", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "임계 단계 반응은 유사하나 제동 시 동압 안 오름"},
+  {"key": "k13ae71", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "성수기 전 점검·활성화 동일, 관광지 운영"},
+  {"key": "k710293", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "음파 세척 동일하나 장척 롤·응착물에 안 맞음"},
+  {"key": "k899384", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "액중 세척과 진동 연삭은 작용·매질이 다름"}
+]}

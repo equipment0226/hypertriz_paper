@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-005", "verdicts": [
+{"key": "k4c81a5", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "접합 계면 잔류응력 아닌 일시 클램핑력 기대"},
+{"key": "k778221", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "400~700°C TiN 석출·세립화 기대는 무리"},
+{"key": "kd0c8c3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 냉각으로 열응력 완화, 방향 일치"},
+{"key": "kea1dd2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "근권 효과라는 일반 현상, 활착 설명에 필요"},
+{"key": "k2cf30e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저표면에너지·요철로 접착 감소, 방향 맞음"},
+{"key": "ke3190a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각 작용 설명에 필요, 에멀젼이면 성립"},
+{"key": "k73f7f0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "압력 분산은 마찰 고정 설명과 무관"},
+{"key": "k08048e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 표지 설계를 효과처럼 적은 것"},
+{"key": "k013f36", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 쌍안정 전환을 쓰지 않음"},
+{"key": "kb78d16", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "리뷰 평점 신호는 이정표 해법과 무관"},
+{"key": "k514279", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연질 코팅으로 국부 압력 분산, 일치"},
+{"key": "k8f9e7f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "압력 조절 누수 저감은 모세관 장벽과 무관"},
+{"key": "k8a7e9b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "400~600μm 공극은 10~100μm 입자 못 거름"},
+{"key": "k318b62", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "말단 감속 설계를 이름 붙인 것"},
+{"key": "k42943f", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "콤바인 사례이며 시간 단계 속도 제어는 틀림"},
+{"key": "kcf692f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계약 성립 법리는 병렬 협상 설명과 무관"},
+{"key": "k93ffb9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "플럭스의 산화막 제거가 핵심 작용"},
+{"key": "k297f53", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉점 증가에 따른 압력 분산, 일치"},
+{"key": "k2859a6", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법의 시공 절차를 이름 붙인 것"},
+{"key": "kb5e98b", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "수축 시 띠 장력은 늘어 방향이 반대"},
+{"key": "kd708a9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "윤활로 마모 저감, 감쇠 원리는 불필요"}
+]}

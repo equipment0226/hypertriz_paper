@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-012", "verdicts": [
+  {"key": "k8fb4ab", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "쐐기각 선택은 같으나 암석과 점질토는 파괴 양상이 다름"},
+  {"key": "keed84e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계절별 표지 활성화 작용이 같고 같은 관광관리 분야"},
+  {"key": "k20b4ce", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "다공 분산 접촉은 해법의 조 압력 균등화에 안 쓰임"},
+  {"key": "k8cb3c4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "계약·품질 기준 표준화로 협상 반복을 줄이는 점이 같음"},
+  {"key": "kb95fcc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단절 시 저장 후 우선순위 재전송 작용이 동일"},
+  {"key": "kb32bac", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "압박 가변은 같으나 타이머식이라 동작 반응 이점 못 살림"},
+  {"key": "k065337", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "신호 순서·타이밍 감시 동일, 같은 산업자동화"},
+  {"key": "k94a8e8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "복수 경로 안내로 분산, 같은 문화관광 동선 관리"},
+  {"key": "kc2d996", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "대안별 비용 비교 작용이 같고 설계 선택에 적용 가능"},
+  {"key": "k6f62c0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단가 감시·임계값 대응 동일, 화학 원료 조달"},
+  {"key": "kd88a9f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘을 단계적으로 높이는 파지 원리가 박벽에도 성립"},
+  {"key": "k98fe86", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "개장 전 점검·활성화와 비수기 폐쇄가 동일, 관광업"},
+  {"key": "k84b06f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘 센서 폐루프로 접촉압 유지, 연마에도 성립"},
+  {"key": "kbca0ea", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "보정값 호출은 같으나 절삭하중·재장착 오차에 부적합"},
+  {"key": "k7cd2ae", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상태 판정 후 임계값 맵 선택이 동일, 자동차 분야"},
+  {"key": "kd7dce5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "침강·저수·증발억제 동일, 같은 황토 취락 용수"},
+  {"key": "k9be426", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "EDTA 대체 킬레이트 작용 동일, 인접 화학 분야"},
+  {"key": "k79a05d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비활성기 토양 개선 시점 활용이 같고 옮겨 쓸 수 있음"},
+  {"key": "k300956", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "입자 핵생성은 같으나 플럭스 입자는 고상 HAZ에 못 감"},
+  {"key": "k8d44b6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성층으로 접촉 유지·충격 흡수하는 작용이 같음"}
+]}

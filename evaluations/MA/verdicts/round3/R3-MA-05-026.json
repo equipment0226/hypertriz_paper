@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-026", "verdicts": [
+  {"key": "kca05bd", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 서술. 각도 고정으로 굽힘 관리는 오류"},
+  {"key": "ka5396c", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "콤바인은 체류 단계별 드럼 속도 전환 안 함"},
+  {"key": "k3b4416", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 2단계 대응 설계를 적음. 쓰임은 맞음"},
+  {"key": "ka5a18f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "일반 원리이며 강도 보정 설명에 맞게 씀"},
+  {"key": "kf10541", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "짧은 침강실과 고속에서는 중력 분리 불가"},
+  {"key": "k5bc390", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "수초 내엔 마르텐사이트 미생성이라 뜨임 불가"},
+  {"key": "k0f51b5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반사로 선량과 균일도를 높이는 방향이 맞음"},
+  {"key": "k684820", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "근권 효과로 토양 결속을 설명, 방향 맞음"},
+  {"key": "kfbab77", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 측량 할 일을 적음. 내용은 타당"},
+  {"key": "k8a4655", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "플럭스의 산화막 제거 설명에 필요하고 맞음"},
+  {"key": "k8a4a0d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계약 법리는 병렬 협상 작동에 쓰이지 않음"},
+  {"key": "k3bc334", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "병렬 경로는 압력손실이 같고 흡입 증가 불가"},
+  {"key": "k428dd0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "BOM 조립진도 추적은 유산 모니터링과 무관"},
+  {"key": "k920bd3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 센서 1개 방식. 오리피스 차압 안 씀"},
+  {"key": "kd91ebb", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "해법 거동 서술. 고정형에 과한 전환 기대"},
+  {"key": "kcdb1d6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "공기 역세 펄스는 역류 다단 세척과 무관"},
+  {"key": "kfdb7b5", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "건식 입자 부착·마모에 젖음성 효과는 안 맞음"},
+  {"key": "kad7318", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "비사용 시기 집중 시공 관행, 방향이 맞음"},
+  {"key": "ke2cf39", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 PID 조정뿐, 피드백 선형화 안 씀"},
+  {"key": "k8d848d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단면 2차 모멘트 보존 설명에 맞게 씀"},
+  {"key": "k62643e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계 서술. 180도 열풍으로 230도 가열 불가"}
+]}

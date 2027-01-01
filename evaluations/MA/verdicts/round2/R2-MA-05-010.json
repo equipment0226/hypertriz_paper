@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-010", "verdicts": [
+  {"key": "k33fb17", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "축 토크 측정 후 연료 선행조정, 원리 성립"},
+  {"key": "k0dd88f", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "건조 중 가열 순환과 수동 적층은 작용이 다름"},
+  {"key": "kfbc383", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "가스 축압기로 압력첨두 흡수, 인접 작업기계"},
+  {"key": "kf1a8dc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "한 압력원을 노즐 치수로 강약 분배, 성립"},
+  {"key": "k4658f7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 미세돌기로 경계층 천이를 제어"},
+  {"key": "kb62866", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "단계 감압은 같으나 탄성 복원은 고정 안 됨"},
+  {"key": "k76219a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "테이퍼 핀 정렬 후 체결, 가구에도 성립"},
+  {"key": "k3d4190", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "액상 분산 안정화 조건이 건식 플럭스와 어긋남"},
+  {"key": "k03b9b7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기준화로 사업 방식 규정, 같은 보존 분야"},
+  {"key": "k5a2bd0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경사 세라믹층 동일, 입자 이송관 인접 분야"},
+  {"key": "k8b446d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "하중 방향만 보강해 경량화, 성립"},
+  {"key": "k003fa1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "버퍼·콜백 비동기 처리, MCU에도 성립"},
+  {"key": "kc9f207", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성·감쇠로 토크 변동 흡수, 원리 성립"},
+  {"key": "kc02152", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "지중 점적 급수 동일, 건조 사질토에 성립"},
+  {"key": "k81f25f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "한 번 조작으로 다점 동시 체결, 성립"},
+  {"key": "k98c470", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "습도별 조건표 선택 동일, 예열에 적용 가능"},
+  {"key": "k7013f1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "하중 감지 수동 단계전환, 차량 인접 분야"},
+  {"key": "k154a14", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "실내용 흡방습 도료, 옥외 토벽과 조건 어긋남"},
+  {"key": "k8e0c8e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초음파 음향류 혼합 동일, 같은 반응공학"},
+  {"key": "k2be9b3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "말단 배치로 모멘트 팔 확대, 같은 항공우주"}
+]}

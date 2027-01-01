@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-025", "verdicts": [
+  {"key": "k6af711", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "배터리 주변 PCM 흡열 동일, 항공우주 이웃"},
+  {"key": "ked03b5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "노이즈 기반 판정 여유 설정 동일, 같은 자동화"},
+  {"key": "k6fa751", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "유산과 거리두기·주민 영업, 같은 유산관광"},
+  {"key": "k02fdd1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "발열 반응은 무센서 개루프 유지 조건 불일치"},
+  {"key": "ka88309", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "수분 보유는 같으나 유산 토벽엔 부적합"},
+  {"key": "kaa1fa3", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "얕은 종방향 홈·저받음각엔 슬롯 효과 없음"},
+  {"key": "k2194c2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "편심 진동·탄성 현가 동일, 같은 수확기"},
+  {"key": "kf04de7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 사전 안내 표지 작용 동일"},
+  {"key": "k8e386a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "유속 단계화와 분사각 절환, 목적만 유사"},
+  {"key": "k9635f4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "발열 단계 교반 증속 동일, 같은 중합"},
+  {"key": "k305e5e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미분 퇴적층은 제전만으로 안 떨어짐"},
+  {"key": "kca943a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡면으로 감싸 압력 분산하는 작용 동일"},
+  {"key": "k002aea", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다단 커프 고정 동일, 이웃 재활 착용구"},
+  {"key": "ka60447", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "핀·클립 급속 체결 작용이 공통"},
+  {"key": "ke90561", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "실시간 혼잡 안내 분산 동일, 같은 관광"},
+  {"key": "k6d0467", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외부 전송 후 메모리 초기화 작용 동일"},
+  {"key": "k99c4a3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "센서 기반 단계적 가이드 동일, 같은 자동화"},
+  {"key": "k6f3b9c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "염분 습윤 점토에선 정전 반발 성립 어려움"},
+  {"key": "ka43bea", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "플럭스 냉각 제어·와이어 조합, 같은 SAW"},
+  {"key": "k83f0af", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "후판 용접은 RTA처럼 독립 온도 제어 불가"}
+]}

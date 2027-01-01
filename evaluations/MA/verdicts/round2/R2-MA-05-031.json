@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-031", "verdicts": [
+  {"key": "k09fbd5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 넘으면 보수 제어로 전환하는 작용 동일"},
+  {"key": "k05cade", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "날개각 사전 설정으로 유동 편향 보정, 경주차 공력"},
+  {"key": "k9c1179", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정량 기준과 사전 검토가 같음, 역사 보존 분야"},
+  {"key": "kd3a01c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "내부 개조 없이 주변 판매 조성, 보존 관광"},
+  {"key": "kec3710", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "동시 수술 협업과 구간 순차 시공은 작용이 다름"},
+  {"key": "k4c81db", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "열해석 조건표 작성 동일, 용융접합 이웃 공정"},
+  {"key": "k6b00d3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "차체 자세 변화로 날개각이 수동 변화, 같은 차량"},
+  {"key": "k557d4d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필렛 용접의 응력집중 완화는 강관에도 성립"},
+  {"key": "k3200ab", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡률반경 증대로 2차류와 침식 저감, 이식 가능"},
+  {"key": "kd93750", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "각도 차등은 같으나 목재 결 근거가 흙에는 없음"},
+  {"key": "k708841", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "가격과 입장 제한은 울타리 우회와 다른 작용"},
+  {"key": "k46eb9f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "PID 앞단 데드밴드 동일, 같은 온도 제어"},
+  {"key": "k822c38", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "24시간·주간·월간 대응 체계 동일, 자동차 분야"},
+  {"key": "k91ffd9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "PSM 대기로 재접속 단축 동일, IoT 통신 기술"},
+  {"key": "k4444f8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사건 감지 시 샘플링·송신 상향 후 복귀 동일"},
+  {"key": "kd23edd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정해진 위치에 질량 배치해 무게중심 맞춤"},
+  {"key": "k285aca", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "오버센터 래치를 해법이 쓰지 않음, 목적만 유사"},
+  {"key": "k47801c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "동선 위계화와 점포 접근 유도 작용이 같음"},
+  {"key": "k0f5a26", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "용접후열처리는 같으나 316L 근거는 불일치"},
+  {"key": "kd47c47", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "튜버클 와류 작용은 미세 거칠기 천이와 다름"}
+]}

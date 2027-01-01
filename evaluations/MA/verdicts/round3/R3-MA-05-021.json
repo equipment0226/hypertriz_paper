@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-021", "verdicts": [
+  {"key": "kc661f7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "후속 패스 재가열 템퍼링을 해법이 그대로 씀"},
+  {"key": "k9e2b89", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필요할 때만 가동해 경관 보존, 같은 유산 분야"},
+  {"key": "kad492a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "색띠 육안 대조 판정이 같음, 항공 분야"},
+  {"key": "k5bd489", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "짧은 발사 충격에선 고유주파수로 가속도 역산 불가"},
+  {"key": "k8b3093", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "섬유 혼입 인장 보강이 같고 흙벽에 성립"},
+  {"key": "k38bcc6", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "슬러리 전단농화는 기-고 유동에 없음"},
+  {"key": "kb1d8ec", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "타이어 젖은 노면 배수 조건이 양초 이송과 다름"},
+  {"key": "k3d359c", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "비대칭 전극 효과가 하류 대전 저감과 어긋남"},
+  {"key": "k7ccd60", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "24시간 대응·주간 회의·월간 보고가 그대로 대응"},
+  {"key": "k60cb8b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필렛 용접 응력 완화가 강재 프레임에 성립"},
+  {"key": "keecb11", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공 울타리 감풍·습도 체류가 풍사지에 성립"},
+  {"key": "k7f9390", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "유기재-황토 조습 복합 작용, 같은 복원 분야"},
+  {"key": "k36b727", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "축 토크 감지 선행 연료제어가 같음"},
+  {"key": "k04c645", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "피부 접착 패치와 슬라이드 패널은 작용이 다름"},
+  {"key": "k3fcf6b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "PCM 잠열 흡열이 같고 소형 배터리에도 성립"},
+  {"key": "k95ccf5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "우선순위·단계별 배분이 같고 행정에 적용 가능"},
+  {"key": "k172b1c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가동 전 예압·기준점 설정이 같은 작용"},
+  {"key": "kfc5568", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "속도가 다른 흐름 분리가 보행 동선에도 성립"},
+  {"key": "k63394a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 커플링 충격 흡수를 구동계에 그대로 씀"},
+  {"key": "k0414a1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천공망 모래 고정·식생 정착이 풍사지에 성립"}
+]}

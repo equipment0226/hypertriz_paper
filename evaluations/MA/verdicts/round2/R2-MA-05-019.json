@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-019", "verdicts": [
+  {"key": "k1a00d4", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "병렬 분지에 연속식 적용 오류, 설계를 효과로 적음"},
+  {"key": "k2d7c5e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉 면적·압력 분포 원리가 맞고 설계에 쓰임"},
+  {"key": "kb88079", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "케이크 축적·차압 상승이 역류 작동의 근거"},
+  {"key": "k8e6565", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "하중셀 압력제어가 오차 되먹임에 해당"},
+  {"key": "k3ebd00", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계에 붙인 이름이고 VASI 유추가 틀림"},
+  {"key": "kd2aabb", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "액상 저수에는 수분활성 제한이 성립 안 함"},
+  {"key": "kd863fd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "진동으로 메시 막힘을 푸는 작용이 맞게 쓰임"},
+  {"key": "kc886e4", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "사전 준비 작업 목록이며 작동 설명에 불필요"},
+  {"key": "k97e792", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법에 일방향 클러치가 쓰이지 않음"},
+  {"key": "k0432b9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "마찰 토크 전달이 클러치 작동의 기본"},
+  {"key": "k928fa0", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "접촉면이 고무 패드, 경질 플라스틱 μ값 틀림"},
+  {"key": "kc03c09", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "받음각 변화로 다운포스 조절, 원리 맞음"},
+  {"key": "k9383e4", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "니티놀은 가열 시 더 강해져 방향이 반대"},
+  {"key": "k8a029f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기체 역류 펄스는 향류 다단 세척이 아님"},
+  {"key": "k7329a4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "유한차분이 변화율 계산에 그대로 쓰임"},
+  {"key": "k0d0361", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "건식 가스 필터에서는 캐비테이션이 없음"},
+  {"key": "k532e6e", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계에 이름 붙임, 응력집중 근거가 틀림"},
+  {"key": "k439718", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단열 원리가 맞고 온도 유지에 쓰임"},
+  {"key": "k5a7643", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지각 혼잡 완화는 성벽 접촉을 줄이지 않음"},
+  {"key": "k7bcb5a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "분사 범위 설계 가정을 효과로 적은 것"},
+  {"key": "k3203e7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "참여형 합의가 수용·준수를 높이는 관행"}
+]}

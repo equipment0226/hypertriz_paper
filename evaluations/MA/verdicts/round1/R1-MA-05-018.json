@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-018", "verdicts": [
+{"key": "k2ea98a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공정 분리 병렬 흐름이 같음. 금속 표면처리 계열"},
+{"key": "k28decd", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "수술 중 동시 협업과 구간 순차 시공은 다름"},
+{"key": "k9b4690", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "LDO는 저전압 직류용이라 220V 히터에 못 씀"},
+{"key": "k518f90", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "ADC 뒤 디지털 필터로 아날로그 회로 축소"},
+{"key": "kec09bd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "부유 입자 중화는 퇴적 분말층에 옮기기 어려움"},
+{"key": "ka14c7b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "외형 유지·내부 보강이 같음. 같은 유산 분야"},
+{"key": "kceb496", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공압으로 조여 푸는 작용 공유. 같은 절삭 분야"},
+{"key": "k6f199b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "누르며 돌려야 풀려 어린이 조작 차단 가능"},
+{"key": "k492208", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "정류망·감속실과 단순 직관은 작용이 다름"},
+{"key": "kf9d67e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비례밸브로 압력·그립력 설정하는 작용 동일"},
+{"key": "kd3e519", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "입력 순서·타이밍 감시가 같음. 자동화 분야"},
+{"key": "k7ec877", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "2-5mm 외부 도포층은 계절 습도 완충 못 함"},
+{"key": "k18c862", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "채널별 압력 조절로 조 압력 균등화가 같음"},
+{"key": "k7eac93", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기술자와 판매 담당의 역할 분리가 같음"},
+{"key": "k574b2f", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "흡습 완충재 삽입과 균열 충전은 작용이 다름"},
+{"key": "k207460", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "유량만 더해서는 로터리 토크가 늘지 않음"},
+{"key": "k421cdf", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "액상 분산 안정화는 건식 플럭스에 안 맞음"},
+{"key": "k8e4882", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공간 단서로 보행 유도. 야외에서도 성립 가능"},
+{"key": "k8e89cd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "플럭스 입자는 녹지 않는 CGHAZ에 못 감"},
+{"key": "kca0e51", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "요구값에서 배관·펌프 사양 역산이 같음"},
+{"key": "kafcce1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "20mm 맞대기 이음에는 패스 격자 배치가 불가"}
+]}

@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-042", "verdicts": [
+  {"key": "k002852", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 마찰저감 실재, 압력·발열 감소에 쓰임"},
+  {"key": "ka584d4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "크기 배제 여과로 가스 통과·모래 차단 설명"},
+  {"key": "k958aff", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "누유-압력 비례 맞음, 감소율 수치는 다소 과장"},
+  {"key": "k010560", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "해법 설계를 의료 슬리브 이름으로 적음, 근거 의심"},
+  {"key": "k57d7f1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "정리는 맞으나 지붕 하중 분산과 무관"},
+  {"key": "k9af992", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법에 압전 소자·회로가 전혀 없음"},
+  {"key": "kb7c69f", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "도포 작업 절차를 효과 이름으로 적은 것"},
+  {"key": "k46b8f2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "임계값 on/off 제어라 LQR은 쓰이지 않음"},
+  {"key": "k7ffdc2", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 단계 개방 일정을 효과로 적은 것"},
+  {"key": "k98664f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "아크 입열에 역제곱 관계는 틀림, 선형 표기와 모순"},
+  {"key": "kb4a6b3", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "원리는 맞으나 흙 곡면에 FPS식 적용은 안 맞음"},
+  {"key": "kf1ace7", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "해법 행렬에 UNESCO 이름 붙임, 그런 기준 없음"},
+  {"key": "kc537b4", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "슈팅 설계 자체, 중력만으로 간격 균등화 안 됨"},
+  {"key": "kff47d0", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "맵 갱신 주기 단축이라는 할 일을 적은 것"},
+  {"key": "k016d98", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉역학 원리이며 연질 코팅의 응력 분산에 맞음"},
+  {"key": "k5771f6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "교반 강화로 사각지대 감소, 방향 맞음"},
+  {"key": "k78f560", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 모델 검증 조건, 한계 설명에는 필요"},
+  {"key": "k2f682e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저압에서 고압으로의 단계 클램핑 관행, 방향 일치"},
+  {"key": "k9661d3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 평균의 분산 감소 원리를 바르게 씀"},
+  {"key": "k2a9871", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가·차등 지원 할 일을 적은 것"},
+  {"key": "k908644", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 취지·절차를 재정의라 이름 붙인 것"}
+]}

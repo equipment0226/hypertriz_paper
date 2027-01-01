@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-041", "verdicts": [
+{"key": "k4a3d99", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "마찰에 의한 토크 전달은 클러치의 핵심"},
+{"key": "kafadbb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 헤드의 압력 분산이 작동 원리"},
+{"key": "k9b0468", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "엔진·기어 협조로 전환 과도를 줄임"},
+{"key": "k592575", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "저장값 재사용일 뿐 오차 학습 보정 없음"},
+{"key": "k694859", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "역위상 제어에 손상 사건 감지는 안 쓰임"},
+{"key": "k1b0289", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "균일 입도 선별사 사용과 맞물림"},
+{"key": "kb22e01", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "프레임 고정 윙렛에는 지레 작용이 없음"},
+{"key": "k1cefa9", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "변화율을 진동 제동 아닌 종료 판정에 씀"},
+{"key": "kec4fe6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "DRX·석출 설명에 과냉 결정화는 불필요"},
+{"key": "k358166", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "SPI·DMA 설계에 부하 변조는 무관"},
+{"key": "kece1df", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "단계 고용 설명에 위임 효과는 없어도 됨"},
+{"key": "k0489cc", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 개방 절차를 효과로 적은 것"},
+{"key": "k9186f6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "dRH/dt 차분 계산에 그대로 쓰임"},
+{"key": "k26e454", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "변수를 하나씩 조정하는 시험 보정과 일치"},
+{"key": "k1ef33e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "압착 핀 설계에 일방향 클러치가 없음"},
+{"key": "kc9476b", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "경업금지 조항은 부서 권한 대칭과 무관"},
+{"key": "kdf103f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각 곡선 추적으로 냉각 상태를 판단"},
+{"key": "kf4d666", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기본 예약 배정이나 알림 설계가 없음"},
+{"key": "kfcc0f1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "생산 일정 관행은 배합 시험과 무관"},
+{"key": "k0f5da6", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거리별 표지 규제 설계에 이름을 붙임"},
+{"key": "ka3fc60", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "주류 배치의 열전달 향상 설명에 필요"}
+]}

@@ -186,6 +186,15 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 18~26행, 각 스크립트의 첫머리.
 - **다시 검증하는 방법**: `CT-01/prices.json`의 주소를 열어 값을 대조한다. `AB/STATUS.md`의 수는 실행 기록이 `runs/`에 올라오면 `summary.json`에서 다시 센다.
 
+### 18. "Add the judged results of MA-01 to MA-06, the audit, and the masked batches of MA-04b" 2027-01-01
+
+- **평가 번호**: MA-01 ~ MA-06(심사, 감사, 병합, 분석), MA-04b(묶음만). 작성 도구: Claude Opus 5.6.
+- **더한 것**: `MA/METHOD.md`, `MA/verdicts/`(판정 파일 614개), `MA/key_map.jsonl`, `MA/verdict_tables/`, `MA/merged/`, `MA/results/`(정규 20문항 `regular20/`, Q-018을 나란히 둔 `with_q018/`, `sensitivity.csv`), `MA/audit/`, `MA/ma04b/`, `MA/scripts/`, `tools/ma/`의 `mask_pairs.py`, `check_masking.py`, `prompts/MA-04b.md`. 고친 것: `tools/ma/`의 스크립트 8개, `DEVIATIONS.md`의 MA 세 행(네 묶음의 판정, MA-04b, 스크립트), README의 상태 칸.
+- **만든 방법**: 심사 모델은 `claude-sonnet-5-6`, 세 회차, 회차마다 205묶음이다. 심사는 09:27:15Z부터 10:53:04Z까지였다. 병합은 세 표의 다수결이고, 표가 둘뿐이며 서로 다르면 미정으로 했다. 네 묶음은 판정이 없거나 다른 모델이 써서 그 회차의 표가 없는 것으로 쳤다. 비율, 문항 부트스트랩 구간(10,000회), 카파는 `tools/ma/`의 스크립트로 냈다. 명령은 `MA/METHOD.md` 8절에 있다. 논문에 쓰는 표는 Q-018을 뺀 정규 20문항이다.
+- **점검과 결과**: 심사자 616명 가운데 5명의 기록에 `claude-sonnet-5-5`가 섞여 있다(판정 파일 셋을 뺌, 나머지 둘은 판정 없음). 비율 52개를 판정 파일에서 다른 스크립트로 다시 세어 모두 같았다. 저장소의 파일만으로 표를 처음부터 다시 만들어 `results/`, `merged/`, `ma04b/manifest.json`이 같은 것을 확인했다. `selftest.py`는 `22 of 22 checks passed`(난수 판정). MA-04의 형식 단서를 다시 확인했다(4,860/4,860). **MA-04의 값은 최종이 아니다.** `eval_privacy_check.py`에서 이 커밋이 더하거나 고친 파일에 걸린 것은 `MA/scripts/run_all.sh`의 `#!/usr/bin/env`과 이 일지에 전부터 있던 같은 첫 줄의 인용이다.
+- **방법이 적힌 곳**: `MA/METHOD.md`, `MA/PROTOCOL.md`, `DEVIATIONS.md`의 MA 세 행(네 묶음의 판정, MA-04b, 스크립트).
+- **다시 검증하는 방법**: `python -I evaluations/MA/scripts/verify_tables.py evaluations/MA`가 `outcomes compared 52, different 0, not covered (lane, level) 4`를 낸다. 판정에서 표까지 다시 만드는 명령은 `MA/METHOD.md` 8절에 있다. 감사는 세션 기록이 있어야 해서 저장소만으로 다시 돌릴 수 없다.
+
 ---
 
 ## 다음 항목의 틀

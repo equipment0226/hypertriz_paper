@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-049", "verdicts": [
+  {"key": "k16207c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "기업결합 구제 조항은 구역 설정과 무관"},
+  {"key": "kfbf84c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉역학이 패드 압력 분포 설명에 맞음"},
+  {"key": "kfffc29", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "열량효과는 펠티에 작동과 다른 현상"},
+  {"key": "kcf3eff", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "짧은 재가열은 응력 완화 유지 조건 미달"},
+  {"key": "ka8d36f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "센서 2개 불일치로는 고장 쪽 특정 불가"},
+  {"key": "k256404", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단면 2차 모멘트 보존이 처짐 저감 근거"},
+  {"key": "kf11f2f", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "설계 서술, 이동거리별 자동 단계는 기능 밖"},
+  {"key": "k7d6649", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "연마 원리는 맞으나 공정 재배치와 무관"},
+  {"key": "k4ddc46", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "AI 위임 분기는 TCO 비교에 쓰이지 않음"},
+  {"key": "ke609de", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "특정 도시 사례이고 격자 가로 서술 부정확"},
+  {"key": "k0084c1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "클립의 탄성 복원력이 체결의 핵심"},
+  {"key": "k84bd2a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반사판에 의한 광 재분배가 핵심 작용"},
+  {"key": "k21877e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "방풍림의 풍속 저감 원리는 맞고 그대로 씀"},
+  {"key": "ke9a890", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "받음각 변화로 다운포스를 조절하는 근거"},
+  {"key": "k531a28", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발판으로 하중을 넓혀 압력을 낮춤"},
+  {"key": "k6a072b", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "일반 복합재 원리, 커플링 설명에 불필요"},
+  {"key": "ked8b4e", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "매설 슬릿은 태양복사를 깊이 전달 못 함"},
+  {"key": "k68ae59", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 슬롯 예약 설계에 이름 붙인 것"},
+  {"key": "k9f0f74", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "백래시 예압은 이음부 단차 보상과 무관"},
+  {"key": "kd30ddc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이전 측정값을 다음 셋업에 적용함"},
+  {"key": "k6998ba", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "클러치 압력 상승은 엔진 부하를 늘려 역방향"}
+]}

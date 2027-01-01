@@ -1,12 +1,11 @@
 """Majority of three rounds, agreement per item, Fleiss' kappa.
 usage: python -I merge_verdicts.py <batches out dir> <verdicts dir> <sample.jsonl> <out dir>
 Reads <verdicts>/round<N>/<batch id>.json: the file a judge wrote. Writes merged.jsonl, reliability.csv, problems.csv.
-Rules: text around the JSON object is ignored; an unknown key, a repeated key or a value outside the scale is a missing vote.
+Rules: a file counts only when check_verdicts.py accepts it (C.read_answer) and the folder agrees with its manifest; an unknown key, a repeated key or a value outside the scale is a missing vote.
 Three votes: the majority; on a three-level scale with three different values the middle one; on names with three different values no result.
 Two votes that differ: the lower value, flagged (names: no result). Fewer than two votes: no result.
 """
 import collections
-import json
 import os
 import sys
 sys.dont_write_bytecode = True
@@ -20,21 +19,7 @@ for k in C.read_jsonl(os.path.join(bdir, 'key_map.jsonl')):
     keys[k['batch_id']][k['key']] = k
 votes = collections.defaultdict(dict)   # (item, criterion) -> {round: value}
 problems = []
-
-
-def read_answer(path):
-    text = open(path, encoding='utf-8', errors='replace').read()
-    dec = json.JSONDecoder()
-    at = text.find('{')
-    while at >= 0:
-        try:
-            obj, _ = dec.raw_decode(text[at:])
-            if isinstance(obj, dict) and isinstance(obj.get('verdicts'), list):
-                return obj
-        except ValueError:
-            pass
-        at = text.find('{', at + 1)
-    return None
+manifest = C.load_manifest(bdir)
 
 
 def valid(value, scale):
@@ -47,12 +32,9 @@ def valid(value, scale):
 
 for bid, known in sorted(keys.items()):
     path = os.path.join(vdir, 'round' + bid[1], bid + '.json')
-    if not os.path.exists(path):
-        problems.append({'batch_id': bid, 'key': '', 'criterion': '', 'problem': 'no answer file'})
-        continue
-    ans = read_answer(path)
-    if ans is None or ans.get('batch_id') not in (None, bid):
-        problems.append({'batch_id': bid, 'key': '', 'criterion': '', 'problem': 'unreadable' if ans is None else 'answer of another batch'})
+    ans, problem = C.read_answer(path, bid, manifest)
+    if problem:
+        problems.append({'batch_id': bid, 'key': '', 'criterion': '', 'problem': problem})
         continue
     got = collections.defaultdict(list)
     for v in ans['verdicts']:

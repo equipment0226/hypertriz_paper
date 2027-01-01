@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-046", "verdicts": [
+  {"key": "k9fb64a", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "고습이 곰팡이 방지라는 오류, 옥외 배치와 무관"},
+  {"key": "kc9dbc2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "경도 관계는 맞으나 헤르츠 응력 비례식이 틀림"},
+  {"key": "kec0a6a", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 재서술이며 충전재 팽창은 균열을 벌림"},
+  {"key": "kbeb594", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "참여 합의가 준수를 높인다는 관행을 맞게 씀"},
+  {"key": "k128f8a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "케이크 여과로 압력차 상승과 탈리를 설명"},
+  {"key": "ke79548", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "비행체에는 지지 영역이 없어 전도 안정과 무관"},
+  {"key": "k37d1b7", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "해법 설계 재서술, 휴지 중 압축도 회복은 틀림"},
+  {"key": "k7fed26", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "더 빨리 식히며 마르텐사이트 감소를 기대함"},
+  {"key": "k763548", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택 보조안이며 1~10Pa로는 부양 불가"},
+  {"key": "k15af8d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거품 붕괴 조건을 설명하는 일반 현상"},
+  {"key": "kf4120f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다공 종이의 가스 통과·입자 차단을 설명"},
+  {"key": "kb6fd7f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 흡착층 설계를 효과 이름으로 적음"},
+  {"key": "k25144b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "물은 젖음 액체라 진입 장벽 기대가 어긋남"},
+  {"key": "kc11c84", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 단계별 측정 절차에 이름만 붙임"},
+  {"key": "kcc6136", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "광고 주기 조정·일괄 전송 설명에 불필요"},
+  {"key": "ke1e33b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수 초 재가열은 응력 완화 유지 조건에 미달"},
+  {"key": "kd40938", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계약 품질 목표에 60~70% 성공 기준은 어긋남"},
+  {"key": "k5d98b4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "한 변수씩 바꾸는 반복 보정을 설명함"},
+  {"key": "k140cce", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵심은 조절 회로이고 연선은 부수 배선"},
+  {"key": "k9d6167", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "지연 보상이 해법 제어의 중심 원리"},
+  {"key": "k7f93a1", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "유량 측정 없이 로드 변위 적분으로 누출 추정"}
+]}

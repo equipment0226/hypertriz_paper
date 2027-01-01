@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-052", "verdicts": [
+  {"key": "kf2e809", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "필터 차단주파수·위상지연 설계의 근거"},
+  {"key": "k66e4d0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택 부가장치일 뿐이고 벽에서 밀어냄은 집진과 반대"},
+  {"key": "k7d4cab", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "핵심은 미끄럼 방지 마찰이며 미끄럼 소산이 아님"},
+  {"key": "k403c72", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "관경 거의 같은 짧은 챔버에선 침강 분리 안 됨"},
+  {"key": "k93ea78", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "영상 디블로킹 기법이라 텐션 제어와 무관"},
+  {"key": "k18a18b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 전하 중화라 집진과 방향이 반대"},
+  {"key": "k8b58a8", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "핀 위치결정은 거리 해석 추정이 아닌 형상 구속"},
+  {"key": "ke3bdde", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "센서 실시간 제어는 기계식 클러치 해법에 없음"},
+  {"key": "kd4f891", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "병렬 필터·미분뿐이고 기준 경로 차분이 없음"},
+  {"key": "kb1c70b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수동 설정 댐퍼라 오차 되먹임 루프가 없음"},
+  {"key": "k2e9e18", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계를 원리로 포장, 거리별 크기 방향이 거꾸로"},
+  {"key": "k1c9c86", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PID 미분 이득으로 오버슈트 억제, 쓰임 맞음"},
+  {"key": "k15910f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계·역할 분리 거버넌스가 작동 방식의 핵심"},
+  {"key": "k06f776", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "예측·최적화 없이 온도차 비례 감산뿐"},
+  {"key": "k31b8ea", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "손상 감지가 아니라 진동 역위상 상쇄 해법"},
+  {"key": "k0f4582", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "700도 이상 성형이라 가공경화 쓰임 없음"},
+  {"key": "k1a6207", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "면 접촉 확대에 따른 압력 분산 설명에 필요"},
+  {"key": "k692809", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "신호 두절 시 메시지 큐 저장·재전송에 쓰임"},
+  {"key": "k07687e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "반경 보정 수준이며 모델 기반 선형화는 없음"},
+  {"key": "kb17688", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "입도 배합으로 미세공극 조절하는 데 해당"},
+  {"key": "kb331ba", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고정은 성장 억제일 뿐 저온 재가열 미세화 불가"}
+]}

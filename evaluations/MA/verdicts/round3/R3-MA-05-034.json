@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-034", "verdicts": [
+  {"key": "k0042c8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 저온 건조로 함수 편차 완화, 주형에도 성립"},
+  {"key": "kc74472", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "노이즈 기반 여유값 설정 동일, 같은 자동화 부품"},
+  {"key": "k146367", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성층 완충 작용 동일, 박벽 고정에 적용 가능"},
+  {"key": "k1c4f6d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "함수율 연동 속도 조절 같으나 측정 조건 불일치"},
+  {"key": "k8448b8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "초기 저속 주입 동일, 금속 생형에선 미충전 위험"},
+  {"key": "k405e7e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "카제인 결합 강화 동일, 같은 토벽 재료 사례"},
+  {"key": "kbff694", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "자동 분류·배정·추적 동일, 불만 처리에 유효"},
+  {"key": "k421835", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 피드백 장력 제어 동일, 권취에 유효"},
+  {"key": "kdeaff6", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "LAS가 SLES보다 잘 분해된다는 전제 불성립"},
+  {"key": "k05fc16", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상태별 임계값 맵 선택 동일, MCU 구현 가능"},
+  {"key": "k8e869e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘 센서 폐루프 접촉압 유지 작용 동일"},
+  {"key": "kee659f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 가이드 각도 보정 동일, 소물에도 가능"},
+  {"key": "k2adeea", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 배분 계획과 공시 작용 동일"},
+  {"key": "k722542", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "포화 매체 카트리지 슬라이드 교체 동일"},
+  {"key": "kb803e5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "FEM 열이력 표 동일, 용접 이웃 공정"},
+  {"key": "k441ce8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기 정렬로 부하 절감, MCU에도 성립"},
+  {"key": "k06cfdb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "로컬 저장 후 우선순위 재전송 동일"},
+  {"key": "k7dba4e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "수분 응집은 같으나 토벽 하부 급수는 붕괴 위험"},
+  {"key": "k829fa1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "단계 공개는 같으나 대형 사업과 규모 불일치"},
+  {"key": "k4297c4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "흡습 주머니 동일, 땅속 빗물에는 용량 부족"},
+  {"key": "k5325a0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "마모 고려 압력 역산 설정 동일, 같은 공압이송"}
+]}

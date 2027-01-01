@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-001", "verdicts": [
+  {"key": "kfdf247", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "중복 케이싱 제거·통합 실장이 같고 협소 공간에 통용"},
+  {"key": "k3c2791", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계 감축·재배치 절차를 그대로 씀, 인사관리 분야"},
+  {"key": "kbe111d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 초과 시 보수적 제어 전환이 같고 장력에도 성립"},
+  {"key": "k17f24f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "투수 포장은 같으나 탄성층 없고 저속·모래 환경 불리"},
+  {"key": "k25a9be", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 계약·수익 배분이 같음, 보전 관광 동일 분야"},
+  {"key": "k508df3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "2단 여과가 그대로 쓰임, 가전 공기처리라 인접 제품"},
+  {"key": "ka972e8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고 Tg 교체로 내열 여유를 얻는 작용이 같음"},
+  {"key": "ka2726b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저항 누적 감시로 교체 알림, 팬 전류 대리지표 가능"},
+  {"key": "kb74094", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "지중 점적 급수가 같고 건조 사질토에 성립"},
+  {"key": "k896c09", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반복 비파괴 분광 측량으로 변화 추적, 그대로 통용"},
+  {"key": "kf9890b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "호환 슬러리 균열 충전 동일, 토벽 보수라 이웃 분야"},
+  {"key": "k48233b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열팽창 적층은 같으나 열차폐 조건이 기계 마모와 다름"},
+  {"key": "k616e9b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "비대칭 함수 관리는 같으나 물 부족 건조지·토성벽엔 부적합"},
+  {"key": "kb6b0e3", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "첨가원소로 상 제어는 같으나 산화물 기구는 강에 안 옮겨짐"},
+  {"key": "kd2207c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정치 중 모세관 수분 균등화가 같고 생형사에 성립"},
+  {"key": "k8243a1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "2단 경사 선별은 같으나 진동이 빠지고 점질토는 막힘"},
+  {"key": "k21040b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "외형 유지 내부 버팀 보강 동일, 같은 유산 보수 분야"},
+  {"key": "kac095d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값별 대응 발동이 같고 성벽 감시에도 성립"},
+  {"key": "kb12023", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "갭 큰 곳 국부 가압이 같고 주형틀 체결에 적용 가능"},
+  {"key": "k340aa1", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "발열 전 혼합은 같으나 저점도 소량은 곧 섞여 이점 없음"}
+]}

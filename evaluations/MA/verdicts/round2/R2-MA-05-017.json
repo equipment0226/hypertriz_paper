@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-017", "verdicts": [
+  {"key": "kbaa27b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계층 웨이크업 동일, 같은 보안 전자기기 계열"},
+  {"key": "k60bc40", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "홀 주변 슬리브 보강, 금속 체결부에 성립 가능"},
+  {"key": "kbacd23", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "감속 작용은 같으나 연속 흐름 벨트엔 안 맞음"},
+  {"key": "k824d4d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "타이머 다단 압력 프로필을 그대로 활용"},
+  {"key": "kfb8079", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "본시험 전 GO/NO-GO 선별 원리 동일"},
+  {"key": "k49ae50", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "성수기 임시 용도 전환이 광장에도 성립"},
+  {"key": "k05a0b2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "우선순위 공개 배분 원리가 마을에도 적용"},
+  {"key": "kdec525", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "같은 황토 지대 유기물 개량, 작용 일치"},
+  {"key": "k50f1f8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 운영·동선 분산 동일, 같은 마을 관광"},
+  {"key": "kbc807a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 패드의 반복 충격 감쇠를 활용"},
+  {"key": "kb28d29", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "토질 측정 후 위험 등급화 절차 동일"},
+  {"key": "k3f5ae0", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "유리 열응력 조건이 생형과 다름, 이웃 주조"},
+  {"key": "kf2d702", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "무게중심 고려 순차 배치, 같은 항공우주"},
+  {"key": "ka081c1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "백라이트 결함 차분은 금속 거칠기에 안 맞음"},
+  {"key": "k0f9dbf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "선행 신호 피드포워드와 피드백 보정 동일"},
+  {"key": "k320cb4", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "흙벽 마모는 휴지기에 회복 안 됨, 유산 분야"},
+  {"key": "kb67b49", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "방탄식 다공 흡수층은 반복 침식에 부적합"},
+  {"key": "k6d4a1e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 자동 조치 규칙은 행정에도 가능"},
+  {"key": "k41b59f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슬리브로 편차 수용하며 중심 맞춤 동일"},
+  {"key": "k823707", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기동 전 센서 진단·임계값 설정 동일"}
+]}

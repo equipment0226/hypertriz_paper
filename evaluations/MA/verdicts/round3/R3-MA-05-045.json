@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-045", "verdicts": [
+  {"key": "k9bd96f", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "압축 블록·열재생은 주름 필터·차압 감시와 다름"},
+  {"key": "kbb956f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "진공·펄스 병용 동일, 분진 필터 세정 계열"},
+  {"key": "kc3e4dd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "시간 배정은 같으나 생활 필수시설엔 안 맞음"},
+  {"key": "kf70db4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 인터럽트 방식이 그대로 쓰임"},
+  {"key": "k537541", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "분자 감압변색과 활성탄 명암은 다른 작용"},
+  {"key": "k710ece", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 계측 기울기 임계값 종점 판정이 같음"},
+  {"key": "k2a0c50", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "본시험 전 기준 기반 GO/NO-GO 선별 동일"},
+  {"key": "k09801e", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "병렬 시험·조기중단은 JIT 역행생산과 다름"},
+  {"key": "k4b0e6e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "층상 하중분산 동일, 도로 포장 본래 기술"},
+  {"key": "k102b70", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "색상 분류로 즉시 도구·절차 선택, 동일"},
+  {"key": "k51687f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저속 벨트 이음부 적체에는 완화곡선이 안 맞음"},
+  {"key": "k509f94", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 경로 안내와 현장 표지 연계가 성립"},
+  {"key": "kdcf8b3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 UR 협동로봇의 타이머 압력 제어"},
+  {"key": "kc1474c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "톱니 래칫 잠금은 단계 스프링 클립과 다름"},
+  {"key": "k143ff6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서별 파라미터 테이블화가 그대로 적용"},
+  {"key": "kc6aff1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미끄럼·클립은 같으나 신축 이점 못 살림"},
+  {"key": "k88a24c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "동시 크레인 조율과 순차 시공은 작용이 다름"},
+  {"key": "kd12cc9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "장력 감지 후 속도 조절이 권취에 성립"},
+  {"key": "ke8d343", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거품 사양 기준 최소 투입량 탐색이 같음"},
+  {"key": "k472f01", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다점 반복 측정 후 허용범위 판정이 같음"}
+]}

@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-027", "verdicts": [
+  {"key": "k826bcf", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 설계를 이름 붙여 적음, 작용은 맞음"},
+  {"key": "kda3b4a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "신호 복원은 안 하고 표본 조건도 어긋남"},
+  {"key": "k9fd87a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "플랩 공력과 무관한 자세 변경 원리"},
+  {"key": "kdb7be7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "대기 구간이 도착과 수용의 차이를 흡수"},
+  {"key": "kc89cee", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거리별 차등 규제 관행을 단계 표지에 적용"},
+  {"key": "k6429cb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "멀칭의 보습·근부 보호 작용을 그대로 씀"},
+  {"key": "k04f5a1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "구동기 비례 응답이 장력 제어의 기반"},
+  {"key": "kf68602", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "섬유층 필터의 모래 포집을 설명함"},
+  {"key": "k901c0e", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "음압이 거리 역제곱으로 준다는 주장이 틀림"},
+  {"key": "k576e43", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 기대를 적음, 접촉 분산 근거 없음"},
+  {"key": "k2328c3", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "수목 방풍림 원리를 가옥 계절 조절에 오용"},
+  {"key": "k6352f0", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 2단 검사 설계를 그대로 적음"},
+  {"key": "kde21d9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 변형의 접촉 확대와 압력 분산이 맞음"},
+  {"key": "k063c53", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "낱말만 같은 슬라이딩 모드 제어, 미사용"},
+  {"key": "k0ca3c3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "적분 누적 억제를 원리대로 사용"},
+  {"key": "k414f45", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "거칠기에 의한 젖음 변화는 해법에 안 쓰임"},
+  {"key": "kf8ec91", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수분활성을 낮추는 작용이 해법에 없음"},
+  {"key": "kc78648", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "AGV 경로 갱신 방식은 해법에 쓰이지 않음"},
+  {"key": "ke97601", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고정 사양을 효과로 적음, 방향은 맞음"},
+  {"key": "ke78798", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가표 설계를 이름 붙여 적음"},
+  {"key": "k581150", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "흐름 제어 미사용, ACK 주체도 뒤바뀜"}
+]}
