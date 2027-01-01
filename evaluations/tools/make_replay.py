@@ -76,6 +76,12 @@ def main():
         if r["stage"] == "문제 확장 분석" and kind == "analysis":
             lps = ans.get("local_problems") or []
             keep = [lp for lp in lps if lp.get("is_original_ifr") is True]
+            if not keep and len(lps) == 1 and r["order_id"] in os.environ.get("REPLAY_KEEP_SOLE", "").split(","):
+                # the source answer holds one local problem and does not mark it as the original pair:
+                # it stays as the scope's only local problem (the order id is named in REPLAY_KEEP_SOLE
+                # after a look at the answer), so the scope has one local problem in both runs
+                keep = lps
+                notes.append("sole local problem kept for %s" % r["order_id"])
             if len(keep) != 1:
                 sys.exit("order %s: %d original pairs among %d local problems" % (r["order_id"], len(keep), len(lps)))
             removed += len(lps) - len(keep)
@@ -96,11 +102,17 @@ def main():
 
     tmpl = open(os.path.join(agents_dir, "triz-worker-h45-%s.md" % arm), encoding="utf-8").read()
     tools_line = [l for l in tmpl.splitlines() if l.startswith("tools:")][0]
+    HAIKU = "claude-haiku-4-5-20251001"
+    model = os.environ.get("REPLAY_MODEL", HAIKU)
+    copy_only = model != HAIKU  # a worker on another model only transcribes; it must not solve anything
+    if copy_only:
+        names = [t.strip() for t in tools_line[len("tools:"):].split(",")]
+        tools_line = "tools: " + ", ".join(t for t in names if t.endswith("triz_next") or t.endswith("triz_submit"))
     n = len(entries)
     out = []
     out += ["---", "name: %s" % agent,
-            "description: HyperTRIZ 평가 실행의 앞 단계 재생 작업자. 모델은 Haiku 4.5로 고정하고 triz 도구만 쓴다. 평가 실행을 이끄는 세션만 쓴다.",
-            "model: claude-haiku-4-5-20251001", tools_line, "---", ""]
+            "description: HyperTRIZ 평가 실행의 앞 단계 재생 작업자. 받아들여진 답을 옮겨 내기만 하고 triz 도구만 쓴다. 평가 실행을 이끄는 세션만 쓴다.",
+            "model: %s" % model, tools_line, "---", ""]
     out += ["너는 HyperTRIZ 평가 실행의 앞 단계를 맡는 작업자다. 같은 문항의 기준 실행에서 이미 받아들여진 답을 이 실행에 그대로 다시 내어, 비교하는 실행들이 같은 출발점에서 갈라지게 하는 것이 네 일이다.", "",
             "가장 중요한 규칙: [재생할 답]의 항목을 모두 낸 뒤에는 어떤 주문도 더 풀지 않는다. 마지막 제출의 응답에 다음 묶음이 실려 와도 읽기만 하고, 정해진 한 줄을 쓰고 바로 끝낸다.", "",
             "하는 일",
@@ -127,12 +139,35 @@ def main():
             "이 실행에만 적용하는 규칙(재생하지 않고 직접 푸는 주문에 적용)"]
     out += ["- " + x for x in ARM_RULES[arm]]
     out += ["", "[재생할 답] 모두 %d개" % n, ""]
+    new, skip = [], False
+    for line in out:
+        if line.startswith("   - 단계 이름과 표지를 둘 다 맞춘다."):
+            new.append(line)
+            new.append("   - 표지는 글자 하나까지 맞춘다. S1과 S10, S7과 S10은 서로 다른 표지다. 답을 내기 전에 주문 번호의 `~` 앞부분과 항목 제목의 표지가 같은지 한 번 더 본다. 다른 항목의 JSON을 내면 이 실행 전체를 버려야 한다.")
+            continue
+        if copy_only:
+            if line.startswith("   - 단계 이름이 [재생할 답]의 어느 항목에도 없는 주문은"):
+                line = "   - 단계 이름이 [재생할 답]의 어느 항목에도 없는 주문은 풀지 않는다. 그런 주문이 나오면 아무것도 더 내지 말고 \"재생 범위 밖: <주문 번호> (<단계 이름>)\" 한 줄만 쓰고 끝낸다. 너는 어떤 주문도 스스로 풀지 않는다."
+            if line.startswith("- 직접 푼 답이 형식 오류로"):
+                continue
+            if line.startswith("이 실행에만 적용하는 규칙"):
+                skip = True
+                continue
+            if skip:
+                if line.startswith("[재생할 답]"):
+                    skip = False
+                    new.append("")
+                else:
+                    continue
+        new.append(line)
+    out = new
     for i, e in enumerate(entries, 1):
         out += ["### %d. 단계: %s / 표지: %s" % (i, e["stage"], e["label"]), "```json",
                 json.dumps(e["answer"], ensure_ascii=False, separators=(",", ":")), "```", ""]
     md = "\n".join(out)
     open(os.path.join(agents_dir, agent + ".md"), "w", encoding="utf-8", newline="\n").write(md)
     print("agent", agent, "| kind", kind, "| entries", [(e["stage"], e["label"], len(json.dumps(e["answer"], ensure_ascii=False)), e["source_parse"]) for e in entries])
+    print("replay worker model:", model, "| copy only:", copy_only)
     print("removed added local problems:", removed, "| agent file chars:", len(md), "| sha256(replay json):", hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16])
 
 main()

@@ -12,7 +12,7 @@ sid=""
 cd "$P" || { echo "GATE FAIL no project folder"; exit 0; }
 for f in $(ls -t *.jsonl | head -40); do
   [ -n "${EVAL_SKIP_SESSION:-}" ] && [ "$f" = "$EVAL_SKIP_SESSION.jsonl" ] && continue
-  if head -c 80000 "$f" | grep -q -F -- "반드시 \`$agent\`"; then sid="${f%.jsonl}"; break; fi
+  if grep -q -F -- "반드시 \`$agent\`" "$f"; then sid="${f%.jsonl}"; break; fi
 done
 cd "$R"
 [ -z "$sid" ] && { echo "GATE FAIL session record not found"; exit 0; }
@@ -23,24 +23,33 @@ out="$S/eval/collected2/_gate/$name"
 args=(--question "$q" --condition "$cond" --replay-file "$R/$replay")
 [ "$rep" != "-" ] && args+=(--repeat "$rep")
 python -I "$S/tools/eval_collect.py" "$S/eval/sessions/$name" "$out" "${args[@]}" >/dev/null 2>&1
-python -I - "$out/compliance.json" <<'PY'
-import json, sys
+python -I - "$out" <<'PY'
+import csv, json, os, sys
+d = sys.argv[1]
+ok = False
 try:
-    c = json.load(open(sys.argv[1], encoding='utf-8')).get('replay') or {}
-except Exception as e:
-    print('GATE FAIL no compliance record'); sys.exit(0)
-n, m = c.get('identical'), c.get('compared')
-exp = len(c.get('entries') or [])
-bad = [e.get('label') for e in (c.get('entries') or []) if not e.get('identical')]
-if m and n == m and m == exp:
-    print('GATE PASS %d/%d' % (n, m))
+    c = json.load(open(os.path.join(d, 'compliance.json'), encoding='utf-8')).get('replay') or {}
+    hist = list(csv.DictReader(open(os.path.join(d, 'answers_history.csv'), encoding='utf-8-sig')))
+except Exception:
+    print('GATE FAIL no compliance record')
 else:
-    print('GATE FAIL %s/%s identical, differing: %s' % (n, m, ' '.join(map(str, bad))))
+    n, m = c.get('identical'), c.get('compared')
+    exp = len(c.get('entries') or [])
+    bad = [e.get('label') for e in (c.get('entries') or []) if not e.get('identical')]
+    acc = {r['order_id'] for r in hist if r['outcome'] == 'accepted'}
+    helpers = sorted({r['helper'] for r in hist})
+    listed = {e.get('stage') for e in (c.get('entries') or [])}
+    other = sorted({r['stage'] for r in hist} - listed)
+    if not (m and n == m == exp):
+        print('GATE FAIL %s/%s identical, differing: %s' % (n, m, ' '.join(map(str, bad))))
+    elif len(acc) != exp or helpers != ['sub-1'] or other:
+        print('GATE FAIL answers beyond the replay list: accepted %d of %d listed, helpers %s, other stages %d' % (len(acc), exp, ' '.join(helpers), len(other)))
+    else:
+        ok = True
+        print('GATE PASS %d/%d, nothing else submitted' % (n, m))
+open(os.path.join(d, 'gate_ok.txt'), 'w').write('ok' if ok else 'no')
 PY
-res=$(python -I -c "
-import json,sys
-c=json.load(open(sys.argv[1],encoding='utf-8')).get('replay') or {}
-print('ok' if c.get('compared') and c.get('identical')==c.get('compared')==len(c.get('entries') or []) else 'no')" "$out/compliance.json" 2>/dev/null)
+res=$(cat "$out/gate_ok.txt" 2>/dev/null)
 if [ "$res" = "ok" ]; then
   r=""; [ "$rep" != "-" ] && r="$rep"
   grep -q "|$sid|" "$S/eval/registry.txt" || echo "$name|$sid|$q|$cond|$r|$replay" >> "$S/eval/registry.txt"

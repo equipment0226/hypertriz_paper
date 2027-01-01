@@ -177,6 +177,15 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: 이 파일의 첫머리.
 - **다시 검증하는 방법**: 위 명령들을 그대로 돌린다.
 
+### 16. "Fix the cost-and-time protocol CT-01, record the new replay procedure and the run status" 2027-01-01 19:40 무렵
+
+- **평가 번호**: CT-01(새로 고정), AB(재생 절차, 실행 현황), 저자 결정 둘(Q-018 제외, 비용과 시간의 출처). 작성 도구: Claude Fable 5.2, 측정 스크립트와 가격 확인은 Claude Opus 5.6.
+- **더한 것**: `CT-01/PROTOCOL.md`, `CT-01/README.md`, `CT-01/prices.json`, `tools/cost/measure_runs.py`, `tools/make_leader.py`, `tools/replay_diff.py`, `AB/STATUS.md`. 고친 것: `tools/make_replay.py`(옮겨 적기 전용 재생 작업자, `REPLAY_MODEL`, `REPLAY_KEEP_SOLE`), `tools/replay_gate.sh`(재생 목록 밖의 답 검사), `DEVIATIONS.md` 18~26행, 이 일지, README의 표.
+- **만든 방법**: CT-01은 실행 전에 계획만 올린 것이다. 가격은 2027-01-01에 공급사 가격 페이지와 모델 페이지에서 읽었고 값마다 주소를 `prices.json`에 적었다. `measure_runs.py`는 조건 A의 끝난 실행 다섯 건에 시험으로 돌렸다(출력 토큰 합이 수집 스크립트의 합과 14개 실행 모두에서 같았다). 그 시험 수치는 Haiku 4.5의 것이어서 올리지 않았다. `AB/STATUS.md`는 10:27Z~10:34Z에 등록된 실행마다 세션 기록을 복사해 `tools/eval_collect.py`를 돌린 출력을 표로 바꾼 것이다(실행 14건).
+- **점검과 결과**: 올린 스크립트와 CT-01의 파일에 로컬 경로가 없는지 문자열 검색으로 확인했다(없음). `python -I evaluations/tools/eval_privacy_check.py evaluations`에서 이 커밋이 더하거나 고친 파일에 걸린 것은 `tools/replay_gate.sh` 한 건이고 첫 줄의 `#!/usr/bin/env`다. 다른 파일에서 걸리는 것은 15번 항목에 적은 것과 같다. 관문은 Q-001 B 세 번째 시도와 D 두 번째 시도에서 "GATE PASS 11/11"을 냈다. 그 출력 파일: 로컬에만 있음.
+- **방법이 적힌 곳**: `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 18~26행, 각 스크립트의 첫머리.
+- **다시 검증하는 방법**: `CT-01/prices.json`의 주소를 열어 값을 대조한다. `AB/STATUS.md`의 수는 실행 기록이 `runs/`에 올라오면 `summary.json`에서 다시 센다.
+
 ---
 
 ## 다음 항목의 틀
