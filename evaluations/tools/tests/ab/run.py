@@ -175,6 +175,34 @@ def unconfirmed_kept_out(t):
     assert not rj(out, 'summary.json')['raw_ideas']['total']
 
 
+def half_confirmed(t, name, listed, before=False, same=False):
+    """Two answers in one call, one recorded by the server's count; a grouping order lists some ideas."""
+    s = Session(os.path.join(t, name))
+    a, b = idea(0), idea(0) if same else idea(1)
+    o = {'S1-TC1~b1': (IDEA, {'ideas': [{'idea': a}]}), 'S1-TC2~b2': (IDEA, {'ideas': [{'idea': b}]})}
+    bundle = 'run_id: %s\n# 작업 묶음: 가, 나\n## 주문 group-all~g1 (%s)\n[ideas]\n%s' % (RUN, GROUP, ''.join('- ref: U%d\n  idea: %s\n' % (i + 1, x) for i, x in enumerate(listed)))
+    if before:
+        s.call(s.lead, T + 'triz_next', {'run_id': RUN}, bundle)
+    s.helper(o, reply='답 1개를 기록했습니다.\n')
+    if not before:
+        s.call(s.lead, T + 'triz_next', {'run_id': RUN}, bundle)
+    out, _, _ = collect(t, s.write())
+    return {r['order_id']: (r['outcome'], r['confirmed_by']) for r in rc(out, 'orders.csv') if r['order_id'].startswith('S1-')}
+
+
+@test('add1 unconfirmed')
+def answer_listed_in_a_later_order_is_confirmed(t):
+    got = half_confirmed(t, 's', [idea(0)])
+    assert got == {'S1-TC1~b1': ('accepted', 'later order'), 'S1-TC2~b2': ('not_recognised', '')}, got
+
+
+@test('add1 unconfirmed')
+def later_order_rule_needs_proof_ok(t):
+    for name, kw in (('not listed', {'listed': [idea(2)]}), ('cut short', {'listed': [idea(0)[:20]]}), ('listed before', {'listed': [idea(0)], 'before': True}), ('same text twice', {'listed': [idea(0)], 'same': True})):
+        got = half_confirmed(t, name.replace(' ', ''), **kw)
+        assert {x[0] for x in got.values()} == {'accepted_unconfirmed'}, (name, got)
+
+
 @test('4 unconfirmed')
 def broken_answer_under_a_short_name_is_read(t):
     """Found in the real records: two answers keyed without the order suffix, with brackets missing."""
@@ -648,14 +676,16 @@ def skipped_number_is_not_joined(t):
     assert len(x.records(steps.replace('방법:\n\n', '방법:\n 1. 가\n 2. 나\n\n'), 'Q-904')[0]) == 2
 
 
-def merged_run(t, refs_of_variants, reviewed, families, ideas=2):
+def merged_run(t, refs_of_variants, reviewed, families, ideas=2, blank=None, group=None):
     """A collected folder with raw ideas, a grouping answer and a review; and its session."""
     o = {'S1-TC1~b1': (IDEA, {'ideas': [{'idea': '아이디어 %d 번의 글은 이렇게 길고 서로 다르다 %s' % (i, 'abcdef'[i] * 30)} for i in range(ideas)]}),
-         'group-all~g1': (GROUP, {'groups': [{'intervention': '개입 %d' % i, 'causal_path': '경로', 'variants': [{'name': '변형 %d' % i, 'refs': r}]} for i, r in enumerate(refs_of_variants)]}),
+         'group-all~g1': (GROUP, group or {'groups': [{'intervention': '개입 %d' % i, 'causal_path': '경로', 'variants': [{'name': '변형 %d' % i, 'refs': r}]} for i, r in enumerate(refs_of_variants)]}),
          'review-all~r1': (GROUP, {'families': families})}
+    if blank is not None:
+        o['S1-TC1~b1'][1]['ideas'][blank]['idea'] = ''
     s = Session(os.path.join(t, 's'))
     s.helper(o)
-    text = ''.join('- ref: E%d\n  name: %s\n  path: 경로\n  original: %s\n' % (n + 1, name, idea) for n, (name, idea) in enumerate(reviewed))
+    text = ''.join('- ref: E%d\n%s  original: %s\n' % (n + 1, '  name: %s\n  path: 경로\n' % name if name else '', idea) for n, (name, idea) in enumerate(reviewed))
     s.call(s.helpers[0][0], T + 'triz_next', {'run_id': RUN}, 'run_id: %s\n## 주문 review-all~r1 (%s)\n[entries]\n%s' % (RUN, GROUP, text))
     s.helper(tail())
     s.done()
@@ -679,6 +709,61 @@ def lost_raw_idea_is_reported(t):
     sols, s = merged_run(t, [['U1'], ['U2']], [('개입 0 — 변형 0', idea(0))], fam('E1'))
     assert s.get('resolved') is False and s['coverage']['missing'] == 1, 'idea U2 is in no solution and nothing says so'
     assert [r['ref'] for r in rc(t, 'sol.jsonl.coverage.csv') if r['status'] == 'missing'] == ['U2']
+
+
+def one(name, refs, **more):
+    return {'intervention': name, 'causal_path': '경로', 'variants': [{'name': '변형', 'refs': refs}], **more}
+
+
+FAM = lambda *e: [{'principle': 'p%s' % x, 'lead': x, 'same': [], 'options': []} for x in e]
+
+
+@test('add1 mapping')
+def group_left_with_partial_refs_keeps_them(t):
+    g = {'groups': [one('개입 0', ['U1', 'U2']), one('개입 1', ['U1'], partial_refs=['U3'])]}
+    sols, s = merged_run(t, None, [('개입 0 — 변형', idea(0)), ('개입 1', idea(2))], FAM('E1', 'E2'), 3, group=g)
+    assert s['resolved'] and [r['raw_refs'] for r in sols] == [['U1', 'U2'], ['U3']], s
+
+
+@test('add1 mapping')
+def excluded_idea_has_a_status_of_its_own(t):
+    g = {'groups': [one('개입 0', ['U1'])], 'excluded': [{'ref': 'U2', 'kind': 'constraint_violation'}]}
+    sols, s = merged_run(t, None, [('개입 0 — 변형', idea(0))], FAM('E1'), group=g)
+    assert s['resolved'] and len(sols) == 1 and [r['status'] for r in rc(t, 'sol.jsonl.coverage.csv')] == ['merged', 'excluded in grouping'], s
+
+
+@test('add1 mapping')
+def entry_number_that_never_was_points_to_nothing(t):
+    fam = [{'principle': 'p', 'lead': 'E1', 'same': ['E9'], 'options': []}, {'principle': 'q', 'lead': 'E2', 'same': [], 'options': []}]
+    sols, s = merged_run(t, [['U1'], ['U2']], [('개입 0 — 변형 0', idea(0)), ('개입 1 — 변형 1', idea(1))], fam)
+    assert s['resolved'] and s['named_but_never_listed'] == ['review-all~r1:E9'] and len(sols) == 2, s
+
+
+@test('add1 mapping')
+def listed_entry_that_cannot_be_read_still_holds_ok(t):
+    sols, s = merged_run(t, [['U1'], ['U2']], [('개입 0 — 변형 0', idea(0)), ('다른 이름', '모르는 글')], FAM('E1', 'E2'))
+    assert not s['resolved'] and s['unresolved_entries'] == ['review-all~r1:E2'], s
+
+
+@test('add1 mapping')
+def element_without_text_takes_no_number(t):
+    sols, s = merged_run(t, [['U1'], ['U2']], [('개입 0 — 변형 0', idea(0)), ('개입 1 — 변형 1', idea(2))], FAM('E1', 'E2'), 3, blank=1)
+    assert s['resolved'] and s['raw_ideas'] == 2 and [r['implementation'] for r in sols] == [idea(0), idea(2)], s
+    assert rj(t, 'out0', 'summary.json')['raw_ideas']['total'] == 2
+
+
+@test('add1 mapping')
+def text_in_place_of_a_number_is_passed_over(t):
+    g = {'groups': [one('개입 0', ['U1'], partial_refs=['조건의 글']), one('개입 1', ['U2'])]}
+    sols, s = merged_run(t, None, [('개입 0 — 변형', idea(0)), ('개입 1 — 변형', idea(1))], FAM('E1', 'E2'), group=g)
+    assert s['resolved'] and s['texts_in_place_of_refs'] == 1, s
+
+
+@test('add1 mapping')
+def solution_the_server_did_not_offer_is_marked(t):
+    g = {'groups': [one('개입 0', ['U1'])], 'excluded': [{'ref': 'U2', 'kind': 'insufficient'}, {'ref': 'U3', 'kind': 'constraint_violation'}], 'unassigned': [{'ref': 'U4'}]}
+    sols, s = merged_run(t, None, [('개입 0 — 변형', idea(0))] + [('', idea(i)) for i in (1, 2, 3)], FAM('E1', 'E2', 'E3', 'E4'), 4, group=g)
+    assert len(sols) == 4 and [(r['offered'], r['server_id']) for r in rc(t, 'sol.jsonl.offered.csv')] == [('1', 'S1-U1'), ('0', ''), ('1', 'S1-U2'), ('0', '')]
 
 
 @test('5 mapping')
@@ -783,6 +868,23 @@ def question_without_the_repeat_stays_ok(t):
     j.judged('Q-904')
     code, log, out = j.analyse()
     assert code == 0 and j.n(out) == 1 and j.n(out, 'A-A_r2') == 0, log
+
+
+@test('add1 parts')
+def questions_judged_in_two_folders_join(t):
+    for part, q in (('main', 'Q-904'), ('add1', 'Q-905')):
+        j = Judging(os.path.join(t, part), (q,))
+        j.judged(q)
+        e = dict(j.man['questions'][q])
+        up = lambda v: {k: '../../' + x for k, x in v.items()}
+        e.update({k: up(e[k]) for k in ('solutions', 'runs', 'tokens')}, input='../../input.json', verification='../../verification.csv')
+        js(os.path.join(j.work(q), 'manifest.json'), {'questions': {q: e}})
+        js(j.m, {'questions': {q: {'work': 'work/' + q}}, 'held': {}, 'notes': {}})
+    join = lambda *parts: run(os.path.join(JUDGE, 'join_parts.py'), os.path.join(t, 'all'), *[os.path.join(t, x) for x in parts], '--resamples', 50)
+    code, log = join('main', 'add1')
+    assert code == 0, log
+    assert {r['n'] for r in rc(t, 'all', 'analysis', 'contrasts.csv') if r['contrast'] == 'A-B' and r['measure'] == 'useful_principles'} == {'2'}
+    assert join('main', 'main')[0] != 0, 'a question came in twice'
 
 
 # ------------------------------------------------------------------ build_all: versions

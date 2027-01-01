@@ -118,7 +118,9 @@ class Run:
 
 
 def raw_ideas(run):
-    """[{ref, order, index, track, row, item}] numbered the way the server numbers them."""
+    """[{ref, order, index, track, row, item}] numbered the way the server numbers them.
+
+    An element without a text gets no number: the server leaves it out (see blank_ideas)."""
     sep_order = {}
     for oid, a in run.of(PHYS_STAGE):
         for i, s in enumerate(a.get('selections') or []):
@@ -135,10 +137,26 @@ def raw_ideas(run):
     for stage, field in TRACKS:
         for oid, a in sorted(run.of(stage), key=lambda x: key(x[0])):
             for i, item in enumerate(a.get(field) or []):
-                if isinstance(item, dict):
+                if isinstance(item, dict) and str(item.get('idea') or '').strip():
                     out.append({'ref': 'U%d' % (len(out) + 1), 'order': oid, 'index': i, 'track': stage,
                                 'row': row_of(oid.split('~')[0]), 'item': item})
     return out
+
+
+def blank_ideas(run):
+    return [{'order': oid, 'index': i, 'track': stage} for stage, field in TRACKS for oid, a in run.of(stage)
+            for i, x in enumerate(a.get(field) or []) if isinstance(x, dict) and not str(x.get('idea') or '').strip()]
+
+
+def set_aside(run):
+    """{ref: 'excluded: <kind>' | 'unassigned'}: ideas the grouping answers put in no group."""
+    res = {}
+    for _, a in run.of(GROUP_STAGE):
+        for k in ('unassigned', 'excluded'):
+            for e in a.get(k) or []:
+                ref = str(e.get('ref') if isinstance(e, dict) else e)
+                res[ref] = 'excluded: %s' % e.get('kind') if k == 'excluded' and isinstance(e, dict) else k
+    return res
 
 
 def added_rows(run):
@@ -158,17 +176,26 @@ def added_rows(run):
     return res
 
 
+IDEA_REF = re.compile(r'U\d+$')  # anything else in a list of refs names no idea; the server passes over it
+
+
+def not_refs(run):
+    return sorted({str(x) for _, a in run.of(GROUP_STAGE) for g in a.get('groups') or []
+                   for v in [{'refs': g.get('partial_refs')}] + list(g.get('variants') or []) for x in v.get('refs') or [] if not IDEA_REF.match(str(x))})
+
+
 def group_entries(run):
     """Every variant of the first grouping, in order, and the ideas a group took.
 
     First come, first served, as the server does it: groups are read in order, the variants of a
     group before its partial_refs, which go to the group's first variant. An idea stays where it is
-    named first; a variant left with no idea is dropped. Checked against the idea counts the server
+    named first; a variant left with no idea is dropped. When no variant of a group is left but some of
+    its partial_refs are, they make one entry under the name of the group. Checked against the idea counts the server
     lists for the choice of solutions (see unique_ids in the output of build_refs.py)."""
     entries, used = [], set()
 
     def take(refs):
-        new = [x for x in dict.fromkeys(str(x) for x in refs or []) if x not in used]
+        new = [x for x in dict.fromkeys(str(x) for x in refs or []) if x not in used and IDEA_REF.match(x)]
         used.update(new)
         return new
 
@@ -176,7 +203,10 @@ def group_entries(run):
         for gi, g in enumerate(a.get('groups') or []):
             vs = [(vi, v, take(v.get('refs'))) for vi, v in enumerate(g.get('variants') or [])]
             vs = [x for x in vs if x[2]]
-            extra = take(g.get('partial_refs')) if vs else []
+            extra = take(g.get('partial_refs'))
+            if extra and not vs:
+                entries.append({'id': '%s/%d/partial' % (oid, gi), 'name': g.get('intervention', ''), 'intervention': g.get('intervention', ''), 'path': g.get('causal_path', ''),
+                                'actor': g.get('actor', ''), 'target': g.get('target', ''), 'refs': extra, 'partial': []})
             for n, (vi, v, refs) in enumerate(vs):
                 entries.append({'id': '%s/%d/%d' % (oid, gi, vi), 'name': v.get('name', ''),
                                 'intervention': g.get('intervention', ''), 'path': g.get('causal_path', ''),

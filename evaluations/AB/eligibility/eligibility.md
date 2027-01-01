@@ -10,7 +10,7 @@ One row per attempt. Runs are named by the server run id. Every number comes fro
 | Q-001 | eligible | eligible | eligible | eligible | eligible | eligible |
 | Q-007 | eligible | not started | eligible | eligible | eligible | eligible |
 | Q-003 | eligible | not started | eligible | eligible | eligible | eligible |
-| Q-006 | eligible | not started | eligible | eligible | not eligible | eligible |
+| Q-006 | eligible | not started | eligible | eligible | eligible | eligible |
 | Q-013 | eligible | not started | eligible | eligible | eligible | eligible |
 
 ## Every attempt
@@ -50,13 +50,13 @@ One row per attempt. Runs are named by the server run id. Every number comes fro
 | Q-006 | A | 1 | ht-20270101-095751-080386 | selected | yes |  |  |
 | Q-006 | B | 1 | ht-20270101-102049-94978b | selected | yes |  |  |
 | Q-006 | C | 1 | ht-20270101-102052-d909e2 | selected | yes |  | memory index differs between helpers |
-| Q-006 | D | 1 | ht-20270101-113755-793e84 | selected | no | completion (1 orders not settled) | raw ideas collected 68, closing line 70 |
+| Q-006 | D | 1 | ht-20270101-113755-793e84 | selected | yes |  |  |
 | Q-006 | BASE | 1 | single call | selected | yes |  |  |
 | Q-013 | A | 1 | ht-20270101-095752-c7c424 | selected | yes |  |  |
 | Q-013 | B | 1 | ht-20270101-102059-1de6e2 | discarded | no | discarded: gate: the replay worker solved orders itself; completion (no completion response from the server); models (sub-1 on claude-sonnet-5-6: accepted orders are not the replay list (0 of 11 identical, 55 accepted); 48 orders outside the list submitted); replay (문제 재정의 Q1: content differs; 읽는 사람이 찾을 것 Q1: content differs; 자원과 범위 분석 S-P1: content differs; 자원과 범위 분석 S-P2: content differs; 분석할 범위 고르기 scopes4: content differs; 문제 확장 분석 S1: content differs and 9 more); one_local_problem_per_scope (S11: no accepted answer; S14: no accepted answer; S5: no accepted answer; S7: no accepted answer; S1: 1 added pairs (S1-IFR1); S10: 1 added pairs (S10-IFR1) and 24 more) | the replay worker sub-1 went on to solve 48 orders outside the list (model claude-sonnet-5-6) |
 | Q-013 | B | 2 | ht-20270101-104753-b10c01 | selected | yes |  |  |
 | Q-013 | C | 1 | ht-20270101-102058-264134 | selected | yes |  |  |
-| Q-013 | D | 1 | ht-20270101-113802-54f7cf | selected | yes |  | raw ideas collected 137, closing line 136 |
+| Q-013 | D | 1 | ht-20270101-113802-54f7cf | selected | yes |  |  |
 | Q-013 | BASE | 1 | single call | selected | yes |  |  |
 
 ## Checks
@@ -92,7 +92,7 @@ One row per attempt. Runs are named by the server run id. Every number comes fro
 | ht-20270101-095751-080386 | Q-006 | A | pass | pass | pass | pass | pass | not applicable |  |  | not applicable | not applicable | 48 |
 | ht-20270101-102049-94978b | Q-006 | B | pass | pass | pass | pass | pass | pass | 8 of 8 | equal | not applicable | pass | 0 |
 | ht-20270101-102052-d909e2 | Q-006 | C | pass | pass | pass | pass | pass | pass | 2 of 2 | equal | pass | not applicable | 49 |
-| ht-20270101-113755-793e84 | Q-006 | D | fail | pass | pass | pass | pass | pass | 8 of 8 | equal | pass | pass | 0 |
+| ht-20270101-113755-793e84 | Q-006 | D | pass | pass | pass | pass | pass | pass | 8 of 8 | equal | pass | pass | 0 |
 | ht-20270101-095752-c7c424 | Q-013 | A | pass | pass | pass | pass | pass | not applicable |  |  | not applicable | not applicable | 69 |
 | ht-20270101-102059-1de6e2 | Q-013 | B | fail | pass | pass | fail | pass | fail | 0 of 11 | equal | not applicable | fail | 20 |
 | ht-20270101-104753-b10c01 | Q-013 | B | pass | pass | pass | pass | pass | pass | 11 of 11 | equal | not applicable | pass | 0 |
@@ -158,7 +158,7 @@ families: families of the last merge level. closing line: unique solutions in th
 | ht-20270101-085010-3f8170 | Q-004 | D | 114 | 114 | 19 | 10 | 20 |
 | ht-20270101-083229-80c640 | Q-001 | A | 197 | 197 | 40 | 20 | 39 |
 | ht-20270101-091319-2deaf1 | Q-001 | A_r2 | 164 | 164 | 15 | 12 | 15 |
-| ht-20270101-091322-fdde3b | Q-001 | B | 97 |  | 15 |  | 15 |
+| ht-20270101-091322-fdde3b | Q-001 | B | 96 |  | 15 |  | 15 |
 | ht-20270101-093623-6ca797 | Q-001 | B | 0 |  |  |  |  |
 | ht-20270101-094742-e7f53c | Q-001 | B | 115 | 115 | 24 | 14 | 14 |
 | ht-20270101-091319-827b10 | Q-001 | C | 107 | 107 | 18 | 18 | 18 |
@@ -176,9 +176,9 @@ families: families of the last merge level. closing line: unique solutions in th
 | ht-20270101-095751-080386 | Q-006 | A | 105 | 105 | 23 | 20 | 23 |
 | ht-20270101-102049-94978b | Q-006 | B | 71 | 71 | 26 | 21 | 24 |
 | ht-20270101-102052-d909e2 | Q-006 | C | 121 | 121 | 44 | 43 | 43 |
-| ht-20270101-113755-793e84 | Q-006 | D | 68 | 70 | 19 | 17 | 19 |
+| ht-20270101-113755-793e84 | Q-006 | D | 70 | 70 | 19 | 17 | 19 |
 | ht-20270101-095752-c7c424 | Q-013 | A | 182 | 182 | 20 | 18 | 21 |
 | ht-20270101-102059-1de6e2 | Q-013 | B | 43 |  |  |  |  |
 | ht-20270101-104753-b10c01 | Q-013 | B | 109 | 109 | 18 | 12 | 18 |
 | ht-20270101-102058-264134 | Q-013 | C | 153 | 153 | 38 | 16 | 38 |
-| ht-20270101-113802-54f7cf | Q-013 | D | 137 | 136 | 17 | 9 | 17 |
+| ht-20270101-113802-54f7cf | Q-013 | D | 136 | 136 | 17 | 9 | 17 |

@@ -18,6 +18,10 @@ python -I selftest.py <시험 폴더> A=<solutions.jsonl> [B=... D=...] [--promp
 
 답은 묶음 번호와 키와 값이 모두 맞아야 한 벌로 인정한다. 처음 답이 유효하면 그것을 쓰고, 무효일 때만 재시도를 쓴다. 쓴 파일은 `private/accepted.csv`에 적는다. 원리 묶기는 세 회차가 모두 유효해야 그 문항을 분석에 넣는다.
 
+늦게 풀린 문항은 먼저 심사에 들어간 폴더를 건드리지 않고 따로 만든다. 설정 파일을 하나 더 두고(`settings_add1.json`, `out`과 `questions`만 다름) `build_all.py`를 그 파일로 돌린다. 한 문항은 한 폴더에만 둔다. 심사가 끝나면 `python -I join_parts.py <출력 폴더> <폴더> <폴더> --exclusions exclusions.json`으로 모든 문항을 한 번에 분석한다.
+
+원 아이디어마다 행방 하나를 `solutions.jsonl.coverage.csv`에 적는다: `merged`(묶인 해법에 들어감), `not grouped`(1차 묶음 밖에서 해법이 됨), `excluded in grouping`(묶기 답이 제외했고 뒤의 검토 목록에도 없음), `several`, `missing`. 마지막 둘이 하나라도 있으면 그 문항을 보류한다. `solutions.jsonl.offered.csv`는 해법마다 서버가 연구 후보로 내놓았는지를 적는다. 모든 아이디어가 묶기에서 미배정이거나 내용 부족으로 제외된 해법은 서버가 내놓지 않는다.
+
 `manifest.json`은 `build_all.py`가 쓴다. 문항마다 `input`, `sources`, `solutions`, `runs`, `tokens`, `verification`(단일 호출 검증표)의 경로를 담는다. 단일 호출은 검증표에서 통과했고 해법 파일의 해시가 표와 같을 때만 쓴다.
 
 `batch_manifest.csv`는 묶음마다 한 줄이다: `kind`(judge 또는 group), `question`, `round`, `batch`, `items`(해법 수), `seed`, `prompt_sha256`(지시문), `batch_sha256`(묶음 파일), `file_unchanged`(지금 파일의 해시가 같은지).
@@ -38,6 +42,7 @@ python -I selftest.py <시험 폴더> A=<solutions.jsonl> [B=... D=...] [--promp
 | `make_batches.py` | 한 문항의 해법을 모두 섞어 출처 표시를 지우고 25개 이하의 묶음을 회차마다 다른 순서로 만든다 |
 | `judge_lib.py` | 함께 쓰는 규칙: 실행 적격, 예외, 병합 대응, 답 검증, 해시 잠금 |
 | `exclusions.json` | 실행 번호에 묶은 예외와 허용 범위 |
+| `join_parts.py` | 폴더를 나누어 심사한 문항을 모아 한 번에 분석한다 |
 | `merge_verdicts.py` | 세 회차를 합쳐 다수결을 내고 출처를 붙인다. 읽지 못한 판정이 있으면 `missing.csv`에 적고 종료 코드 2로 끝난다. 다 읽히면 유용 해법의 원리 묶기 자료를 만든다 |
 | `analyze.py`, `stats.py` | 계획서 8절의 분석. CSV 표와 `report.md`. 계획한 집계, 더한 쌍에서만 나온 해법을 뺀 집계, 예외가 있는 문항을 뺀 집계를 나란히 낸다. 보조 통계도 적격 실행만 쓰고 쓴 실행을 적는다 |
 | `../../AB/_judging/` | 심사 계획서, 심사와 묶기 지시문, 심사 에이전트 정의, 제외 목록 |

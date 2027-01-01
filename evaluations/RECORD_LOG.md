@@ -283,13 +283,32 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **다시 검증하는 방법**: `AB/_judging/README.md` 10절의 명령.
 - **알아 둘 점**: 세 문항만의 예비 결과다. Q-007, Q-013, Q-006은 보류 중이다. 해법의 출처 대응(`private/`)을 함께 올렸으므로 사람이 같은 해법을 심사할 때는 번호를 새로 매긴 판정지를 써야 한다.
 
-### 24. "Replace app-internal ids in the AB audit tables" 2027-01-01 23:00 무렵
+### 24. `b6ddece` "Replace app-internal ids in the AB audit tables" 2027-01-01 23:00 무렵
 
 - **평가 번호**: AB 심사의 감사 표(23번 항목)의 교정. 작성 도구: Claude Fable 5.2.
 - **고친 것**: `AB/_judging/main/audit/`의 네 표. 심사자 칸의 하위 에이전트 번호를 `judge-001`처럼 순번으로 바꾸고, 진행 세션 행에서 세션 메모 폴더의 이름과 앱 도구 이름의 접두어를 지웠다. 모델, 쓴 도구의 수, 읽고 쓴 파일, 표시의 뜻은 그대로다. 이 일지의 23번 항목(커밋 번호, 개인정보 점검 문장)도 고쳤다.
 - **까닭**: 23번 커밋(`0229f97`)은 개인정보 점검의 결과를 읽기 전에 올렸고, 점검이 잡은 아홉 건이 그대로 실렸다. 아홉 건은 앱이 붙인 내부 식별자이며 계정 이름, 경로, 연결 정보가 아니다. 앞 커밋의 이력에는 남아 있다.
 - **점검**: `python -I evaluations/tools/eval_privacy_check.py evaluations/AB`가 `317 files checked, 9 rules, 0 server sentences compared, 0 findings`을 냈다. 이번에는 결과를 읽은 뒤 커밋했다.
 - **다시 검증하는 방법**: 위 명령. `git diff 0229f97 HEAD -- evaluations/AB/_judging/main/audit`에서 바뀐 칸이 `agent`, `tools`, `flags`뿐인지 본다.
+
+### 25. "Resolve the three held AB questions: corrected tools, tests, eligibility and the locked judging inputs" 2027-01-01 23:05 무렵
+
+- **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13 가운데 Q-007, Q-006, Q-013의 심사 준비. 판정은 아직 없다. 작성 도구: Claude Opus 5.6 하위 에이전트(도구 수정, 까닭 조사, 묶음 제작), Claude Fable 5.2(검토, 점검, 기록).
+- **더한 것**: `AB/_judging/add1/`(`manifest.json`, `batch_manifest.csv`, `coverage.csv`, `held.csv`), `AB/REVIEW_RESPONSE_add1.md`, `tools/judge/join_parts.py`. 고친 것: `tools/eval_collect.py`, `tools/ab_update.sh`, `tools/README.md`, `tools/judge/`의 `judge_lib.py`, `build_refs.py`, `extract_solutions.py`, `build_all.py`, `README.md`, `tools/tests/ab/run.py`, `AB/eligibility/`의 두 표, `AB/README.md`, `AB/_judging/README.md`(11절), `AB/STATUS.md`(7절), `DEVIATIONS.md`(한 행), 이 일지(24번 항목의 커밋 번호).
+- **만든 방법**:
+  - 보류 항목마다 서버가 뒤에 낸 주문과 해법 목록을 대조해, 도구가 기록을 잘못 읽은 것과 실행의 답에 있던 것을 갈랐다(`AB/REVIEW_RESPONSE_add1.md`의 표).
+  - 시도 35건을 모두 다시 수집해 앞의 수집과 견주었다. 확정 규칙으로 바뀐 것은 Q-006 D의 답 하나, 빈 원소 처리로 원 아이디어 수가 1 준 것은 Q-013 D와 버린 시도인 Q-001 B의 첫 시도다.
+  - 세 문항의 묶음은 `build_all.py`로 `add1`에 따로 만들었다. 설정은 먼저 심사한 세 문항과 같고 문항 목록만 다르다.
+- **점검과 결과**:
+  - 시험: 저장소 사본에서 `python -I evaluations/tools/tests/ab/run.py v2`가 `v2: 58 as expected, 0 not`을 냈다(앞의 48개에 10개를 더함).
+  - 서버 목록 대조: 열두 실행의 추출 요약에서 `offered_check`를 직접 읽었다. 모두 서버 목록의 수 = 우리 쪽 수 = 번호, 이름, 원 아이디어 수가 다 같은 수이고 다른 것이 0이다. 모든 실행의 `resolved`가 참이고 `missing`이 0이다.
+  - 서버가 내놓지 않은 해법의 수(29건)는 두 폴더의 `coverage.csv`에서 `solutions − ids_listed_by_server`로 다시 세어 같았다.
+  - 고친 도구의 차이를 읽었다. 보류 조건(`resolved`)의 식은 그대로이고, 바뀐 것은 원 아이디어에 번호를 주는 규칙, 묶기 항목을 만드는 규칙, 행방의 값 하나(`excluded in grouping`)와 목록에 없는 번호의 처리다.
+  - 먼저 심사한 세 문항: 하위 에이전트의 보고로는 고친 도구로 다시 만든 사본이 `v1 unchanged`였다. 이 항목은 내가 다시 돌려 보지 않았다.
+  - 개인정보 점검: `evaluations/AB`는 `322 files checked, 9 rules, 0 server sentences compared, 0 findings`. `evaluations/tools`는 `90 files checked, 9 rules, 0 server sentences compared, 21 findings`이고, 걸린 것은 점검 규칙과 시험 자료에 든 경로 무늬다. 이번에 도구에 더한 줄 가운데 경로 무늬에 걸리는 줄은 없다(`git diff`의 더한 줄을 같은 무늬로 찾음). 두 결과를 읽은 뒤 커밋했다.
+- **방법이 적힌 곳**: `AB/REVIEW_RESPONSE_add1.md`, `AB/_judging/README.md` 11절, `tools/judge/README.md`.
+- **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py v2`. 묶음의 해시는 판정과 함께 묶음 파일을 올린 뒤 `add1/batch_manifest.csv`와 견준다.
+- **알아 둘 점**: 이 커밋은 판정 전의 잠금이다. `add1/batch_manifest.csv`의 45줄이 첫 판정보다 먼저 저장소에 있어야 한다. 규칙을 정한 때가 먼저 심사한 세 문항의 판정 뒤라는 점은 `DEVIATIONS.md`에 적었다.
 
 ---
 

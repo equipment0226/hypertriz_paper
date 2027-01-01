@@ -144,10 +144,15 @@ def main():
         for uid, body in items(sections.get(oid, ''), 'unique_id'):
             g = lambda k: (re.search(r'^  %s: (.*)$' % k, body, re.M) or ['', ''])[1].strip().strip('"')
             uids.append({'unique_id': uid, 'title_key': squash(g('title'))[:40], 'raw_ideas': int(g('original_ideas') or 0)})
+    # ideas the grouping excluded and no review was shown, when every review's list is whole
+    whole = bool(parsed) and all([x[0] for x in es] == ['E%d' % (i + 1) for i in range(len(es))] for es in parsed.values())
+    texts = [x[3] for es in parsed.values() for x in es]
+    gone = [r for r, why in set_aside(run).items() if whole and why.startswith('excluded') and r not in used and heads.get(r) and not any(t.startswith(heads[r]) for t in texts)]
     res = {'question': run.question, 'run': run.label,
            'idea_numbering': {'refs_seen': idea_seen, 'refs_matching_rule': idea_hit, 'not_matching': sorted(set(wrong), key=natural),
                               'raw_ideas_in_answers': len(raw)},
-           'levels': levels, 'reviews': reviews, 'entries_not_matched': unmatched, 'entries_with_two_candidates': unsure, 'unique_ids': uids}
+           'levels': levels, 'reviews': reviews, 'entries_not_matched': unmatched, 'entries_with_two_candidates': unsure,
+           'entries_shown': {o: [x[0] for x in es] for o, es in parsed.items()}, 'lists_whole': whole, 'excluded_and_not_shown': sorted(gone, key=natural), 'unique_ids': uids}
     write_json(out, res)
     print('%s %s: U refs %d/%d match the numbering rule; E refs matched %d, not matched %d; unique ids listed %d' % (
         run.question, run.label, idea_hit, idea_seen, sum(map(len, reviews.values())), len(unmatched), len(uids)))

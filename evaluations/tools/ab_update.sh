@@ -25,5 +25,7 @@ if [ "${ONLY:-}" != table ]; then
   rm -f "$list"
 fi
 python -I "$here/eval_eligibility.py" table "$here/ab_attempts.tsv" "$S/eval/collected3" "$R" "$here/judge/exclusions.json" "$R/.claude/agents" "$S/eval/judging_v2/baseline" "$S/eval/eligibility"; keep $?
-[ -n "${NO_BUILD:-}" ] || { python -I "$here/judge/build_all.py" "$S/eval/judging_v2/settings.json"; keep $?; }
+[ -n "${NO_BUILD:-}" ] || for f in "$S"/eval/judging_v2/settings*.json; do  # one folder of batches per settings file
+  python -I "$here/judge/build_all.py" "$f"; keep $?
+done
 exit $rc

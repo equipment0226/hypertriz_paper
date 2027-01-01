@@ -1,0 +1,43 @@
+{
+ "questions": {
+  "Q-007": {
+   "work": "work/Q-007/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-006": {
+   "work": "work/Q-006/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-013": {
+   "work": "work/Q-013/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  }
+ },
+ "held": {},
+ "notes": {
+  "Q-007": "",
+  "Q-006": "",
+  "Q-013": ""
+ }
+}

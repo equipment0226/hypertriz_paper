@@ -469,8 +469,10 @@ def build_summary(answers, stages, review_level=None, closing=None, offered=None
         'separation_selections': sum(len(lst(a, 'selections')) for _, a in by[ST_PC])}
 
     # raw ideas: one element of the stage's list field (see IDEATION) = one idea
-    raw = {st: sum(len(dicts(a, f)) for _, a in by[st]) for st, f in IDEATION.items()}
-    s['raw_ideas'] = {'by_stage': raw, 'total': sum(raw.values())}
+    # an element without a text is no idea: the server leaves it out of its list and its count
+    raw = {st: sum(bool(str(x.get('idea') or '').strip()) for _, a in by[st] for x in dicts(a, f)) for st, f in IDEATION.items()}
+    s['raw_ideas'] = {'by_stage': raw, 'total': sum(raw.values()),
+                      'elements_without_text': sum(len(dicts(a, f)) for st, f in IDEATION.items() for _, a in by[st]) - sum(raw.values())}
 
     # merging happens in steps that share one stage name; the order id tells them apart:
     #  group-*  raw idea refs (U..) -> groups[] with variants[]; each variant is one entry (E..)
@@ -814,13 +816,27 @@ def write_csv(path, header, rows):
         w.writerows(rows)
 
 
-def settle(subs, stages, holders):
+def in_later_order(row, sent, stages, issued, texts, blocks):
+    """Whether a grouping order the server issued after this submission lists the answer's ideas:
+    every one with its whole text, and none that another order's answer holds as well."""
+    plain = lambda v: re.sub(r'[\W_]+', '', str(v or ''))
+    ideas = lambda r: [plain(x.get('idea')) for x in dicts(as_object(r['val']), IDEATION[stages[r['oid']]])] if stages.get(r['oid']) in IDEATION and r['how'] != 'failed' else []
+    mine = [x for x in ideas(row) if x]
+    if not mine:
+        return False
+    if any(x in mine for b in blocks for r in b['rows'] if r['oid'] != row['oid'] for x in ideas(r)):
+        return False
+    return any(all(x in plain(t) for x in mine) for o, t in texts.items() if stages.get(o) == ST_MERGE and issued.get(o, '') > sent)
+
+
+def settle(subs, stages, holders, issued, texts):
     """Outcome of every submitted answer. Only what the server confirmed is 'accepted'.
 
     The reply gives the number of answers it recorded, the ones it returned, and the orders it
     still wants ('낼 order_id'). When the number differs from what this script read, an order
     still wanted was not recorded. What is left counts as confirmed when its number equals the
-    server's. An order is also confirmed when a later reply says that it already had the answer.
+    server's. An order is also confirmed when a later reply says that it already had the answer,
+    or when a grouping order issued later lists every idea of the answer (in_later_order).
     -> history rows [order, stage, helper, time, outcome, chars, parse, repair, confirmed by],
        {order: accepted answer}, {order: unconfirmed answer}, mismatched calls, orders whose
        accepted text is not certain (two different texts could be the recorded one)"""
@@ -903,6 +919,18 @@ def settle(subs, stages, holders):
                 cand[-1]['outcome'], cand[-1]['by'] = 'accepted', 'later reply'
                 if len({canon(x['val']) for x in cand}) > 1:
                     uncertain.add(r['oid'])
+    for i, b in enumerate(blocks):
+        for r in b['rows']:
+            if r['outcome'] not in ('accepted_unconfirmed', 'no_result') or r['oid'] not in stages:
+                continue
+            if any(x['oid'] == r['oid'] and x['outcome'] in ('accepted', 'failed') for d in blocks for x in d['rows']):
+                continue
+            if in_later_order(r, b['time'], stages, issued, texts, blocks):
+                r['outcome'], r['by'] = 'accepted', 'later order'
+        if b.get('open') and len({r['oid'] for r in b['rows'] if r['outcome'] == 'accepted'}) == b['n']:
+            for r in b['rows']:  # the server recorded n answers of this call, and these are found
+                if r['outcome'] == 'accepted_unconfirmed':
+                    r['outcome'] = 'not_recognised'
     history, answers, loose = [], {}, {}
     for b in blocks:
         for r in b['rows']:
@@ -1007,7 +1035,7 @@ def collect(src, out, question, condition, repeat=1, status_file=None, report_fi
                 if len(text) > len(texts.get(oid, '')):
                     texts[oid] = text
         subs = sorted(((c['time'], who, c) for who, c in calls if c['name'].endswith('triz_submit')), key=lambda x: x[:2])
-        return stages, issued, subs, texts, settle(subs, stages, holders)
+        return stages, issued, subs, texts, settle(subs, stages, holders, issued, texts)
 
     stages, issued, subs, texts, (history, answers, loose, mismatched, uncertain) = gather(by_run.get(run_id, []))
     other_runs, other_history = {}, {}
@@ -1033,7 +1061,9 @@ def collect(src, out, question, condition, repeat=1, status_file=None, report_fi
         if m:
             closing = {'raw_ideas': int(m[1]), 'unique_solutions': int(m[2]), 'researched': int(m[3]) if m[3] else None}
     still_open = {o: v for o, v in final.items() if v not in ('accepted', 'failed')}
-    unanswered = sum(c['result'] is None for _, _, c in subs)
+    # a lost reply does no harm once every answer of the call was found in a later order
+    proven = {(r[2], r[3]) for r in history if r[4] == 'accepted' and r[8] in ('later order', 'later reply')} - {(r[2], r[3]) for r in history if r[4] == 'no_result'}
+    unanswered = sum(c['result'] is None and (who, ts) not in proven for ts, who, c in subs)
     lost = sum(r[0] == 'unknown' and r[4] in ('no_result', 'error') for r in history)
     why = []
     if not done_calls:

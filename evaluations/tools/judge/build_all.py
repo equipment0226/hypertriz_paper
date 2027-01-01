@@ -229,7 +229,7 @@ def main():
             print('%s: %d batches have no valid reply after the retry; --accept-missing goes on without them' % (q, states.count('given up')))
     write_json(out + '/manifest.json', man)
     write_csv(out + '/held.csv', [{'question': q, 'reason': w} for q, w in man['held'].items()], ['question', 'reason'])
-    write_csv(out + '/coverage.csv', cover, ['question', 'run', 'raw_ideas', 'solutions', 'merged', 'not grouped', 'several', 'missing', 'unmatched_entries', 'families_lost', 'resolved',
+    write_csv(out + '/coverage.csv', cover, ['question', 'run', 'raw_ideas', 'solutions', 'merged', 'not grouped', 'several', 'missing', 'excluded in grouping', 'unmatched_entries', 'families_lost', 'resolved',
                                              'ids_listed_by_server', 'same_idea_count', 'notes'])
     for r in sorted(tasks):
         task_files(out, 'round%d_tasks.tsv' % r, 'leader_round%d.txt' % r, tasks[r], cfg['agent'])

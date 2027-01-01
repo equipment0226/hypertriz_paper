@@ -17,7 +17,15 @@ What happens to a raw idea or an entry that does not fit:
   - a family whose entries are all in earlier families gives no solution (the server drops it too);
   - a review entry that cannot be matched is left out; its family goes on with its next member, and
     a family without any matched member gives no solution;
-  - an idea no solution holds is listed as missing.
+  - an entry number a family names although the review's whole list never had it points to nothing and is
+    passed over (named_but_never_listed in the summary);
+  - a text that stands where the grouping answer should name an idea number names no idea and is passed over;
+  - an idea the grouping answer excluded, and that no later review list holds, is 'excluded in grouping';
+  - an idea no solution holds is listed as missing for any other reason.
+<out>.offered.csv says for each solution whether the server offered it when research was chosen. It does
+not offer a solution whose ideas were all left unassigned or excluded as insufficient by the grouping (an idea excluded for
+a constraint but shown to the review counts like any other). Such a solution
+stays in the records, because the review kept it as a principle; the analysis can leave it out.
 Any unmatched entry, lost family or missing idea sets resolved to false in the summary, and
 build_all.py then holds the question.
 """
@@ -80,7 +88,7 @@ def main():
     # which entries each review saw, in order
     reviews = [(o, x) for o, x in run.of(GROUP_STAGE) if 'families' in x]
     table, source, levels = {}, None, {}
-    unresolved, lost = [], 0
+    unresolved, lost, phantom = [], 0, []
     if reviews and refs and all(o in refs['reviews'] for o, _ in reviews):
         table, source = {o: refs['reviews'][o] for o, _ in reviews}, 'transcript'
         levels = refs.get('levels') or {}
@@ -111,6 +119,9 @@ def main():
                     lead = str(f.get('lead', ''))
                     same, opts = ([str(x) for x in f.get(k) or []] for k in ('same', 'options'))
                     miss = [x for x in [lead] + same + opts if x not in t]
+                    if source == 'transcript' and refs.get('lists_whole'):
+                        phantom += [oid + ':' + x for x in miss if x not in refs['entries_shown'][oid]]
+                        miss = [x for x in miss if x in refs['entries_shown'][oid]]
                     unresolved += [oid + ':' + x for x in miss if oid + ':' + x not in unresolved]
                     dup = [x for x in dict.fromkeys([lead] + same + opts) if x in taken]
                     if dup:
@@ -210,13 +221,31 @@ def main():
         for x in r['raw_refs']:
             where[x].append(r['solution_id'])
     alone = {x['ref'] for x in left}
+    gone = set((refs or {}).get('excluded_and_not_shown') or []) if stage == 'merge_review' else set()
     for k, r in raw.items():
         n = len(where[k])
-        cover.append({'ref': k, 'track': r['track'], 'row': r['row'], 'status': 'missing' if not n else 'several' if n > 1 else 'not grouped' if k in alone else 'merged',
+        cover.append({'ref': k, 'track': r['track'], 'row': r['row'], 'status': 'excluded in grouping' if not n and k in gone else 'missing' if not n else 'several' if n > 1 else 'not grouped' if k in alone else 'merged',
                       'solutions': ' '.join(where[k])})
     write_jsonl(a.out + '.raw.jsonl', [{k: r[k] for k in ('ref', 'order', 'index', 'track', 'row', 'item')} for r in raw.values()])
     write_csv(a.out + '.coverage.csv', cover, ['ref', 'track', 'row', 'status', 'solutions'])
     status = collections.Counter(c['status'] for c in cover)
+
+    # which solutions the server offered: numbered without the ones it leaves out
+    aside = {k: v for k, v in set_aside(run).items() if v in ('unassigned', 'excluded: insufficient')}
+    turn, offered = collections.Counter(), []
+    for r in out:
+        kept = not r['raw_refs'] or not all(x in aside and x not in used for x in r['raw_refs'])
+        row = r['solution_id'].rsplit('-U', 1)[0]
+        turn[row] += kept
+        offered.append({'solution_id': r['solution_id'], 'offered': int(kept), 'server_id': '%s-U%d' % (row, turn[row]) if kept else '',
+                        'why_not': '' if kept else '; '.join(sorted({aside[x] for x in r['raw_refs']}))})
+    agree = None
+    if refs and refs.get('unique_ids') and stage == 'merge_review':
+        ours = {o['server_id']: r for o, r in zip(offered, out) if o['offered']}
+        theirs = {u['unique_id']: u for u in refs['unique_ids']}
+        same_as = lambda k: k in ours and squash(ours[k]['title'])[:40] == theirs[k]['title_key'][:40] and ours[k]['raw_idea_count'] == theirs[k]['raw_ideas']
+        agree = {'listed_by_server': len(theirs), 'ours': len(ours), 'same_id_title_and_count': sum(map(same_as, theirs)), 'differ': sorted({k for k in theirs if not same_as(k)} | set(ours) - set(theirs), key=natural)}
+    write_csv(a.out + '.offered.csv', offered, ['solution_id', 'offered', 'server_id', 'why_not'])
 
     # checks
     ids = {r['solution_id'] for r in out}
@@ -233,7 +262,8 @@ def main():
     filled = {k: sum(bool(r[k]) for r in out) for k in ('title', 'principle', 'mechanism', 'implementation', 'rows', 'tracks', 'later')}
     summary = {'question': run.question, 'run': run.label, 'merge_stage': stage, 'reference_source': source or 'none',
                'solutions': len(out), 'versions': sum(len(r['versions']) for r in out), 'raw_ideas': len(raw),
-               'coverage': {k: status.get(k, 0) for k in ('merged', 'not grouped', 'several', 'missing')},
+               'coverage': {k: status.get(k, 0) for k in ('merged', 'not grouped', 'several', 'missing', 'excluded in grouping')},
+               'elements_without_text': blank_ideas(run), 'named_but_never_listed': phantom, 'texts_in_place_of_refs': len(not_refs(run)), 'offered_check': agree,
                'unresolved_entries': unresolved, 'families_lost': lost, 'refs_without_idea': unknown,
                'resolved': not (unresolved or lost or status.get('missing') or unknown or stage != 'merge_review'),
                'raw_ideas_covered': len({x for r in out for x in r['raw_refs']}), 'fields_filled': filled,
