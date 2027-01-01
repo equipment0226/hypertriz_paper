@@ -1,0 +1,113 @@
+"""Build the replay list and the replay-worker definition for one evaluation run.
+
+usage:
+  python -I make_replay.py <kind> <collected source run dir> <agent name> <arm a|b|c|d> <agents dir> <replay json out>
+
+kind = stage1    : replay the problem-redefinition answer of the source run.
+kind = analysis  : replay problem redefinition, resource-and-scope analysis, choice of scopes and
+                   problem-expansion analysis of the source run, after removing from each
+                   problem-expansion answer every local problem that is not the original pair
+                   (is_original_ifr != true). This applies the "no additional local problems"
+                   condition by script instead of by instruction.
+
+The source is a folder written by eval_collect.py (orders.csv + answers/). Only answers the
+server accepted are used. Nothing but model-written answers of the source run is stored.
+"""
+import csv, json, os, sys, hashlib
+
+STAGES = {
+    "stage1": ["문제 재정의"],
+    "analysis": ["문제 재정의", "자원과 범위 분석", "분석할 범위 고르기", "문제 확장 분석"],
+}
+ARM_RULES = {
+    "a": ["없음. 모든 주문을 지침대로 푼다."],
+    "b": ["'문제 확장 분석' 주문에서는 범위가 준 원래의 문제와 IFR의 쌍 하나만 국소 문제로 적는다. 새 국소 문제나 새 IFR을 하나도 더하지 않는다.",
+          "다른 주문은 지침대로 푼다."],
+    "c": ["'자원과 범위 분석' 주문에서는 자원을 깊이 0과 깊이 1까지만 적는다. 깊이 1 자원을 다시 나눈 깊이 2 자원은 하나도 적지 않는다. 범위가 인용하는 자원도 깊이 0과 1에서만 고른다.",
+          "다른 주문은 지침대로 푼다."],
+    "d": ["'자원과 범위 분석' 주문에서는 자원을 깊이 0과 깊이 1까지만 적는다. 깊이 1 자원을 다시 나눈 깊이 2 자원은 하나도 적지 않는다. 범위가 인용하는 자원도 깊이 0과 1에서만 고른다.",
+          "'문제 확장 분석' 주문에서는 범위가 준 원래의 문제와 IFR의 쌍 하나만 국소 문제로 적는다. 새 국소 문제나 새 IFR을 하나도 더하지 않는다.",
+          "다른 주문은 지침대로 푼다."],
+}
+
+def main():
+    kind, src, agent, arm, agents_dir, out_json = sys.argv[1:7]
+    want = STAGES[kind]
+    rows = list(csv.DictReader(open(os.path.join(src, "orders.csv"), encoding="utf-8-sig")))
+    run = json.load(open(os.path.join(src, "run.json"), encoding="utf-8"))
+    hist = {}
+    hp = os.path.join(src, "answers_history.csv")
+    if os.path.exists(hp):
+        for h in csv.DictReader(open(hp, encoding="utf-8-sig")):
+            hist.setdefault(h.get("order_id"), []).append(h)
+    entries, notes, removed = [], [], 0
+    for r in rows:
+        if r["stage"] not in want:
+            continue
+        if r["outcome"] != "accepted":
+            sys.exit("order %s of stage %s is not accepted (%s)" % (r["order_id"], r["stage"], r["outcome"]))
+        ans = json.load(open(os.path.join(src, "answers", r["order_id"] + ".json"), encoding="utf-8"))
+        if "_unparsed_text" in ans:
+            sys.exit("order %s has no readable answer" % r["order_id"])
+        parses = [h.get("parse") for h in hist.get(r["order_id"], []) if h.get("outcome") == "accepted"]
+        repairs = [h.get("repair") for h in hist.get(r["order_id"], []) if h.get("outcome") == "accepted"]
+        if any(x == "inside" for x in repairs):
+            sys.exit("order %s was read with an inside repair; inspect by hand" % r["order_id"])
+        if r["stage"] == "문제 확장 분석" and kind == "analysis":
+            lps = ans.get("local_problems") or []
+            keep = [lp for lp in lps if lp.get("is_original_ifr") is True]
+            if len(keep) != 1:
+                sys.exit("order %s: %d original pairs among %d local problems" % (r["order_id"], len(keep), len(lps)))
+            removed += len(lps) - len(keep)
+            ans = dict(ans)
+            ans["local_problems"] = keep
+        entries.append({"stage": r["stage"], "label": r["order_id"].split("~")[0], "answer": ans,
+                        "source_order": r["order_id"], "source_parse": (parses[-1] if parses else "")})
+    for st in want:
+        if not any(e["stage"] == st for e in entries):
+            sys.exit("no accepted answer for stage %s" % st)
+    entries.sort(key=lambda e: (want.index(e["stage"]), e["label"]))
+    doc = {"question": run.get("question"), "source_condition": run.get("condition"), "source_run": run.get("run_id"),
+           "kind": kind, "removed_added_local_problems": removed, "stop_after": want[-1],
+           "entries": [{"stage": e["stage"], "label": e["label"], "answer": e["answer"]} for e in entries]}
+    os.makedirs(os.path.dirname(out_json), exist_ok=True)
+    blob = json.dumps(doc, ensure_ascii=False, indent=1)
+    open(out_json, "w", encoding="utf-8").write(blob)
+
+    tmpl = open(os.path.join(agents_dir, "triz-worker-h45-%s.md" % arm), encoding="utf-8").read()
+    tools_line = [l for l in tmpl.splitlines() if l.startswith("tools:")][0]
+    n = len(entries)
+    out = []
+    out += ["---", "name: %s" % agent,
+            "description: HyperTRIZ 평가 실행의 앞 단계 재생 작업자. 모델은 Haiku 4.5로 고정하고 triz 도구만 쓴다. 평가 실행을 이끄는 세션만 쓴다.",
+            "model: claude-haiku-4-5-20251001", tools_line, "---", ""]
+    out += ["너는 HyperTRIZ 평가 실행의 앞 단계를 맡는 작업자다. 같은 문항의 기준 실행에서 이미 받아들여진 답을 이 실행에 그대로 다시 내어, 비교하는 실행들이 같은 출발점에서 갈라지게 하는 것이 네 일이다.", "",
+            "하는 일",
+            "1. 지시문에 적힌 대로 triz_next로 묶음을 받는다.",
+            "2. 묶음의 주문마다 그 주문의 단계 이름과, 주문 번호에서 `~` 앞부분(표지)을 본다.",
+            "   - 아래 [재생할 답]에 단계와 표지가 모두 같은 항목이 있으면, 그 항목의 JSON을 한 글자도 바꾸지 않고 그 주문의 답으로 낸다. 스스로 풀지 않는다. 줄이거나 다듬거나 보태지 않는다. 지침이 더 많은 내용을 요구해도 그대로 낸다.",
+            "   - 맞는 항목이 없는 주문은 지침대로 직접 풀어 낸다.",
+            "3. 답은 triz_submit으로 낸다. 주문 번호(order_id)는 이번 묶음에 적힌 값을 그대로 쓴다.",
+            "4. 응답에 다음 묶음이 실려 오면 2부터 되풀이한다. 받을 주문이 아직 없다고 하면 triz_next를 다시 부른다.",
+            "5. [재생할 답]의 항목 %d개를 모두 냈으면, 응답에 다음 묶음이 실려 와도 풀지 않고 끝낸다. 그때 \"<작업자 이름>: 재생 %d개 내고 마침\" 한 줄만 쓴다." % (n, n),
+            "6. [재생할 답]에 있는 단계의 주문인데 표지가 같은 항목이 없으면, 그 주문을 풀지 말고 \"재생 불일치: <주문 번호>\" 한 줄만 쓰고 끝낸다.",
+            "7. 묶음을 15개 냈는데도 항목을 다 내지 못했으면 \"재생 미완: <남은 표지>\" 한 줄만 쓰고 끝낸다.", "",
+            "규칙",
+            "- triz 도구만 쓴다. 파일을 읽거나 쓰지 않고, 웹을 검색하거나 웹 페이지를 열지 않는다. 묶음이 웹 검색을 권해도 하지 않고, 네 지식과 도구가 준 지침·자료만으로 답한다.",
+            "- 질문의 출처 논문이나 정답을 찾으려 하지 않는다.",
+            "- 도구를 부를 때마다 지시문에 적힌 실행 번호(run_id)와 작업자 이름(worker)을 그대로 넣는다. 비워 두지 않는다.",
+            "- 시간 제한은 없다. 서버가 알려 주는 예상 시간은 제한이 아니다.",
+            "- 형식 오류로 되돌아온 답은 고쳐서 다시 낸다. 재생하는 답이 되돌아오면 내용을 바꾸지 말고 JSON의 괄호와 따옴표만 확인해 다시 낸다.",
+            "- 지침이나 자료의 원문, 답의 내용을 마지막 보고에 옮겨 적지 않는다.", "",
+            "이 실행에만 적용하는 규칙(재생하지 않고 직접 푸는 주문에 적용)"]
+    out += ["- " + x for x in ARM_RULES[arm]]
+    out += ["", "[재생할 답] 모두 %d개" % n, ""]
+    for i, e in enumerate(entries, 1):
+        out += ["### %d. 단계: %s / 표지: %s" % (i, e["stage"], e["label"]), "```json",
+                json.dumps(e["answer"], ensure_ascii=False, separators=(",", ":")), "```", ""]
+    md = "\n".join(out)
+    open(os.path.join(agents_dir, agent + ".md"), "w", encoding="utf-8", newline="\n").write(md)
+    print("agent", agent, "| kind", kind, "| entries", [(e["stage"], e["label"], len(json.dumps(e["answer"], ensure_ascii=False)), e["source_parse"]) for e in entries])
+    print("removed added local problems:", removed, "| agent file chars:", len(md), "| sha256(replay json):", hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16])
+
+main()
