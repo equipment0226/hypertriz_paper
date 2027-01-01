@@ -370,7 +370,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `CT-01/README.md`, `CT-01/partial/partial_09of20_METHOD.md`, `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 41행과 55행.
 - **다시 검증하는 방법**: `python -I evaluations/tools/cost/recompute_cost.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/tier_shares.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`.
 
-### 30. "Add the population check: review completion per run and the totals without Q-001" 2027-01-02 01:15 무렵
+### 30. `46a92b2` "Add the population check: review completion per run and the totals without Q-001" 2027-01-02 01:15 무렵
 
 - **평가 번호**: 없음(평가 모집단의 점검, 사후 분석). E-04와 표 C.3의 합계에 딸린다. 작성 도구: Claude Fable 5.2.
 - **더한 것**: `POPULATION-CHECK/`(`README.md`, `review_completion.csv`, `q001_sensitivity.csv`), `tools/population_check.py`. 고친 것: `evaluations/README.md`(안내표 한 행), 이 문서(29번 항목의 커밋 번호).
@@ -378,6 +378,16 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검과 결과**: 모집단 20건의 검토 완료율은 문항별 90.5%(Q-030)~100.0%이고 합은 1,619건 가운데 1,566건이다. Q-018은 517건 가운데 257건(49.7%)이다. 호출을 재사용한 실행은 Q-001(새 호출 608, 재사용 653)과 Q-018(6,344, 1,796)뿐이고, 모집단의 호출은 27,403 + 653 = 28,056으로 논문의 값과 같다. Q-001을 뺀 19문항은 원시 아이디어 41,228건, 최종 해법 1,511건, 완화 대응 81/123(65.9%), 엄격 대응 20/123(16.3%)이다. 20문항의 합계(43,273, 1,644, 1,565, 129, 85, 20)는 기존 기록과 같았다. `eval_privacy_check.py`는 새 폴더와 스크립트에서 발견 0건.
 - **방법이 적힌 곳**: `POPULATION-CHECK/README.md`.
 - **다시 검증하는 방법**: `python -I evaluations/tools/population_check.py . OUT` 뒤 `diff -r OUT evaluations/POPULATION-CHECK`(README.md만 한쪽에 있다고 나온다).
+
+### 31. "Add the interval of the pooled coverage with questions drawn again" 2027-01-02 01:19 무렵
+
+- **평가 번호**: 없음(E-04의 포괄률에 붙는 구간, 사후 분석). 작성 도구: Claude Fable 5.2.
+- **더한 것**: `POPULATION-CHECK/coverage_interval.csv`. 고친 것: `tools/population_check.py`(구간 계산을 더함), `POPULATION-CHECK/README.md`, `evaluations/README.md`(안내표의 그 행), 이 문서(30번 항목의 커밋 번호).
+- **왜**: 외부 검수(2027-01-01)가 채택 원안의 포괄률에 붙인 구간이 한 문항 안의 원안을 서로 독립으로 본 계산이라고 지적했다. 논문 부록에 적혀 있던 문항 단위 구간(55.6~78.2%, 6.5~25.6%)은 그 계산 기록을 이 저장소에서 찾지 못했다. 씨앗과 횟수를 고정한 계산을 남기고 논문의 값을 이 결과로 맞추었다.
+- **만든 방법**: 새 실행이나 판정은 없다. `SUMMARY-COVERAGE/summary_coverage_per_question.csv`의 20문항에서 20개를 복원추출로 200,000번 뽑아(씨앗 20270102) 대응 수의 합을 채택 원안 수의 합으로 나눈 값의 2.5%와 97.5% 분위수를 취했다. Wilson 구간은 같은 합계에 z = 1.959964로 계산했다. 명령은 `python -I evaluations/tools/population_check.py . evaluations/POPULATION-CHECK`.
+- **점검과 결과**: 완화 85/129(65.9%)는 Wilson 57.4~73.5%, 문항 단위 55.8~78.2%. 엄격 20/129(15.5%)는 Wilson 10.3~22.7%, 문항 단위 6.5~25.8%. 스크립트를 빈 폴더에 다시 돌려 `diff -r`로 같은 파일임을 확인했다. `eval_privacy_check.py`는 새 폴더와 스크립트에서 발견 0건.
+- **방법이 적힌 곳**: `POPULATION-CHECK/README.md`.
+- **다시 검증하는 방법**: 30번 항목과 같다. 찍히는 줄 가운데 `relaxed coverage 65.9%: Wilson 57.4~73.5, questions drawn again 55.8~78.2`와 `strict coverage 15.5%: Wilson 10.3~22.7, questions drawn again 6.5~25.8`이 있어야 한다.
 
 ## 다음 항목의 틀
 

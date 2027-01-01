@@ -4,16 +4,21 @@
 #     and how many were reused from an earlier run (Q-XXX/logs/run_terminal.json).
 # (2) The totals the paper reports, with and without Q-001, the one regular run that reused calls of an earlier run
 #     (evaluations/TRACK-COUNTS/per_question.csv, evaluations/SUMMARY-COVERAGE/summary_coverage_per_question.csv).
+# (3) The 95% interval of the pooled coverage of adopted reference solutions, once with the references taken as
+#     independent (Wilson) and once with whole questions drawn again with replacement (percentile bootstrap).
 import csv
 import glob
 import json
+import math
 import os
+import random
 import sys
 
 sys.dont_write_bytecode = True
 ROOT, OUT = sys.argv[1], sys.argv[2]
 OUTSIDE = {'Q-018'}                   # design example of chapter 3, not in the evaluation population
 REUSED = 'Q-001'                      # regular run that reused calls of an earlier run
+SEED, DRAWS = 20270102, 200000       # question-level bootstrap
 
 
 def read_csv(path):
@@ -69,6 +74,37 @@ def totals(label, qs):
 sens = [totals('20 regular runs', pop), totals('without ' + REUSED, [q for q in pop if q != REUSED])]
 write_csv(os.path.join(OUT, 'q001_sensitivity.csv'), sens)
 
+
+
+def wilson(k, n, z=1.959964):
+    p = k / n
+    centre = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return centre - half, centre + half
+
+
+adopted = [int(cov[q]['adopted']) for q in pop]
+assert min(adopted) > 0
+hits = {'relaxed': [int(cov[q]['full_relaxed']) for q in pop], 'strict': [int(cov[q]['full_strict']) for q in pop]}
+rng = random.Random(SEED)
+drawn = {'relaxed': [], 'strict': []}
+for _ in range(DRAWS):
+    idx = [rng.randrange(len(pop)) for _ in pop]
+    total = sum(adopted[i] for i in idx)
+    for kind in drawn:
+        drawn[kind].append(sum(hits[kind][i] for i in idx) / total)
+intervals = []
+for kind in ('relaxed', 'strict'):
+    v = sorted(drawn[kind])
+    k, n = sum(hits[kind]), sum(adopted)
+    w = wilson(k, n)
+    intervals.append({'criterion': kind, 'matched': k, 'adopted_references': n, 'pct': '%.1f' % (100 * k / n),
+                      'wilson_low_pct': '%.1f' % (100 * w[0]), 'wilson_high_pct': '%.1f' % (100 * w[1]),
+                      'question_bootstrap_low_pct': '%.1f' % (100 * v[int(0.025 * DRAWS)]),
+                      'question_bootstrap_high_pct': '%.1f' % (100 * v[int(0.975 * DRAWS) - 1]),
+                      'questions': len(pop), 'draws': DRAWS, 'seed': SEED})
+write_csv(os.path.join(OUT, 'coverage_interval.csv'), intervals)
+
 rate = {r['question']: float(r['review_completion_pct']) for r in runs}
 inside = [rate[q] for q in pop]
 print('runs read: %d (population %d, outside %d)' % (len(runs), len(pop), len(runs) - len(pop)))
@@ -88,3 +124,7 @@ for t in sens:
     print('%s: raw ideas %d, unique %d, final %d, adopted %d, relaxed %d (%s%%), strict %d (%s%%)'
           % (t['set'], t['raw_ideas'], t['unique_after_merge'], t['final_solutions'], t['adopted_references'],
              t['relaxed_matched'], t['relaxed_pct'], t['strict_matched'], t['strict_pct']))
+for t in intervals:
+    print('%s coverage %s%%: Wilson %s~%s, questions drawn again %s~%s'
+          % (t['criterion'], t['pct'], t['wilson_low_pct'], t['wilson_high_pct'],
+             t['question_bootstrap_low_pct'], t['question_bootstrap_high_pct']))
