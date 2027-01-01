@@ -5,7 +5,7 @@ Q-016 문항이 나온 원 논문이다. 2027-01-01에 출처를 열어 문제�
 | 항목 | 값 |
 |---|---|
 | 저자 | Wen, P.; Tang, Z. 외 |
-| 제목 | Research on the Optimization Model of Microstructure Evolution of Ti-Microalloyed HSLA Welded Joints Basedon the TRIZ Method |
+| 제목 | Research on the Optimization Model of Microstructure Evolution of Ti-Microalloyed HSLA Welded Joints Based on the TRIZ Method |
 | 게재지 | Materials 2026, 19(24), 5376 |
 | DOI | 10.3390/ma19245376 |
 | 원문 링크 | https://www.mdpi.com/1996-1944/19/24/5376 |
@@ -24,7 +24,7 @@ Q-016 문항이 나온 원 논문이다. 2027-01-01에 출처를 열어 문제�
 ## 평가셋과 원문의 차이
 
 - 원문의 Mn 함량은 1.43–1.45다. 평가셋 표기와 대조가 필요하다.
-- 해결안 16건은 원문의 18건에서 중복을 합친 수다.
+- 초판은 해결안 16건을 수록했다. 원안 분류 파일은 초판 1번을 S1·S6, 13번을 S9·S15로 구분한 18행이다.
 - "추가 설비 없이" 제약은 원문에서 추론한 것이다.
 - 출판사 페이지의 메타 태그는 라이선스를 by/3.0으로 적고, 본문 표기는 CC BY 4.0이다.
 

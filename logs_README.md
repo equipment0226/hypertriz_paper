@@ -7,7 +7,7 @@
 | 위치 | 내용 |
 |---|---|
 | `Q-NNN/Q-NNN_ideas.xlsx`, `Q-NNN/Q-NNN_totalreport.html` | 실행 결과: 최종 검토안 목록과 보고서 |
-| `Q-NNN/original_question_QNNN.pdf` | 문항이 나온 원 논문 (Q-011은 받지 못했다) |
+| `Q-NNN/original_question_QNNN.pdf` | 문항이 나온 원 논문 21편(Q-011 포함) |
 | `Q-NNN/original_question_source.md` | 원 논문의 서지, 접수·채택·게재일, 라이선스, 평가셋과 원문의 차이 |
 | `Q-NNN/logs/` | 실행 기록 파일 7개와 안내문 |
 | `logs_index.csv` | 문항과 실행의 대응표, 실행 종료 기록의 요약. 제외한 실행 3건도 적었다 |
