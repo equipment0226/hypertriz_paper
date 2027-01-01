@@ -356,7 +356,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `runs/README.md`, `tools/README.md`(파일의 열과 값), `AB/eligibility/eligibility.md`(시도의 선택과 제외).
 - **다시 검증하는 방법**: `eligibility.csv`에서 `condition`이 `BASE`가 아닌 35행의 `run_id`가 `runs/`의 폴더 이름 끝과 하나씩 맞는지 본다. `find evaluations/runs -path "*/answers/*" -type f | wc -l`은 4,396이다. 점검의 재실행에는 공개하지 않는 세션 기록이 필요하다.
 
-### 29. "Add the partial cost and time reference of nine CT-01 runs" 2027-01-02 00:25 무렵
+### 29. `85a504d` "Add the partial cost and time reference of nine CT-01 runs" 2027-01-02 00:25 무렵
 
 - **평가 번호**: CT-01, 부분 참고(9문항 / 계획 20문항). 작성 도구: 집계 도구와 그 시험은 Claude Opus 5.6, 집계의 실행, `tier_shares.py`, 문서와 이 항목은 Claude Fable 5.2.
 - **결정**: 저자, 2027-01-01. 시작한 9문항만 끝까지 돌리고 11문항은 시작하지 않는다. 9문항의 값을 "9문항 기준"이라는 메모와 함께 논문에 쓴다(`DEVIATIONS.md` 55행. 41행을 바꾼다).
@@ -369,6 +369,15 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **한계**: 계획한 측정의 결과가 아니라 참고값이다. 9문항은 무작위 표본이 아니고, 같은 PC에서 다른 평가 세션이 함께 돌았으며(실행별 평균으로 10분마다 10.2~13.5개), 문항마다 한 번만 실행했다. 운영 서버의 비용이 아니라 채팅 클라이언트에서 하위 에이전트를 띄운 경로의 값이고, 청구액이 아니라 기록된 토큰에 정가를 곱한 값이다. `gpt-6-luna` 열은 비어 있다(기록된 단가는 프롬프트 27만 2천 토큰 이하의 요청에만 해당하고 9건 모두에 그보다 긴 요청이 있다). 세션 기록은 공개하지 않으므로 겹친 세션 수, 기록이 없는 구간, 멈춘 작업자 수는 저장소만으로 다시 셀 수 없다.
 - **방법이 적힌 곳**: `CT-01/README.md`, `CT-01/partial/partial_09of20_METHOD.md`, `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 41행과 55행.
 - **다시 검증하는 방법**: `python -I evaluations/tools/cost/recompute_cost.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/tier_shares.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`.
+
+### 30. "Add the population check: review completion per run and the totals without Q-001" 2027-01-02 01:15 무렵
+
+- **평가 번호**: 없음(평가 모집단의 점검, 사후 분석). E-04와 표 C.3의 합계에 딸린다. 작성 도구: Claude Fable 5.2.
+- **더한 것**: `POPULATION-CHECK/`(`README.md`, `review_completion.csv`, `q001_sensitivity.csv`), `tools/population_check.py`. 고친 것: `evaluations/README.md`(안내표 한 행), 이 문서(29번 항목의 커밋 번호).
+- **만든 방법**: 새로 실행하거나 모델을 부른 것은 없다. 저장소의 `Q-XXX/logs/run_terminal.json` 21개, `TRACK-COUNTS/per_question.csv`, `SUMMARY-COVERAGE/summary_coverage_per_question.csv`를 읽어 `python -I evaluations/tools/population_check.py . evaluations/POPULATION-CHECK`로 만들었다. 2027-01-02 01:05 무렵부터 01:15 무렵까지 했다.
+- **점검과 결과**: 모집단 20건의 검토 완료율은 문항별 90.5%(Q-030)~100.0%이고 합은 1,619건 가운데 1,566건이다. Q-018은 517건 가운데 257건(49.7%)이다. 호출을 재사용한 실행은 Q-001(새 호출 608, 재사용 653)과 Q-018(6,344, 1,796)뿐이고, 모집단의 호출은 27,403 + 653 = 28,056으로 논문의 값과 같다. Q-001을 뺀 19문항은 원시 아이디어 41,228건, 최종 해법 1,511건, 완화 대응 81/123(65.9%), 엄격 대응 20/123(16.3%)이다. 20문항의 합계(43,273, 1,644, 1,565, 129, 85, 20)는 기존 기록과 같았다. `eval_privacy_check.py`는 새 폴더와 스크립트에서 발견 0건.
+- **방법이 적힌 곳**: `POPULATION-CHECK/README.md`.
+- **다시 검증하는 방법**: `python -I evaluations/tools/population_check.py . OUT` 뒤 `diff -r OUT evaluations/POPULATION-CHECK`(README.md만 한쪽에 있다고 나온다).
 
 ## 다음 항목의 틀
 

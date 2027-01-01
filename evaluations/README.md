@@ -16,6 +16,7 @@
 | [`_verification/`](_verification/README.md) | 논문에 쓰는 수치의 독립 검산(AI) | 검산 끝. 열린 항목은 그 README에 있다 |
 | [`TRACK-COUNTS/`](TRACK-COUNTS/README.md) | 운영 실행 20건과 Q-018의 트랙별·경로별 원시 아이디어 수(서버의 단계 완료 기록에서 읽음) | 집계 끝(2027-01-01). 로그 원문은 비공개 |
 | [`SUMMARY-COVERAGE/`](SUMMARY-COVERAGE/README.md) | 전체 후보 1,565건, 요약 선정안 60건, 같은 수 무작위 목록이 채택 원안 129건에 대응하는 수(사후 분석, 기존 쌍 판정을 다시 집계) | 집계 끝(2027-01-01) |
+| [`POPULATION-CHECK/`](POPULATION-CHECK/README.md) | 모집단 20건과 Q-018의 검토 완료율, 재사용 호출 수, Q-001을 뺀 합계(사후 분석, 저장소의 기록을 다시 집계) | 집계 끝(2027-01-02) |
 | [`tools/`](tools/README.md) | 수집, 점검, 재생 도구. [`ma/`](tools/ma/README.md)와 [`judge/`](tools/judge/README.md)는 평가별 도구 | 사용 중 |
 | `runs/` | 대조 실험의 워크플로 실행 기록(시도마다 폴더 하나, 35건) | 있음. 무엇을 어떻게 모았고 무엇을 가렸는지는 `runs/README.md` |
 | `AB-01/` 등 평가별 폴더(예정) | 그 평가의 실행 목록, 집계 스크립트, 결과 표 | 실행이 끝나는 대로 |
