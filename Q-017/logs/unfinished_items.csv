@@ -1,0 +1,8 @@
+﻿stage_label,reason_code,count,of
+자원과 범위 분석,worker_failed,1,4
+기능 분석,not_usable,6,
+다른 분야 해법 찾기,worker_failed,6,121
+과학효과 적용,worker_failed,1,121
+실행안 검토,worker_failed,1,121
+남은 중복 찾기,worker_failed,1,2
+예상 질문과 답,worker_failed,1,4

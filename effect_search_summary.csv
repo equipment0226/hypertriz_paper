@@ -1,0 +1,3 @@
+﻿schema,searches,searches_with_zero_results,result_count_mean,result_count_median,result_count_max,elapsed_ms_median,http_status_counts,distinct_index_versions,index_sha256_prefixes
+business,2261,0,8,8,8,31.6,"{""200"": 2261}",1,9609b87e3baeff6c
+eng,10604,0,8,8.0,8,24.9,"{""200"": 10604}",1,7ae8790cc7f8f6ed

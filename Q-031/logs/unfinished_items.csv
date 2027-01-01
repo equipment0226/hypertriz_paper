@@ -1,0 +1,9 @@
+﻿stage_label,reason_code,count,of
+기능 분석,not_usable,14,
+표준해 발상,worker_failed,1,168
+다른 분야 해법 찾기,worker_failed,20,259
+과학효과 적용,worker_failed,6,259
+심층 연구,worker_failed,3,259
+심층 연구,invalid_agent_output,1,259
+실행안 검토,worker_failed,4,255
+예상 질문과 답,worker_failed,1,4

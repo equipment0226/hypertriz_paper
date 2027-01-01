@@ -1,0 +1,367 @@
+{
+  "question_id": "Q-018",
+  "run_id": "07834edc-01c3-4011-9510-9774587e7e3b",
+  "source": "production workflow server log events, retrieved 2027-01-01",
+  "events_used": {
+    "research_worker_terminal": 2089,
+    "worker_terminal": 13
+  },
+  "api_provider_logged": [
+    "anthropic"
+  ],
+  "model_logged": [
+    "claude-haiku-4-5-20251001"
+  ],
+  "web_search_enabled_logged": [
+    "false"
+  ],
+  "late_stage_agents": [
+    {
+      "agent": "FOS Bot",
+      "stage_label_ko": "다른 분야 해법 찾기",
+      "completed": 493,
+      "failed": 31,
+      "failure_reasons": {
+        "ANTHROPIC_OUTPUT_INVALID": 27,
+        "ANTHROPIC_OUTPUT_TRUNCATED": 4
+      },
+      "elapsed_seconds_total": 70470.0,
+      "elapsed_seconds_median": 130.6,
+      "usage_logged_for_rows": 493,
+      "requests": 493,
+      "input_tokens": 9827336,
+      "output_tokens": 6671311,
+      "cache_creation_input_tokens": 184560,
+      "cache_read_input_tokens": 2090142,
+      "sources_count": 0
+    },
+    {
+      "agent": "Effect Bot",
+      "stage_label_ko": "과학효과 적용",
+      "completed": 518,
+      "failed": 6,
+      "failure_reasons": {
+        "ANTHROPIC_TOOL_PROTOCOL": 1,
+        "ANTHROPIC_OUTPUT_TRUNCATED": 4,
+        "ANTHROPIC_HTTP_ERROR": 1
+      },
+      "elapsed_seconds_total": 52966.6,
+      "elapsed_seconds_median": 94.2,
+      "usage_logged_for_rows": 518,
+      "requests": 1177,
+      "input_tokens": 54297293,
+      "output_tokens": 4813332,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "sources_count": 0
+    },
+    {
+      "agent": "Deep research1",
+      "stage_label_ko": "심층 연구",
+      "completed": 517,
+      "failed": 7,
+      "failure_reasons": {
+        "ANTHROPIC_OUTPUT_TRUNCATED": 7
+      },
+      "elapsed_seconds_total": 68519.6,
+      "elapsed_seconds_median": 120.6,
+      "usage_logged_for_rows": 517,
+      "requests": 517,
+      "input_tokens": 20464150,
+      "output_tokens": 6218274,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "sources_count": 0
+    },
+    {
+      "agent": "Solution Simulator",
+      "stage_label_ko": "실행안 검토",
+      "completed": 257,
+      "failed": 260,
+      "failure_reasons": {
+        "ANTHROPIC_OUTPUT_INVALID": 16,
+        "AGENT_OUTPUT_INVALID": 238,
+        "ANTHROPIC_OUTPUT_TRUNCATED": 6
+      },
+      "elapsed_seconds_total": 81876.6,
+      "elapsed_seconds_median": 151.2,
+      "usage_logged_for_rows": 257,
+      "requests": 257,
+      "input_tokens": 7097619,
+      "output_tokens": 3636658,
+      "cache_creation_input_tokens": 53904,
+      "cache_read_input_tokens": 3409428,
+      "sources_count": 0
+    }
+  ],
+  "idea_id_check": {
+    "ids_in_result_sheet": 257,
+    "ids_with_completed_review_in_log": 257,
+    "in_both": 257,
+    "only_in_result_sheet": [],
+    "only_in_log": [],
+    "sets_equal": true,
+    "all_sheet_ids_in_log": true,
+    "extra_completed_in_log": 0,
+    "runs_in_window_containing_all_sheet_ids": 1,
+    "unique_match": true
+  },
+  "run_started": {
+    "logged_at_utc": "2026-12-31 12:11:40.128",
+    "api_provider": "anthropic",
+    "model": "claude-haiku-4-5-20251001",
+    "web_search_enabled": false,
+    "runtime": {
+      "max_tokens": 32768,
+      "web_search_max_uses": 5,
+      "timeout_ms": 1800000
+    },
+    "agents": {
+      "1. problem redefine": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "Reader Needs": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "2. Pre-research(business)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "2. Pre-research(Eng)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "3. Research Analysis": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "3. Research Analysis1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "1. TC bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "1. TC bot1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "TC solver": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "TC solver1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "2. PC bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "2. PC bot1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "PC solver1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "PC solver": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "3. Function bot (biz)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "3. Function bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "Standard solver (biz)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "Standard solver": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "Trimming solver (biz)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "Trimming solver": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "4. Trend bot (biz)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "4. Trend bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "low"
+      },
+      "5. Known solution bot (biz)": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "5. Known solution bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "merge1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "high"
+      },
+      "FOS Bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "Effect Bot": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "Deep research1": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "high"
+      },
+      "Solution Simulator": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "high"
+      },
+      "Key Summary": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "high"
+      },
+      "Overlap Check": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      },
+      "Patent Directions": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "high"
+      },
+      "Reader Answers": {
+        "model": "claude-haiku-4-5-20251001",
+        "requested_reasoning_effort": "medium"
+      }
+    }
+  },
+  "server_source_audit": null,
+  "presentation_kept": {
+    "logged_at_utc": "2026-12-31 14:58:17.904",
+    "kept": true,
+    "links": 0,
+    "complete": true
+  },
+  "early_stage_failures": [
+    {
+      "logged_at_utc": "2026-12-31 12:38:52.033",
+      "agent": "merge1",
+      "index": 0,
+      "reason_code": "ANTHROPIC_NETWORK_ERROR",
+      "http_status": null,
+      "elapsed_ms": 61511
+    },
+    {
+      "logged_at_utc": "2026-12-31 12:43:46.786",
+      "agent": "merge1",
+      "index": 0,
+      "reason_code": "ANTHROPIC_OUTPUT_TRUNCATED",
+      "http_status": null,
+      "elapsed_ms": 357261
+    },
+    {
+      "logged_at_utc": "2026-12-31 12:56:59.443",
+      "agent": "merge1",
+      "index": 0,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 7758
+    },
+    {
+      "logged_at_utc": "2026-12-31 13:03:24.882",
+      "agent": "merge1",
+      "index": 0,
+      "reason_code": "ANTHROPIC_OUTPUT_TRUNCATED",
+      "http_status": null,
+      "elapsed_ms": 330276
+    },
+    {
+      "logged_at_utc": "2026-12-31 13:03:54.943",
+      "agent": "merge1",
+      "index": 0,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 8469
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.136",
+      "agent": "Key Summary",
+      "index": 0,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 519
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.250",
+      "agent": "Reader Answers",
+      "index": 2,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 479
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.250",
+      "agent": "Reader Answers",
+      "index": 0,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 479
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.300",
+      "agent": "Reader Answers",
+      "index": 3,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 519
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.308",
+      "agent": "Overlap Check",
+      "index": 1,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 361
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.367",
+      "agent": "Reader Answers",
+      "index": 1,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 595
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:17:24.416",
+      "agent": "Overlap Check",
+      "index": 0,
+      "reason_code": "ANTHROPIC_HTTP_ERROR",
+      "http_status": 400,
+      "elapsed_ms": 452
+    },
+    {
+      "logged_at_utc": "2026-12-31 14:23:16.742",
+      "agent": "Patent Directions",
+      "index": 0,
+      "reason_code": "ANTHROPIC_OUTPUT_TRUNCATED",
+      "http_status": null,
+      "elapsed_ms": 353207
+    }
+  ]
+}

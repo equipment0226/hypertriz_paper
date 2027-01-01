@@ -1,0 +1,11 @@
+﻿stage_label,reason_code,count,of
+모순행렬 발상,worker_failed,2,325
+기능 분석,not_usable,18,
+다른 분야 해법 찾기,worker_failed,6,173
+과학효과 적용,worker_failed,4,173
+심층 연구,worker_failed,4,173
+심층 연구,invalid_agent_output,1,173
+실행안 검토,worker_failed,5,168
+핵심 요약,worker_failed,1,1
+예상 질문과 답,worker_failed,4,4
+남은 중복 찾기,worker_failed,2,2

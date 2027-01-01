@@ -1,0 +1,23 @@
+﻿agent,calls,reused,failed,seconds,request_kb
+1. problem redefine,1,0,0,73,23
+Reader Needs,1,0,0,74,10
+2. Pre-research(Eng),3,0,0,542,76
+3. Research Analysis1,53,0,0,6131,2788
+5. Known solution bot,3,0,0,266,97
+2. PC bot1,193,0,0,6552,3212
+3. Function bot,184,0,0,10314,4582
+4. Trend bot,184,0,0,8581,4153
+1. TC bot1,216,0,0,4648,4048
+PC solver,428,0,0,17532,9089
+Trimming solver,65,0,0,1909,1925
+Standard solver,168,0,1,9661,12366
+TC solver1,216,0,0,9926,5036
+merge1,69,0,1,8381,7911
+FOS Bot,259,0,20,35599,11827
+Effect Bot,259,0,6,27138,53299
+Deep research1,259,0,4,33793,20983
+Solution Simulator,255,0,4,40103,18956
+Patent Directions,1,0,0,254,220
+Key Summary,1,0,0,84,395
+Overlap Check,2,0,0,137,747
+Reader Answers,4,0,1,451,1569

@@ -1,0 +1,9 @@
+﻿stage_label,reason_code,count,of
+물리적 모순 분류,worker_failed,1,223
+기능 분석,not_usable,48,
+트리밍 발상,worker_failed,1,73
+다른 분야 해법 찾기,worker_failed,11,202
+과학효과 적용,worker_failed,1,202
+심층 연구,worker_failed,1,202
+실행안 검토,worker_failed,3,201
+예상 질문과 답,worker_failed,2,4

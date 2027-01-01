@@ -1,0 +1,6 @@
+﻿stage_label,reason_code,count,of
+자원과 범위 분석,worker_failed,1,4
+기능 분석,not_usable,4,
+다른 분야 해법 찾기,worker_failed,2,52
+심층 연구,worker_failed,1,52
+심층 연구,invalid_agent_output,1,52

@@ -1,0 +1,87 @@
+{
+  "question_id": "Q-009",
+  "run_id": "4eedb103-97b8-4345-8ffc-dc2967e8d75c",
+  "source": "production workflow server log events, retrieved 2027-01-01",
+  "events_used": {
+    "research_worker_terminal": 242,
+    "worker_terminal": 0
+  },
+  "api_provider_logged": [
+    "anthropic"
+  ],
+  "model_logged": [],
+  "web_search_enabled_logged": [],
+  "late_stage_agents": [
+    {
+      "agent": "FOS Bot",
+      "stage_label_ko": "다른 분야 해법 찾기",
+      "completed": 54,
+      "failed": 7,
+      "failure_reasons": {
+        "not_recorded": 7
+      },
+      "elapsed_seconds_total": 8204.0,
+      "elapsed_seconds_median": 134.3
+    },
+    {
+      "agent": "Effect Bot",
+      "stage_label_ko": "과학효과 적용",
+      "completed": 61,
+      "failed": 0,
+      "failure_reasons": {},
+      "elapsed_seconds_total": 6679.7,
+      "elapsed_seconds_median": 94.5
+    },
+    {
+      "agent": "Deep research1",
+      "stage_label_ko": "심층 연구",
+      "completed": 59,
+      "failed": 2,
+      "failure_reasons": {
+        "not_recorded": 2
+      },
+      "elapsed_seconds_total": 7775.6,
+      "elapsed_seconds_median": 109.7
+    },
+    {
+      "agent": "Solution Simulator",
+      "stage_label_ko": "실행안 검토",
+      "completed": 56,
+      "failed": 3,
+      "failure_reasons": {
+        "not_recorded": 3
+      },
+      "elapsed_seconds_total": 10283.3,
+      "elapsed_seconds_median": 160.1
+    }
+  ],
+  "idea_id_check": {
+    "ids_in_result_sheet": 56,
+    "ids_with_completed_review_in_log": 56,
+    "in_both": 56,
+    "only_in_result_sheet": [],
+    "only_in_log": [],
+    "sets_equal": true,
+    "all_sheet_ids_in_log": true,
+    "extra_completed_in_log": 0,
+    "runs_in_window_containing_all_sheet_ids": 1,
+    "unique_match": true
+  },
+  "run_started": null,
+  "server_source_audit": {
+    "logged_at_utc": "2026-12-30 13:26:39.455",
+    "identifier_count": 127,
+    "stage_files_read": 7,
+    "job_files_read": 1027,
+    "skipped": 0,
+    "native_executions_inspected": 0,
+    "native_executions_unavailable": 0,
+    "web_search_calls": {},
+    "citation_records": 0,
+    "bytes_read": 14158140,
+    "ambiguous_identifiers": 24,
+    "native_audit_complete": true
+  },
+  "presentation_kept": null,
+  "early_stage_failures": []
+}

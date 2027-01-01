@@ -1,0 +1,485 @@
+﻿logged_at_utc,agent,stage_label_ko,solution_id,index,status,reason_code,http_status,attempt_count,elapsed_ms,output_count,api_provider,model,requested_reasoning_effort,thinking_budget_tokens,web_search_enabled,sources_count,requests,input_tokens,output_tokens,cache_creation_input_tokens,cache_read_input_tokens,job_id
+2026-12-30 14:05:30.566,FOS Bot,다른 분야 해법 찾기,B24-U1,11,completed,,,1,57102,1,anthropic,,,,,,,,,,,jfc16f4536c68800e83c35d36
+2026-12-30 14:05:42.044,FOS Bot,다른 분야 해법 찾기,B1-IFR1-U1,6,completed,,,1,76395,1,anthropic,,,,,,,,,,,j15a0f05ef9a0456847a41fcc
+2026-12-30 14:05:44.522,FOS Bot,다른 분야 해법 찾기,B25-IFR2-U1,36,failed,,,1,38323,0,anthropic,,,,,,,,,,,j2c5e56f3857681b5ac2429e2
+2026-12-30 14:05:58.250,FOS Bot,다른 분야 해법 찾기,S1-IFR4-U1,44,failed,,,1,40106,0,anthropic,,,,,,,,,,,j77177d705284f5ef49fb61d0
+2026-12-30 14:06:12.144,FOS Bot,다른 분야 해법 찾기,B1-IFR2-U1,12,completed,,,1,97794,1,anthropic,,,,,,,,,,,jb28dcdf3b5fcaadfe9317c7b
+2026-12-30 14:06:12.931,FOS Bot,다른 분야 해법 찾기,S4-IFR3-U1,13,completed,,,1,98561,1,anthropic,,,,,,,,,,,j1f61b9227e669b5230bc2ca4
+2026-12-30 14:06:13.144,FOS Bot,다른 분야 해법 찾기,B17-U1,18,completed,,,1,93151,1,anthropic,,,,,,,,,,,j4549eebf0c07d4b1c5ae9c2a
+2026-12-30 14:06:19.011,FOS Bot,다른 분야 해법 찾기,B1-IFR2-U2,64,failed,,,1,36450,0,anthropic,,,,,,,,,,,jac3bc8f5f91b1924da52dc3e
+2026-12-30 14:06:21.202,FOS Bot,다른 분야 해법 찾기,S1-U1,1,completed,,,1,119042,1,anthropic,,,,,,,,,,,j604b0960740f23bec836b5c4
+2026-12-30 14:06:24.312,FOS Bot,다른 분야 해법 찾기,B9-IFR1-U1,4,completed,,,1,116040,1,anthropic,,,,,,,,,,,jd28b82bcb3f72a15828d5dc9
+2026-12-30 14:06:26.108,FOS Bot,다른 분야 해법 찾기,S3-U1,5,completed,,,1,116724,1,anthropic,,,,,,,,,,,j8f1b63aa4ba3649daef64590
+2026-12-30 14:06:26.904,FOS Bot,다른 분야 해법 찾기,B14-U1,21,completed,,,1,103624,1,anthropic,,,,,,,,,,,j50fb762f23216fbb59ec3053
+2026-12-30 14:06:28.134,FOS Bot,다른 분야 해법 찾기,B9-IFR2-U2,8,completed,,,1,122290,1,anthropic,,,,,,,,,,,j81666a1c01dfcb95d2c0dcfe
+2026-12-30 14:06:29.356,FOS Bot,다른 분야 해법 찾기,B26-U3,24,completed,,,1,102242,1,anthropic,,,,,,,,,,,j86977d1b8b90031502aaf621
+2026-12-30 14:06:32.486,FOS Bot,다른 분야 해법 찾기,B17-IFR1-U2,19,completed,,,1,111946,1,anthropic,,,,,,,,,,,j78592835a1c7c6af57217fed
+2026-12-30 14:06:33.064,FOS Bot,다른 분야 해법 찾기,B26-IFR2-U1,42,completed,,,1,78478,1,anthropic,,,,,,,,,,,jf55bca3a7a3447b17c92574c
+2026-12-30 14:06:33.246,FOS Bot,다른 분야 해법 찾기,S2-IFR2-U1,9,completed,,,1,123874,1,anthropic,,,,,,,,,,,j5c139b22a8fbe54750ac67b2
+2026-12-30 14:06:37.032,FOS Bot,다른 분야 해법 찾기,B6-U1,17,completed,,,1,119345,1,anthropic,,,,,,,,,,,je5750fa0a283abd49b9229f7
+2026-12-30 14:06:37.679,FOS Bot,다른 분야 해법 찾기,B17-IFR1-U1,16,completed,,,1,120023,1,anthropic,,,,,,,,,,,j78e6c1ab07e85f427efab61e
+2026-12-30 14:06:38.084,FOS Bot,다른 분야 해법 찾기,B2-IFR1-U1,29,completed,,,1,103076,1,anthropic,,,,,,,,,,,j1b00888e150b29faaf09a325
+2026-12-30 14:06:45.408,FOS Bot,다른 분야 해법 찾기,S3-IFR1-U1,14,completed,,,1,129167,1,anthropic,,,,,,,,,,,j61251d7432d1c82bef9634e9
+2026-12-30 14:06:49.776,FOS Bot,다른 분야 해법 찾기,S1-IFR3-U2,2,completed,,,1,139612,1,anthropic,,,,,,,,,,,jaef1b7af46d6ca7fd9093913
+2026-12-30 14:06:52.586,FOS Bot,다른 분야 해법 찾기,B13-IFR2-U2,88,failed,,,1,31908,0,anthropic,,,,,,,,,,,j6951f8e3b68d6b360dc7102a
+2026-12-30 14:06:56.304,FOS Bot,다른 분야 해법 찾기,B25-U1,63,completed,,,1,74220,1,anthropic,,,,,,,,,,,jcf0e26ff2cad97096f97b8af
+2026-12-30 14:07:03.489,FOS Bot,다른 분야 해법 찾기,B9-IFR1-U2,51,completed,,,1,98369,1,anthropic,,,,,,,,,,,j8e83c5c9abfbcb565a0e7d94
+2026-12-30 14:07:05.460,FOS Bot,다른 분야 해법 찾기,B16-IFR2-U1,23,completed,,,1,138869,1,anthropic,,,,,,,,,,,j12e387872995194562fa2abe
+2026-12-30 14:07:07.598,FOS Bot,다른 분야 해법 찾기,B10-IFR1-U1,47,completed,,,1,108013,1,anthropic,,,,,,,,,,,j34b3c1d0d921216ee9f49a77
+2026-12-30 14:07:08.677,FOS Bot,다른 분야 해법 찾기,B1-IFR3-U3,53,completed,,,1,101032,1,anthropic,,,,,,,,,,,jf613bf679d18d6248e60c316
+2026-12-30 14:07:08.961,FOS Bot,다른 분야 해법 찾기,S10-IFR1-U1,52,completed,,,1,103500,1,anthropic,,,,,,,,,,,j2f5adf0c1d27a7c5dc52459d
+2026-12-30 14:07:09.567,FOS Bot,다른 분야 해법 찾기,B3-IFR2-U1,37,completed,,,1,121853,1,anthropic,,,,,,,,,,,ja2f01f3dde604fda286a7d63
+2026-12-30 14:07:11.733,FOS Bot,다른 분야 해법 찾기,S5-U1,49,completed,,,1,112077,1,anthropic,,,,,,,,,,,jdd7709eeffb8d4650fcf0cbc
+2026-12-30 14:07:12.245,FOS Bot,다른 분야 해법 찾기,S1-U2,10,completed,,,1,159077,1,anthropic,,,,,,,,,,,j04a9dd17ac5ccfed85b403a8
+2026-12-30 14:07:12.630,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U2,43,completed,,,1,117525,1,anthropic,,,,,,,,,,,j0f0fa3d72913caba0a6d588f
+2026-12-30 14:07:18.125,FOS Bot,다른 분야 해법 찾기,B17-IFR1-U3,111,failed,,,1,28348,0,anthropic,,,,,,,,,,,j88a4a4f1eb74e3ba55da9984
+2026-12-30 14:07:20.975,FOS Bot,다른 분야 해법 찾기,B28-IFR1-U1,59,completed,,,1,107939,1,anthropic,,,,,,,,,,,jb6d679388a3d2b5006e9199f
+2026-12-30 14:07:24.696,FOS Bot,다른 분야 해법 찾기,S1-U3,15,completed,,,1,167828,1,anthropic,,,,,,,,,,,j3686ad615aa656904dcfbf9c
+2026-12-30 14:07:25.721,FOS Bot,다른 분야 해법 찾기,S12-IFR1-U1,57,completed,,,1,110878,1,anthropic,,,,,,,,,,,j04f0f02c71f0008d175d4f3e
+2026-12-30 14:07:26.589,FOS Bot,다른 분야 해법 찾기,S1-IFR3-U1,0,completed,,,1,172900,1,anthropic,,,,,,,,,,,j68c363228cb118c25c5d73f5
+2026-12-30 14:07:26.989,FOS Bot,다른 분야 해법 찾기,B7-U1,46,completed,,,1,130785,1,anthropic,,,,,,,,,,,j419bc8984d094f9e5b516801
+2026-12-30 14:07:30.695,FOS Bot,다른 분야 해법 찾기,B23-U1,41,completed,,,1,141138,1,anthropic,,,,,,,,,,,j3bf6daa6cf42437c997b3276
+2026-12-30 14:07:31.892,FOS Bot,다른 분야 해법 찾기,B2-IFR1-U2,70,completed,,,1,103050,1,anthropic,,,,,,,,,,,ja1e5e2daca57cdeeea27dca4
+2026-12-30 14:07:33.907,FOS Bot,다른 분야 해법 찾기,S2-U1,45,completed,,,1,138356,1,anthropic,,,,,,,,,,,j693826e1a2ea76d26b21fad2
+2026-12-30 14:07:36.290,FOS Bot,다른 분야 해법 찾기,S3-IFR2-U1,3,completed,,,1,190780,1,anthropic,,,,,,,,,,,j1252e3765fb663f11bdf172a
+2026-12-30 14:07:37.796,FOS Bot,다른 분야 해법 찾기,S1-IFR4-U2,54,completed,,,1,129361,1,anthropic,,,,,,,,,,,jfbd34d723094cef9737936d6
+2026-12-30 14:07:40.339,FOS Bot,다른 분야 해법 찾기,B18-U1,35,completed,,,1,156646,1,anthropic,,,,,,,,,,,j79086f8f3d8a74b659070680
+2026-12-30 14:07:42.182,FOS Bot,다른 분야 해법 찾기,B14-U3,58,completed,,,1,129918,1,anthropic,,,,,,,,,,,jcec6454ccd48255f8feda1ad
+2026-12-30 14:07:44.360,FOS Bot,다른 분야 해법 찾기,B14-U2,38,completed,,,1,156055,1,anthropic,,,,,,,,,,,j42a529739831ccc8aeaf85fc
+2026-12-30 14:07:44.534,FOS Bot,다른 분야 해법 찾기,B9-IFR2-U3,62,completed,,,1,123409,1,anthropic,,,,,,,,,,,j2fc5e77c1b14957b78192e53
+2026-12-30 14:07:47.010,FOS Bot,다른 분야 해법 찾기,B30-IFR2-U4,89,completed,,,1,84391,1,anthropic,,,,,,,,,,,j7adfef9ccbd388624ecd9962
+2026-12-30 14:07:47.438,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U3,73,completed,,,1,117009,1,anthropic,,,,,,,,,,,jadcfdc54272d952d8960a8a2
+2026-12-30 14:07:48.008,FOS Bot,다른 분야 해법 찾기,S2-IFR1-U1,48,completed,,,1,148422,1,anthropic,,,,,,,,,,,jed71b73a46d60192e613923e
+2026-12-30 14:07:48.629,FOS Bot,다른 분야 해법 찾기,B13-IFR1-U1,72,completed,,,1,119298,1,anthropic,,,,,,,,,,,j82b7d1531d0ec14da590c48b
+2026-12-30 14:07:50.267,FOS Bot,다른 분야 해법 찾기,B15-U1,60,completed,,,1,134091,1,anthropic,,,,,,,,,,,ja7757196fba96007fc576b9a
+2026-12-30 14:07:50.341,FOS Bot,다른 분야 해법 찾기,B15-U3,85,completed,,,1,92179,1,anthropic,,,,,,,,,,,j746452e9df641898d32000fa
+2026-12-30 14:07:50.976,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U4,74,completed,,,1,113837,1,anthropic,,,,,,,,,,,j51f74ad7e41d90b03ccfc648
+2026-12-30 14:07:51.113,FOS Bot,다른 분야 해법 찾기,B31-U1,82,completed,,,1,98957,1,anthropic,,,,,,,,,,,j6023cf3b81a90808b68d2b7e
+2026-12-30 14:07:53.147,FOS Bot,다른 분야 해법 찾기,B30-IFR2-U3,84,completed,,,1,100049,1,anthropic,,,,,,,,,,,jadb3ad0d71473a73a9038859
+2026-12-30 14:07:53.669,FOS Bot,다른 분야 해법 찾기,B31-U2,83,completed,,,1,100696,1,anthropic,,,,,,,,,,,j87418261d3456f1944e4aae6
+2026-12-30 14:07:54.076,FOS Bot,다른 분야 해법 찾기,B32-IFR1-U1,28,completed,,,1,181793,1,anthropic,,,,,,,,,,,j5e8cd9f4c110c368174c7222
+2026-12-30 14:07:56.204,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U1,32,completed,,,1,175562,1,anthropic,,,,,,,,,,,j82ca03c9daa034a3a2d11b10
+2026-12-30 14:07:57.999,FOS Bot,다른 분야 해법 찾기,B1-IFR3-U2,34,completed,,,1,175475,1,anthropic,,,,,,,,,,,ja81a8ef4b9ab5a73cb127bc6
+2026-12-30 14:07:58.656,FOS Bot,다른 분야 해법 찾기,B30-IFR1-U1,75,completed,,,1,126471,1,anthropic,,,,,,,,,,,j376534bfb1b95ee227c4f523
+2026-12-30 14:07:59.004,FOS Bot,다른 분야 해법 찾기,S12-U1,39,completed,,,1,165814,1,anthropic,,,,,,,,,,,ja953caf9c9b73c5ecc7d3fbc
+2026-12-30 14:08:01.159,FOS Bot,다른 분야 해법 찾기,B3-U1,50,completed,,,1,151615,1,anthropic,,,,,,,,,,,j5846e8705e0ce019878cf3c8
+2026-12-30 14:08:01.408,FOS Bot,다른 분야 해법 찾기,B2-IFR2-U1,80,completed,,,1,114907,1,anthropic,,,,,,,,,,,j19cea4cace28c655d26ee470
+2026-12-30 14:08:02.243,FOS Bot,다른 분야 해법 찾기,B12-IFR1-U1,66,completed,,,1,138280,1,anthropic,,,,,,,,,,,jea44968c1be914fa6483bcdd
+2026-12-30 14:08:03.370,FOS Bot,다른 분야 해법 찾기,B26-U2,22,completed,,,1,198099,1,anthropic,,,,,,,,,,,j25d3b3c86e3637f346a0a1f0
+2026-12-30 14:08:04.245,FOS Bot,다른 분야 해법 찾기,B30-IFR2-U1,77,completed,,,1,120092,1,anthropic,,,,,,,,,,,j5bae2ae4045a9992bf98533d
+2026-12-30 14:08:04.711,FOS Bot,다른 분야 해법 찾기,B2-U1,30,completed,,,1,192643,1,anthropic,,,,,,,,,,,j34021594bc8734ad9326d0ba
+2026-12-30 14:08:07.097,FOS Bot,다른 분야 해법 찾기,B15-IFR3-U1,68,completed,,,1,142434,1,anthropic,,,,,,,,,,,j5237bfc9c48d82348e758453
+2026-12-30 14:08:08.283,FOS Bot,다른 분야 해법 찾기,B26-U4,61,completed,,,1,148734,1,anthropic,,,,,,,,,,,jde79b0f2a103c268864d36ad
+2026-12-30 14:08:09.048,FOS Bot,다른 분야 해법 찾기,B2-U2,81,completed,,,1,118647,1,anthropic,,,,,,,,,,,je37f90009952ba1620bee8f2
+2026-12-30 14:08:10.039,FOS Bot,다른 분야 해법 찾기,B11-U1,76,completed,,,1,131623,1,anthropic,,,,,,,,,,,j1cea41f353a836846a05d370
+2026-12-30 14:08:11.417,FOS Bot,다른 분야 해법 찾기,B29-IFR1-U2,94,completed,,,1,102575,1,anthropic,,,,,,,,,,,jfad0bcaa167ab8b57bfdfd53
+2026-12-30 14:08:14.778,FOS Bot,다른 분야 해법 찾기,B29-IFR2-U1,31,completed,,,1,201472,1,anthropic,,,,,,,,,,,jbc0115c9d83acfcacff7a385
+2026-12-30 14:08:17.277,FOS Bot,다른 분야 해법 찾기,B20-U1,67,completed,,,1,153131,1,anthropic,,,,,,,,,,,j338b418cd53b4a9e36c3b56d
+2026-12-30 14:08:17.498,FOS Bot,다른 분야 해법 찾기,B13-U1,103,completed,,,1,98018,1,anthropic,,,,,,,,,,,j4b36461da5f961a173300c24
+2026-12-30 14:08:18.155,FOS Bot,다른 분야 해법 찾기,B20-U2,69,completed,,,1,153610,1,anthropic,,,,,,,,,,,j55f9caf6ac1deb8274c4ec9e
+2026-12-30 14:08:19.450,FOS Bot,다른 분야 해법 찾기,S3-U2,55,completed,,,1,168965,1,anthropic,,,,,,,,,,,ja78862ad5115699e55011799
+2026-12-30 14:08:22.377,FOS Bot,다른 분야 해법 찾기,B13-U2,105,completed,,,1,101284,1,anthropic,,,,,,,,,,,j45809226c762785efa9c1341
+2026-12-30 14:08:24.310,FOS Bot,다른 분야 해법 찾기,B22-IFR2-U1,26,completed,,,1,197889,1,anthropic,,,,,,,,,,,jd2cb482e35a3bb2515d28fbe
+2026-12-30 14:08:26.382,FOS Bot,다른 분야 해법 찾기,B18-U2,97,completed,,,1,113318,1,anthropic,,,,,,,,,,,j2a11aadf713006b0eae116a7
+2026-12-30 14:08:27.502,FOS Bot,다른 분야 해법 찾기,B30-IFR1-U2,91,completed,,,1,121409,1,anthropic,,,,,,,,,,,jffeda1fa81c8f84b63bbfbe2
+2026-12-30 14:08:28.362,FOS Bot,다른 분야 해법 찾기,B1-IFR3-U1,33,completed,,,1,205727,1,anthropic,,,,,,,,,,,jd8daaf1bf5cce5e5f91d501b
+2026-12-30 14:08:30.379,FOS Bot,다른 분야 해법 찾기,B2-IFR1-U3,98,completed,,,1,117128,1,anthropic,,,,,,,,,,,j895cd827d1bd97accd19fb4e
+2026-12-30 14:08:31.526,FOS Bot,다른 분야 해법 찾기,B15-U2,71,completed,,,1,164843,1,anthropic,,,,,,,,,,,j582f70adcbdfbaa502de952d
+2026-12-30 14:08:33.814,FOS Bot,다른 분야 해법 찾기,B26-U1,20,completed,,,1,233094,1,anthropic,,,,,,,,,,,j1c487ebf8d8306821de197de
+2026-12-30 14:08:34.028,FOS Bot,다른 분야 해법 찾기,B30-U1,102,completed,,,1,116332,1,anthropic,,,,,,,,,,,jea504f3abbbcf842ada80751
+2026-12-30 14:08:34.455,FOS Bot,다른 분야 해법 찾기,B29-IFR1-U3,95,completed,,,1,124812,1,anthropic,,,,,,,,,,,j36bb768c16d01be0a5bdc427
+2026-12-30 14:08:35.418,FOS Bot,다른 분야 해법 찾기,B13-IFR2-U1,86,completed,,,1,136429,1,anthropic,,,,,,,,,,,ja286f95ff1b3de77f5e56ec0
+2026-12-30 14:08:36.128,FOS Bot,다른 분야 해법 찾기,B30-IFR3-U1,27,completed,,,1,226706,1,anthropic,,,,,,,,,,,j055cd37c19afd21a5bba11b2
+2026-12-30 14:08:36.529,FOS Bot,다른 분야 해법 찾기,B1-IFR3-U4,87,completed,,,1,135119,1,anthropic,,,,,,,,,,,jd922bebbc6c3c65ee6c1fc3e
+2026-12-30 14:08:37.412,FOS Bot,다른 분야 해법 찾기,B29-IFR3-U1,110,completed,,,1,107911,1,anthropic,,,,,,,,,,,jd4a0b1059b9fb79f9c123b70
+2026-12-30 14:08:37.992,FOS Bot,다른 분야 해법 찾기,B18-IFR3-U1,101,completed,,,1,120055,1,anthropic,,,,,,,,,,,j63da7234cc123d207edd07fa
+2026-12-30 14:08:38.039,FOS Bot,다른 분야 해법 찾기,B11-IFR1-U1,79,completed,,,1,151816,1,anthropic,,,,,,,,,,,ja292e03a6101a953a95206dd
+2026-12-30 14:08:38.564,FOS Bot,다른 분야 해법 찾기,B9-IFR2-U1,7,failed,,,1,247221,0,anthropic,,,,,,,,,,,j6e98734e523df6df7d98743c
+2026-12-30 14:08:46.280,FOS Bot,다른 분야 해법 찾기,B29-IFR2-U2,92,completed,,,1,139586,1,anthropic,,,,,,,,,,,j9cd18deeef4347e8ea6bc782
+2026-12-30 14:08:48.163,FOS Bot,다른 분야 해법 찾기,B29-U1,93,completed,,,1,139987,1,anthropic,,,,,,,,,,,j282ec06b9a7d0fdd06f2b3e0
+2026-12-30 14:08:48.540,FOS Bot,다른 분야 해법 찾기,B3-U2,108,completed,,,1,123121,1,anthropic,,,,,,,,,,,j2caba6370cec008c03837e50
+2026-12-30 14:08:56.227,FOS Bot,다른 분야 해법 찾기,B26-IFR2-U2,113,completed,,,1,119959,1,anthropic,,,,,,,,,,,j8e4df25b7a63cbaaa2d667bb
+2026-12-30 14:08:57.062,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U5,99,completed,,,1,140028,1,anthropic,,,,,,,,,,,je017e6b2030b2c7d0ceb7b19
+2026-12-30 14:09:04.032,FOS Bot,다른 분야 해법 찾기,B29-IFR1-U1,90,completed,,,1,159742,1,anthropic,,,,,,,,,,,jaa69890287ab31a842a3204f
+2026-12-30 14:09:08.282,FOS Bot,다른 분야 해법 찾기,B26-IFR1-U1,25,completed,,,1,260449,1,anthropic,,,,,,,,,,,je7662e3b213650648474e31e
+2026-12-30 14:09:11.003,FOS Bot,다른 분야 해법 찾기,B29-U2,109,completed,,,1,144817,1,anthropic,,,,,,,,,,,jf04b2d752140ee0f1759750f
+2026-12-30 14:09:13.334,FOS Bot,다른 분야 해법 찾기,B15-IFR1-U1,117,completed,,,1,127751,1,anthropic,,,,,,,,,,,j8724553ecce85105e5c23756
+2026-12-30 14:09:18.187,FOS Bot,다른 분야 해법 찾기,B22-IFR2-U2,114,completed,,,1,140416,1,anthropic,,,,,,,,,,,jd802b3731d5c15b11d5e49ea
+2026-12-30 14:09:26.506,FOS Bot,다른 분야 해법 찾기,B15-IFR2-U1,115,completed,,,1,143018,1,anthropic,,,,,,,,,,,j26a274cb583e7948355d9357
+2026-12-30 14:09:27.212,FOS Bot,다른 분야 해법 찾기,B22-U1,40,completed,,,1,257904,1,anthropic,,,,,,,,,,,j670d82b4874d8f9a85f86865
+2026-12-30 14:09:28.610,FOS Bot,다른 분야 해법 찾기,B30-IFR2-U5,96,completed,,,1,176126,1,anthropic,,,,,,,,,,,j345f83ff1940096d7aa10413
+2026-12-30 14:09:30.234,FOS Bot,다른 분야 해법 찾기,S3-U3,56,completed,,,1,239469,1,anthropic,,,,,,,,,,,j8adcbe63c9abade1a561f29d
+2026-12-30 14:09:30.628,FOS Bot,다른 분야 해법 찾기,B11-U2,107,completed,,,1,165401,1,anthropic,,,,,,,,,,,j28cbe10fea2febd85b4ecf93
+2026-12-30 14:09:30.698,FOS Bot,다른 분야 해법 찾기,B18-IFR1-U6,106,completed,,,1,166756,1,anthropic,,,,,,,,,,,jef1a20d9a0b7797eed6eee63
+2026-12-30 14:09:37.522,FOS Bot,다른 분야 해법 찾기,B13-IFR1-U2,104,completed,,,1,177200,1,anthropic,,,,,,,,,,,j309477019cbb5add055eb224
+2026-12-30 14:09:39.820,FOS Bot,다른 분야 해법 찾기,B30-IFR2-U2,78,completed,,,1,217351,1,anthropic,,,,,,,,,,,j44ae6c7eb211eb6827de723e
+2026-12-30 14:09:41.616,FOS Bot,다른 분야 해법 찾기,B15-IFR3-U2,116,completed,,,1,156214,1,anthropic,,,,,,,,,,,jec5cfffac1cf4967f8951029
+2026-12-30 14:09:43.539,FOS Bot,다른 분야 해법 찾기,B26-IFR3-U2,100,completed,,,1,185802,1,anthropic,,,,,,,,,,,jc64c2292b5eb676dbb34a2d1
+2026-12-30 14:09:53.263,FOS Bot,다른 분야 해법 찾기,B29-IFR2-U3,119,completed,,,1,164298,1,anthropic,,,,,,,,,,,j30035f08ae80ab3788faa414
+2026-12-30 14:10:06.726,FOS Bot,다른 분야 해법 찾기,B12-IFR1-U2,118,completed,,,1,179069,1,anthropic,,,,,,,,,,,j3029b995742e684fa3334beb
+2026-12-30 14:10:15.379,FOS Bot,다른 분야 해법 찾기,B26-IFR3-U1,65,completed,,,1,272218,1,anthropic,,,,,,,,,,,jb833f2b7c6fb2b3859647593
+2026-12-30 14:10:30.859,FOS Bot,다른 분야 해법 찾기,B26-U5,112,completed,,,1,218265,1,anthropic,,,,,,,,,,,jc129a91ef5d066412e1ad78b
+2026-12-30 14:11:05.581,FOS Bot,다른 분야 해법 찾기,B23-IFR1-U1,120,completed,,,1,236891,1,anthropic,,,,,,,,,,,je4539fc7509b055bdc628d0f
+2026-12-30 14:16:50.279,Effect Bot,과학효과 적용,B1-IFR2-U2,64,completed,,,1,45742,1,anthropic,,,,,,,,,,,j70947459d96d2b66acbc8489
+2026-12-30 14:16:55.802,Effect Bot,과학효과 적용,B24-U1,11,completed,,,1,55483,1,anthropic,,,,,,,,,,,j1c2d94746b86914c4cd67e98
+2026-12-30 14:16:57.070,Effect Bot,과학효과 적용,B9-IFR1-U1,4,completed,,,1,50261,1,anthropic,,,,,,,,,,,j703a584a5d1237c194efc2f9
+2026-12-30 14:17:04.203,Effect Bot,과학효과 적용,B17-U1,18,completed,,,1,60398,1,anthropic,,,,,,,,,,,jf734c0b79d59f9d2af7e2fad
+2026-12-30 14:17:15.525,Effect Bot,과학효과 적용,S4-IFR3-U1,13,completed,,,1,72732,1,anthropic,,,,,,,,,,,j197b937762921f498e5dfff8
+2026-12-30 14:17:19.562,Effect Bot,과학효과 적용,S1-U1,1,completed,,,1,74654,1,anthropic,,,,,,,,,,,jd0129582909c9c2546a7d914
+2026-12-30 14:17:19.914,Effect Bot,과학효과 적용,S3-U1,5,completed,,,1,70445,1,anthropic,,,,,,,,,,,j2fbec5cb0884b70ab697adde
+2026-12-30 14:17:21.500,Effect Bot,과학효과 적용,B26-IFR2-U1,42,completed,,,1,52935,1,anthropic,,,,,,,,,,,jb3cd144e5e5fe7d6579c9298
+2026-12-30 14:17:24.835,Effect Bot,과학효과 적용,B25-IFR2-U1,36,completed,,,1,84319,1,anthropic,,,,,,,,,,,ja3104a6239713a3c483de9f6
+2026-12-30 14:17:35.270,Effect Bot,과학효과 적용,B1-IFR1-U1,6,completed,,,1,94892,1,anthropic,,,,,,,,,,,j4ec0602f30c69d40caa0f2fa
+2026-12-30 14:17:36.794,Effect Bot,과학효과 적용,S1-IFR4-U1,44,completed,,,1,94422,1,anthropic,,,,,,,,,,,j674261450fccfedccec76c24
+2026-12-30 14:17:36.819,Effect Bot,과학효과 적용,B17-IFR1-U2,19,completed,,,1,70667,1,anthropic,,,,,,,,,,,j20073a03e4f50d00da74d29a
+2026-12-30 14:17:45.878,Effect Bot,과학효과 적용,B14-U1,21,completed,,,1,88130,1,anthropic,,,,,,,,,,,j06aad5f0f13ce0fd6f1bc45f
+2026-12-30 14:17:48.522,Effect Bot,과학효과 적용,B9-IFR1-U2,51,completed,,,1,60712,1,anthropic,,,,,,,,,,,j70859b5e6d560ad5361edd68
+2026-12-30 14:17:49.555,Effect Bot,과학효과 적용,B9-IFR2-U2,8,completed,,,1,88073,1,anthropic,,,,,,,,,,,jb092f297dac1452525c2ba91
+2026-12-30 14:17:51.035,Effect Bot,과학효과 적용,B6-U1,17,completed,,,1,71639,1,anthropic,,,,,,,,,,,j18fc9e5d6313082686875c83
+2026-12-30 14:17:51.941,Effect Bot,과학효과 적용,B13-IFR2-U2,88,completed,,,1,65838,1,anthropic,,,,,,,,,,,j339049cd34194c12cdf6dd3e
+2026-12-30 14:17:52.274,Effect Bot,과학효과 적용,S1-IFR3-U2,2,completed,,,1,66726,1,anthropic,,,,,,,,,,,j526f0cc411f3f3f520f4f786
+2026-12-30 14:17:53.079,Effect Bot,과학효과 적용,B3-IFR2-U1,37,completed,,,1,56208,1,anthropic,,,,,,,,,,,j606e9717719e89c23387796a
+2026-12-30 14:17:55.062,Effect Bot,과학효과 적용,B17-IFR1-U1,16,completed,,,1,73220,1,anthropic,,,,,,,,,,,jc1e388d835ab43fae41c6bc1
+2026-12-30 14:17:58.986,Effect Bot,과학효과 적용,B1-IFR3-U3,53,completed,,,1,63161,1,anthropic,,,,,,,,,,,j653ec4b6f18f6f2befed48c1
+2026-12-30 14:17:59.550,Effect Bot,과학효과 적용,B10-IFR1-U1,47,completed,,,1,69261,1,anthropic,,,,,,,,,,,j886a4a4e4b1c9e7577e63652
+2026-12-30 14:18:03.399,Effect Bot,과학효과 적용,B17-IFR1-U3,111,completed,,,1,59195,1,anthropic,,,,,,,,,,,j158395262f5f5d2936ee1fc4
+2026-12-30 14:18:06.767,Effect Bot,과학효과 적용,B7-U1,46,completed,,,1,57105,1,anthropic,,,,,,,,,,,j678e76d0fa91af3f8b593d8d
+2026-12-30 14:18:08.320,Effect Bot,과학효과 적용,B2-IFR1-U1,29,completed,,,1,84145,1,anthropic,,,,,,,,,,,j54899fd01094e6356d07806b
+2026-12-30 14:18:09.775,Effect Bot,과학효과 적용,B16-IFR2-U1,23,completed,,,1,81687,1,anthropic,,,,,,,,,,,j0454b92ea9908c5b1de63057
+2026-12-30 14:18:16.484,Effect Bot,과학효과 적용,B26-U3,24,completed,,,1,114859,1,anthropic,,,,,,,,,,,j9f931dc788aa6c73c3b9d436
+2026-12-30 14:18:18.462,Effect Bot,과학효과 적용,B25-U1,63,completed,,,1,92234,1,anthropic,,,,,,,,,,,jb7d5cf68bdc4fdba0ec97673
+2026-12-30 14:18:18.712,Effect Bot,과학효과 적용,B1-IFR2-U1,12,completed,,,1,135969,1,anthropic,,,,,,,,,,,ja0a7f17a73f8b0f367a76f10
+2026-12-30 14:18:18.940,Effect Bot,과학효과 적용,S3-IFR1-U1,14,completed,,,1,93902,1,anthropic,,,,,,,,,,,jddec114804ef6f959f3d552e
+2026-12-30 14:18:20.347,Effect Bot,과학효과 적용,S5-U1,49,completed,,,1,82995,1,anthropic,,,,,,,,,,,j69c2355d8a8808278a39d3a8
+2026-12-30 14:18:23.582,Effect Bot,과학효과 적용,B23-U1,41,completed,,,1,70755,1,anthropic,,,,,,,,,,,j3d4cb58c0735a7a5640adb40
+2026-12-30 14:18:25.284,Effect Bot,과학효과 적용,S12-IFR1-U1,57,completed,,,1,75893,1,anthropic,,,,,,,,,,,j9b33f3c0bbeedb269a8c6492
+2026-12-30 14:18:26.571,Effect Bot,과학효과 적용,B15-U3,85,completed,,,1,60456,1,anthropic,,,,,,,,,,,j52bd8a5a3785fac12e506b71
+2026-12-30 14:18:26.924,Effect Bot,과학효과 적용,S10-IFR1-U1,52,completed,,,1,90965,1,anthropic,,,,,,,,,,,j0a8c1bf4c15c967a43202c56
+2026-12-30 14:18:29.366,Effect Bot,과학효과 적용,B9-IFR2-U3,62,completed,,,1,65451,1,anthropic,,,,,,,,,,,j31df957e288077d0bfda6b1c
+2026-12-30 14:18:30.432,Effect Bot,과학효과 적용,S1-IFR4-U2,54,completed,,,1,70520,1,anthropic,,,,,,,,,,,j34d1eb59b0edeb1572e39f13
+2026-12-30 14:18:31.762,Effect Bot,과학효과 적용,B1-IFR3-U2,34,completed,,,1,56524,1,anthropic,,,,,,,,,,,jfbeb9e04a53546716c6c37cc
+2026-12-30 14:18:32.996,Effect Bot,과학효과 적용,S1-U3,15,completed,,,1,85510,1,anthropic,,,,,,,,,,,jae449b3d03eb9c9fbf01c381
+2026-12-30 14:18:34.380,Effect Bot,과학효과 적용,B2-IFR1-U2,70,completed,,,1,78796,1,anthropic,,,,,,,,,,,j0783781e8ae3b4959504f89b
+2026-12-30 14:18:42.966,Effect Bot,과학효과 적용,B18-IFR1-U2,43,completed,,,1,100683,1,anthropic,,,,,,,,,,,j635e06c88b75cd1f1f025b26
+2026-12-30 14:18:45.644,Effect Bot,과학효과 적용,S2-IFR2-U1,9,completed,,,1,128929,1,anthropic,,,,,,,,,,,j305f7db726c07d4ffb634391
+2026-12-30 14:18:48.851,Effect Bot,과학효과 적용,B31-U2,83,completed,,,1,76470,1,anthropic,,,,,,,,,,,j3e0f11936cb4f9bbd96f180d
+2026-12-30 14:18:50.780,Effect Bot,과학효과 적용,B2-IFR2-U1,80,completed,,,1,64929,1,anthropic,,,,,,,,,,,j1704b190578b94adc95d364d
+2026-12-30 14:18:51.655,Effect Bot,과학효과 적용,B28-IFR1-U1,59,completed,,,1,105269,1,anthropic,,,,,,,,,,,jfaae95edd11f800a6d054bd7
+2026-12-30 14:18:53.689,Effect Bot,과학효과 적용,B18-IFR1-U4,74,completed,,,1,86514,1,anthropic,,,,,,,,,,,j260da16c479618f67be237d8
+2026-12-30 14:18:56.990,Effect Bot,과학효과 적용,B13-U1,103,completed,,,1,57429,1,anthropic,,,,,,,,,,,jc761a08779becbaac1e344df
+2026-12-30 14:18:58.727,Effect Bot,과학효과 적용,S1-U2,10,completed,,,1,116421,1,anthropic,,,,,,,,,,,j86d144a02bb96a56ae6cc4b7
+2026-12-30 14:19:00.784,Effect Bot,과학효과 적용,B14-U2,38,completed,,,1,97121,1,anthropic,,,,,,,,,,,j64deb853202f87b15aef51ec
+2026-12-30 14:19:02.765,Effect Bot,과학효과 적용,B30-IFR2-U4,89,completed,,,1,98078,1,anthropic,,,,,,,,,,,j14864b765d67e717b7571afe
+2026-12-30 14:19:03.483,Effect Bot,과학효과 적용,B26-U4,61,completed,,,1,71730,1,anthropic,,,,,,,,,,,jdd0fd4abc9fda85a439c4b87
+2026-12-30 14:19:03.872,Effect Bot,과학효과 적용,S1-IFR3-U1,0,completed,,,1,114365,1,anthropic,,,,,,,,,,,jadf1be4332bc4eab0d41c869
+2026-12-30 14:19:04.836,Effect Bot,과학효과 적용,S3-IFR2-U1,3,completed,,,1,108157,1,anthropic,,,,,,,,,,,jf3ed0a09c2bc6ec3a9ecce0e
+2026-12-30 14:19:06.889,Effect Bot,과학효과 적용,B9-IFR2-U1,7,completed,,,1,42937,1,anthropic,,,,,,,,,,,jfb9115c4462e6dfe19ec60e0
+2026-12-30 14:19:07.924,Effect Bot,과학효과 적용,B31-U1,82,completed,,,1,95593,1,anthropic,,,,,,,,,,,jb47ad53784b675349f0f764d
+2026-12-30 14:19:07.924,Effect Bot,과학효과 적용,B11-U1,76,completed,,,1,74534,1,anthropic,,,,,,,,,,,j33f9c91afad0f3235d0d1fc0
+2026-12-30 14:19:11.320,Effect Bot,과학효과 적용,B20-U2,69,completed,,,1,70936,1,anthropic,,,,,,,,,,,j782a61e8a595b63b3eaaba13
+2026-12-30 14:19:11.855,Effect Bot,과학효과 적용,B30-IFR1-U1,75,completed,,,1,92070,1,anthropic,,,,,,,,,,,jed1322ed1534f9be419ee0f5
+2026-12-30 14:19:12.430,Effect Bot,과학효과 적용,B15-IFR3-U1,68,completed,,,1,81248,1,anthropic,,,,,,,,,,,jdf3490634a722bd0d826bde2
+2026-12-30 14:19:14.884,Effect Bot,과학효과 적용,B18-IFR1-U3,73,completed,,,1,109893,1,anthropic,,,,,,,,,,,j2375a7e14d02c1ac7b48daaa
+2026-12-30 14:19:15.095,Effect Bot,과학효과 적용,B29-IFR1-U2,94,completed,,,1,81206,1,anthropic,,,,,,,,,,,je03d7ee36c4af4125236cdac
+2026-12-30 14:19:16.212,Effect Bot,과학효과 적용,B12-IFR1-U1,66,completed,,,1,88178,1,anthropic,,,,,,,,,,,j81e428179f6a4244304a8917
+2026-12-30 14:19:17.529,Effect Bot,과학효과 적용,B14-U3,58,completed,,,1,114161,1,anthropic,,,,,,,,,,,jb9ed5263070ae200e132f46b
+2026-12-30 14:19:19.058,Effect Bot,과학효과 적용,S2-U1,45,completed,,,1,123506,1,anthropic,,,,,,,,,,,j76f29853b70e5892c382e706
+2026-12-30 14:19:19.095,Effect Bot,과학효과 적용,B18-U2,97,completed,,,1,72329,1,anthropic,,,,,,,,,,,ja9fa68307346754ebb67e4da
+2026-12-30 14:19:21.057,Effect Bot,과학효과 적용,S2-IFR1-U1,48,completed,,,1,115794,1,anthropic,,,,,,,,,,,j049eef91823a6b5d483c4e8f
+2026-12-30 14:19:21.057,Effect Bot,과학효과 적용,B32-IFR1-U1,28,completed,,,1,107995,1,anthropic,,,,,,,,,,,j997f1f197b691b078b082e60
+2026-12-30 14:19:21.345,Effect Bot,과학효과 적용,B13-IFR1-U1,72,completed,,,1,115921,1,anthropic,,,,,,,,,,,jfc1fb2107b518c3193c5164e
+2026-12-30 14:19:24.003,Effect Bot,과학효과 적용,B15-U1,60,completed,,,1,118492,1,anthropic,,,,,,,,,,,j628d7f3b3ecc4f6d021d6f4d
+2026-12-30 14:19:24.219,Effect Bot,과학효과 적용,B30-IFR1-U2,91,completed,,,1,75895,1,anthropic,,,,,,,,,,,j5adca0c785cb2e567e238182
+2026-12-30 14:19:25.452,Effect Bot,과학효과 적용,B18-IFR1-U1,32,completed,,,1,111537,1,anthropic,,,,,,,,,,,j024bda4862e9c78b817c11e6
+2026-12-30 14:19:28.185,Effect Bot,과학효과 적용,B29-U1,93,completed,,,1,61622,1,anthropic,,,,,,,,,,,j7c65ffb421e1e9dc3a61c0bf
+2026-12-30 14:19:28.290,Effect Bot,과학효과 적용,B18-U1,35,completed,,,1,125944,1,anthropic,,,,,,,,,,,j1e52949e0add37e4dffb5c80
+2026-12-30 14:19:29.591,Effect Bot,과학효과 적용,B13-U2,105,completed,,,1,86141,1,anthropic,,,,,,,,,,,j2f9f7784ab8f69c253821b80
+2026-12-30 14:19:30.475,Effect Bot,과학효과 적용,B29-IFR1-U3,95,completed,,,1,76836,1,anthropic,,,,,,,,,,,j17dc66a623120a30bfd55794
+2026-12-30 14:19:32.139,Effect Bot,과학효과 적용,B30-IFR2-U1,77,completed,,,1,102579,1,anthropic,,,,,,,,,,,j38de72542d9c4db1a3db71d9
+2026-12-30 14:19:33.184,Effect Bot,과학효과 적용,B30-IFR2-U3,84,completed,,,1,120893,1,anthropic,,,,,,,,,,,jd31bd133638135cb3265b612
+2026-12-30 14:19:36.174,Effect Bot,과학효과 적용,B18-IFR3-U1,101,completed,,,1,75759,1,anthropic,,,,,,,,,,,j5146a30dce9bf9bf69f06f31
+2026-12-30 14:19:38.228,Effect Bot,과학효과 적용,B3-U1,50,completed,,,1,113171,1,anthropic,,,,,,,,,,,jc4c80e1e377c8e2595bf5a47
+2026-12-30 14:19:41.187,Effect Bot,과학효과 적용,B26-U1,20,completed,,,1,88840,1,anthropic,,,,,,,,,,,jfa91f2dad314f821d3a30420
+2026-12-30 14:19:43.060,Effect Bot,과학효과 적용,B29-IFR3-U1,110,completed,,,1,84035,1,anthropic,,,,,,,,,,,j99041165ee79e9f3ea85f50f
+2026-12-30 14:19:44.212,Effect Bot,과학효과 적용,B3-U2,108,completed,,,1,77279,1,anthropic,,,,,,,,,,,j951b1a947aeacf89089c0084
+2026-12-30 14:19:48.555,Effect Bot,과학효과 적용,B15-U2,71,completed,,,1,98667,1,anthropic,,,,,,,,,,,j2e535ffda9150f122399ab53
+2026-12-30 14:19:50.109,Effect Bot,과학효과 적용,B26-IFR2-U2,113,completed,,,1,80623,1,anthropic,,,,,,,,,,,j848b1aae054885316413e593
+2026-12-30 14:19:59.273,Effect Bot,과학효과 적용,B18-IFR1-U5,99,completed,,,1,88591,1,anthropic,,,,,,,,,,,jefdf197a7e07a0033d6f7835
+2026-12-30 14:20:00.376,Effect Bot,과학효과 적용,B30-IFR3-U1,27,completed,,,1,101858,1,anthropic,,,,,,,,,,,jfd4baf926c7a928fcba2b826
+2026-12-30 14:20:01.509,Effect Bot,과학효과 적용,B29-IFR2-U1,31,completed,,,1,126774,1,anthropic,,,,,,,,,,,jf71822871a216b79f987f425
+2026-12-30 14:20:01.509,Effect Bot,과학효과 적용,B29-U2,109,completed,,,1,86582,1,anthropic,,,,,,,,,,,j245d079a9a569fb39e4fbcca
+2026-12-30 14:20:02.391,Effect Bot,과학효과 적용,S3-U2,55,completed,,,1,118942,1,anthropic,,,,,,,,,,,j2dc4c9894a5aa4a42503da02
+2026-12-30 14:20:02.788,Effect Bot,과학효과 적용,B30-U1,102,completed,,,1,109953,1,anthropic,,,,,,,,,,,j37189a4bea6294e64ec11eaf
+2026-12-30 14:20:06.766,Effect Bot,과학효과 적용,S12-U1,39,completed,,,1,144260,1,anthropic,,,,,,,,,,,j1b7f3f7426f8a548c4225e16
+2026-12-30 14:20:08.409,Effect Bot,과학효과 적용,B2-IFR1-U3,98,completed,,,1,118335,1,anthropic,,,,,,,,,,,j409e6e908cff65a3a5466876
+2026-12-30 14:20:09.461,Effect Bot,과학효과 적용,B11-IFR1-U1,79,completed,,,1,108206,1,anthropic,,,,,,,,,,,j9e2a5e56d1e310511ced811f
+2026-12-30 14:20:13.433,Effect Bot,과학효과 적용,B26-U2,22,completed,,,1,144728,1,anthropic,,,,,,,,,,,j398f119a5aa0b74f05f74c78
+2026-12-30 14:20:13.814,Effect Bot,과학효과 적용,B22-IFR2-U1,26,completed,,,1,128993,1,anthropic,,,,,,,,,,,j55ace6847820e0c8474a10f0
+2026-12-30 14:20:14.495,Effect Bot,과학효과 적용,B2-U1,30,completed,,,1,143565,1,anthropic,,,,,,,,,,,jaa099a6c6e142e8ad16e608b
+2026-12-30 14:20:14.509,Effect Bot,과학효과 적용,B13-IFR2-U1,86,completed,,,1,118029,1,anthropic,,,,,,,,,,,j5033e6db0b883574e5f243ed
+2026-12-30 14:20:14.826,Effect Bot,과학효과 적용,B15-IFR1-U1,117,completed,,,1,91862,1,anthropic,,,,,,,,,,,j5c6ec16b1ccf72b0db8e967e
+2026-12-30 14:20:15.551,Effect Bot,과학효과 적용,B22-U1,40,completed,,,1,84999,1,anthropic,,,,,,,,,,,j7f632bce4e0cc3a243223bf3
+2026-12-30 14:20:15.995,Effect Bot,과학효과 적용,B30-IFR2-U5,96,completed,,,1,84338,1,anthropic,,,,,,,,,,,j369ef572e93443a0d2754dc9
+2026-12-30 14:20:18.073,Effect Bot,과학효과 적용,B30-IFR2-U2,78,completed,,,1,79479,1,anthropic,,,,,,,,,,,jf6d1f6decb0c94e22082c9b0
+2026-12-30 14:20:25.684,Effect Bot,과학효과 적용,B15-IFR3-U2,116,completed,,,1,85195,1,anthropic,,,,,,,,,,,j2c92b5c53af53557a3fb8b47
+2026-12-30 14:20:26.134,Effect Bot,과학효과 적용,B18-IFR1-U6,106,completed,,,1,92082,1,anthropic,,,,,,,,,,,j8ff680da422a864261f0760c
+2026-12-30 14:20:27.832,Effect Bot,과학효과 적용,B26-IFR1-U1,25,completed,,,1,114832,1,anthropic,,,,,,,,,,,j35b1469017ae84d45210421c
+2026-12-30 14:20:28.709,Effect Bot,과학효과 적용,B11-U2,107,completed,,,1,95025,1,anthropic,,,,,,,,,,,j515e20a0239a508296f51857
+2026-12-30 14:20:31.644,Effect Bot,과학효과 적용,B15-IFR2-U1,115,completed,,,1,102792,1,anthropic,,,,,,,,,,,j25cb4a62a843bb808e8431cb
+2026-12-30 14:20:32.006,Effect Bot,과학효과 적용,B1-IFR3-U4,87,completed,,,1,133287,1,anthropic,,,,,,,,,,,j14c70857c71a02cd54fcd929
+2026-12-30 14:20:33.704,Effect Bot,과학효과 적용,B22-IFR2-U2,114,completed,,,1,107862,1,anthropic,,,,,,,,,,,j8cba5b1ab22fa912cbe6b2a3
+2026-12-30 14:20:44.295,Effect Bot,과학효과 적용,B29-IFR2-U2,92,completed,,,1,139301,1,anthropic,,,,,,,,,,,jd075ac67ba6803f1c1cb92b4
+2026-12-30 14:20:44.339,Effect Bot,과학효과 적용,B29-IFR1-U1,90,completed,,,1,132589,1,anthropic,,,,,,,,,,,j2f94fc0c76c30df4db4ec554
+2026-12-30 14:20:48.596,Effect Bot,과학효과 적용,B23-IFR1-U1,120,completed,,,1,97259,1,anthropic,,,,,,,,,,,jdc162ade8fce95f5c3239fc2
+2026-12-30 14:21:01.510,Effect Bot,과학효과 적용,B26-U5,112,completed,,,1,114976,1,anthropic,,,,,,,,,,,je77facc112e2ec8948a21895
+2026-12-30 14:21:06.381,Effect Bot,과학효과 적용,B12-IFR1-U2,118,completed,,,1,122885,1,anthropic,,,,,,,,,,,j8655e36be9a5c761d06cf004
+2026-12-30 14:21:07.479,Effect Bot,과학효과 적용,B26-IFR3-U1,65,completed,,,1,123340,1,anthropic,,,,,,,,,,,jadec021406413a246934e0cf
+2026-12-30 14:21:19.621,Effect Bot,과학효과 적용,B2-U2,81,completed,,,1,207339,1,anthropic,,,,,,,,,,,ja008b49cadac6dc36266bf4c
+2026-12-30 14:21:20.655,Effect Bot,과학효과 적용,S3-U3,56,completed,,,1,148324,1,anthropic,,,,,,,,,,,j06625a7dcf84e26eb2682d64
+2026-12-30 14:21:23.611,Effect Bot,과학효과 적용,B29-IFR2-U3,119,completed,,,1,140561,1,anthropic,,,,,,,,,,,jad16f4c654bb0d63c4b360a0
+2026-12-30 14:21:52.669,Effect Bot,과학효과 적용,B1-IFR3-U1,33,completed,,,1,223213,1,anthropic,,,,,,,,,,,j67f5c01839f240f522d92d59
+2026-12-30 14:22:06.818,Effect Bot,과학효과 적용,B20-U1,67,completed,,,1,247865,1,anthropic,,,,,,,,,,,jec083eb513ce7378bda5986f
+2026-12-30 14:23:02.757,Effect Bot,과학효과 적용,B13-IFR1-U2,104,failed,,,1,247634,0,anthropic,,,,,,,,,,,j8b9a9ea6a14c9ba57da187d2
+2026-12-30 14:23:21.947,Effect Bot,과학효과 적용,B26-IFR3-U2,100,completed,,,1,261345,1,anthropic,,,,,,,,,,,j4fcda96cb483c70940056372
+2026-12-30 14:26:20.843,Deep research1,심층 연구,B1-IFR2-U2,64,completed,,,1,121569,1,anthropic,,,,,,,,,,,j4a219a49062d760f1fb79adb
+2026-12-30 14:28:55.239,Deep research1,심층 연구,S3-U1,5,completed,,,1,80504,1,anthropic,,,,,,,,,,,j41d0908855828eea02d16c37
+2026-12-30 14:29:11.410,Deep research1,심층 연구,B26-IFR2-U1,42,completed,,,1,94869,1,anthropic,,,,,,,,,,,jc76427a2ef029105414274e1
+2026-12-30 14:29:14.808,Deep research1,심층 연구,B24-U1,11,completed,,,1,130150,1,anthropic,,,,,,,,,,,j43ee51c6ba8cad4db592118d
+2026-12-30 14:29:19.839,Deep research1,심층 연구,S4-IFR3-U1,13,completed,,,1,108988,1,anthropic,,,,,,,,,,,jda6e951cbbedfcb40a166e8e
+2026-12-30 14:29:19.854,Deep research1,심층 연구,B9-IFR1-U1,4,completed,,,1,124554,1,anthropic,,,,,,,,,,,jc30fda855df38226c1c49cea
+2026-12-30 14:29:34.314,Deep research1,심층 연구,B9-IFR1-U2,51,completed,,,1,77588,1,anthropic,,,,,,,,,,,j02436742310a5364806b9a53
+2026-12-30 14:29:39.661,Deep research1,심층 연구,B17-IFR1-U2,19,completed,,,1,93145,1,anthropic,,,,,,,,,,,j1d8bdc5abf72a52a2877cf3b
+2026-12-30 14:29:43.672,Deep research1,심층 연구,S1-U1,1,completed,,,1,131147,1,anthropic,,,,,,,,,,,ja58fc3f58537216eb58b78b9
+2026-12-30 14:29:44.989,Deep research1,심층 연구,B17-U1,18,completed,,,1,143786,1,anthropic,,,,,,,,,,,j2ca3dfe0be062549f2d5e4cc
+2026-12-30 14:29:50.565,Deep research1,심층 연구,B1-IFR1-U1,6,completed,,,1,112571,1,anthropic,,,,,,,,,,,jb32d7cd127c19c7705d3f728
+2026-12-30 14:30:01.884,Deep research1,심층 연구,B1-IFR3-U3,53,completed,,,1,83502,1,anthropic,,,,,,,,,,,j23c0fd5f986a2ec3f65c9e25
+2026-12-30 14:30:01.884,Deep research1,심층 연구,B25-IFR2-U1,36,completed,,,1,142883,1,anthropic,,,,,,,,,,,jc418be9d33841772bc03ad87
+2026-12-30 14:30:04.757,Deep research1,심층 연구,B26-U3,24,completed,,,1,68544,1,anthropic,,,,,,,,,,,j709c7fe3d9ca9bdf9e281306
+2026-12-30 14:30:08.069,Deep research1,심층 연구,B25-U1,63,completed,,,1,68967,1,anthropic,,,,,,,,,,,j6506193e7d5d0af4329c6aca
+2026-12-30 14:30:20.953,Deep research1,심층 연구,B9-IFR2-U2,8,completed,,,1,123812,1,anthropic,,,,,,,,,,,j158f69541f0be19d5f618889
+2026-12-30 14:30:21.230,Deep research1,심층 연구,S3-IFR1-U1,14,completed,,,1,80733,1,anthropic,,,,,,,,,,,jf20d15799f038c023c7c801f
+2026-12-30 14:30:21.518,Deep research1,심층 연구,B7-U1,46,completed,,,1,92676,1,anthropic,,,,,,,,,,,je92a14486fffac4a83a8fff7
+2026-12-30 14:30:23.393,Deep research1,심층 연구,B17-IFR1-U3,111,completed,,,1,101493,1,anthropic,,,,,,,,,,,j7162e933a1bc76e783700eba
+2026-12-30 14:30:26.308,Deep research1,심층 연구,B6-U1,17,completed,,,1,127529,1,anthropic,,,,,,,,,,,j4e5d12ceadb234a0d7063a07
+2026-12-30 14:30:26.586,Deep research1,심층 연구,B14-U1,21,completed,,,1,131406,1,anthropic,,,,,,,,,,,j192c35f5c66e931fb7d8e45b
+2026-12-30 14:30:27.114,Deep research1,심층 연구,B3-IFR2-U1,37,completed,,,1,114062,1,anthropic,,,,,,,,,,,j7c9dfee3964e7869e9403ef1
+2026-12-30 14:30:30.180,Deep research1,심층 연구,S1-IFR4-U2,54,completed,,,1,82606,1,anthropic,,,,,,,,,,,jaf6a5816351bfaf46f06c8ad
+2026-12-30 14:30:32.010,Deep research1,심층 연구,B10-IFR1-U1,47,completed,,,1,112066,1,anthropic,,,,,,,,,,,j711dbb4f3eb6f26725441e1b
+2026-12-30 14:30:33.045,Deep research1,심층 연구,B2-IFR1-U2,70,completed,,,1,82352,1,anthropic,,,,,,,,,,,j282f24d7e03c0fb67ab38933
+2026-12-30 14:30:34.348,Deep research1,심층 연구,S1-IFR4-U1,44,completed,,,1,149914,1,anthropic,,,,,,,,,,,j761d635e4f76ac80e0937d77
+2026-12-30 14:30:38.671,Deep research1,심층 연구,S10-IFR1-U1,52,completed,,,1,92936,1,anthropic,,,,,,,,,,,jdb37d77d26867fa3268c66c4
+2026-12-30 14:30:39.633,Deep research1,심층 연구,S12-IFR1-U1,57,completed,,,1,94966,1,anthropic,,,,,,,,,,,jacf6219041ce5a357a601aff
+2026-12-30 14:30:39.800,Deep research1,심층 연구,B2-IFR1-U1,29,completed,,,1,110894,1,anthropic,,,,,,,,,,,j83ad1fa74db20dbca904e89b
+2026-12-30 14:30:45.342,Deep research1,심층 연구,S1-IFR3-U1,0,completed,,,1,77313,1,anthropic,,,,,,,,,,,j74c48fbd803584bc710efdad
+2026-12-30 14:30:45.759,Deep research1,심층 연구,S1-U3,15,completed,,,1,96089,1,anthropic,,,,,,,,,,,j3619e9de7f7fc2d869ebe565
+2026-12-30 14:30:46.643,Deep research1,심층 연구,S2-IFR2-U1,9,completed,,,1,92981,1,anthropic,,,,,,,,,,,j050595a1bc0b6751e748f2e5
+2026-12-30 14:30:51.219,Deep research1,심층 연구,S1-IFR3-U2,2,completed,,,1,138023,1,anthropic,,,,,,,,,,,j5674bfcf9fec17bc94603dd1
+2026-12-30 14:31:02.849,Deep research1,심층 연구,B29-IFR1-U2,94,completed,,,1,81508,1,anthropic,,,,,,,,,,,j77252e2f0ed59da8ad60f480
+2026-12-30 14:31:04.805,Deep research1,심층 연구,B23-U1,41,completed,,,1,120544,1,anthropic,,,,,,,,,,,ja251703b102a0fae806be4a9
+2026-12-30 14:31:06.419,Deep research1,심층 연구,B9-IFR2-U3,62,completed,,,1,119641,1,anthropic,,,,,,,,,,,j253af1e2335effd254940b5f
+2026-12-30 14:31:07.478,Deep research1,심층 연구,B13-U1,103,completed,,,1,107336,1,anthropic,,,,,,,,,,,j5473acc19003e83ae9552b5f
+2026-12-30 14:31:07.478,Deep research1,심층 연구,S3-IFR2-U1,3,completed,,,1,95764,1,anthropic,,,,,,,,,,,j013daa3586852c85d4d1950a
+2026-12-30 14:31:08.517,Deep research1,심층 연구,B13-IFR2-U2,88,completed,,,1,156754,1,anthropic,,,,,,,,,,,j5718e5333c8c81540b110bd7
+2026-12-30 14:31:08.572,Deep research1,심층 연구,B18-IFR1-U3,73,completed,,,1,88906,1,anthropic,,,,,,,,,,,j6fd05a7731a88be6c061832f
+2026-12-30 14:31:09.675,Deep research1,심층 연구,B15-U3,85,completed,,,1,124566,1,anthropic,,,,,,,,,,,jc966fcf1c352532cd29592ee
+2026-12-30 14:31:21.217,Deep research1,심층 연구,S2-IFR1-U1,48,completed,,,1,91901,1,anthropic,,,,,,,,,,,j19d0a381d58f5a0afe5711aa
+2026-12-30 14:31:21.800,Deep research1,심층 연구,B15-IFR3-U1,68,completed,,,1,103037,1,anthropic,,,,,,,,,,,j91853b022c1b699bc80d0adc
+2026-12-30 14:31:24.181,Deep research1,심층 연구,B9-IFR2-U1,7,completed,,,1,112293,1,anthropic,,,,,,,,,,,j55e4183d01c99cc8e7e09432
+2026-12-30 14:31:24.673,Deep research1,심층 연구,B18-U2,97,completed,,,1,99682,1,anthropic,,,,,,,,,,,j8f45108eb40096b17aee5891
+2026-12-30 14:31:25.185,Deep research1,심층 연구,B1-IFR3-U2,34,completed,,,1,135497,1,anthropic,,,,,,,,,,,j70d1fbfdbaa1056414a46877
+2026-12-30 14:31:25.745,Deep research1,심층 연구,B30-IFR1-U1,75,completed,,,1,107166,1,anthropic,,,,,,,,,,,jd8dc29e168ade68a4d8b02e6
+2026-12-30 14:31:28.281,Deep research1,심층 연구,B18-IFR1-U4,74,completed,,,1,129856,1,anthropic,,,,,,,,,,,j3a912e67e7c5f5be8cacfc14
+2026-12-30 14:31:28.853,Deep research1,심층 연구,B2-IFR2-U1,80,completed,,,1,133959,1,anthropic,,,,,,,,,,,j44a2c9eccc8c37b0771aa847
+2026-12-30 14:31:28.853,Deep research1,심층 연구,B14-U2,38,completed,,,1,127558,1,anthropic,,,,,,,,,,,j4d4fb5628eb5cf197a8339af
+2026-12-30 14:31:31.223,Deep research1,심층 연구,B29-IFR1-U3,95,completed,,,1,86472,1,anthropic,,,,,,,,,,,j70e7cf3b177038d18c324a08
+2026-12-30 14:31:32.872,Deep research1,심층 연구,B30-IFR1-U2,91,completed,,,1,99201,1,anthropic,,,,,,,,,,,j1d4f634c69684d46c3b165d8
+2026-12-30 14:31:33.230,Deep research1,심층 연구,B13-U2,105,completed,,,1,91499,1,anthropic,,,,,,,,,,,je581f9534721500d419560d0
+2026-12-30 14:31:34.123,Deep research1,심층 연구,B28-IFR1-U1,59,completed,,,1,136856,1,anthropic,,,,,,,,,,,je0c4682b3db98462f87e3e7f
+2026-12-30 14:31:36.584,Deep research1,심층 연구,B17-IFR1-U1,16,completed,,,1,180401,1,anthropic,,,,,,,,,,,jdaa2749270e7ebba9bea05b6
+2026-12-30 14:31:37.080,Deep research1,심층 연구,B16-IFR2-U1,23,completed,,,1,165302,1,anthropic,,,,,,,,,,,ja950321532f4fac0c1b871e8
+2026-12-30 14:31:38.364,Deep research1,심층 연구,B14-U3,58,completed,,,1,114745,1,anthropic,,,,,,,,,,,jb8e3e685c067cfebbefc34b2
+2026-12-30 14:31:39.097,Deep research1,심층 연구,B31-U2,83,completed,,,1,144791,1,anthropic,,,,,,,,,,,j1dbcd39e6ff03a9fbce55791
+2026-12-30 14:31:43.210,Deep research1,심층 연구,S12-U1,39,completed,,,1,72714,1,anthropic,,,,,,,,,,,jb4f6aa208bc1ff781e20fd84
+2026-12-30 14:31:49.678,Deep research1,심층 연구,B12-IFR1-U1,66,completed,,,1,126845,1,anthropic,,,,,,,,,,,j817e25a4a87bbc43012de666
+2026-12-30 14:31:51.458,Deep research1,심층 연구,B15-IFR3-U2,116,completed,,,1,59604,1,anthropic,,,,,,,,,,,jb35842cc0c57690df20e282e
+2026-12-30 14:31:51.458,Deep research1,심층 연구,S1-U2,10,completed,,,1,150452,1,anthropic,,,,,,,,,,,j4efabcc76e591c0c22af4e8c
+2026-12-30 14:31:52.554,Deep research1,심층 연구,B13-IFR1-U1,72,completed,,,1,122195,1,anthropic,,,,,,,,,,,je9d698b1678fca880de0657f
+2026-12-30 14:31:57.545,Deep research1,심층 연구,B18-IFR1-U2,43,completed,,,1,166449,1,anthropic,,,,,,,,,,,j8acc6ad66cb16f38c7ef774e
+2026-12-30 14:31:59.815,Deep research1,심층 연구,B31-U1,82,completed,,,1,144030,1,anthropic,,,,,,,,,,,j674ea73d8c1ac8bf41c4be1a
+2026-12-30 14:31:59.845,Deep research1,심층 연구,B30-IFR2-U3,84,completed,,,1,113687,1,anthropic,,,,,,,,,,,j4359d7290aeeec181f201408
+2026-12-30 14:32:00.408,Deep research1,심층 연구,B32-IFR1-U1,28,completed,,,1,131442,1,anthropic,,,,,,,,,,,j2d8f176c9d9f621462be64db
+2026-12-30 14:32:04.387,Deep research1,심층 연구,B30-IFR2-U4,89,completed,,,1,161405,1,anthropic,,,,,,,,,,,j76edb54edbeb823c3f64ea2c
+2026-12-30 14:32:09.831,Deep research1,심층 연구,B3-U1,50,completed,,,1,121756,1,anthropic,,,,,,,,,,,j9b56cd614453a1a7d9a08115
+2026-12-30 14:32:10.059,Deep research1,심층 연구,B15-U1,60,completed,,,1,139622,1,anthropic,,,,,,,,,,,j698384534f6f072ee83d2320
+2026-12-30 14:32:11.990,Deep research1,심층 연구,B23-IFR1-U1,120,completed,,,1,39116,1,anthropic,,,,,,,,,,,j2578d10021c0fafbe15b30ac
+2026-12-30 14:32:12.619,Deep research1,심층 연구,B11-U1,76,completed,,,1,158028,1,anthropic,,,,,,,,,,,j80ef28c118fb822c27f6a5cf
+2026-12-30 14:32:14.490,Deep research1,심층 연구,B26-U4,61,completed,,,1,168710,1,anthropic,,,,,,,,,,,j3baa0be60f2a279358886eed
+2026-12-30 14:32:17.502,Deep research1,심층 연구,B11-IFR1-U1,79,completed,,,1,104294,1,anthropic,,,,,,,,,,,j716607633f24990510e9804d
+2026-12-30 14:32:20.519,Deep research1,심층 연구,B20-U2,69,completed,,,1,162127,1,anthropic,,,,,,,,,,,j0f353d33a37fc62f35e393c8
+2026-12-30 14:32:22.220,Deep research1,심층 연구,B30-IFR2-U5,96,completed,,,1,96471,1,anthropic,,,,,,,,,,,j64bae526376e7bca4318e1ea
+2026-12-30 14:32:22.596,Deep research1,심층 연구,B18-IFR1-U5,99,completed,,,1,121011,1,anthropic,,,,,,,,,,,j85a5f2ad4b41d57064c75ce4
+2026-12-30 14:32:23.042,Deep research1,심층 연구,B15-IFR1-U1,117,completed,,,1,102757,1,anthropic,,,,,,,,,,,j584b7a40eb7a2d26d0905e35
+2026-12-30 14:32:23.081,Deep research1,심층 연구,B2-U1,30,completed,,,1,103444,1,anthropic,,,,,,,,,,,j3f93d56743bbdaa1aff639e9
+2026-12-30 14:32:23.731,Deep research1,심층 연구,B22-U1,40,completed,,,1,98430,1,anthropic,,,,,,,,,,,j1db723941c9a57fb467a5507
+2026-12-30 14:32:27.102,Deep research1,심층 연구,S3-U2,55,completed,,,1,120782,1,anthropic,,,,,,,,,,,j57913ad4d291ab6f73eda965
+2026-12-30 14:32:30.583,Deep research1,심층 연구,B30-IFR2-U2,78,completed,,,1,103933,1,anthropic,,,,,,,,,,,jd77c6291c5d2d158b0823ef7
+2026-12-30 14:32:34.972,Deep research1,심층 연구,B18-U1,35,completed,,,1,153327,1,anthropic,,,,,,,,,,,jc899d2c7e219ef2d9a393097
+2026-12-30 14:32:35.658,Deep research1,심층 연구,B2-IFR1-U3,98,completed,,,1,123371,1,anthropic,,,,,,,,,,,jc52d65f020113c2bf72008be
+2026-12-30 14:32:37.688,Deep research1,심층 연구,B1-IFR2-U1,12,completed,,,1,218005,1,anthropic,,,,,,,,,,,jfe78d5e36dcee6ad0a3461a6
+2026-12-30 14:32:38.341,Deep research1,심층 연구,B22-IFR2-U1,26,completed,,,1,122439,1,anthropic,,,,,,,,,,,je12e0a29a55124f091382476
+2026-12-30 14:32:39.159,Deep research1,심층 연구,B18-IFR1-U1,32,completed,,,1,162322,1,anthropic,,,,,,,,,,,j75cb0be8f8442bab6649b16c
+2026-12-30 14:32:53.301,Deep research1,심층 연구,B1-IFR3-U4,87,completed,,,1,91489,1,anthropic,,,,,,,,,,,je1a086f42eb5c511aab6e6a7
+2026-12-30 14:32:58.641,Deep research1,심층 연구,B18-IFR1-U6,106,completed,,,1,115782,1,anthropic,,,,,,,,,,,j24b7489796f39805cf251522
+2026-12-30 14:33:04.289,Deep research1,심층 연구,B15-IFR2-U1,115,completed,,,1,103075,1,anthropic,,,,,,,,,,,ja2e2248e362d90c83cfa911f
+2026-12-30 14:33:06.355,Deep research1,심층 연구,B26-IFR2-U2,113,completed,,,1,164836,1,anthropic,,,,,,,,,,,jde2bc84150a7b25e6c77d60d
+2026-12-30 14:33:08.895,Deep research1,심층 연구,B26-IFR3-U1,65,completed,,,1,71345,1,anthropic,,,,,,,,,,,j86e483d4285204e6cdea3659
+2026-12-30 14:33:16.680,Deep research1,심층 연구,B26-U1,20,completed,,,1,187804,1,anthropic,,,,,,,,,,,j23be507259a24ef862decb8a
+2026-12-30 14:33:19.027,Deep research1,심층 연구,B30-IFR2-U1,77,completed,,,1,193270,1,anthropic,,,,,,,,,,,j196127a414ae255b115990fa
+2026-12-30 14:33:23.547,Deep research1,심층 연구,B30-IFR3-U1,27,completed,,,1,180252,1,anthropic,,,,,,,,,,,j6581bbd2ba438ea7f7b9b7a6
+2026-12-30 14:33:23.547,Deep research1,심층 연구,B29-IFR2-U1,31,completed,,,1,177698,1,anthropic,,,,,,,,,,,j5e5b54c6163351d046c6418f
+2026-12-30 14:33:26.797,Deep research1,심층 연구,S5-U1,49,completed,,,1,264987,1,anthropic,,,,,,,,,,,j9a499784acb96a5ad327eb7c
+2026-12-30 14:33:26.943,Deep research1,심층 연구,B26-U2,22,completed,,,1,172334,1,anthropic,,,,,,,,,,,jbd184f8b9537e6b3594ba513
+2026-12-30 14:33:27.567,Deep research1,심층 연구,B29-IFR3-U1,110,completed,,,1,193552,1,anthropic,,,,,,,,,,,j31dad9f63ad05b64533a7444
+2026-12-30 14:33:30.616,Deep research1,심층 연구,B29-IFR1-U1,90,completed,,,1,122149,1,anthropic,,,,,,,,,,,j6db99b38adb5a21663c1e8e7
+2026-12-30 14:33:33.762,Deep research1,심층 연구,S3-U3,56,completed,,,1,71538,1,anthropic,,,,,,,,,,,j673d6e0bbdb84c43bcf139b2
+2026-12-30 14:33:34.696,Deep research1,심층 연구,B29-U2,109,completed,,,1,191020,1,anthropic,,,,,,,,,,,j4c90681c43327ae847f79d3f
+2026-12-30 14:33:36.711,Deep research1,심층 연구,B12-IFR1-U2,118,completed,,,1,103910,1,anthropic,,,,,,,,,,,jd475eade83f23383e41d3565
+2026-12-30 14:33:37.674,Deep research1,심층 연구,B11-U2,107,completed,,,1,150438,1,anthropic,,,,,,,,,,,j7913d4a5ac2534e18fb96b2d
+2026-12-30 14:33:42.135,Deep research1,심층 연구,B29-IFR2-U2,92,completed,,,1,133895,1,anthropic,,,,,,,,,,,j9b1f7a4e26dfc1f2c0963eb1
+2026-12-30 14:33:45.001,Deep research1,심층 연구,B26-IFR1-U1,25,completed,,,1,160262,1,anthropic,,,,,,,,,,,j360ea3536f069012649e9d86
+2026-12-30 14:33:52.485,Deep research1,심층 연구,B29-IFR2-U3,119,completed,,,1,88748,1,anthropic,,,,,,,,,,,je80970902c45499c3c1e63b6
+2026-12-30 14:33:58.398,Deep research1,심층 연구,B2-U2,81,completed,,,1,100684,1,anthropic,,,,,,,,,,,j4104122f3fec446f8984aa08
+2026-12-30 14:34:01.363,Deep research1,심층 연구,B15-U2,71,completed,,,1,220518,1,anthropic,,,,,,,,,,,j79b9ac45e216c3257ff327b3
+2026-12-30 14:34:06.527,Deep research1,심층 연구,B18-IFR3-U1,101,completed,,,1,238625,1,anthropic,,,,,,,,,,,j5b14dc848da72d3ceb8e3c66
+2026-12-30 14:34:13.984,Deep research1,심층 연구,B13-IFR2-U1,86,completed,,,1,214180,1,anthropic,,,,,,,,,,,j20d30800fbd001a74a929d36
+2026-12-30 14:34:16.111,Deep research1,심층 연구,B29-U1,93,completed,,,1,255850,1,anthropic,,,,,,,,,,,j802ee8d9d8830b45d34fa8cd
+2026-12-30 14:34:21.112,Deep research1,심층 연구,B26-U5,112,completed,,,1,149884,1,anthropic,,,,,,,,,,,ja2b8d969e08a8bacd8837ddb
+2026-12-30 14:34:32.672,Deep research1,심층 연구,B3-U2,108,completed,,,1,257222,1,anthropic,,,,,,,,,,,ja3f11b8d3dac361a6084eb00
+2026-12-30 14:34:51.179,Deep research1,심층 연구,B20-U1,67,completed,,,1,100650,1,anthropic,,,,,,,,,,,jd46f9225d89ae670cad722c0
+2026-12-30 14:34:56.419,Deep research1,심층 연구,S2-U1,45,completed,,,1,312127,1,anthropic,,,,,,,,,,,j645019ab72d9e54eb8dd8579
+2026-12-30 14:35:13.640,Deep research1,심층 연구,B30-U1,102,completed,,,1,287063,1,anthropic,,,,,,,,,,,jd6ae796fdfb88a1471f0c2d4
+2026-12-30 14:35:20.398,Deep research1,심층 연구,B13-IFR1-U2,104,completed,,,1,79862,1,anthropic,,,,,,,,,,,jeb96f7232eee0d72181f2671
+2026-12-30 14:35:44.540,Deep research1,심층 연구,B1-IFR3-U1,33,completed,,,1,165912,1,anthropic,,,,,,,,,,,j79bb31abaf36dc3250e02228
+2026-12-30 14:36:17.271,Deep research1,심층 연구,B22-IFR2-U2,114,completed,,,1,293445,1,anthropic,,,,,,,,,,,jac1563caaaddf7c1b0ea77a8
+2026-12-30 14:36:36.730,Deep research1,심층 연구,B26-IFR3-U2,100,completed,,,1,142772,1,anthropic,,,,,,,,,,,ja4731f79fb139ca10f9abc05
+2026-12-30 14:49:05.462,Solution Simulator,실행안 검토,S1-IFR3-U2,2,completed,,,1,99213,1,anthropic,,,,,,,,,,,jc037d9de853b466b7c768170
+2026-12-30 14:49:05.582,Solution Simulator,실행안 검토,B9-IFR1-U1,4,completed,,,1,103008,1,anthropic,,,,,,,,,,,jd1788ba29abc453b7e6b1e99
+2026-12-30 14:49:18.334,Solution Simulator,실행안 검토,B9-IFR2-U2,8,completed,,,1,94979,1,anthropic,,,,,,,,,,,j4480359d74a9c7e690abeee2
+2026-12-30 14:49:19.245,Solution Simulator,실행안 검토,S3-IFR1-U1,14,completed,,,1,81682,1,anthropic,,,,,,,,,,,j7e9ca717c87b2683c77a2ac3
+2026-12-30 14:49:20.131,Solution Simulator,실행안 검토,S1-IFR3-U1,0,completed,,,1,114023,1,anthropic,,,,,,,,,,,j9e2fd6a5791092dbacb619e4
+2026-12-30 14:49:37.992,Solution Simulator,실행안 검토,S1-U3,15,completed,,,1,89873,1,anthropic,,,,,,,,,,,j3ad2145c9b2ad1a8cc3f79a2
+2026-12-30 14:49:47.497,Solution Simulator,실행안 검토,B17-IFR1-U1,16,completed,,,1,79833,1,anthropic,,,,,,,,,,,jfd2e80dd8946b76d0425337b
+2026-12-30 14:49:53.038,Solution Simulator,실행안 검토,S1-U1,1,completed,,,1,162108,1,anthropic,,,,,,,,,,,j126a3757f780c90c029b3dc7
+2026-12-30 14:49:56.595,Solution Simulator,실행안 검토,S1-U2,10,completed,,,1,146993,1,anthropic,,,,,,,,,,,je2b9d4a599c404a63c1e7e2f
+2026-12-30 14:50:16.912,Solution Simulator,실행안 검토,B17-IFR1-U2,19,completed,,,1,114065,1,anthropic,,,,,,,,,,,j36d29e7a7505572fe8f569b7
+2026-12-30 14:50:30.152,Solution Simulator,실행안 검토,B14-U1,21,completed,,,1,113600,1,anthropic,,,,,,,,,,,je0ab6d93f2c5b51a4fcdbcf4
+2026-12-30 14:50:30.711,Solution Simulator,실행안 검토,B26-U1,20,completed,,,1,117103,1,anthropic,,,,,,,,,,,jf325e9fbbad60203ce90eec1
+2026-12-30 14:50:33.237,Solution Simulator,실행안 검토,B6-U1,17,completed,,,1,138852,1,anthropic,,,,,,,,,,,j3c5f00d79c3f7f771725997c
+2026-12-30 14:50:40.003,Solution Simulator,실행안 검토,B1-IFR1-U1,6,completed,,,1,122570,1,anthropic,,,,,,,,,,,jf470fb8cb2f764dfd4182010
+2026-12-30 14:50:41.891,Solution Simulator,실행안 검토,S2-IFR2-U1,9,completed,,,1,142962,1,anthropic,,,,,,,,,,,je5c172c26effef27fcdc0d88
+2026-12-30 14:50:42.862,Solution Simulator,실행안 검토,S4-IFR3-U1,13,completed,,,1,163716,1,anthropic,,,,,,,,,,,je62620057dbe023a3af2ab47
+2026-12-30 14:50:44.596,Solution Simulator,실행안 검토,B1-IFR3-U1,33,completed,,,1,106914,1,anthropic,,,,,,,,,,,ja5a4e3d52607db16916c216b
+2026-12-30 14:50:44.596,Solution Simulator,실행안 검토,B1-IFR2-U1,12,completed,,,1,180695,1,anthropic,,,,,,,,,,,jaf9dcb7acb0a9c59ddab76b9
+2026-12-30 14:50:45.613,Solution Simulator,실행안 검토,B18-U1,35,completed,,,1,99983,1,anthropic,,,,,,,,,,,jef957a03a3f065a304105403
+2026-12-30 14:50:46.735,Solution Simulator,실행안 검토,B17-U1,18,completed,,,1,150399,1,anthropic,,,,,,,,,,,j22bff4e44b82a4f32e0bacee
+2026-12-30 14:50:51.129,Solution Simulator,실행안 검토,S3-U1,5,completed,,,1,86013,1,anthropic,,,,,,,,,,,j2c7b74f5612b25be8700b5f8
+2026-12-30 14:50:51.395,Solution Simulator,실행안 검토,B3-IFR2-U1,37,completed,,,1,103525,1,anthropic,,,,,,,,,,,jc7633b8f642c956c70b2b341
+2026-12-30 14:50:57.279,Solution Simulator,실행안 검토,B30-IFR3-U1,27,completed,,,1,129833,1,anthropic,,,,,,,,,,,jbe04d027e600139e025a35d8
+2026-12-30 14:51:01.325,Solution Simulator,실행안 검토,B24-U1,11,completed,,,1,185959,1,anthropic,,,,,,,,,,,jaa3f1a421fdb5a31c40b2811
+2026-12-30 14:51:03.447,Solution Simulator,실행안 검토,B26-IFR2-U1,42,completed,,,1,103365,1,anthropic,,,,,,,,,,,j2ab5a27bfa55053998132dd1
+2026-12-30 14:51:05.929,Solution Simulator,실행안 검토,S2-IFR1-U1,48,completed,,,1,78647,1,anthropic,,,,,,,,,,,j674c4351ff0641884b4918f1
+2026-12-30 14:51:09.112,Solution Simulator,실행안 검토,B18-IFR1-U1,32,completed,,,1,117664,1,anthropic,,,,,,,,,,,j954bc4a68df9ccb3830fa0fe
+2026-12-30 14:51:24.063,Solution Simulator,실행안 검토,B9-IFR1-U2,51,completed,,,1,91991,1,anthropic,,,,,,,,,,,j6b97cc6c4d1f16b52b5f66f6
+2026-12-30 14:51:24.989,Solution Simulator,실행안 검토,B23-U1,41,completed,,,1,125686,1,anthropic,,,,,,,,,,,j69c5cf1f22bb9462e4ce6d4f
+2026-12-30 14:51:26.082,Solution Simulator,실행안 검토,B22-IFR2-U1,26,completed,,,1,166836,1,anthropic,,,,,,,,,,,jfc1162cea0167db359478820
+2026-12-30 14:51:26.456,Solution Simulator,실행안 검토,B32-IFR1-U1,28,completed,,,1,152124,1,anthropic,,,,,,,,,,,j2492148f73669f079c805c96
+2026-12-30 14:51:28.521,Solution Simulator,실행안 검토,S1-IFR4-U2,54,completed,,,1,95484,1,anthropic,,,,,,,,,,,j4a188622e4b6e950b8ad842d
+2026-12-30 14:51:28.541,Solution Simulator,실행안 검토,B22-U1,40,completed,,,1,130205,1,anthropic,,,,,,,,,,,j4a8f07a7860923e8ac965f5f
+2026-12-30 14:51:29.306,Solution Simulator,실행안 검토,B1-IFR3-U2,34,completed,,,1,144620,1,anthropic,,,,,,,,,,,j6c12d4d42e3cb836e1eb7d4e
+2026-12-30 14:51:35.560,Solution Simulator,실행안 검토,S1-IFR4-U1,44,completed,,,1,128560,1,anthropic,,,,,,,,,,,j71fb718ef63d3cb2e0721658
+2026-12-30 14:51:36.539,Solution Simulator,실행안 검토,S12-U1,39,completed,,,1,138595,1,anthropic,,,,,,,,,,,j0aad1862b3ee2f5cdcad0e82
+2026-12-30 14:51:38.517,Solution Simulator,실행안 검토,B16-IFR2-U1,23,completed,,,1,179541,1,anthropic,,,,,,,,,,,j84cfc7fd707ff36a1a2fe791
+2026-12-30 14:51:45.588,Solution Simulator,실행안 검토,B9-IFR2-U1,7,completed,,,1,189454,1,anthropic,,,,,,,,,,,j3b51dce0ba2b873693c214a2
+2026-12-30 14:51:49.273,Solution Simulator,실행안 검토,S3-IFR2-U1,3,completed,,,1,198303,1,anthropic,,,,,,,,,,,j443f94ee4907523ebc02d4c3
+2026-12-30 14:51:55.731,Solution Simulator,실행안 검토,S3-U2,55,completed,,,1,119174,1,anthropic,,,,,,,,,,,j2430092e8181de457b9be47d
+2026-12-30 14:51:59.104,Solution Simulator,실행안 검토,S12-IFR1-U1,57,completed,,,1,106819,1,anthropic,,,,,,,,,,,j7c03d98d06c21a2316eaef3b
+2026-12-30 14:51:59.787,Solution Simulator,실행안 검토,B2-U1,30,completed,,,1,182737,1,anthropic,,,,,,,,,,,j7cfd7bfacc4f99c668693fd6
+2026-12-30 14:52:00.975,Solution Simulator,실행안 검토,S3-U3,56,completed,,,1,119228,1,anthropic,,,,,,,,,,,jfe04aa9a15e00a50a2fe9ef7
+2026-12-30 14:52:02.801,Solution Simulator,실행안 검토,B15-U1,60,completed,,,1,92612,1,anthropic,,,,,,,,,,,j2d2026e449963503c4e10ddb
+2026-12-30 14:52:08.862,Solution Simulator,실행안 검토,B25-IFR2-U1,36,completed,,,1,183160,1,anthropic,,,,,,,,,,,j2c4795562778b9704ea87e65
+2026-12-30 14:52:09.957,Solution Simulator,실행안 검토,B9-IFR2-U3,62,completed,,,1,96570,1,anthropic,,,,,,,,,,,ja23921d736a2c22c4386ba2a
+2026-12-30 14:52:10.253,Solution Simulator,실행안 검토,B29-IFR2-U1,31,completed,,,1,192995,1,anthropic,,,,,,,,,,,j2ffbad9bf479e5a60d32e7eb
+2026-12-30 14:52:11.263,Solution Simulator,실행안 검토,B13-IFR1-U1,72,completed,,,1,80551,1,anthropic,,,,,,,,,,,jd66fe70b27d418f9524f63db
+2026-12-30 14:52:12.581,Solution Simulator,실행안 검토,B20-U2,69,completed,,,1,87098,1,anthropic,,,,,,,,,,,j0ee33a95e4e0192b669dac2e
+2026-12-30 14:52:18.512,Solution Simulator,실행안 검토,B14-U2,38,completed,,,1,183923,1,anthropic,,,,,,,,,,,j78856b68dbb6c8720473b9ca
+2026-12-30 14:52:18.702,Solution Simulator,실행안 검토,B26-U4,61,completed,,,1,107986,1,anthropic,,,,,,,,,,,j82f9322b461395345984e3fe
+2026-12-30 14:52:22.393,Solution Simulator,실행안 검토,B11-U1,76,completed,,,1,81267,1,anthropic,,,,,,,,,,,j356fe2066f0984e58a452ccd
+2026-12-30 14:52:22.726,Solution Simulator,실행안 검토,B12-IFR1-U1,66,completed,,,1,99880,1,anthropic,,,,,,,,,,,j4fceba2d6a78218adc00b23b
+2026-12-30 14:52:25.730,Solution Simulator,실행안 검토,B28-IFR1-U1,59,completed,,,1,118672,1,anthropic,,,,,,,,,,,jd21404c6e58f766791ea7acb
+2026-12-30 14:52:28.209,Solution Simulator,실행안 검토,B18-IFR1-U2,43,completed,,,1,187749,1,anthropic,,,,,,,,,,,jee966d30a67075ef9d2cc6ee
+2026-12-30 14:52:33.567,Solution Simulator,실행안 검토,B25-U1,63,completed,,,1,115663,1,anthropic,,,,,,,,,,,jf40acd2d4e412bdff8a3e395
+2026-12-30 14:52:35.679,Solution Simulator,실행안 검토,S10-IFR1-U1,52,completed,,,1,158369,1,anthropic,,,,,,,,,,,j547ced1a66633c63197008f3
+2026-12-30 14:52:37.694,Solution Simulator,실행안 검토,B2-IFR2-U1,80,completed,,,1,68266,1,anthropic,,,,,,,,,,,j084114902388a9282b55494a
+2026-12-30 14:52:37.706,Solution Simulator,실행안 검토,B20-U1,67,completed,,,1,113220,1,anthropic,,,,,,,,,,,jac264c487a2d6dcad1ed3d10
+2026-12-30 14:52:43.819,Solution Simulator,실행안 검토,B26-U2,22,completed,,,1,112236,1,anthropic,,,,,,,,,,,j4dc0d67783ea5b5c77582922
+2026-12-30 14:52:44.820,Solution Simulator,실행안 검토,B2-IFR1-U1,29,completed,,,1,236637,1,anthropic,,,,,,,,,,,j0e42b52ce5926f42887a347b
+2026-12-30 14:52:48.751,Solution Simulator,실행안 검토,B10-IFR1-U1,47,completed,,,1,190922,1,anthropic,,,,,,,,,,,jaf99cd0cfcad91b1835d6831
+2026-12-30 14:52:48.759,Solution Simulator,실행안 검토,B30-IFR2-U2,78,completed,,,1,99644,1,anthropic,,,,,,,,,,,j5de61d8da0e52cce7c6cee53
+2026-12-30 14:52:54.041,Solution Simulator,실행안 검토,B2-IFR1-U2,70,completed,,,1,127283,1,anthropic,,,,,,,,,,,j0c8cf31bc959a6ed5e6c5f09
+2026-12-30 14:53:03.103,Solution Simulator,실행안 검토,B18-IFR1-U5,99,completed,,,1,40403,1,anthropic,,,,,,,,,,,j22fd4f06d6432eadd2c150a1
+2026-12-30 14:53:04.563,Solution Simulator,실행안 검토,B26-IFR3-U1,65,completed,,,1,144561,1,anthropic,,,,,,,,,,,j0a890050d17ae361ea33fa2a
+2026-12-30 14:53:11.114,Solution Simulator,실행안 검토,B1-IFR3-U3,53,completed,,,1,194056,1,anthropic,,,,,,,,,,,jb0dd2f62ae2460a293a4dcc3
+2026-12-30 14:53:14.655,Solution Simulator,실행안 검토,B18-IFR1-U4,74,completed,,,1,131204,1,anthropic,,,,,,,,,,,ja174278268719b72edf7faa5
+2026-12-30 14:53:18.871,Solution Simulator,실행안 검토,B15-U3,85,completed,,,1,102329,1,anthropic,,,,,,,,,,,j03eb88f21f756101b101c3c1
+2026-12-30 14:53:19.530,Solution Simulator,실행안 검토,B14-U3,58,completed,,,1,182760,1,anthropic,,,,,,,,,,,j63509fba5d6938cb11e634fe
+2026-12-30 14:53:31.830,Solution Simulator,실행안 검토,B18-IFR1-U3,73,completed,,,1,154546,1,anthropic,,,,,,,,,,,j3af50811c9ea3ba36ae0bb02
+2026-12-30 14:53:32.234,Solution Simulator,실행안 검토,B3-U1,50,completed,,,1,224621,1,anthropic,,,,,,,,,,,jf357c26435e027b19d51c48f
+2026-12-30 14:53:35.766,Solution Simulator,실행안 검토,B1-IFR3-U4,87,completed,,,1,110361,1,anthropic,,,,,,,,,,,j78a3efe876c88d99d88314c3
+2026-12-30 14:53:37.744,Solution Simulator,실행안 검토,B13-IFR2-U2,88,completed,,,1,108406,1,anthropic,,,,,,,,,,,j385c258a2849915363fa4c9a
+2026-12-30 14:53:37.744,Solution Simulator,실행안 검토,B11-IFR1-U1,79,completed,,,1,133399,1,anthropic,,,,,,,,,,,j466b1d556266c37fe5ffad31
+2026-12-30 14:53:42.519,Solution Simulator,실행안 검토,B30-IFR2-U3,84,completed,,,1,126908,1,anthropic,,,,,,,,,,,j33604df943585fc61833a9e0
+2026-12-30 14:53:51.183,Solution Simulator,실행안 검토,B26-IFR3-U2,100,completed,,,1,99852,1,anthropic,,,,,,,,,,,jac3b2cb028879e3931324e5c
+2026-12-30 14:53:51.616,Solution Simulator,실행안 검토,B23-IFR1-U1,120,completed,,,1,36957,1,anthropic,,,,,,,,,,,jd32f6d3be66ba89ec502d63f
+2026-12-30 14:53:52.218,Solution Simulator,실행안 검토,B18-IFR3-U1,101,completed,,,1,99459,1,anthropic,,,,,,,,,,,j7795a8d6f27b75a7e902278b
+2026-12-30 14:53:52.218,Solution Simulator,실행안 검토,B30-IFR2-U5,96,completed,,,1,103236,1,anthropic,,,,,,,,,,,j81195554567a3d1688c7966a
+2026-12-30 14:53:54.831,Solution Simulator,실행안 검토,B2-U2,81,completed,,,1,148756,1,anthropic,,,,,,,,,,,j2a78777558cf35eaa2c30f4e
+2026-12-30 14:53:56.792,Solution Simulator,실행안 검토,B31-U1,82,completed,,,1,150345,1,anthropic,,,,,,,,,,,jbb752bad1cc4b9057663f76a
+2026-12-30 14:53:57.334,Solution Simulator,실행안 검토,B30-IFR2-U1,77,completed,,,1,171160,1,anthropic,,,,,,,,,,,j2c5043bd4628466c5e39638e
+2026-12-30 14:53:59.880,Solution Simulator,실행안 검토,B29-IFR2-U2,92,completed,,,1,120087,1,anthropic,,,,,,,,,,,jac5f5e3c1f458959b000dc6f
+2026-12-30 14:54:04.785,Solution Simulator,실행안 검토,B29-IFR1-U1,90,completed,,,1,129319,1,anthropic,,,,,,,,,,,jac05e2b3b290be6efb3dc1c2
+2026-12-30 14:54:06.844,Solution Simulator,실행안 검토,B2-IFR1-U3,98,completed,,,1,116593,1,anthropic,,,,,,,,,,,jdd88f90c047c8ac13a616041
+2026-12-30 14:54:10.555,Solution Simulator,실행안 검토,B26-IFR1-U1,25,failed,,,1,325968,0,anthropic,,,,,,,,,,,jcf23794f0185928627ea937a
+2026-12-30 14:54:10.870,Solution Simulator,실행안 검토,B29-IFR1-U3,95,completed,,,1,128109,1,anthropic,,,,,,,,,,,je1c85d3c96dbd1738812e0cf
+2026-12-30 14:54:15.962,Solution Simulator,실행안 검토,S5-U1,49,completed,,,1,277946,1,anthropic,,,,,,,,,,,j9a100129b792fb3c30abfde3
+2026-12-30 14:54:17.263,Solution Simulator,실행안 검토,B18-U2,97,completed,,,1,127508,1,anthropic,,,,,,,,,,,j7bceeda605f0ef38f4b442c0
+2026-12-30 14:54:23.829,Solution Simulator,실행안 검토,B13-IFR2-U1,86,completed,,,1,165477,1,anthropic,,,,,,,,,,,j167794e48d9289fcd2c09f3e
+2026-12-30 14:54:25.330,Solution Simulator,실행안 검토,B18-IFR1-U6,106,completed,,,1,117447,1,anthropic,,,,,,,,,,,j6a16b52115e2f4d90bf1eccd
+2026-12-30 14:54:27.792,Solution Simulator,실행안 검토,B1-IFR2-U2,64,completed,,,1,226020,1,anthropic,,,,,,,,,,,jb3ea9eed1d85484ef6aa4caf
+2026-12-30 14:54:34.880,Solution Simulator,실행안 검토,B29-IFR3-U1,110,completed,,,1,117312,1,anthropic,,,,,,,,,,,j9369b1582c44bd8c6f5a699c
+2026-12-30 14:54:39.158,Solution Simulator,실행안 검토,B26-U3,24,completed,,,1,140459,1,anthropic,,,,,,,,,,,j21c846ab666e9d7b754a543b
+2026-12-30 14:54:41.841,Solution Simulator,실행안 검토,B30-IFR2-U4,89,completed,,,1,170066,1,anthropic,,,,,,,,,,,j097e61f8a413b1852a8895ca
+2026-12-30 14:54:42.957,Solution Simulator,실행안 검토,B31-U2,83,completed,,,1,194411,1,anthropic,,,,,,,,,,,j5c437b5794d46d7b8d0a5085
+2026-12-30 14:54:43.000,Solution Simulator,실행안 검토,B3-U2,108,completed,,,1,127308,1,anthropic,,,,,,,,,,,j119fc43e9e97acbba1a424e0
+2026-12-30 14:54:46.052,Solution Simulator,실행안 검토,B15-U2,71,completed,,,1,201114,1,anthropic,,,,,,,,,,,j5014f0a8fbcf4ef7122810a7
+2026-12-30 14:54:48.248,Solution Simulator,실행안 검토,B29-U2,109,completed,,,1,130539,1,anthropic,,,,,,,,,,,j6212bb5a256bf1f8672095fd
+2026-12-30 14:54:48.276,Solution Simulator,실행안 검토,B7-U1,46,completed,,,1,314728,1,anthropic,,,,,,,,,,,j28dfd193539944753768e274
+2026-12-30 14:54:49.040,Solution Simulator,실행안 검토,B13-IFR1-U2,104,completed,,,1,143312,1,anthropic,,,,,,,,,,,je3269412742d8cc66fdee12c
+2026-12-30 14:54:49.177,Solution Simulator,실행안 검토,B12-IFR1-U2,118,completed,,,1,98524,1,anthropic,,,,,,,,,,,jb6f598991b1b498bb8ebcfcb
+2026-12-30 14:54:57.137,Solution Simulator,실행안 검토,B26-U5,112,completed,,,1,112277,1,anthropic,,,,,,,,,,,j2f57fa6bbc5a22b615e3d701
+2026-12-30 14:54:59.883,Solution Simulator,실행안 검토,S2-U1,45,completed,,,1,332093,1,anthropic,,,,,,,,,,,j821a2d80bf8f0b26d9dcd067
+2026-12-30 14:55:02.210,Solution Simulator,실행안 검토,B15-IFR3-U1,68,completed,,,1,257645,1,anthropic,,,,,,,,,,,j27069fe5aedf4a0c40af4f9d
+2026-12-30 14:55:05.479,Solution Simulator,실행안 검토,B30-IFR1-U2,91,completed,,,1,186366,1,anthropic,,,,,,,,,,,j7bc42ba2c31e661780a49b6b
+2026-12-30 14:55:05.599,Solution Simulator,실행안 검토,B15-IFR2-U1,115,completed,,,1,122495,1,anthropic,,,,,,,,,,,j4f4817c568cb736d2c1e96ed
+2026-12-30 14:55:06.201,Solution Simulator,실행안 검토,B15-IFR3-U2,116,completed,,,1,132121,1,anthropic,,,,,,,,,,,jbc4546b0ea53549f7b2b953b
+2026-12-30 14:55:08.891,Solution Simulator,실행안 검토,B13-U2,105,completed,,,1,155330,1,anthropic,,,,,,,,,,,j179d34e646eab094af9c83f9
+2026-12-30 14:55:20.549,Solution Simulator,실행안 검토,B29-IFR1-U2,94,completed,,,1,151489,1,anthropic,,,,,,,,,,,j2225a53cfde868c5899356bf
+2026-12-30 14:55:27.880,Solution Simulator,실행안 검토,B17-IFR1-U3,111,completed,,,1,164248,1,anthropic,,,,,,,,,,,j3033693d7c30a4f7addfab76
+2026-12-30 14:55:30.144,Solution Simulator,실행안 검토,B15-IFR1-U1,117,completed,,,1,131259,1,anthropic,,,,,,,,,,,j83cc880515278cd78e29cc45
+2026-12-30 14:55:35.828,Solution Simulator,실행안 검토,B13-U1,103,completed,,,1,193427,1,anthropic,,,,,,,,,,,j7af6b7cfaf6bd9b3a2fa262a
+2026-12-30 14:55:36.191,Solution Simulator,실행안 검토,B22-IFR2-U2,114,completed,,,1,167551,1,anthropic,,,,,,,,,,,jce69a8f26d0011f7cce58059
+2026-12-30 14:55:41.674,Solution Simulator,실행안 검토,B30-IFR1-U1,75,completed,,,1,253127,1,anthropic,,,,,,,,,,,j1d7dd7e1547ae65afe5fd990
+2026-12-30 14:56:03.855,Solution Simulator,실행안 검토,B29-IFR2-U3,119,completed,,,1,151904,1,anthropic,,,,,,,,,,,j89684e2e7821d8fdd1abd0f0
+2026-12-30 14:56:10.365,Solution Simulator,실행안 검토,B30-U1,102,completed,,,1,231860,1,anthropic,,,,,,,,,,,j1d08a1f3315fa6bf8e49a4da
+2026-12-30 14:56:26.954,Solution Simulator,실행안 검토,B29-U1,93,completed,,,1,266014,1,anthropic,,,,,,,,,,,j5de7f61a03e3ff9c42fc1d70
+2026-12-30 14:56:42.155,Solution Simulator,실행안 검토,B26-IFR2-U2,113,completed,,,1,237347,1,anthropic,,,,,,,,,,,j6b1040e46767c40a130fc755
+2026-12-30 14:56:49.444,Solution Simulator,실행안 검토,B11-U2,107,completed,,,1,209857,1,anthropic,,,,,,,,,,,jad10674936268b5ac492fdd3

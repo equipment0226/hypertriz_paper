@@ -1,0 +1,17 @@
+{
+  "question_id": "Q-016",
+  "source_file": "Q-016/Q-016_ideas.xlsx",
+  "final_reviewed_ideas": 24,
+  "from_original_ifr_path": 12,
+  "from_local_ifr_paths": 12,
+  "report_adopted_ideas": 3,
+  "report_adopted_from_local_ifr_paths": 0,
+  "engineering_lane_ideas": 24,
+  "business_lane_ideas": 0,
+  "distinct_scopes_with_ideas": 11,
+  "distinct_local_problems_with_ideas": 18,
+  "max_local_ifr_number": 4,
+  "scope_evenness_pielou": 0.911,
+  "id_rule": "Parent ID = <scope>[-IFR<n>]-U<k>; scope prefix S = engineering lane, B = business lane; no IFR part = original IFR path.",
+  "caveat": "Counts of final reviewed ideas by path. Ideas are not deduplicated across paths and usefulness has not been judged."
+}
