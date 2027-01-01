@@ -9,7 +9,8 @@ also one that was refused or failed. Relative file paths cannot be resolved and 
 SubagentHandback, the app's own call that returns a judge's last line to the leader, is allowed;
 the length of what it returned is given, so that a judge that reported more than a line shows.
 <out.csv> gets one line per judge and one for the leader; file names are written without folders.
-Prints three summary lines. Exit code 1 when anything is flagged. No batch or verdict content is
+Prints three summary lines. Exit code 1 when anything is flagged, 2 when there is nothing to audit
+or a record is missing: no task, no judge, no leader, a batch given to nobody, a judge not finished. No batch or verdict content is
 printed or written.
 """
 import argparse
@@ -73,6 +74,9 @@ def main():
     with open(a.tasks, encoding='utf-8-sig') as f:
         tasks = [[x.strip() for x in line.split('\t')] for line in f if line.strip()][1:]
     tasks = {b: (norm(src), norm(dst)) for b, src, dst in tasks}
+    if not tasks or not os.path.isfile(os.path.join(a.snapshot, 'main.jsonl')):
+        print('NOTHING AUDITED: %s' % ('the task list is empty' if not tasks else 'no record of the leading session'))
+        sys.exit(2)
     rows, given = [], collections.Counter()
 
     for p in sorted(glob.glob(os.path.join(glob.escape(a.snapshot), 'subagents', '*.jsonl'))):
@@ -152,7 +156,16 @@ def main():
     print('batches of the list %d: given once %d, given more than once %d, not given %d' % (
         len(tasks), sum(v == 1 for v in given.values()), sum(v > 1 for v in given.values()), len(tasks) - len(given)))
     print('leader: read a batch or verdict file: %s; flags: %s' % ('possibly, see the CSV' if opened else 'none found', '; '.join(flags) or 'none'))
-    sys.exit(1 if bad or flags else 0)
+    lost = []
+    if not judges:
+        lost.append('no record of any judge')
+    if len(tasks) > len(given):
+        lost.append('%d batches without a judge' % (len(tasks) - len(given)))
+    if any(not r['finished'] for r in judges):
+        lost.append('%d judges not finished' % sum(not r['finished'] for r in judges))
+    if lost:
+        print('NOT COMPLETE: ' + '; '.join(lost))
+    sys.exit(2 if lost else 1 if bad or flags else 0)
 
 
 if __name__ == '__main__':

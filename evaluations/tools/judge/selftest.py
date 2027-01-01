@@ -1,11 +1,12 @@
 """End-to-end test with SYNTHETIC verdicts. Nothing here is a judgement of any solution.
 
-usage: python -I selftest.py <out dir> <label>=<solutions.jsonl>... [--run-dir <label>=<collected run dir>]...
+usage: python -I selftest.py <out dir> <label>=<solutions.jsonl>... [--prompts <dir>]
 
 Labels are A, A_r2, B, C, D; only real records are read, and labels that are not given are
 filled with random subsets of the given ones. Five further questions (SYN-2 ... SYN-6) are made
 the same way, so that the statistics run with six questions. The answers of the single call are
 written by this script in several heading styles and split by extract_baseline.py.
+How the tools treat wrong or missing records is tested in tests/ab/run.py.
 """
 import glob
 import hashlib
@@ -72,15 +73,17 @@ STYLES = {  # answer shapes the splitter must read: (opening line, four field li
 
 
 def main():
-    args, sol, dirs = sys.argv[1:], {}, {}
+    args, sol, prompts = sys.argv[1:], {}, []
     if len(args) < 2:
         sys.exit(__doc__)
     out = args.pop(0)
     while args:
         x = args.pop(0)
-        target = dirs if x == '--run-dir' else sol
-        k, _, v = (args.pop(0) if x == '--run-dir' else x).partition('=')
-        target[k] = os.path.abspath(v)
+        if x == '--prompts':
+            prompts = [x, os.path.abspath(args.pop(0))]
+            continue
+        k, _, v = x.partition('=')
+        sol[k] = os.path.abspath(v)
     unit_checks()
     if os.path.exists(out):
         if not os.path.exists(os.path.join(out, MARK)):
@@ -120,7 +123,7 @@ def main():
     # solution files and manifest
     man = {'synthetic': True, 'questions': {}, 'baseline_answers': 'baseline/answers.csv'}
     for q in questions:
-        entry = {'input': 'input.json', 'solutions': {}, 'runs': {}}
+        entry = {'input': 'input.json', 'solutions': {}, 'runs': {}, 'verification': 'verification.csv'}
         for label in RUN_ORDER[:-1]:
             if q == q0 and label in real:
                 rs = real[label]
@@ -131,13 +134,11 @@ def main():
             entry['solutions'][label] = 'solutions/%s_%s.jsonl' % (q, label)
             write_jsonl(os.path.join(out, 'solutions', '%s_%s.jsonl' % (q, label)), rows)
             fake = os.path.join(out, 'runs', '%s_%s' % (q, label))
-            if q == q0 and label in dirs:
-                entry['runs'][label] = os.path.relpath(dirs[label], os.path.abspath(out)).replace('\\', '/')
-            else:
-                write_json(os.path.join(fake, 'run.json'), {'synthetic': True, 'output_tokens_total': rng.randint(900000, 1400000),
-                                                            'looks_complete': True, 'models': {'only_expected_model': True}})
-                write_json(os.path.join(fake, 'compliance.json'), {'synthetic': True, 'replay': {'verdict': 'pass'}})
-                entry['runs'][label] = 'runs/%s_%s' % (q, label)
+            checks = ('completion', 'input', 'settings', 'models', 'helper_tools', 'replay', 'depth_2_off', 'one_local_problem_per_scope')
+            write_json(os.path.join(fake, 'run.json'), {'synthetic': True, 'output_tokens_total': rng.randint(900000, 1400000), 'run_id': 'synthetic',
+                                                        'condition': label[0], 'repeat': 2 if label == 'A_r2' else 1})
+            write_json(os.path.join(fake, 'compliance.json'), {'synthetic': True, **{c: {'verdict': 'pass'} for c in checks}})
+            entry['runs'][label] = 'runs/%s_%s' % (q, label)
             write_json(os.path.join(fake, 'tokens.json'), {'without_redefinition': 800000, 'without_redefinition_and_analysis': 700000})
             entry.setdefault('tokens', {})[label] = 'runs/%s_%s/tokens.json' % (q, label)
         code = q if q.startswith('Q-') else 'Q-9%02d' % int(q[4:])
@@ -150,6 +151,7 @@ def main():
         if r['question'].startswith('Q-9') and r['question'] != q0:
             r['question'] = 'SYN-%d' % int(r['question'][3:])
     write_csv(os.path.join(out, 'baseline', 'answers.csv'), rows)
+    write_csv(os.path.join(out, 'verification.csv'), [{'question': q, 'pass': 1, 'output_tokens': 4000, 'solutions_sha256': sha_file(os.path.join(out, 'solutions', q + '_BASE.jsonl'))} for q in questions])
     write_json(os.path.join(out, 'input.json'), {'question': '시험용 문제 글. 동력의 70–80%를 쓴다.', 'fixed': '첫째 제약\n둘째 제약'})
     mpath = os.path.join(out, 'manifest.json')
     write_json(mpath, man)
@@ -165,7 +167,7 @@ def main():
         root = os.path.join(out, 'work_noise%d' % round(noise * 100))
         for q in questions:
             work = os.path.join(root, q)
-            log = tool('make_batches.py', mpath, q, work)
+            log = tool('make_batches.py', mpath, q, work, *prompts)
             shown, plan = read_json(os.path.join(work, 'private', 'shown.json')), read_json(os.path.join(work, 'private', 'batches.json'))
             for b in plan['batches']:
                 assert len(b['keys']) <= 25
@@ -213,51 +215,21 @@ def main():
                 assert int(runs[k]['useful_principles']) == len(s), (k, len(s), runs[k])
             con = {(r['set'], r['measure'], r['contrast']): r for r in read_csv(os.path.join(res, 'contrasts.csv'))}
             d = [len(want[(q, 'A')]) - len(want[(q, 'B')]) for q in questions]
-            r = con[('all usable runs', 'useful_principles', 'A-B')]
+            r = con[('as planned', 'useful_principles', 'A-B')]
             assert int(r['n']) == 6 and near(float(r['mean']), sum(d) / 6)
             assert near(float(r['p_sign_flip']), stats.sign_flip(d)) and int(r['up']) == sum(x > 0 for x in d)
             d = [len(want[(q, 'A')]) - len(want[(q, 'B')]) - len(want[(q, 'C')]) + len(want[(q, 'D')]) for q in questions]
-            assert near(float(con[('all usable runs', 'useful_principles', '(A-B)-(C-D)')]['mean']), sum(d) / 6)
+            assert near(float(con[('as planned', 'useful_principles', '(A-B)-(C-D)')]['mean']), sum(d) / 6)
             for r in read_csv(os.path.join(res, 'overlap.csv')):
                 x, y = want[(r['question'], 'A')], want[(r['question'], 'A_r2')]
                 assert int(r['shared']) == len(x & y) and near(float(r['jaccard']), len(x & y) / len(x | y))
             assert all(near(float(r['fleiss_kappa']), 1) for r in read_csv(os.path.join(res, 'judge_agreement.csv')))
-    # a run whose replay differs is left out, and so is a question that lost a grouping reply
-    bad = os.path.join(out, 'runs', 'SYN-3_B', 'compliance.json')
-    write_json(bad, {'synthetic': True, 'replay': {'verdict': 'violation'}})
-    for f in glob.glob(os.path.join(out, 'work_noise0', 'SYN-4', 'groups', '*.json')):
-        os.rename(f, f + '.away')
-    tool('analyze.py', mpath, os.path.join(out, 'work_noise0'), os.path.join(out, 'analysis_exclusions'))
-    n = {r['contrast']: int(r['n']) for r in read_csv(os.path.join(out, 'analysis_exclusions', 'contrasts.csv'))
-         if r['measure'] == 'useful_principles' and r['set'] == 'all usable runs'}
-    assert n['A-B'] == n['A-C'] == n['(A-B)-(C-D)'] == 4 and n['A-A_r2'] == n['A-BASE'] == 5, n
-    write_json(bad, {'synthetic': True, 'replay': {'verdict': 'pass'}})
-    for f in glob.glob(os.path.join(out, 'work_noise0', 'SYN-4', 'groups', '*.away')):
-        os.rename(f, f[:-5])
-    # the exclusion list keeps the run, drops solutions that rest on the named rows only, and shows both counts
-    drop = next(r for r in read_jsonl(os.path.join(out, 'solutions', q0 + '_A.jsonl')) if len(r['rows']) == 1)['rows'][0]['row']
-    write_json(bad, {'synthetic': True, 'replay': {'verdict': 'violation'}})
-    write_json(os.path.join(out, 'exclusions.json'), {'entries': [
-        {'question': q0, 'condition': 'A', 'local_problem_id': drop},
-        {'question': 'SYN-3', 'condition': 'B', 'local_problem_id': 'S99-IFR9', 'accepted_checks': ['replay']}]})
-    res = os.path.join(out, 'analysis_exclusions')
-    tool('analyze.py', mpath, os.path.join(out, 'work_noise0'), res, '--exclusions', os.path.join(out, 'exclusions.json'), '--layout-questions', 'Q-001,Q-004')
-    write_json(bad, {'synthetic': True, 'replay': {'verdict': 'pass'}})
-    n = [r for r in read_csv(os.path.join(res, 'contrasts.csv')) if r['contrast'] == 'A-B' and r['measure'] == 'useful_principles']
-    assert int(n[0]['n']) == 6, 'an accepted check must not void the run'
-    x = {r['question']: r for r in read_csv(os.path.join(res, 'exclusions.csv'))}
-    alone = sum({y['row'] for y in r['rows']} == {drop} for r in read_jsonl(os.path.join(out, 'solutions', q0 + '_A.jsonl')))
-    assert int(x[q0]['excluded']) == alone > 0 and int(x['SYN-3']['excluded']) == 0
-    r = {(r['question'], r['run']): r for r in read_csv(os.path.join(res, 'runs.csv'))}[(q0, 'A')]
-    assert int(r['useful_principles_before_exclusion']) == len(want[(q0, 'A')]) >= int(r['useful_principles'])
-    for sub in ('', 'layout'):
-        assert len(glob.glob(os.path.join(res, 'tables', sub, '*.tex'))) == len(glob.glob(os.path.join(res, 'tables', sub, '*.csv'))) == 7
     # the same seed gives the same batches
     again = os.path.join(out, 'again')
-    tool('make_batches.py', mpath, q0, again)
+    tool('make_batches.py', mpath, q0, again, *prompts)
     a, b = (read_json(os.path.join(x, 'private', 'batches.json')) for x in (again, os.path.join(out, 'work_noise0', q0)))
     assert a == b
-    tool('make_batches.py', mpath, q0, os.path.join(out, 'again_versions'), '--unit', 'version')
+    tool('make_batches.py', mpath, q0, os.path.join(out, 'again_versions'), '--unit', 'version', *prompts)
     shutil.rmtree(again)
     print('self-test passed (all verdicts synthetic)')
 

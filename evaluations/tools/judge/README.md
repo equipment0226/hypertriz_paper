@@ -6,22 +6,19 @@
 
 ```
 python -I verify_baseline.py <단일 호출 세션 폴더> <입력 폴더> <기준선 폴더>
-python -I build_all.py settings.json          # 실행이 끝날 때마다, 심사 답이 모일 때마다 다시 돌린다
-python -I build_all.py settings.json --partial --only Q-004   # 시험용. 다른 폴더에 쓴다
-python -I selftest.py <시험 폴더> A=solutions/Q-004_A.jsonl [B=... D=...] [--run-dir A=<수집 폴더>]
+python -I build_all.py settings.json [--only Q-004]   # 실행이 끝날 때마다, 심사 답이 모일 때마다 다시 돌린다
+python -I check_verdicts.py <작업 목록>               # 답이 빠졌거나 무효인 묶음
+python -I audit_judges.py <심사 세션 사본> <작업 목록> <출력.csv>
+python -I selftest.py <시험 폴더> A=<solutions.jsonl> [B=... D=...] [--prompts <지시문 폴더>]
 ```
 
-`build_all.py`는 끝난 실행의 해법을 뽑고, 다섯 실행과 단일 호출 답이 모두 있는 문항의 심사 묶음, 회차별 작업 목록(`round<N>_tasks.tsv`), 진행자 지시문(`leader_round<N>.txt`)을 만든다. 세 회차의 답이 모이면 다수결과 원리 묶기 작업을, 묶기 답이 모이면 분석을 낸다. 답이 하나라도 있는 묶음은 다시 만들지 않는다. 설정 항목은 파일 첫머리에 적혀 있다.
+`build_all.py`는 적격표(`eligibility.csv`)에서 선택되고 적격인 실행만 쓴다. 설정 파일의 `sources`가 문항마다 섞을 출처를 정하고, `optional`에 든 A 반복은 없어도 문항을 보류하지 않는다. 나머지 출처가 하나라도 없으면 그 문항은 `held.csv`에 까닭과 함께 남고 묶음을 만들지 않는다. 일부 출처만 섞은 자료는 만들지 않는다.
 
-`manifest.json`의 경로는 이 파일이 있는 폴더를 기준으로 적는다.
+묶음이 기대는 모든 파일(질의와 제약, 원 아이디어, 해법, 실행 기록, 보여 주는 글, 키 대응, 지시문, 묶음)은 `work/<문항>/v<n>/`에 사본으로 두고 해시를 `private/lock.json`에 적는다. 입력이 바뀌면 `v<n+1>`을 새로 만들고 앞 버전은 그대로 둔다. 잠근 파일이 바뀌면 종료 코드 3이다. 합친 답이 나중에 바뀌면 분석이 멈춘다.
 
-```
-{"baseline_answers": "solutions/baseline/answers.csv",
- "questions": {"Q-004": {"input": "inputs/Q004_input.json",
-   "solutions": {"A": "solutions/Q-004_A.jsonl", "A_r2": "...", "B": "...", "C": "...", "D": "...", "BASE": "solutions/baseline/Q-004_BASE.jsonl"},
-   "runs": {"A": "runs/Q-004_A", "A_r2": "...", "B": "...", "C": "...", "D": "..."},
-   "tokens": {"A": "tokens/Q-004_A.json", "A_r2": "...", "B": "...", "C": "...", "D": "..."}}}}
-```
+답은 묶음 번호와 키와 값이 모두 맞아야 한 벌로 인정한다. 처음 답이 유효하면 그것을 쓰고, 무효일 때만 재시도를 쓴다. 쓴 파일은 `private/accepted.csv`에 적는다. 원리 묶기는 세 회차가 모두 유효해야 그 문항을 분석에 넣는다.
+
+`manifest.json`은 `build_all.py`가 쓴다. 문항마다 `input`, `sources`, `solutions`, `runs`, `tokens`, `verification`(단일 호출 검증표)의 경로를 담는다. 단일 호출은 검증표에서 통과했고 해법 파일의 해시가 표와 같을 때만 쓴다.
 
 `batch_manifest.csv`는 묶음마다 한 줄이다: `kind`(judge 또는 group), `question`, `round`, `batch`, `items`(해법 수), `seed`, `prompt_sha256`(지시문), `batch_sha256`(묶음 파일), `file_unchanged`(지금 파일의 해시가 같은지).
 
@@ -39,8 +36,10 @@ python -I selftest.py <시험 폴더> A=solutions/Q-004_A.jsonl [B=... D=...] [-
 | `audit_judges.py` | 심사가 끝난 뒤 세션 기록에서 심사자마다 모델, 쓴 도구, 읽고 쓴 파일이 맡긴 묶음과 답 파일뿐인지, 이끄는 세션이 묶음이나 답을 열었는지 확인한다 |
 | `latex_tables.py` | 비교마다 CSV와 LaTeX 배열. 값이 없는 배치도 만든다 |
 | `make_batches.py` | 한 문항의 해법을 모두 섞어 출처 표시를 지우고 25개 이하의 묶음을 회차마다 다른 순서로 만든다 |
+| `judge_lib.py` | 함께 쓰는 규칙: 실행 적격, 예외, 병합 대응, 답 검증, 해시 잠금 |
+| `exclusions.json` | 실행 번호에 묶은 예외와 허용 범위 |
 | `merge_verdicts.py` | 세 회차를 합쳐 다수결을 내고 출처를 붙인다. 읽지 못한 판정이 있으면 `missing.csv`에 적고 종료 코드 2로 끝난다. 다 읽히면 유용 해법의 원리 묶기 자료를 만든다 |
-| `analyze.py`, `stats.py` | 계획서 8절의 분석. CSV 표와 `report.md` |
+| `analyze.py`, `stats.py` | 계획서 8절의 분석. CSV 표와 `report.md`. 계획한 집계, 더한 쌍에서만 나온 해법을 뺀 집계, 예외가 있는 문항을 뺀 집계를 나란히 낸다. 보조 통계도 적격 실행만 쓰고 쓴 실행을 적는다 |
 | `../../AB/_judging/` | 심사 계획서, 심사와 묶기 지시문, 심사 에이전트 정의, 제외 목록 |
 | `selftest.py` | 모의 판정으로 전체를 돌려, 심어 둔 답을 표가 그대로 돌려주는지 확인한다. 실제 심사 결과가 아니다 |
 
@@ -59,28 +58,3 @@ python -I selftest.py <시험 폴더> A=solutions/Q-004_A.jsonl [B=... D=...] [-
 ## 공개할 때
 
 `work/<문항>/private/`에는 해법의 출처가 들어 있다. 심사가 끝나기 전에는 심사 세션이 읽을 수 있는 곳에 두지 않고, 끝난 뒤에 함께 공개한다. 세션 기록의 원본은 올리지 않는다.
-
-## 평가의 자리와 조건
-
-- 대조 실험(AB-01, AB-02, AB-03, AB-07, AB-13)의 심사와 분석에 쓴다. 논문의 연구 질문 2(확장의 값)이며, 토큰당 값은 연구 질문 4에도 쓴다. 절 번호는 [`../../AB/README.md`](../../AB/README.md)의 표를 따른다.
-- 대상과 표본, 심사 모델(`claude-sonnet-5-6`), 도구, 산출물의 열 이름은 [`../../AB/_judging/README.md`](../../AB/_judging/README.md)에 있다.
-- **지금 상태: 스크립트만 고정했다(커밋 `13668db`, 감사 도구는 `e544f23`). 심사도 분석 결과도 아직 없다.**
-
-`audit_judges.py`의 명령과 출력은 이렇다.
-
-```
-python -I audit_judges.py <세션 사본 폴더> <작업 목록> <out.csv> [--model claude-sonnet-5-6] [--agent-type ab-judge-s56]
-```
-
-`--agent-type`의 기본값은 MA의 심사자(`ma-judge-s56`)이므로 대조 실험에서는 꼭 적는다. 출력 CSV의 열은 `role`, `agent`, `batch`, `agent_type`, `models`, `tools`, `reads`, `writes`, `handback_chars`, `finished`, `flags`다. 걸린 것이 있으면 종료 코드 1이다.
-
-## 점검, 달라진 점, 다시 검증하는 방법
-
-- `selftest.py`와 `audit_judges.py`를 돌린 결과: 기록 없음. 자체 점검은 실제 실행의 해법 파일(`extract_solutions.py`의 출력)이 있어야 돈다. 실행 기록이 올라온 뒤 돌려 출력을 `RECORD_LOG.md`에 적는다.
-- 달라진 점은 [`../../DEVIATIONS.md`](../../DEVIATIONS.md)에 적는다. 심사와 분석 스크립트에 해당하는 행은 아직 없다.
-- 심사 답이 올라온 뒤 `merge_verdicts.py <manifest.json> <문항> <작업 폴더>`와 `analyze.py <manifest.json> <작업 루트> <출력 폴더> --exclusions <exclusions.json>`을 다시 돌려 공개한 표와 견준다.
-- 스크립트의 해시 목록: 기록 없음. 심사 뒤에 고쳤는지는 `git log -- evaluations/tools/judge`로 본다.
-
-## 한계와 아직 하지 않은 것
-
-심사 방법의 한계는 `JUDGE_PROTOCOL.md` 7절에 있다. `build_refs.py`, `stage_tokens.py`, `verify_baseline.py`, `audit_judges.py`는 공개하지 않는 세션 기록을 읽으므로 저장소만으로는 다시 돌릴 수 없고, 출력만 확인할 수 있다.

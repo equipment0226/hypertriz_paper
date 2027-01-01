@@ -1,0 +1,12 @@
+{
+ "rule": "A solution of the run named here is left out of the counts when every raw idea of every version comes from the local problem named here. It is still judged, blind, like any other. accepted_checks: compliance checks whose violation this entry explains; the run is kept.",
+ "entries": [
+  {
+   "question": "Q-004",
+   "condition": "D",
+   "local_problem_id": "S3-IFR1",
+   "accepted_checks": ["replay", "one_local_problem_per_scope"],
+   "reason": "The server returned one replayed answer (scope S3) once, and the replay worker sent it again with one added local problem."
+  }
+ ]
+}

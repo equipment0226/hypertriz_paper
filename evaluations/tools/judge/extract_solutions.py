@@ -6,7 +6,20 @@ usage: python -I extract_solutions.py <collected run dir> <out.jsonl> [--refs re
 because the answers alone do not say which first-stage entries each review was shown.
 Without it, a single review is resolved by rule; several reviews fall back to the
 first-stage groups and the records say so (merge_stage = first_stage_group).
-A summary goes to <out>.summary.json.
+A summary goes to <out>.summary.json and the way of every raw idea to <out>.coverage.csv
+(the ideas themselves to <out>.raw.jsonl, for the lock of the judging batches).
+
+What happens to a raw idea or an entry that does not fit:
+  - an entry no family names stays a solution of its own, as the server keeps it;
+  - an entry named by two families stays in the first;
+  - an idea named in two first-stage groups stays in the first, as on the server; if it still ends up in
+    two solutions it is listed as several;
+  - a family whose entries are all in earlier families gives no solution (the server drops it too);
+  - a review entry that cannot be matched is left out; its family goes on with its next member, and
+    a family without any matched member gives no solution;
+  - an idea no solution holds is listed as missing.
+Any unmatched entry, lost family or missing idea sets resolved to false in the summary, and
+build_all.py then holds the question.
 """
 import argparse
 import collections
@@ -60,43 +73,80 @@ def main():
     singles = [{'id': 'raw/' + r['ref'], 'name': first_sentence(r['item'].get('idea')), 'intervention': '', 'path': '',
                 'refs': [r['ref']], 'partial': [], 'ungrouped': True} for r in left]
     pool = {e['id']: e for e in entries + singles}
+    for r in raw.values():  # a review may list an idea on its own although a group names it too
+        pool.setdefault('raw/' + r['ref'], {'id': 'raw/' + r['ref'], 'name': first_sentence(r['item'].get('idea')), 'intervention': '', 'path': '',
+                                            'refs': [r['ref']], 'partial': [], 'ungrouped': True})
 
     # which entries each review saw, in order
     reviews = [(o, x) for o, x in run.of(GROUP_STAGE) if 'families' in x]
-    table, source = {}, None
+    table, source, levels = {}, None, {}
+    unresolved, lost = [], 0
     if reviews and refs and all(o in refs['reviews'] for o, _ in reviews):
         table, source = {o: refs['reviews'][o] for o, _ in reviews}, 'transcript'
-        if refs.get('entries_not_matched'):
-            notes.append('review entries the transcript check could not match: %s' % refs['entries_not_matched'])
+        levels = refs.get('levels') or {}
+        unresolved = list(refs.get('entries_not_matched') or [])
+        if refs.get('entries_with_two_candidates'):
+            notes.append('review entries with two equal candidates (first taken): %s' % refs['entries_with_two_candidates'])
     elif len(reviews) == 1:
         table = {reviews[0][0]: {'E%d' % (i + 1): e['id'] for i, e in enumerate(entries + singles)}}
         source = 'rule'
     families = []
     if table:
         stage = 'merge_review'
-        for oid, ans in reviews:
-            t = table[oid]
-            taken = set()
-            for f in ans.get('families') or []:
-                lead = str(f.get('lead', ''))
-                same, opts = ([str(x) for x in f.get(k) or []] for k in ('same', 'options'))
-                miss = [x for x in [lead] + same + opts if x not in t]
-                if miss:
-                    notes.append('%s: entries not in the review list: %s' % (oid, miss))
-                dup = [x for x in [lead] + same + opts if x in taken]
-                if dup:
-                    notes.append('%s: entries used in two families (kept in the first): %s' % (oid, dup))
-                ok = lambda x: x in t and x not in taken
-                if not ok(lead):
-                    continue
-                vs = [[lead] + [x for x in same if ok(x)]] + [[x] for x in opts if ok(x)]
-                taken.update(x for v in vs for x in v)
-                families.append({'principle': f.get('principle', ''), 'reviewed': True,
-                                 'versions': [[pool[t[x]] for x in v] for v in vs]})
-            # the server keeps an entry the review did not mention as a solution of its own
-            for e, pid in sorted(t.items(), key=lambda x: natural(x[0])):
-                if e not in taken:
-                    families.append({'principle': '', 'reviewed': False, 'versions': [[pool[pid]]]})
+        made = {}
+
+        def versions(target):
+            """The versions behind one entry: an entry of the grouping, or a family of a first review."""
+            return [list(v) for v in made[target]['versions']] if target.startswith('family/') else [[pool[target]]]
+
+        for level in (1, 2):
+            todo = [(o, x) for o, x in reviews if levels.get(o, 1) == level]
+            if not todo:
+                continue
+            now, handed = [], set()
+            for oid, ans in todo:
+                t, taken = {e: x for e, x in table[oid].items() if not x.startswith('family/') or x in made}, set()
+                handed.update(t.values())
+                for i, f in enumerate(ans.get('families') or []):
+                    lead = str(f.get('lead', ''))
+                    same, opts = ([str(x) for x in f.get(k) or []] for k in ('same', 'options'))
+                    miss = [x for x in [lead] + same + opts if x not in t]
+                    unresolved += [oid + ':' + x for x in miss if oid + ':' + x not in unresolved]
+                    dup = [x for x in dict.fromkeys([lead] + same + opts) if x in taken]
+                    if dup:
+                        notes.append('%s: entries used in two families (kept in the first): %s' % (oid, dup))
+                    alike = [x for x in dict.fromkeys([lead] + same) if x in t and x not in taken]
+                    apart = [x for x in dict.fromkeys(opts) if x in t and x not in taken and x not in alike]
+                    if not alike and not apart:
+                        lost += bool(miss)
+                        notes.append('%s: family %d gives no solution, %s' % (oid, i + 1, 'its entries cannot be matched' if miss else 'its entries are all in earlier families'))
+                        continue
+                    if lead not in alike:
+                        notes.append('%s: family %d goes on without its lead' % (oid, i + 1))
+                    taken.update(alike + apart)
+                    vs, rest = [[]], []
+                    for x in alike:  # the same solution: first versions are merged, further ones stay apart
+                        v = versions(t[x])
+                        vs[0] += v[0]
+                        rest += v[1:]
+                    vs = [v for v in vs + rest if v]
+                    for x in apart:
+                        vs += versions(t[x])
+                    fam = {'principle': f.get('principle', ''), 'reviewed': True, 'versions': vs}
+                    made['family/%s/%d' % (oid, i)] = fam
+                    now.append(fam)
+                # the server keeps an entry the review did not mention as a solution of its own
+                for e, target in sorted(t.items(), key=lambda x: natural(x[0])):
+                    if e not in taken:
+                        now.append(made[target] if target.startswith('family/') else {'principle': '', 'reviewed': False, 'versions': [[pool[target]]]})
+            if level == 2:  # what the second review was not shown stays as the first left it
+                shown = [id(made[x]) for x in handed if x.startswith('family/')]
+                alone = {x for x in handed if not x.startswith('family/')}
+                kept = [f for f in families if id(f) not in shown and not (not f['reviewed'] and f['versions'][0][0]['id'] in alone)]
+                if kept:
+                    notes.append('%d families of the first reviews were not in the second review' % len(kept))
+                now += kept
+            families = now
     else:
         stage = 'first_stage_group'
         notes.append('merge review %s; records are the first-stage groups' % (
@@ -154,6 +204,20 @@ def main():
             'selected_for_research': (uid in selected) if picks and stage == 'merge_review' else None,
             'later': later.get(uid, []) if stage == 'merge_review' else []})
 
+    # where every raw idea went
+    where, cover = collections.defaultdict(list), []
+    for r in out:
+        for x in r['raw_refs']:
+            where[x].append(r['solution_id'])
+    alone = {x['ref'] for x in left}
+    for k, r in raw.items():
+        n = len(where[k])
+        cover.append({'ref': k, 'track': r['track'], 'row': r['row'], 'status': 'missing' if not n else 'several' if n > 1 else 'not grouped' if k in alone else 'merged',
+                      'solutions': ' '.join(where[k])})
+    write_jsonl(a.out + '.raw.jsonl', [{k: r[k] for k in ('ref', 'order', 'index', 'track', 'row', 'item')} for r in raw.values()])
+    write_csv(a.out + '.coverage.csv', cover, ['ref', 'track', 'row', 'status', 'solutions'])
+    status = collections.Counter(c['status'] for c in cover)
+
     # checks
     ids = {r['solution_id'] for r in out}
     checks = {'selected_ids_not_found': [x for x in selected if x not in ids] if stage == 'merge_review' else selected,
@@ -169,6 +233,9 @@ def main():
     filled = {k: sum(bool(r[k]) for r in out) for k in ('title', 'principle', 'mechanism', 'implementation', 'rows', 'tracks', 'later')}
     summary = {'question': run.question, 'run': run.label, 'merge_stage': stage, 'reference_source': source or 'none',
                'solutions': len(out), 'versions': sum(len(r['versions']) for r in out), 'raw_ideas': len(raw),
+               'coverage': {k: status.get(k, 0) for k in ('merged', 'not grouped', 'several', 'missing')},
+               'unresolved_entries': unresolved, 'families_lost': lost, 'refs_without_idea': unknown,
+               'resolved': not (unresolved or lost or status.get('missing') or unknown or stage != 'merge_review'),
                'raw_ideas_covered': len({x for r in out for x in r['raw_refs']}), 'fields_filled': filled,
                'origin': dict(collections.Counter(r['origin'] for r in out)),
                'origin_ideation': dict(collections.Counter(r['origin_ideation'] for r in out)),

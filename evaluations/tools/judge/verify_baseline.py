@@ -1,6 +1,11 @@
 """Check the single-call answers and store one file per question.
 
 usage: python -I verify_baseline.py <session dir> <inputs dir with Q-xxx.txt and _index.json> <out dir>
+       python -I verify_baseline.py --stored <folder this tool wrote earlier> <out dir>
+
+--stored splits the stored answers again with the present rules and writes a new table with the hash
+of every solution file. The checks that need the session record are carried over from the old table,
+and the stored answer must still have the hash taken when it was read from the session.
 
 Writes answers/<Q>.json, verification.csv, summary.txt and answers.csv. Nothing is repaired.
 """
@@ -40,7 +45,28 @@ def calls(path):
     return [(n, i, res.get(k, '')) for k, (n, i) in use.items()]
 
 
+def stored(old, out):
+    rows, checks = read_csv(os.path.join(old, 'verification.csv')), ['answer_hash_ok', 'same_split_as_before']
+    for r in rows:
+        q = r['question']
+        d = read_json(os.path.join(old, 'answers', q + '.json'))
+        recs, style, problems = records(d['answer'], q)
+        p = os.path.join(out, 'solutions', q + '_BASE.jsonl')
+        write_jsonl(p, recs)
+        write_json(os.path.join(out, 'answers', q + '.json'), {**d, 'split_style': style, 'solutions': recs})
+        r['answer_hash_ok'] = int(hashlib.sha256(d['answer'].encode()).hexdigest() == d['answer_sha256'])
+        r['same_split_as_before'] = int(read_jsonl(os.path.join(old, 'solutions', q + '_BASE.jsonl')) == recs)
+        r['split_ok'], r['solutions'], r['notes'] = int(bool(recs) and not problems), len(recs), ' | '.join(problems)
+        r['pass'] = int(r['pass'] == '1' and r['split_ok'] and r['answer_hash_ok'])
+        r['solutions_sha256'] = sha_file(p)
+    write_csv(os.path.join(out, 'verification.csv'), rows, list(rows[0]))
+    write_csv(os.path.join(out, 'answers.csv'), [{**r, 'problems': r['notes']} for r in rows], ['question', 'solutions', 'answer_chars', 'output_tokens', 'problems'])
+    print('%d answers, %d pass, %d split as before' % (len(rows), sum(r['pass'] for r in rows), sum(r['same_split_as_before'] for r in rows)))
+
+
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == '--stored':
+        return stored(*sys.argv[2:])
     if len(sys.argv) != 4:
         sys.exit(__doc__)
     session, inputs, out = sys.argv[1:]
@@ -68,12 +94,13 @@ def main():
                 'question': q, 'model': ' '.join(d['models']), 'output_tokens': d['tokens'], 'input_sha256_12': index.get(q, {}).get('sha256_12'),
                 'answer_sha256': hashlib.sha256(d['text'].encode()).hexdigest(), 'answer': d['text'], 'split_style': style, 'solutions': recs})
             write_jsonl(os.path.join(out, 'solutions', q + '_BASE.jsonl'), recs)
+            rows[-1]['solutions_sha256'] = sha_file(os.path.join(out, 'solutions', q + '_BASE.jsonl'))
     checks = ['model_ok', 'one_file_read', 'own_file', 'text_matches_index', 'no_other_tool', 'ended_normally', 'in_question_list', 'split_ok', 'one_answer']
     for r in rows:
         r['one_answer'] = int(seen[r['question']] == 1)
         r['pass'] = int(all(r[c] for c in checks))
     rows.sort(key=lambda r: r['question'])
-    write_csv(os.path.join(out, 'verification.csv'), rows, ['question'] + checks + ['pass', 'solutions', 'output_tokens', 'answer_chars', 'notes'])
+    write_csv(os.path.join(out, 'verification.csv'), rows, ['question'] + checks + ['pass', 'solutions', 'output_tokens', 'answer_chars', 'notes', 'solutions_sha256'])
     write_csv(os.path.join(out, 'answers.csv'), [{**r, 'problems': r['notes']} for r in rows], ['question', 'solutions', 'answer_chars', 'output_tokens', 'problems'])
     missing = sorted(set(index) - set(seen))
     bad = ['%s (%s)' % (r['question'], ', '.join(c for c in checks if not r[c])) for r in rows if not r['pass']]

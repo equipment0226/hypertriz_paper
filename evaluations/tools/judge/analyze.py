@@ -6,6 +6,13 @@ usage: python -I analyze.py <manifest.json> <work root> <out dir> [--exclusions 
 <work root>/<question>/ is the work dir of make_batches.py and merge_verdicts.py, with the
 grouping judge's replies in groups/<group id>.json. Writes CSV tables, report.md,
 tables/<comparison>.csv and .tex, and tables/layout/ with the same tables left empty.
+
+Only eligible runs enter, and a question enters only with A, B, C, D and the single call; the others
+are listed in held.csv with the reason. A question without the repeat run A_r2 stays in; the contrast
+A-A_r2 and the noise columns then rest on the questions that have it, and say how many. Exceptions
+hold for the run id they name. Contrasts are written in every way of counting side by side: as
+planned, without the solutions that stem from the added pair alone, and without each question an
+exception names. Exit code not 0 when a locked file or a merged reply was changed.
 """
 import argparse
 import math
@@ -15,7 +22,7 @@ import sys
 sys.dont_write_bytecode = True  # compiled files would hold local paths
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from judge_lib import *  # noqa
-from check_verdicts import parse_reply
+from check_verdicts import accepted
 from latex_tables import COMPARISONS, comparison, layouts
 from stats import *  # noqa
 
@@ -31,7 +38,6 @@ CONTRASTS = [  # name, meaning, weights
     ('A-BASE', '워크플로 대 단일 호출', {'A': 1, 'BASE': -1})]
 MEASURES = [('useful_principles', '유용 원리 수 (1차)'),
             ('useful_principles_no_known', '유용 원리 수, 알려진 해법 모으기에서만 나온 해법을 뺌'),
-            ('useful_principles_before_exclusion', '유용 원리 수, 제외 목록을 적용하지 않음'),
             ('useful_principles_by_criterion', '유용 원리 수, 항목별 다수결 (민감도)'),
             ('useful_principles_mean_grouping', '유용 원리 수, 묶기 회차 평균 (민감도)'),
             ('useful_solutions', '유용 해법 수 (2차)'),
@@ -41,7 +47,8 @@ MEASURES = [('useful_principles', '유용 원리 수 (1차)'),
 # stages that were solved anew on both sides of a comparison; the others use the later start
 AFTER_REDEFINITION = ('A-C', 'A-A_r2')
 KAPPA_LIMIT = 0.6
-CHECKS = ('depth_2_off', 'one_local_problem_per_scope', 'helper_tools', 'input', 'replay')
+PLANNED, NO_PAIR = 'as planned', 'solutions from the added pair left out'
+TITLES = {PLANNED: '계획대로', NO_PAIR: '더한 쌍에서만 나온 해법을 뺌'}
 
 
 def fmt(x, d=2):
@@ -61,55 +68,49 @@ def table(rows, cols):
 
 
 def load_groups(work):
-    """Partition of the useful solutions: the grouping round closest to the others."""
+    """Partition of the useful solutions: the grouping round closest to the others. All rounds of the
+    plan must have a valid reply (batch id and keys as given out); otherwise the question is held."""
     plan = read_json(os.path.join(work, 'private', 'group_batches.json'))
-    useful, parts, names, notes = plan['useful'], [], [], []
+    useful, parts, names, notes, lost, taken = plan['useful'], [], [], [], [], []
     if plan.get('missing_accepted'):
         notes.append('%d verdicts did not come after asking twice' % plan['missing_accepted'])
-    for b in plan['batches']:
-        p = os.path.join(work, 'groups', b['batch'] + '.json')
-        if not os.path.exists(p):
-            notes.append('grouping round %d has no reply' % b['round'])
-            continue
-        retry = p[:-5] + '.retry1.json'
-        for x in (p, retry):  # the second reply is used only when the first cannot be read
-            if os.path.exists(x):
-                with open(x, encoding='utf-8-sig', errors='replace') as f:
-                    d = parse_reply(f.read())
-                if d and isinstance(d.get('groups'), list):
-                    break
-        if d is None or not isinstance(d.get('groups'), list):
-            notes.append('grouping round %d not readable' % b['round'])
-            continue
-        part, name, dup, strange = {}, {}, 0, 0
-        for i, g in enumerate(d['groups']):
-            for k in g.get('keys') or [] if isinstance(g, dict) else []:
-                if k not in useful:
-                    strange += 1
-                elif k in part:
-                    dup += 1
-                else:
-                    part[k] = 'P%d' % (i + 1)
-                    name['P%d' % (i + 1)] = str(g.get('principle', ''))
-        lost = [k for k in useful if k not in part]
-        for k in lost:
-            part[k], name['alone_' + k] = 'alone_' + k, ''
-        if lost or dup or strange:
-            notes.append('grouping round %d: %d keys left out (each kept as its own principle), %d listed twice (first kept), %d unknown' % (
-                b['round'], len(lost), dup, strange))
-        parts.append(part)
-        names.append(name)
-    if useful and not parts:
-        return None, None, [], ['no readable grouping'], None
     if not useful:
-        return {}, {}, [], notes, None
-    if len(parts) == 1:
-        return parts[0], names[0], parts, notes, None
+        return {}, {}, [], notes, None, []
+    if len(plan['batches']) < 3:
+        return None, None, [], notes + ['%d grouping rounds planned, 3 needed' % len(plan['batches'])], None, []
+    for b in plan['batches']:
+        d, path, bad = accepted(b['batch'], b['keys'], os.path.join(work, 'groups', b['batch'] + '.json'))
+        notes += ['grouping round %d, %s: %s' % (b['round'], f, why) for f, why in bad]
+        if d is None:
+            lost.append(b['round'])
+            continue
+        taken.append({'round': b['round'], 'batch': b['batch'], 'file': os.path.basename(path), 'sha256': sha_file(path)})
+        parts.append({k: 'P%d' % (i + 1) for i, g in enumerate(d['groups']) for k in g['keys']})
+        names.append({'P%d' % (i + 1): str(g.get('principle', '')) for i, g in enumerate(d['groups'])})
+    if lost:
+        return None, None, [], notes + ['only %d of %d grouping rounds are complete' % (len(parts), len(plan['batches']))], None, taken
     ari = [[rand_index(x, y, useful) for y in parts] for x in parts]
     closeness = [mean([v for j, v in enumerate(r) if j != i]) for i, r in enumerate(ari)]
     best = closeness.index(max(closeness))
     pairs = [ari[i][j] for i in range(len(parts)) for j in range(i)]
-    return parts[best], names[best], parts, notes, mean(pairs)
+    return parts[best], names[best], parts, notes, mean(pairs), taken
+
+
+def verdict_files_changed(work):
+    """The replies and the table the grouping rests on must still be the ones that were merged."""
+    bad = []
+    for r in read_csv(os.path.join(work, 'private', 'accepted.csv')):
+        p = os.path.join(work, 'verdicts', r['file'])
+        if r['file'] and (not os.path.exists(p) or sha_file(p) != r['sha256']):
+            bad.append(r['file'])
+    plan = read_json(os.path.join(work, 'private', 'group_batches.json'))
+    if sha_file(os.path.join(work, 'tables', 'verdicts.csv')) != plan['verdicts_sha256']:
+        bad.append('verdicts.csv')
+    for g in plan['batches']:
+        p = os.path.join(work, 'group', g['batch'] + '.md')
+        if not os.path.exists(p) or sha_file(p) != g['sha256']:
+            bad.append(g['batch'] + '.md')
+    return bad
 
 
 def main():
@@ -123,119 +124,141 @@ def main():
     ap.add_argument('--resamples', type=int, default=10000)
     a = ap.parse_args()
     man = read_json(a.manifest)
-    base = os.path.dirname(os.path.abspath(a.manifest))
-    exclude = collections.defaultdict(set)   # (question, run) -> local problem ids
-    accepted = collections.defaultdict(set)  # (question, run) -> checks the entry explains
-    for e in read_json(a.exclusions)['entries'] if a.exclusions else []:
-        exclude[(e['question'], e['condition'])].add(e['local_problem_id'])
-        accepted[(e['question'], e['condition'])].update(e.get('accepted_checks') or [])
+    top = os.path.dirname(os.path.abspath(a.manifest))
+    exc = read_exceptions(a.exclusions)
+    held = [{'question': q, 'reason': w} for q, w in (man.get('held') or {}).items()]
     left_out = []
-    runs, verdicts, principles, origins, notes, overlap, group_rows = [], [], [], [], [], [], []
-    val = {}  # (question, run) -> row
+    runs, verdicts, principles, origins, notes, overlap, group_rows, reply_rows = [], [], [], [], [], [], [], []
+    val = {PLANNED: {}, NO_PAIR: {}}  # way of counting -> (question, run) -> row
+    void_q = {}  # question -> exception ids that ask for a variant without it
     for q in sorted(man['questions']):
-        work = os.path.join(a.work_root, q)
-        if not os.path.exists(os.path.join(work, 'tables', 'verdicts.csv')):
-            notes.append('%s: 심사 표가 없어 뺐다' % q)
+        entry = man['questions'][q]
+        if entry.get('work'):
+            work = os.path.join(top, entry['work'])
+            entry, base = read_json(os.path.join(work, 'manifest.json'))['questions'][q], work
+        else:
+            work, base = os.path.join(a.work_root, q), top
+        hold = lambda why: held.append({'question': q, 'reason': why})
+        if not os.path.exists(os.path.join(work, 'private', 'batches.json')):
+            hold('no batches')
             continue
+        bad = check_lock(work)
+        if bad:
+            sys.exit('%s: STOPPED, files differ from the lock: %s' % (q, '; '.join(bad[:8])))
+        if not os.path.exists(os.path.join(work, 'private', 'group_batches.json')):
+            hold('심사가 끝나지 않음')
+            continue
+        bad = verdict_files_changed(work)
+        if bad:
+            sys.exit('%s: STOPPED, replies or tables changed after the merge: %s' % (q, '; '.join(bad[:8])))
+        # every source a question needs has to be there and eligible; the repeat run may be missing
+        state, info = {}, {}
+        for r in RUN_ORDER:
+            if r == 'BASE':
+                v = entry.get('verification')
+                rows = read_csv(os.path.join(base, v)) if v and os.path.exists(os.path.join(base, v)) else None
+                sol = entry['solutions'].get('BASE')
+                why = base_state(rows, q, os.path.join(base, sol) if sol else None)
+                state[r] = {'baseline': ('fail', [why])} if why else {}
+                info[r] = {'output_tokens_total': int(next(x for x in rows if x['question'] == q)['output_tokens'])} if not why else {}
+            elif r in entry['solutions'] and r in (entry.get('runs') or {}):
+                d = os.path.join(base, entry['runs'][r])
+                info[r] = read_json(os.path.join(d, 'run.json'))
+                state[r] = run_state(info[r], read_json(os.path.join(d, 'compliance.json')), exc)
+            elif r != 'A_r2' or r in entry['solutions']:
+                state[r] = {'source': ('fail', ['missing'])}
+        fails = {r: '; '.join('%s (%s)' % (c, ', '.join(x[1][:3])) for c, x in s.items() if x[0] == 'fail') for r, s in state.items()}
+        lack = ['%s: %s' % (r, w) for r, w in fails.items() if w and r != 'A_r2']
+        if lack:
+            hold('; '.join(lack))
+            continue
+        if fails.get('A_r2'):
+            notes.append('%s: A 반복은 점검을 어겨 모든 집계에서 뺐다 (%s)' % (q, fails['A_r2']))
         if not read_json(os.path.join(work, 'private', 'group_batches.json')).get('final'):
-            notes.append('%s: 읽지 못한 판정이 남아 있어 뺐다' % q)
+            hold('읽지 못한 판정이 남아 있음')
             continue
-        part, names, parts, gnotes, ari = load_groups(work)
+        part, names, parts, gnotes, ari, taken = load_groups(work)
         notes += ['%s: %s' % (q, x) for x in gnotes]
+        reply_rows += [{'question': q, 'kind': 'group', **x} for x in taken] + [{'question': q, 'kind': 'judge', **x} for x in read_csv(os.path.join(work, 'private', 'accepted.csv'))]
         if part is None:
-            notes.append('%s: 원리 묶기가 없어 뺐다' % q)
+            hold('원리 묶기 세 회차가 갖춰지지 않음')
             continue
-        vs = read_csv(os.path.join(work, 'tables', 'verdicts.csv'))
+        vs = [v for v in read_csv(os.path.join(work, 'tables', 'verdicts.csv')) if not fails.get(v['run'])]
         verdicts += vs
         by_run = collections.defaultdict(list)
         for v in vs:
             by_run[v['run']].append(v)
-        out_keys = {v['key'] for v in vs if v['rows'] and set(v['rows'].split()) <= exclude[(q, v['run'])]}
-        for r in sorted({r for (x, r), ids in exclude.items() if x == q and ids and r in by_run}):
-            x = [v for v in by_run[r] if v['key'] in out_keys]
-            left_out.append({'question': q, 'run': r, 'local_problems': ' '.join(sorted(exclude[(q, r)])), 'solutions': len(by_run[r]),
-                             'excluded': len(x), 'excluded_useful': sum(v['useful'] == '1' for v in x), 'excluded_ids': ' '.join(v['solution_id'] for v in x)})
-        every = {r: [v for v in x if v['useful'] == '1'] for r, x in by_run.items()}
-        useful = {r: [v for v in x if v['key'] not in out_keys] for r, x in every.items()}
-        primary = {v['key'] for x in useful.values() for v in x}
-        sets = {r: {part[v['key']] for v in x} for r, x in useful.items()}
-        group_rows.append({'question': q, 'grouped_solutions': len(part), 'useful_solutions': len(primary), 'principles': len({part[k] for k in primary}),
-                           'rounds_read': len(parts), 'principles_by_round': ' '.join(str(len({x[k] for k in primary})) for x in parts), 'mean_ari': ari})
-        for g in sorted({part[k] for k in primary}, key=natural):
-            members = [v for v in vs if v['key'] in primary and part[v['key']] == g]
-            principles.append({'question': q, 'principle': g, 'statement': names.get(g, ''), 'solutions': len(members),
-                               **{r: sum(v['run'] == r for v in members) for r in RUN_ORDER}, 'keys': ' '.join(v['key'] for v in members)})
-        tokens_base = {}
-        if man.get('baseline_answers'):
-            tokens_base = {r['question']: r for r in read_csv(os.path.join(base, man['baseline_answers']))}
-        for r in RUN_ORDER:
-            if r not in by_run:
+        out_keys = set()
+        for e in exc.get('entries') or []:
+            r = next((r for r in by_run if r != 'BASE' and info[r].get('run_id') == e.get('run_id')), None)
+            if not r:
                 continue
-            by_part = [len({p[v['key']] for v in useful[r]}) for p in parts] or [0]
-            row = {'question': q, 'run': r, 'solutions': len(by_run[r]), 'excluded': sum(v['key'] in out_keys for v in by_run[r]), 'useful_solutions': len(useful[r]),
-                   'useful_principles': len(sets[r]),
-                   'useful_principles_no_known': len({part[v['key']] for v in useful[r] if v['origin_ideation'] != 'known_only'}),
-                   'useful_principles_before_exclusion': len({part[v['key']] for v in every[r]}),
-                   'useful_principles_by_criterion': len({part[v['key']] for v in by_run[r] if v['useful_by_criterion'] == '1' and v['key'] not in out_keys}),
-                   'useful_principles_mean_grouping': mean(by_part), 'principles_lowest_grouping': min(by_part), 'principles_highest_grouping': max(by_part),
-                   'usable': 1, 'violations': '', 'accepted': '', 'output_tokens': None}
-            if r == 'BASE':
-                t = tokens_base.get(q)
-                row['output_tokens'] = int(t['output_tokens']) if t else None
-                row['violations'] = t['problems'] if t else ''
-            else:
-                folder = man['questions'][q].get('runs', {}).get(r)
-                if folder:
-                    folder = os.path.join(base, folder)
-                    info, comp = read_json(os.path.join(folder, 'run.json')), read_json(os.path.join(folder, 'compliance.json'))
-                    row['output_tokens'] = info.get('output_tokens_total')
-                    bad = [c for c in CHECKS if (comp.get(c) or {}).get('verdict') == 'violation']
-                    if r != 'A' and 'replay' not in comp:
-                        bad.append('no replay check')
-                    if not (info.get('models') or {}).get('only_expected_model', True):
-                        bad.append('model')
-                    if not info.get('looks_complete'):
-                        bad.append('run not finished')
-                    row['violations'] = ' '.join(bad)
-                    row['accepted'] = ' '.join(c for c in bad if c in accepted[(q, r)])
-                    if {'replay', 'no replay check', 'model', 'input'} & (set(bad) - accepted[(q, r)]):
-                        row['usable'] = 0  # void by the protocol; other violations are flagged only
-                else:
-                    row['violations'] = 'no run folder given'
-            path = man['questions'][q].get('tokens', {}).get(r)
-            part_tokens = read_json(os.path.join(base, path)) if path else {}
-            for k, t in (('whole', row['output_tokens']), ('after_redefinition', part_tokens.get('without_redefinition')),
-                         ('after_analysis', part_tokens.get('without_redefinition_and_analysis'))):
-                row['tokens_' + k] = t
-                row['ktok_per_principle_' + k] = t / 1000 / row['useful_principles'] if t and row['useful_principles'] else None
-            row['principles_per_mtok'] = row['useful_principles'] / row['output_tokens'] * 1e6 if row['output_tokens'] else None
-            runs.append(row)
-            val[(q, r)] = row
-        # origin of the principles inside a run that has added local problems
-        for r, without in (('A', 'B'), ('A_r2', 'B'), ('C', 'D')):
-            if r not in by_run:
+            if e.get('without_question'):
+                void_q.setdefault(q, []).append(e['id'])
+            row = e.get('exclude_solutions_from')
+            if row:
+                x = [v for v in by_run[r] if v['rows'] and set(v['rows'].split()) == {row}]
+                out_keys |= {v['key'] for v in x}
+                left_out.append({'question': q, 'run': r, 'run_id': e['run_id'], 'local_problems': row, 'solutions': len(by_run[r]), 'excluded': len(x),
+                                 'excluded_useful': sum(v['useful'] == '1' for v in x), 'excluded_ids': ' '.join(v['solution_id'] for v in x),
+                                 'mixed_solutions_kept': sum(row in v['rows'].split() for v in by_run[r]) - len(x)})
+        for way, drop in ((PLANNED, set()), (NO_PAIR, out_keys)):
+            useful = {r: [v for v in x if v['useful'] == '1' and v['key'] not in drop] for r, x in by_run.items()}
+            primary = {v['key'] for x in useful.values() for v in x}
+            sets = {r: {part[v['key']] for v in x} for r, x in useful.items()}
+            for r in [r for r in RUN_ORDER if r in by_run]:
+                by_part = [len({p[v['key']] for v in useful[r]}) for p in parts] or [0]
+                row = {'set': way, 'question': q, 'run': r, 'run_id': info[r].get('run_id', 'single call'), 'solutions': len(by_run[r]), 'excluded': sum(v['key'] in drop for v in by_run[r]),
+                       'useful_solutions': len(useful[r]), 'useful_principles': len(sets[r]),
+                       'useful_principles_no_known': len({part[v['key']] for v in useful[r] if v['origin_ideation'] != 'known_only'}),
+                       'useful_principles_by_criterion': len({part[v['key']] for v in by_run[r] if v['useful_by_criterion'] == '1' and v['key'] not in drop}),
+                       'useful_principles_mean_grouping': mean(by_part), 'principles_lowest_grouping': min(by_part), 'principles_highest_grouping': max(by_part),
+                       'exceptions': '; '.join('%s: %s' % (c, ', '.join(x[1])) for c, x in state[r].items() if x[0] == 'excepted'), 'output_tokens': info[r].get('output_tokens_total')}
+                path = (entry.get('tokens') or {}).get(r)
+                part_tokens = read_json(os.path.join(base, path)) if path else {}
+                for k, t in (('whole', row['output_tokens']), ('after_redefinition', part_tokens.get('without_redefinition')),
+                             ('after_analysis', part_tokens.get('without_redefinition_and_analysis'))):
+                    row['tokens_' + k] = t
+                    row['ktok_per_principle_' + k] = t / 1000 / row['useful_principles'] if t and row['useful_principles'] else None
+                row['principles_per_mtok'] = row['useful_principles'] / row['output_tokens'] * 1e6 if row['output_tokens'] else None
+                runs.append(row)
+                val[way][(q, r)] = row
+            if way != PLANNED:
                 continue
-            for field, label in (('origin', 'all tracks'), ('origin_ideation', 'known solutions left out')):
-                c, again = collections.Counter(), 0
-                for g in sets[r]:
-                    kinds = {v[field] for v in useful[r] if part[v['key']] == g} - {'known_only'}
-                    k = 'known_only' if not kinds else kinds.pop() if len(kinds) == 1 else 'unknown' if 'unknown' in kinds else 'both'
-                    c[k] += 1
-                    again += k == 'added' and g in sets.get(without, set())
-                origins.append({'question': q, 'run': r, 'tracks': label, 'n_principles': len(sets[r]), 'added_only': c['added'],
-                                'original_only': c['original'], 'both': c['both'], 'known_only': c['known_only'], 'unknown': c['unknown'],
-                                'compared_run': without if without in by_run else '', 'added_only_found_there': again if without in by_run else None})
-        if 'A' in by_run and 'A_r2' in by_run:
-            x, y = sets['A'], sets['A_r2']
-            m, u = len(x & y), len(x | y)
-            est, se = chapman(len(x), len(y), m)
-            overlap.append({'question': q, 'A': len(x), 'A_r2': len(y), 'shared': m, 'jaccard': m / u if u else None,
-                            'estimated_total': est if x and y else None, 'se': se if x and y else None,
-                            'share_found_by_A': min(1.0, len(x) / est) if x and y and est else None,
-                            'share_found_by_both_runs': min(1.0, u / est) if x and y and est else None,
-                            'seen_in_all_runs': len(set().union(*[s for r, s in sets.items() if r != 'BASE']))})
+            group_rows.append({'question': q, 'grouped_solutions': len(part), 'useful_solutions': len(primary), 'principles': len({part[k] for k in primary}),
+                               'rounds_read': len(parts), 'principles_by_round': ' '.join(str(len({x[k] for k in primary})) for x in parts), 'mean_ari': ari})
+            for g in sorted({part[k] for k in primary}, key=natural):
+                members = [v for v in vs if v['key'] in primary and part[v['key']] == g]
+                principles.append({'question': q, 'principle': g, 'statement': names.get(g, ''), 'solutions': len(members),
+                                   **{r: sum(v['run'] == r for v in members) for r in RUN_ORDER}, 'keys': ' '.join(v['key'] for v in members)})
+            # origin of the principles inside a run that has added local problems
+            for r, without in (('A', 'B'), ('A_r2', 'B'), ('C', 'D')):
+                if r not in by_run:
+                    continue
+                for field, label in (('origin', 'all tracks'), ('origin_ideation', 'known solutions left out')):
+                    c, again = collections.Counter(), 0
+                    for g in sets[r]:
+                        kinds = {v[field] for v in useful[r] if part[v['key']] == g} - {'known_only'}
+                        k = 'known_only' if not kinds else kinds.pop() if len(kinds) == 1 else 'unknown' if 'unknown' in kinds else 'both'
+                        c[k] += 1
+                        again += k == 'added' and g in sets.get(without, set())
+                    origins.append({'question': q, 'run': r, 'tracks': label, 'n_principles': len(sets[r]), 'added_only': c['added'],
+                                    'original_only': c['original'], 'both': c['both'], 'known_only': c['known_only'], 'unknown': c['unknown'],
+                                    'compared_run': without if without in by_run else '', 'added_only_found_there': again if without in by_run else None})
+            if 'A' in by_run and 'A_r2' in by_run:
+                x, y = sets['A'], sets['A_r2']
+                m, u = len(x & y), len(x | y)
+                est, se = chapman(len(x), len(y), m)
+                overlap.append({'question': q, 'run_A': info['A'].get('run_id'), 'run_A_r2': info['A_r2'].get('run_id'), 'A': len(x), 'A_r2': len(y), 'shared': m, 'jaccard': m / u if u else None,
+                                'estimated_total': est if x and y else None, 'se': se if x and y else None,
+                                'share_found_by_A': min(1.0, len(x) / est) if x and y and est else None,
+                                'share_found_by_both_runs': min(1.0, u / est) if x and y and est else None,
+                                'seen_in_all_runs': len(set().union(*[s for r, s in sets.items() if r != 'BASE']))})
 
-    questions = sorted({q for q, _ in val})
+    questions = sorted({q for q, _ in val[PLANNED]})
+    included = '; '.join('%s: %s' % (q, ' '.join(r for r in RUN_ORDER if (q, r) in val[PLANNED])) for q in questions)
+    variants = [(PLANNED, PLANNED, questions), (NO_PAIR, NO_PAIR, questions)] if left_out else [(PLANNED, PLANNED, questions)]
+    variants += [('without ' + q, PLANNED, [x for x in questions if x != q]) for q in sorted(void_q)]
 
     def noise_counts(name, x):
         x = [p for p in x if p['noise'] is not None]
@@ -243,13 +266,10 @@ def main():
             return {'noise_n': len(x), 'beyond_noise': None, 'beyond_scaled_noise': None}
         return {'noise_n': len(x), 'beyond_noise': sum(not p['within_noise'] for p in x), 'beyond_scaled_noise': sum(not p['within_scaled_noise'] for p in x)}
 
-    usable = lambda q, r, strict: (q, r) in val and val[(q, r)]['usable'] and not (strict and val[(q, r)]['violations'])
-
-    def contrast(measure, strict):
+    def contrast(measure, way, chosen):
         rows, per_q = [], []
-        four = [q for q in questions if all(usable(q, r, strict) for r in 'ABCD')]
-        noise_q = [q for q in questions if usable(q, 'A', strict) and usable(q, 'A_r2', strict)]
-        gap = lambda q, r, f: val[(q, r)][f]
+        noise_q = [q for q in chosen if (q, 'A_r2') in val[way]]
+        gap = lambda q, r, f: val[way][(q, r)][f]
         for name, meaning, w in CONTRASTS:
             f = measure
             if measure == 'ktok_per_principle_new':
@@ -258,13 +278,12 @@ def main():
             # supplementary: with independent runs of equal variance, noise grows with the root of
             # the summed squared weights; A - A_r2 has 2
             scale = math.sqrt(sum(x * x for x in w.values()) / 2)
-            qs = [q for q in questions if all(usable(q, r, strict) for r in w)]
-            if not ({'A_r2', 'BASE'} & set(w)):
-                qs = four  # the protocol analyses only questions with all four conditions
-            d = []
+            qs = [q for q in chosen if all((q, r) in val[way] for r in w)]
+            d, none = [], []
             for q in qs:
-                v = {r: val[(q, r)].get(f) for r in w}
-                if None in v.values():
+                v = {r: val[way][(q, r)].get(f) for r in w}
+                if None in v.values():  # no useful principle, so no cost per principle
+                    none.append(q)
                     continue
                 x = sum(w[r] * v[r] for r in w)
                 d.append(x)
@@ -277,20 +296,18 @@ def main():
                               'within_noise': '' if q not in noise else int(abs(x) <= noise[q]), 'scaled_noise': noise[q] * scale if q in noise else None,
                               'within_scaled_noise': '' if q not in noise else int(abs(x) <= noise[q] * scale)})
             ci = bootstrap(d, a.resamples, '%s|%s|%s' % (a.seed, measure, name))
-            rows.append({'measure': measure, 'contrast': name, 'meaning': meaning, 'n': len(d), 'mean': mean(d), 'median': median(d),
+            rows.append({'measure': measure, 'contrast': name, 'meaning': meaning, 'n': len(d), 'questions': ' '.join(q for q in qs if q not in none), 'not_computed': ' '.join(none), 'n_not_computed': len(none), 'mean': mean(d), 'median': median(d),
                          'up': sum(x > 0 for x in d), 'same': sum(x == 0 for x in d), 'down': sum(x < 0 for x in d),
                          'ci_low': ci[0] if ci else None, 'ci_high': ci[1] if ci else None, 'p_sign_flip': sign_flip(d), 'p_sign': sign_test(d),
                          **noise_counts(name, [p for p in per_q if p['contrast'] == name])})
         return rows, per_q
 
     all_rows, all_q = [], []
-    for m, _ in MEASURES:
-        r, p = contrast(m, False)
-        all_rows += [{'set': 'all usable runs', **x} for x in r]
-        all_q += [{'set': 'all usable runs', **x} for x in p]
-    strict_rows, p = contrast('useful_principles', True)
-    all_rows += [{'set': 'runs without any violation', **x} for x in strict_rows]
-    all_q += [{'set': 'runs without any violation', **x} for x in p]
+    for title, way, chosen in variants:
+        for m, _ in MEASURES:
+            r, p = contrast(m, way, chosen)
+            all_rows += [{'set': title, **x} for x in r]
+            all_q += [{'set': title, **x} for x in p]
 
     # judge reliability
     rn = max([int(k[8:]) for v in verdicts for k in v if k.startswith('useful_r')] or [0])
@@ -302,7 +319,7 @@ def main():
             if '' not in x:
                 t.append((x, v))
         f = fleiss([collections.Counter(x) for x, _ in t]) if rn > 1 else None
-        rel.append({'criterion': c, 'n_solutions': len(t), 'rounds': rn, 'all_rounds_agree': mean([float(len(set(x)) == 1) for x, _ in t]),
+        rel.append({'criterion': c, 'runs_included': included, 'n_solutions': len(t), 'rounds': rn, 'all_rounds_agree': mean([float(len(set(x)) == 1) for x, _ in t]),
                     'observed_agreement': f and f['observed'], 'chance_agreement': f and f['expected'], 'fleiss_kappa': f and f['kappa']})
     weak = [r['criterion'] for r in rel if r['fleiss_kappa'] is not None and r['fleiss_kappa'] < KAPPA_LIMIT]
     flag = '주의: Fleiss 카파가 %.1f보다 낮은 항목: %s. 이 표의 유용 판정은 그 항목을 쓴다.' % (KAPPA_LIMIT, ', '.join(weak)) if weak else ''
@@ -335,45 +352,52 @@ def main():
 
     out = a.out
     for name, rows in (('runs', runs), ('contrasts', all_rows), ('differences_by_question', all_q), ('principles', principles),
-                       ('origin', origins), ('overlap', overlap), ('grouping', group_rows), ('exclusions', left_out), ('judge_agreement', rel),
+                       ('origin', origins), ('overlap', overlap), ('grouping', group_rows), ('exclusions', left_out), ('held', held), ('replies_used', reply_rows), ('judge_agreement', rel),
                        ('judge_order', order), ('judge_position', third), ('judge_length', length)):
         write_csv(os.path.join(out, name + '.csv'), rows)
 
-    cells = {(p['contrast'], p['question']): p for p in all_q if p['measure'] == 'useful_principles' and p['set'] == 'all usable runs'}
-    totals = {r['contrast']: r for r in all_rows if r['measure'] == 'useful_principles' and r['set'] == 'all usable runs'}
+    cells = {(p['contrast'], p['question']): p for p in all_q if p['measure'] == 'useful_principles' and p['set'] == PLANNED}
+    totals = {r['contrast']: r for r in all_rows if r['measure'] == 'useful_principles' and r['set'] == PLANNED}
     for c in COMPARISONS:
         comparison(os.path.join(out, 'tables'), c, [cells[(c[1], q)] for q in questions if (c[1], q) in cells], totals[c[1]], flag, man.get('synthetic'))
-    layouts(os.path.join(out, 'tables', 'layout'), [x for x in a.layout_questions.split(',') if x] or sorted(man['questions']))
+    layouts(os.path.join(out, 'tables', 'layout'), [x for x in a.layout_questions.split(',') if x] or sorted(man['questions']) or ['Q'])
 
     flagged = [flag, ''] if flag else []
     L = ['# 대조 실험의 심사 결과', '']
     if man.get('synthetic'):
         L += ['**모의 판정으로 만든 시험 보고서다. 실제 심사 결과가 아니다.**', '']
     L += ['사람 평가자 대조(E-10)가 끝나기 전의 예비 결과다. 문항 수 n = %d, 심사한 해법 수 n = %d, 심사 회차 %d.' % (len(questions), len(verdicts), rn), '']
-    L += ['## 1. 실행별 결과', '', 'n = 실행 %d건. 쓸 수 있음이 0인 실행은 재생한 답이 다르거나 모델·입력이 달라 모든 분석에서 뺀다.' % len(runs), '',
-          table(runs, [('question', '문항'), ('run', '실행'), ('solutions', '해법'), ('useful_solutions', '유용 해법'), ('useful_principles', '유용 원리'),
-                       ('excluded', '제외한 해법'), ('output_tokens', '출력 토큰'), ('tokens_after_analysis', '분석 뒤 단계의 토큰'), ('usable', '쓸 수 있음'), ('violations', '어긴 점검'), ('accepted', '제외 목록이 설명하는 점검')]), '', *flagged,
-          '제외 목록:', '', table(left_out, [('question', '문항'), ('run', '실행'), ('local_problems', '국소 문제'), ('solutions', '해법'), ('excluded', '제외'), ('excluded_useful', '제외한 유용 해법')]), '',
+    L += ['넣은 실행: ' + (included or '없음') + '. 아래 보조 통계(겹침, 기원, 일치도)도 이 실행만 쓴다.', '', '보류한 문항:', '', table(held, [('question', '문항'), ('reason', '까닭')]), '']
+    sides = []
+    for name, meaning, _ in CONTRASTS:
+        x = {r['set']: r for r in all_rows if r['measure'] == 'useful_principles' and r['contrast'] == name}
+        sides.append({'contrast': name, 'meaning': meaning, **{t: '%s (n=%d, +%d/=%d/-%d)' % (fmt(x[t]['mean']), x[t]['n'], x[t]['up'], x[t]['same'], x[t]['down']) for t, _, _ in variants}})
+    L += ['## 0. 1차 변수의 집계를 나란히', '', '평균 차이(n = 문항, 증가/같음/감소).', '', table(sides, [('contrast', '대비'), ('meaning', '뜻')] + [(t, TITLES.get(t, t.replace('without ', '') + ' 전체를 뺌')) for t, _, _ in variants]), '',
+          '더한 쌍에서만 나온 해법을 빼도, 다른 해법과 섞인 병합, 발상 한도, 다른 후보의 순위에 미친 영향은 되돌릴 수 없다. 그래서 문항 전체를 뺀 집계를 함께 둔다.', '']
+    L += ['## 1. 실행별 결과', '', 'n = 실행 %d건.' % len(val[PLANNED]), '',
+          table([r for r in runs if r['set'] == PLANNED], [('question', '문항'), ('run', '실행'), ('run_id', '실행 번호'), ('solutions', '해법'), ('useful_solutions', '유용 해법'), ('useful_principles', '유용 원리'),
+                       ('output_tokens', '출력 토큰'), ('tokens_after_analysis', '분석 뒤 단계의 토큰'), ('exceptions', '예외로 둔 점검')]), '', *flagged,
+          '더한 쌍에서만 나온 해법:', '', table(left_out, [('question', '문항'), ('run', '실행'), ('local_problems', '국소 문제'), ('solutions', '해법'), ('excluded', '제외'), ('excluded_useful', '제외한 유용 해법'), ('mixed_solutions_kept', '섞여서 남긴 해법')]), '',
           '토큰은 비교하는 두 실행이 모두 새로 푼 단계만 센다. A 대 C와 A 대 A 반복은 문제 재정의 뒤, 나머지 조건 사이의 비교는 문제 확장 분석 뒤, 단일 호출과의 비교는 실행 전체다. '
-          '단계별 토큰은 작업자가 답을 낼 때까지 쓴 출력 토큰을 그때 낸 답들의 글자 수로 나누어 어림한 값이다.', '']
+          '단계별 토큰은 작업자가 답을 낼 때까지 쓴 출력 토큰을 그때 낸 답들의 글자 수로 나누어 어림한 값이다. 재생 작업자와 이끄는 세션이 쓴 토큰은 실행 전체 값에만 들어 있다.', '']
     for i, (m, title) in enumerate(MEASURES, 2):
-        L += ['## %d. %s' % (i, title), '', table([r for r in all_rows if r['measure'] == m and r['set'] == 'all usable runs'], CONTRAST_COLS), '', *flagged]
+        L += ['## %d. %s' % (i, title), '', table([r for r in all_rows if r['measure'] == m and r['set'] == PLANNED], CONTRAST_COLS), '', *flagged]
     k = len(MEASURES) + 2
     L += ['구간은 문항을 %d회 다시 뽑은 백분위수 95%% 구간이다(n이 3보다 작으면 내지 않음). 순열 검정은 차이의 부호를 바꾸는 모든 경우를 센다. '
           '잡음 기준은 같은 문항의 |A − A 반복|이고, 차이의 절댓값이 이보다 큰 문항을 센다. 보정한 기준은 여기에 √(가중치 제곱합 / 2)을 곱한 참고값으로(교호작용 1.41배, 주효과 0.71배), '
-          '모든 조건의 실행 간 분산이 같고 실행이 서로 독립이라고 가정한다. n = 6에서 양측 부호 검정이 낼 수 있는 가장 작은 확률은 0.03125다.' % a.resamples, '',
-          '## %d. 점검을 모두 지킨 실행만 쓴 1차 변수' % k, '', table(strict_rows, CONTRAST_COLS), '', *flagged,
-          '## %d. A와 A 반복의 겹침과 원리 수 추정' % (k + 1), '', 'n = 문항 %d개.' % len(overlap), '',
+          '모든 조건의 실행 간 분산이 같고 실행이 서로 독립이라고 가정한다. n = 6에서 양측 부호 검정이 낼 수 있는 가장 작은 확률은 0.03125다. 그래서 1차 비교 네 개를 한 묶음으로 보정하면(0.0125) 어떤 결과도 그 기준에 닿지 못한다. 문항별 차이와 방향을 먼저 읽는다. '
+          '잡음 기준은 문제 재정의를 고정한 뒤의 변동만 담으며, 유의성의 경계가 아니다.' % a.resamples, '',
+          '## %d. A와 A 반복의 겹침과 원리 수 추정' % (k), '', 'n = A 반복이 있는 문항 %d개(%s). 같은 모델이고 앞 단계를 함께 쓰므로 참고값이다.' % (len(overlap), ', '.join(x['question'] for x in overlap) or '없음'), '',
           table(overlap, [('question', '문항'), ('A', 'A'), ('A_r2', 'A 반복'), ('shared', '겹침'), ('jaccard', '자카드'), ('estimated_total', '추정 전체 원리 수', 1),
                           ('se', '표준오차', 1), ('share_found_by_A', 'A가 찾은 비율'), ('share_found_by_both_runs', '두 실행이 찾은 비율'), ('seen_in_all_runs', '모든 실행에서 본 원리')]), '', *flagged,
           '추정은 링컨–피터슨 식에 채프먼 보정을 쓴 값 (A + 1)(A반복 + 1)/(겹침 + 1) − 1이다. 네 가지를 가정한다: 원리의 모집단이 두 실행에서 같다, 두 실행이 서로 독립이다, '
           '모든 원리가 뽑힐 확률이 같다, 같은 원리를 틀리지 않고 알아본다. 두 실행은 문제 재정의의 답과 모델이 같고 쉽게 떠오르는 원리일수록 두 번 다 나오므로 둘째와 셋째 가정은 어긋난다. '
           '두 어긋남은 모두 전체 수를 실제보다 작게 잡는 쪽이라, 추정값은 하한으로, 찾은 비율은 상한으로 읽는다.', '',
-          '## %d. 실행 안에서 본 유용 원리의 기원' % (k + 2), '', 'n = 실행 %d건(집계 방식마다 한 줄).' % (len(origins) // 2), '',
+          '## %d. 실행 안에서 본 유용 원리의 기원' % (k + 1), '', 'n = 실행 %d건(집계 방식마다 한 줄).' % (len(origins) // 2), '',
           table(origins, [('question', '문항'), ('run', '실행'), ('tracks', '센 트랙'), ('n_principles', '유용 원리'), ('added_only', '더한 쌍에서만'), ('original_only', '원래 쌍에서만'),
                           ('both', '둘 다'), ('known_only', '알려진 해법에서만'), ('unknown', '모름'), ('compared_run', '견준 실행'), ('added_only_found_there', '더한 쌍에서만 나온 원리 가운데 거기서도 나온 수')]), '', *flagged,
           '알려진 해법 모으기는 국소 문제마다 돌지 않고 범위마다 한 번 돌므로 원래 쌍으로 세고, 그 트랙을 뺀 집계를 함께 둔다.', '',
-          '## %d. 심사의 신뢰도' % (k + 3), '', table(rel, [('criterion', '항목'), ('n_solutions', 'n(해법)'), ('rounds', '회차'), ('all_rounds_agree', '모든 회차 일치'),
+          '## %d. 심사의 신뢰도' % (k + 2), '', table(rel, [('criterion', '항목'), ('n_solutions', 'n(해법)'), ('rounds', '회차'), ('all_rounds_agree', '모든 회차 일치'),
                                                       ('observed_agreement', '관찰 일치도'), ('chance_agreement', '우연 일치도'), ('fleiss_kappa', 'Fleiss κ'), ('below_limit', '0.6 미만')]), '',
           '순서를 바꾼 회차 사이에서 유용 판정이 유지된 비율:', '',
           table(order, [('rounds', '회차 쌍'), ('n_solutions', 'n(해법)'), ('kept', '유지된 비율'), ('useful_first', '앞 회차 유용 비율'), ('useful_second', '뒤 회차 유용 비율'),
@@ -383,13 +407,13 @@ def main():
                          ('texts_cut', '길이 한도에 잘린 해법'), ('leftover_words', '워크플로 용어가 남은 해법')]), '',
           '원리 묶기:', '', table(group_rows, [('question', '문항'), ('grouped_solutions', '묶은 해법'), ('useful_solutions', 'n(유용 해법)'), ('principles', '원리'), ('rounds_read', '묶기 회차'),
                                               ('principles_by_round', '회차별 원리 수'), ('mean_ari', '회차 사이 조정 랜드 지수')]), '', *flagged,
-          table(runs, [('question', '문항'), ('run', '실행'), ('useful_principles', '쓴 묶음의 유용 원리'), ('principles_lowest_grouping', '세 묶기의 최소'), ('principles_highest_grouping', '세 묶기의 최대')]), '', *flagged,
-          '## %d. 빠진 자료와 메모' % (k + 4), ''] + (['- ' + x for x in notes] or ['- 없음']) + ['']
+          table([r for r in runs if r['set'] == PLANNED], [('question', '문항'), ('run', '실행'), ('useful_principles', '쓴 묶음의 유용 원리'), ('principles_lowest_grouping', '세 묶기의 최소'), ('principles_highest_grouping', '세 묶기의 최대')]), '', *flagged,
+          '## %d. 빠진 자료와 메모' % (k + 3), ''] + (['- ' + x for x in notes] or ['- 없음']) + ['']
     write_text(os.path.join(out, 'report.md'), '\n'.join(L))
-    print('%d questions, %d runs, %d solutions; %d notes' % (len(questions), len(runs), len(verdicts), len(notes)))
+    print('%d questions, %d runs, %d solutions; %d held, %d notes' % (len(questions), len(val[PLANNED]), len(verdicts), len(held), len(notes)))
 
 
-CONTRAST_COLS = [('contrast', '대비'), ('meaning', '뜻'), ('n', 'n(문항)'), ('mean', '평균'), ('median', '중앙값'), ('up', '증가'), ('same', '같음'), ('down', '감소'),
+CONTRAST_COLS = [('contrast', '대비'), ('meaning', '뜻'), ('n', 'n(문항)'), ('n_not_computed', '계산하지 못한 문항'), ('mean', '평균'), ('median', '중앙값'), ('up', '증가'), ('same', '같음'), ('down', '감소'),
                  ('ci_low', '95% 하한'), ('ci_high', '95% 상한'), ('p_sign_flip', '순열 p', 4), ('p_sign', '부호 p', 4), ('noise_n', 'n(잡음을 잰 문항)'), ('beyond_noise', '잡음을 넘은 문항'), ('beyond_scaled_noise', '보정한 잡음을 넘은 문항')]
 
 if __name__ == '__main__':

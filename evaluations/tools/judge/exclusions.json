@@ -1,0 +1,49 @@
+{
+ "rule": "An entry holds for one server run only (run_id). allowed names the replay entries and the scopes it explains; any other difference of that run is a violation. exclude_solutions_from: a second variant of the analysis leaves out the solutions of that run whose every version comes from this local problem alone. without_question: a further variant leaves the whole question out. source_notes: answers of source runs that were looked at by hand when the replay lists were built.",
+ "entries": [
+  {
+   "id": "added-pair",
+   "run_id": "ht-20270101-085010-3f8170",
+   "question": "Q-004",
+   "condition": "D",
+   "allowed": {
+    "replay": [
+     {
+      "stage": "문제 확장 분석",
+      "label": "S3"
+     }
+    ],
+    "one_local_problem_per_scope": [
+     "S3"
+    ]
+   },
+   "exclude_solutions_from": "S3-IFR1",
+   "without_question": true,
+   "reason": "The server returned one replayed answer (scope S3) once, and the replay worker sent it again with one added local problem."
+  },
+  {
+   "id": "sole-pair-kept",
+   "run_id": "ht-20270101-102056-364ac7",
+   "question": "Q-007",
+   "condition": "B",
+   "allowed": {
+    "one_local_problem_per_scope": [
+     "S1"
+    ]
+   },
+   "without_question": true,
+   "reason": "The source answer for scope S1 holds one local problem and does not mark it as the original pair; it was kept, so that the scope has one local problem in A and in B."
+  }
+ ],
+ "source_notes": {
+  "allow_inside": [
+   "S4~emibr",
+   "S4~1b626",
+   "S16~1n2vr",
+   "S9~pfbhj"
+  ],
+  "keep_sole": [
+   "S1~1r5av"
+  ]
+ }
+}

@@ -30,33 +30,65 @@ def parse_reply(text):
     return None
 
 
-def valid(path, batch, keys):
-    """Every item of the batch answered once, on the scale (or placed in one group)."""
+def read_reply(path, batch, keys):
+    """(reply, '') when the file counts, (None, why) otherwise. A file counts as a whole: its batch id
+    is the task's, and every item of the task is answered once and nothing else, on the scale
+    (judging) or in one group (grouping)."""
     with open(path, encoding='utf-8-sig', errors='replace') as f:
         d = parse_reply(f.read())
-    if d is None or d.get('batch') != batch:
-        return False
-    if batch.startswith('P'):
-        got = [k for g in d.get('groups') or [] if isinstance(g, dict) for k in g.get('keys') or []]
+    if d is None:
+        return None, 'not readable as JSON'
+    if d.get('batch') != batch:
+        return None, 'batch id in the reply differs'
+    field = 'groups' if batch.startswith('P') else 'verdicts'
+    items = d.get(field)
+    if not isinstance(items, list) or any(not isinstance(x, dict) for x in items):
+        return None, 'no list of ' + field
+    if field == 'groups':
+        if any(not isinstance(g.get('keys'), list) or not g['keys'] for g in items):
+            return None, 'a group without keys'
+        got = [k for g in items for k in g['keys']]
     else:
-        vs = [v for v in d.get('verdicts') or [] if isinstance(v, dict)]
-        if any(type(v.get(c)) is not int or v[c] not in ok for v in vs for c, ok in ALLOWED.items()):
-            return False
-        got = [v.get('key') for v in vs]
-    return sorted(map(str, got)) == sorted(keys)
+        if any(type(v.get(c)) is not int or v[c] not in ok for v in items for c, ok in ALLOWED.items()):
+            return None, 'value missing or outside the scale'
+        got = [v.get('key') for v in items]
+    if sorted(map(str, got)) != sorted(keys):
+        return None, 'keys differ from the batch: %d missing, %d unknown, %d twice' % (
+            len(set(keys) - set(map(str, got))), len(set(map(str, got)) - set(keys)), len(got) - len(set(map(str, got))))
+    return d, ''
+
+
+def retry_name(reply):
+    return re.sub(r'\.json$', '.retry1.json', reply)
+
+
+def accepted(batch, keys, reply):
+    """(reply, file, problems): the file that counts for one task. The original if it is valid; the
+    retry only when the original is there and invalid. Used by the completeness check, by the merge
+    and by the analysis, so that all three take the same file."""
+    if not os.path.exists(reply):
+        return None, None, [(os.path.basename(reply), 'no reply')] + (
+            [(os.path.basename(retry_name(reply)), 'retry without an original, not used')] if os.path.exists(retry_name(reply)) else [])
+    problems = []
+    for p in (reply, retry_name(reply)):
+        if os.path.exists(p):
+            d, why = read_reply(p, batch, keys)
+            if d is not None:
+                return d, p, problems
+            problems.append((os.path.basename(p), why))
+    return None, None, problems
 
 
 def state(batch, batch_file, reply):
     """('done' | 'open' | 'given up', file to write next)"""
     with open(batch_file, encoding='utf-8') as f:
         keys = re.findall(r'^### (K\d+)\s*$', f.read(), re.M)
-    retry = re.sub(r'\.json$', '.retry1.json', reply)
-    for p in (reply, retry):
-        if not os.path.exists(p):
-            return 'open', p
-        if valid(p, batch, keys):
-            return 'done', p
-    return 'given up', retry
+    d, p, _ = accepted(batch, keys, reply)
+    if d is not None:
+        return 'done', p
+    if not os.path.exists(reply):
+        return 'open', reply
+    return ('given up' if os.path.exists(retry_name(reply)) else 'open'), retry_name(reply)
 
 
 def main():

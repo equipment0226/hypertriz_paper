@@ -1,0 +1,23 @@
+﻿question,run,raw_ideas,solutions,merged,not grouped,several,missing,unmatched_entries,families_lost,resolved,ids_listed_by_server,same_idea_count,notes
+Q-004,A,164,34,158,6,0,0,0,0,1,34,34,
+Q-004,A_r2,150,21,132,18,0,0,0,0,1,21,21,
+Q-004,B,114,30,103,11,0,0,0,0,1,30,30,
+Q-004,C,161,34,156,5,0,0,0,0,1,34,34,
+Q-004,D,114,20,101,13,0,0,0,0,1,20,20,"review-all~2pbdy: entries used in two families (kept in the first): ['E32']; review-all~2pbdy: entries used in two families (kept in the first): ['E75', 'E76']; review-all~2pbdy: family 19 gives no solution, its entries are all in earlier families"
+Q-001,A,197,40,184,13,0,0,0,0,1,39,39,"review-all~1tbgg: entries used in two families (kept in the first): ['E63']; review-all~1tbgg: family 19 gives no solution, its entries are all in earlier families"
+Q-001,A_r2,164,15,151,13,0,0,0,0,1,15,15,review-all~2gjeq: entries used in two families (kept in the first): ['E22']
+Q-001,B,115,24,99,16,0,0,0,0,1,14,14,
+Q-001,C,107,18,96,11,0,0,0,0,1,18,18,
+Q-001,D,108,15,82,26,0,0,0,0,1,15,15,review-all~1ijsg: entries used in two families (kept in the first): ['E48']
+Q-007,A,176,24,166,10,0,0,0,0,1,24,24,
+Q-007,B,134,22,131,3,0,0,0,0,1,22,22,
+Q-007,C,192,19,184,8,0,0,0,0,1,19,19,
+Q-007,D,112,42,109,3,0,0,1,0,0,42,42,"review-all~1htdw: entries used in two families (kept in the first): ['E60']; review-all~1htdw: family 27 gives no solution, its entries are all in earlier families; review-all~1htdw: entries used in two families (kept in the first): ['E64']; review-all~1htdw: family 31 gives no solution, its entries are all in earlier families; review-all~1htdw: entries used in two families (kept in the first): ['E74']; review-all~1htdw: family 40 gives no solution, its entries are all in earlier families"
+Q-003,A,232,27,191,41,0,0,0,0,1,27,27,"review-all~1pa4k: entries used in two families (kept in the first): ['E68']; review-all~1pa4k: entries used in two families (kept in the first): ['E62']; review-all~1pa4k: family 14 gives no solution, its entries are all in earlier families; review-all~l0u46: entries used in two families (kept in the first): ['E46']; review-all~l0u46: family 24 gives no solution, its entries are all in earlier families; review-all~l0u46: entries used in two families (kept in the first): ['E61']; review-all~l0u46: family 33 gives no solution, its entries are all in earlier families; review-all~l0u46: entries used in two families (kept in the first): ['E68']; review-all~l0u46: family 39 gives no solution, its entries are all in earlier families; review-all~l0u46: entries used in two families (kept in the first): ['E74']; review-all~l0u46: family 45 gives no solution, its entries are all in earlier families"
+Q-003,B,187,28,173,14,0,0,0,0,1,28,28,
+Q-003,C,199,49,176,23,0,0,0,0,1,42,37,
+Q-003,D,176,28,149,27,0,0,0,0,1,25,22,"review-all~24am3: entries used in two families (kept in the first): ['E38', 'E39']; review-all~24am3: family 5 goes on without its lead; review-all~24am3: entries used in two families (kept in the first): ['E41']"
+Q-013,A,182,24,149,32,0,1,1,0,0,21,19,"review-all~afa57: entries used in two families (kept in the first): ['E77']; review-all~afa57: entries used in two families (kept in the first): ['E33']; review-all~afa57: entries used in two families (kept in the first): ['E71', 'E72']; review-all~afa57: family 13 goes on without its lead; review-all~afa57: entries used in two families (kept in the first): ['E5']; review-all~afa57: family 19 gives no solution, its entries are all in earlier families; review-all~afa57: entries used in two families (kept in the first): ['E16', 'E88']; review-all~afa57: family 20 gives no solution, its entries are all in earlier families"
+Q-013,B,109,18,106,3,0,0,0,0,1,18,18,
+Q-013,C,153,40,139,12,0,2,0,0,0,38,36,
+Q-013,D,137,17,126,1,4,6,0,0,0,17,16,

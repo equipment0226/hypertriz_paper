@@ -69,17 +69,23 @@ def final_answer(path):
             'stop': stop.get(last) or '', 'tools': collections.Counter(t[0] for t in tools.values()), 'hint': hint, 'prompt': prompt}
 
 
-def chain(starts):
-    """Keep the lines whose numbers run 1, 2, 3, ... (a new category may restart at 1)."""
-    runs, restarts, last = [], 0, 0
-    for i, num, rest in starts:
+def chain(starts, labelled):
+    """(lines that open an option, problems). Numbers run 1, 2, 3, ...; a new category may restart at 1.
+    A line out of order opens an option of its own when a working principle follows it before the
+    next numbered line: a skipped or repeated number is never a reason to join two options."""
+    runs, odd, last = [], [], 0
+    for n, (i, num, rest) in enumerate(starts):
         if num == last + 1:
-            runs.append((i, num, rest))
-            last = num
+            pass
         elif num == 1 and last >= 1:
-            runs.append((i, num, rest))
-            last, restarts = 1, restarts + 1
-    return runs, restarts
+            odd.append('numbering restarted at option %d' % (len(runs) + 1))
+        elif labelled(n):
+            odd.append('option numbered %d follows %d' % (num, last))
+        else:
+            continue
+        runs.append((i, num, rest))
+        last = num
+    return runs, odd
 
 
 def split(text):
@@ -94,19 +100,20 @@ def split(text):
             if m and (style == 'name_label' or not LABEL.match(x)):
                 found.append((i, 1 if style == 'name_label' else int(m.group(1)), m.group(2)))
         if style == 'name_label':
-            starts, restarts = found, 0
+            starts, odd = found, []
         else:
-            starts, restarts = chain(found)
+            after = [x[0] for x in found[1:]] + [len(lines)]
+            starts, odd = chain(found, lambda n: has(lines[found[n][0] + 1:after[n]], 'mechanism'))
         add = score(lines, starts, has)
         if add and (best is None or add[0] > best[0]):
-            best = (add[0], style, starts, restarts)
+            best = (add[0], style, starts, odd)
     if best is None:  # unnumbered headings that each hold a working principle
         for level in (2, 3, 4):
             starts = [(i, n + 1, re.sub(r'^#+\s*', '', x)) for n, (i, x) in enumerate(
                 (i, x) for i, x in enumerate(lines) if re.match(r'^#{%d}\s+\S' % level, x) and not LABEL.match(x))]
             add = score(lines, starts, has)
             if add and (best is None or add[0] > best[0]):
-                best = (add[0], 'unnumbered_heading', starts, 0)
+                best = (add[0], 'unnumbered_heading', starts, [])
     return lines, best
 
 
@@ -148,7 +155,7 @@ def records(text, q):
     lines, best = split(text)
     recs = []
     if best:
-        (_, style, starts, restarts) = best
+        (_, style, starts, odd) = best
         ends = [s[0] for s in starts[1:]] + [len(lines)]
         for n, ((i, num, rest), e) in enumerate(zip(starts, ends), 1):
             # with the name_label style the opening line is itself the name field
@@ -157,8 +164,11 @@ def records(text, q):
                          'mechanism': f.get('mechanism', ''), 'implementation': f.get('implementation', ''),
                          'constraint_note': f.get('constraint', ''), 'rows': [], 'tracks': {}, 'origin': 'baseline',
                          'raw_idea_count': 1, 'merge_stage': 'single_call'})
-        if restarts:
-            problems.append('numbering restarted %d times' % restarts)
+        problems += odd
+        many = [r['solution_id'] for r, s, e in zip(recs, starts, ends)
+                if sum(bool((m := LABEL.match(x)) and m.group('mechanism') is not None) for x in lines[s[0]:e]) > 1]
+        if many:
+            problems.append('two working principles in one option: ' + ' '.join(many))
         for k in ('title', 'mechanism', 'implementation'):
             bad = [r['solution_id'] for r in recs if not r[k]]
             if bad:

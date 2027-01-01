@@ -3,7 +3,10 @@
 usage: python -I merge_verdicts.py <manifest.json> <question> <work dir> [--group-rounds 3] [--accept-missing]
 
 Reads <work dir>/verdicts/<batch id>.json (the judge's reply, as it came) and, if a batch was
-asked again, <batch id>.retry1.json. The first valid verdict of a key counts.
+asked again, <batch id>.retry1.json. A reply counts as a whole or not at all, by the same rule as
+in check_verdicts.py; the retry counts only when the original is there and invalid. The file taken
+for each task is written to private/accepted.csv with its hash. Stops with exit code 3 when a file
+the batches rest on differs from private/lock.json.
 Writes <work dir>/tables/: verdicts.csv, per_run.csv, missing.csv, and the input for the
 grouping judge in <work dir>/group/<group id>.md. Exit code 2 while verdicts are missing, unless
 --accept-missing says that they were asked for twice and will not come.
@@ -22,8 +25,7 @@ import sys
 sys.dont_write_bytecode = True  # compiled files would hold local paths
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from judge_lib import *  # noqa
-from check_verdicts import ALLOWED, parse_reply
-
+from check_verdicts import ALLOWED, accepted
 
 
 def majority(values):
@@ -38,37 +40,6 @@ def majority(values):
     return sorted(v)[(len(v) - 1) // 2]
 
 
-def load_batch(folder, batch, problems):
-    got = {}
-    names = [batch['batch'] + x for x in ('.json', '.retry1.json')]
-    for name in names:
-        p = os.path.join(folder, name)
-        if not os.path.exists(p):
-            continue
-        with open(p, encoding='utf-8-sig') as f:
-            d = parse_reply(f.read())
-        if d is None or not isinstance(d.get('verdicts'), list):
-            problems.append({'batch': batch['batch'], 'file': name, 'key': '', 'problem': 'reply not readable as JSON'})
-            continue
-        if d.get('batch') != batch['batch']:
-            problems.append({'batch': batch['batch'], 'file': name, 'key': '', 'problem': 'batch id in the reply differs'})
-        here = collections.Counter(v.get('key') for v in d['verdicts'] if isinstance(v, dict))
-        for v in d['verdicts']:
-            k = v.get('key') if isinstance(v, dict) else None
-            bad = None
-            if k not in batch['keys']:
-                bad = 'key not in this batch'
-            elif here[k] > 1:
-                bad = 'key judged twice in one reply'
-            elif any(type(v.get(c)) is not int or v[c] not in ok for c, ok in ALLOWED.items()):
-                bad = 'value missing or outside the scale'
-            if bad:
-                problems.append({'batch': batch['batch'], 'file': name, 'key': k, 'problem': bad})
-            elif k not in got:
-                got[k] = v
-    return got
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('manifest')
@@ -76,9 +47,12 @@ def main():
     ap.add_argument('work')
     ap.add_argument('--group-rounds', type=int, default=3)
     ap.add_argument('--accept-missing', action='store_true')
-    ap.add_argument('--prompts')
     a = ap.parse_args()
     priv, tables = os.path.join(a.work, 'private'), os.path.join(a.work, 'tables')
+    changed = check_lock(a.work)
+    if changed:
+        print('%s: STOPPED, files differ from the lock: %s' % (a.question, '; '.join(changed[:8])))
+        sys.exit(3)
     plan = read_json(os.path.join(priv, 'batches.json'))
     keys = read_csv(os.path.join(priv, 'key_map.csv'))
     shown = read_json(os.path.join(priv, 'shown.json'))
@@ -90,12 +64,12 @@ def main():
             for n, v in enumerate(r.get('versions') or [], 1):
                 records[(label, '%s-C%d' % (r['solution_id'], n))] = {**r, 'origin': v['origin'],
                                                                       'origin_ideation': v['origin_ideation'], 'rows': [{'row': x} for x in v['rows']], 'raw_idea_count': len(v['refs'])}
-    problems, rounds, places = [], collections.defaultdict(dict), {}
+    problems, rounds, places, taken = [], collections.defaultdict(dict), {}, []
     for b in plan['batches']:
-        with open(os.path.join(a.work, 'judge', b['batch'] + '.md'), 'rb') as f:
-            if hashlib.sha256(f.read()).hexdigest() != b['sha256']:
-                problems.append({'batch': b['batch'], 'file': b['batch'] + '.md', 'key': '', 'problem': 'batch file changed after it was written'})
-        got = load_batch(os.path.join(a.work, 'verdicts'), b, problems)
+        reply, path, bad = accepted(b['batch'], b['keys'], os.path.join(a.work, 'verdicts', b['batch'] + '.json'))
+        problems += [{'batch': b['batch'], 'file': f, 'problem': why} for f, why in bad]
+        got = {v['key']: v for v in reply['verdicts']} if reply else {}
+        taken.append({'batch': b['batch'], 'round': b['round'], 'file': os.path.basename(path) if path else '', 'sha256': sha_file(path) if path else ''})
         for i, k in enumerate(b['keys']):
             places[(k, b['round'])] = (b['batch'], i + 1, len(b['keys']))
             if k in got:
@@ -135,7 +109,8 @@ def main():
         rows.append(row)
     write_csv(os.path.join(tables, 'verdicts.csv'), rows)
     write_csv(os.path.join(tables, 'missing.csv'), missing, ['round', 'batch', 'key'])
-    write_csv(os.path.join(tables, 'reply_problems.csv'), problems, ['batch', 'file', 'key', 'problem'])
+    write_csv(os.path.join(tables, 'reply_problems.csv'), problems, ['batch', 'file', 'problem'])
+    write_csv(os.path.join(priv, 'accepted.csv'), taken, ['batch', 'round', 'file', 'sha256'])
     per = []
     for run in RUN_ORDER:
         x = [r for r in rows if r['run'] == run]
@@ -149,7 +124,7 @@ def main():
 
     done = not missing or a.accept_missing
     useful = sorted(r['key'] for r in rows if r['useful_by_criterion'])
-    prompt = prompt_text('GROUP_PROMPT.md', a.prompts)
+    prompt = prompt_text('GROUP_PROMPT.md', priv)
     gdir = os.path.join(a.work, 'group')
     os.makedirs(gdir, exist_ok=True)
     for f in os.listdir(gdir):
@@ -168,7 +143,7 @@ def main():
                 text += '\n### %s\n\n- 이름: %s\n- 작동 원리: %s\n- 구현: %s\n' % (k, s['name'], s['mechanism'], s['implementation'])
             write_text(os.path.join(gdir, gid + '.md'), text)
             groups.append({'batch': gid, 'round': r, 'seed': seed, 'keys': order, 'sha256': hashlib.sha256(text.encode()).hexdigest()})
-    write_json(os.path.join(priv, 'group_batches.json'), {'question': a.question, 'final': done, 'missing_accepted': len(missing) if done else 0, 'useful': useful,
+    write_json(os.path.join(priv, 'group_batches.json'), {'question': a.question, 'final': done, 'missing_accepted': len(missing) if done else 0, 'useful': useful, 'verdicts_sha256': sha_file(os.path.join(tables, 'verdicts.csv')),
                                                             'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest(), 'batches': groups})
     print('%s: %d solutions, %d useful, %d verdicts missing, %d reply problems, %d grouping files' % (
         a.question, len(rows), sum(r['useful'] for r in rows), len(missing), len(problems), len(groups)))

@@ -1,11 +1,15 @@
 """Pool the solutions of one question, hide where they came from, write judging batches.
 
 usage: python -I make_batches.py <manifest.json> <question> <work dir> [--seed 20270101]
-           [--rounds 3] [--size 25] [--unit solution|version] [--prompts dir] [--force]
+           [--rounds 3] [--size 25] [--unit solution|version] [--prompts dir]
 
 <work dir>/judge/<batch id>.md   what the judge reads: JUDGE_PROMPT.md, then the items
 private/key_map.csv in <work dir>  key -> run, solution id, text lengths (the judge never sees this)
 private/batches.json in <work dir> batch id -> round, keys in order, seeds, settings
+private/lock.json in <work dir>    hash of every file the batches rest on: input with constraints, raw
+                                   ideas, solutions, run files, displayed text, key map, prompts, batches
+
+Batches are never replaced: changed inputs need a new work dir (build_all.py makes the next version).
 """
 import argparse
 import hashlib
@@ -68,12 +72,11 @@ def main():
     ap.add_argument('--size', type=int, default=25)
     ap.add_argument('--unit', choices=['solution', 'version'], default='solution')
     ap.add_argument('--prompts')
-    ap.add_argument('--force', action='store_true', help='overwrite batches that exist')
     a = ap.parse_args()
     if not 1 <= a.size <= 25:
         ap.error('a batch holds 1 to 25 solutions')
-    if os.path.exists(os.path.join(a.work, 'private', 'batches.json')) and not a.force:
-        sys.exit('batches exist in the work dir; --force replaces them and voids earlier verdicts')
+    if os.path.exists(os.path.join(a.work, 'private', 'batches.json')) :
+        sys.exit('batches exist in the work dir; changed inputs need a new one')
     base = os.path.dirname(os.path.abspath(a.manifest))
     man = read_json(a.manifest)['questions'][a.question]
     inp = read_json(os.path.join(base, man['input']))
@@ -120,9 +123,6 @@ def main():
         if fixed else '따로 주어진 고정 제약이 없다.') + '\n\n## 해법 '
     jdir = os.path.join(a.work, 'judge')
     os.makedirs(jdir, exist_ok=True)
-    for f in os.listdir(jdir):
-        if re.match(r'J[0-9a-f]{8}\.md$', f):
-            os.remove(os.path.join(jdir, f))
     prompt = prompt_text('JUDGE_PROMPT.md', a.prompts)
     batches = []
     for rnd in range(1, a.rounds + 1):
@@ -146,6 +146,17 @@ def main():
     write_json(os.path.join(a.work, 'private', 'batches.json'), {
         'question': a.question, 'question_text': inp['question'].strip(), 'fixed': fixed, 'unit': a.unit, 'seed': a.seed,
         'rounds': a.rounds, 'size': a.size, 'limits': LIMIT, 'prompt_sha256': hashlib.sha256(prompt.encode()).hexdigest(), 'source_sha256': sources, 'skipped_empty': skipped, 'batches': batches})
+    for name in ('JUDGE_PROMPT.md', 'GROUP_PROMPT.md'):
+        write_text(os.path.join(a.work, 'private', name), prompt_text(name, a.prompts))
+    files = [os.path.join(base, man['input'])] + [os.path.join(a.work, 'judge', b['batch'] + '.md') for b in batches]
+    files += [os.path.join(a.work, 'private', x) for x in ('key_map.csv', 'shown.json', 'batches.json', 'JUDGE_PROMPT.md', 'GROUP_PROMPT.md')]
+    for p in list(man['solutions'].values()) + list((man.get('tokens') or {}).values()) + list(man.get('locked') or []):
+        files.append(os.path.join(base, p))
+    for label, p in man['solutions'].items():
+        files += [os.path.join(base, p + x) for x in ('.raw.jsonl', '.coverage.csv') if os.path.exists(os.path.join(base, p + x))]
+    for folder in (man.get('runs') or {}).values():
+        files += [os.path.join(base, folder, x) for x in ('run.json', 'compliance.json')]
+    write_lock(a.work, files)
     count = collections.Counter(p['run'] for p in pool)
     print('%s: %d %ss (%s), %d batches, %d texts cut, %d texts with leftover workflow words, %d empty skipped' % (
         a.question, len(pool), a.unit, ', '.join('%s %d' % (r, count[r]) for r in RUN_ORDER if count[r]), len(batches),

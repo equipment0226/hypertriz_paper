@@ -199,7 +199,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `MA/METHOD.md`, `MA/PROTOCOL.md`, `DEVIATIONS.md`의 MA 세 행(네 묶음의 판정, MA-04b, 스크립트).
 - **다시 검증하는 방법**: `python -I evaluations/MA/scripts/verify_tables.py evaluations/MA`가 `outcomes compared 52, different 0, not covered (lane, level) 4`를 낸다. 판정에서 표까지 다시 만드는 명령은 `MA/METHOD.md` 8절에 있다. 감사는 세션 기록이 있어야 해서 저장소만으로 다시 돌릴 수 없다.
 
-### 19. "Correct E-13 per occurrence, add the independent verification, record deviations and the run status" 2027-01-01 21:20 무렵
+### 19. `9955d8a` "Correct E-13 per occurrence, add the independent verification, record deviations and the run status" 2027-01-01 21:20 무렵
 
 - **평가 번호**: E-13(정정), CT-01(집계 도구, 작업자 정의, 범위가 바뀐 기록), AB(실행 현황과 이탈 기록), 독립 검산. 작성 도구: E-13 정정, 비용 도구, 검산 정리는 Claude Opus 5.6. 이탈 37~41행, 실행 현황의 갱신, README와 이 항목은 Claude Fable 5.2.
 - **더한 것**: `E-13/occurrence_decisions.tsv`(발생마다의 판정 29건), `E-13/make_tables_published.py`, `E-13/published_5f14715/`(앞 커밋의 표 셋), `_verification/`(README, REPORT, `derived.json`, 부분 결과, 스크립트), `_protocol/worker_rules/triz-worker-h55-a.md`, `tools/cost/recompute_cost.py`, `tools/cost/test_measure.py`. 고친 것: `E-13/`의 README, METHOD, 표, 스크립트. `tools/cost/measure_runs.py`. `AB/STATUS.md`. `CT-01/README.md`. `DEVIATIONS.md` 30~41행. 두 README의 표. 이 일지(16번과 18번에 커밋 번호, 17번의 설명).
@@ -214,6 +214,21 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **16번 항목의 정정**: 16번은 `measure_runs.py`를 "조건 A의 끝난 실행 다섯 건"에 시험으로 돌렸다고 적었다. 실제로는 대조 실험의 실행 14건에 돌렸고, 그때 끝나 있던 것이 다섯 건(Q-004 A, B, D와 Q-001 A, C)이며 조건 A는 그중 둘이다. 출력 토큰 합은 14건 모두에서 수집 스크립트의 합과 같았다.
 - **방법이 적힌 곳**: `E-13/METHOD.md`, `E-13/README.md`, `_verification/README.md`, `CT-01/README.md`, `DEVIATIONS.md` 30~41행, 각 스크립트의 첫머리.
 - **다시 검증하는 방법**: `python -I evaluations/E-13/verify_tables.py evaluations/E-13`이 비교한 항목 2,959개가 모두 같다고 내고, 다르면 종료 코드 1을 낸다. `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`이 `44 of 44 checks passed`를 낸다. E-13의 표를 처음부터 다시 만드는 명령은 `E-13/README.md`에 있다. 완료 응답 시각과 멈춘 구간은 세션 기록이 있어야 해서 저장소만으로는 다시 읽을 수 없다.
+
+### 20. "Amend the AB judging protocol before the first verdict, add the corrected tools, tests and the eligibility table" 2027-01-01 22:25 무렵
+
+- **평가 번호**: 대조 실험 AB(AB-01, AB-02, AB-03, AB-07, AB-13)의 실행 기록 수집, 적격성, 심사 준비. 결과 수치는 이 커밋에 없다. 작성 도구: 도구 수정, 시험, 검토에 대한 답, 적격성 표는 Claude Opus 5.6. 심사 계획 개정 1, 이탈 기록의 새 세 행, 실행 현황 3절, 이 항목은 Claude Fable 5.2.
+- **더한 것**: `AB/REVIEW_RESPONSE.md`(외부 검토에 대한 항목별 답), `AB/eligibility/`(`eligibility.csv`, `eligibility.md`), `AB/_judging/main/`(`manifest.json`, `batch_manifest.csv`, `coverage.csv`, `held.csv`), `tools/eval_eligibility.py`, `tools/replay_gate.py`, `tools/ab_update.sh`, `tools/ab_attempts.tsv`(시도 35건: 고른 것 26, 버린 것 9), `tools/judge/exclusions.json`, `tools/tests/ab/`(시험과, 고치기 전 도구의 사본 `before/`). 고친 것: `AB/_judging/JUDGE_PROTOCOL.md`(개정 1), `AB/_judging/exclusions.json`(Q-007 조건 B를 더해 두 건), `AB/_judging/README.md`(상태 줄), `AB/STATUS.md`(3절), `tools/`의 `eval_collect.py`, `eval_collect_all.sh`, `eval_privacy_check.py`, `eval_snapshot.sh`, `make_replay.py`, `make_leader.py`, `replay_gate.sh`, `README.md`, `tools/judge/`의 스크립트 12개와 `README.md`, `DEVIATIONS.md`(여섯 행).
+- **만든 방법**:
+  - 도구: 커밋 `5f14715`에 대한 외부 검토의 지적을 하나씩 확인해 고쳤다. 고친 내용과, 검토와 판단이 다른 곳은 `AB/REVIEW_RESPONSE.md`에 있다. 고치기 전 도구를 `tools/tests/ab/before/`에 두어, 시험이 앞 도구에서는 실패하고 새 도구에서는 통과하는 것을 보인다.
+  - 수집: 실행의 세션 기록에서 주문, 답, 모델, 토큰을 뽑아 시도마다 폴더 하나를 만든다(`tools/README.md`). 늦게 끝난 여섯 실행(Q-007 C와 D, Q-006 C와 D, Q-003 D, Q-013 D)은 12:51Z에 `bash tools/ab_update.sh OUT WORK 'q007-[cd]|q003-d|q006-[cd]|q013-d'`로 수집했고 종료 코드는 0이었다. 수집한 실행 폴더는 이 커밋에 없고 다음 커밋에 넣는다.
+  - 적격성: `tools/eval_eligibility.py`가 실행마다 완료 여부, 역할별 모델, 재생한 답의 일치, 조건의 구조를 점검해 표를 쓴다. 고른 26건 가운데 25건이 적격이고, Q-006 조건 D 한 건이 부적격이다(주문 한 건의 승인 회신이 세션 기록에 없음. 서버의 실행 상태는 완료다).
+  - 심사 계획 개정 1: 판정이 하나도 없을 때 합치는 규칙을 고쳤다. 내용은 `AB/_judging/JUDGE_PROTOCOL.md` 머리의 개정 1과 `DEVIATIONS.md`의 해당 행에 있다. 두 지시문은 바꾸지 않았다. SHA-256은 앞 커밋과 같다(`JUDGE_PROMPT.md` `36ba82b6…`, `GROUP_PROMPT.md` `23c7f50e…`).
+  - 심사 입력: `tools/judge/build_all.py`가 Q-004(149건), Q-001(124건), Q-003(142건)의 해법과 단일 호출 답의 방안을 묶음으로 만들었다. 회차마다 17묶음, 세 회차다. 묶음과 지시문의 SHA-256은 `AB/_judging/main/batch_manifest.csv`에 있고, 묶음 파일은 판정과 함께 올린다. Q-007, Q-013, Q-006은 보류다(`held.csv`, `DEVIATIONS.md`의 마지막 행).
+  - 모델: 실행을 이끄는 세션과 답을 쓰는 작업자는 `claude-haiku-4-5-20251001`, 목록의 답을 옮겨 적기만 하는 재생 작업자는 `claude-sonnet-5-6`이다. 심사는 `claude-sonnet-5-6`으로 이 커밋 뒤에 시작한다.
+- **점검과 결과**: `python -I evaluations/tools/tests/ab/run.py`는 마지막 줄에 `v2: 48 as expected, 0 not`을 냈다(저장소 사본에서 실행, 종료 코드 0). 이름이 `_ok`로 끝나는 6개는 대조 시험이고, 나머지 42개는 검토가 지적한 결함 하나씩에 대응한다. `python -I evaluations/tools/eval_privacy_check.py evaluations`는 파일 1,482개에서 43건을 냈다. 이 커밋이 더하거나 고친 파일에 걸린 것은 스크립트 첫 줄의 `#!/usr/bin/env`, 상대 경로 조각(`/private/…`, `.claude/agents`, `.claude/projects`), 시험용 자리표시자 `mcp__x__`, Git Bash의 일반 설치 경로, 이 일지에 인용한 같은 첫 줄뿐이다. 고치기 전 `replay_gate.sh`의 로컬 사본에는 작업 폴더 경로가 있어 올리지 않았고, 앞 커밋에 공개한 판을 `tools/tests/ab/before/`에 두었다. 나머지는 앞 항목들에 적은 것과 같다(E-13 자료의 저자 이름 등).
+- **방법이 적힌 곳**: `AB/_judging/JUDGE_PROTOCOL.md`, `AB/REVIEW_RESPONSE.md`, `tools/README.md`, `tools/judge/README.md`, `DEVIATIONS.md`의 마지막 여섯 행.
+- **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py`의 마지막 줄이 `v2: 48 as expected, 0 not`이다. `sha256sum evaluations/AB/_judging/JUDGE_PROMPT.md`의 값이 `batch_manifest.csv`의 `prompt_sha256` 열과 같다. 적격성 표와 묶음은 실행 폴더가 있어야 다시 만들 수 있으므로 다음 커밋부터 된다.
 
 ---
 

@@ -1,30 +1,36 @@
 """One command from the collected runs to judging tasks. Run it again whenever runs finish.
 
-usage: python -I build_all.py <settings.json> [--partial] [--accept-missing] [--only Q-004,Q-001]
+usage: python -I build_all.py <settings.json> [--accept-missing] [--only Q-004,Q-001]
 
 settings.json (paths relative to that file, or absolute):
-  registry   lines "name|session id|question|condition|repeat|replay file"
-  sessions   folder with one session snapshot per registry name
-  collected  folder with <question>_<condition>[_r2]/ of eval_collect.py
-  inputs     folder with <question>_input.json, without the hyphen in the name
-  baseline   output folder of verify_baseline.py
-  out        folder to write
-  prompts    optional folder of JUDGE_PROMPT.md and GROUP_PROMPT.md
-  agent      name of the judging agent definition
-  questions  planned questions in order, for the empty tables
-  exclusions optional exclusion list, used by the analysis
+  attempts    table of every attempt (ab_attempts.tsv): names the session snapshot of a run
+  eligibility eligibility.csv of eval_eligibility.py: only selected runs with "yes" are used
+  sessions    folder with one session snapshot per attempt name
+  collected   folder with one <question>_<condition>_r<n>_a<n>_<run id>/ per attempt
+  inputs      folder with <question>_input.json, without the hyphen in the name
+  baseline    output folder of verify_baseline.py, with verification.csv
+  out         folder to write
+  prompts     folder of JUDGE_PROMPT.md and GROUP_PROMPT.md
+  agent       name of the judging agent definition
+  questions   planned questions in order
+  sources     question -> the sources it is judged with, out of A, A_r2, B, C, D, BASE
+  optional    sources a question can do without (A_r2): left out when never started or not eligible;
+              one that is still running is waited for, because adding it later voids the verdicts
+  exclusions  the exceptions bound to run ids, used by the analysis
+  accept_unresolved  true lets a question through although raw ideas could not be traced (default false)
 
-A run counts as complete when its run.json says looks_complete. A question is turned into
-batches when A, A_r2, B, C, D and the single-call answer are all there, because all its
-solutions are mixed in one shuffle; --partial builds with what there is, for a dry run only.
-Batches that exist are kept while their sources are the same, replaced while no reply exists,
-and never replaced once a reply exists. Writes manifest.json, batch_manifest.csv,
-round<N>_tasks.tsv, leader_round<N>.txt, group_tasks.tsv, leader_group.txt and, when every
-grouping reply is there, analysis/.
+A question is held, with the reason, until every other source of its list is eligible; all its
+solutions are mixed in one shuffle, so a part is never built. Everything a question's batches rest on
+is copied to work/<question>/v<n>/inputs and locked by hash (private/lock.json). The same inputs keep
+their version. Changed inputs make v<n+1>; earlier versions, with their replies, stay as they are.
+Exit code 3 when a locked file was changed, 0 otherwise. Writes manifest.json, held.csv,
+coverage.csv, batch_manifest.csv, round<N>_tasks.tsv, leader_round<N>.txt, group_tasks.tsv,
+leader_group.txt and, once three grouping rounds of a question are complete, analysis_<versions>/.
 """
 import argparse
 import hashlib
 import os
+import shutil
 import subprocess
 import sys
 
@@ -34,7 +40,6 @@ sys.path.insert(0, HERE)
 from judge_lib import *  # noqa
 from check_verdicts import state
 
-NEEDED = RUN_ORDER
 LEADER = """너는 심사 작업을 나눠 맡기는 진행자다. 판정은 하지 않는다.
 
 작업 목록: {tasks}
@@ -76,96 +81,171 @@ def task_files(out, name, leader, rows, agent):
     write_text(os.path.join(out, leader), LEADER.format(tasks=p, n=len(rows), check=os.path.join(HERE, 'check_verdicts.py').replace('\\', '/'), agent=agent))
 
 
+def ready(q, cfg, at, table, attempts):
+    """(sources to use, why the question is held, notes)"""
+    use, held, notes = [], [], []
+    for label in (cfg['sources'].get(q) or []):
+        if label not in RUN_ORDER:
+            sys.exit('%s: unknown source %s' % (q, label))
+        cond, rep = (label.split('_r') + ['1'])[:2]
+        mine = [t for t in table if t['question'] == q and t['condition'] == cond and t['repeat'] == rep and t['selected'] == 'selected']
+        if len(mine) > 1:
+            sys.exit('%s %s: two selected attempts' % (q, label))
+        t = mine[0] if mine else None
+        if t and t['eligible'] == 'yes':
+            use.append(label)
+        elif label in (cfg.get('optional') or []) and not (t and t.get('run_id') and t.get('server_completion_response') == 'no'):
+            notes.append('%s left out: %s' % (label, t['reasons'] if t else 'not run'))
+        else:
+            held.append('%s: %s' % (label, 'not run' if not t else t['reasons'] or 'not eligible'))
+    for label in ('A', 'B', 'C', 'D', 'BASE'):
+        if label not in (cfg['sources'].get(q) or []):
+            held.append(label + ': not in the settings')
+    return use, held, notes
+
+
+def extract(q, label, cfg, at, attempts, table, out):
+    """Solutions, references and tokens of one run, in extracted/<run id>/."""
+    cond, rep = (label.split('_r') + ['1'])[:2]
+    t = next(t for t in table if t['question'] == q and t['condition'] == cond and t['repeat'] == rep and t['selected'] == 'selected')
+    name = next(r['name'] for r in attempts if (r['question'], r['condition'], r['repeat'], r['attempt']) == (q, cond, rep, t['attempt']))
+    folder = '%s/%s_%s_r%s_a%s_%s' % (at(cfg['collected']), q, cond, rep, t['attempt'], t['run_id'])
+    if read_json(folder + '/run.json')['run_id'] != t['run_id']:
+        sys.exit('%s %s: the collected folder holds another run' % (q, label))
+    d = '%s/extracted/%s' % (out, t['run_id'])
+    session = at(cfg['sessions']) + '/' + name
+    tool('build_refs.py', session, folder, d + '/refs.json')
+    tool('extract_solutions.py', folder, d + '/solutions.jsonl', '--refs', d + '/refs.json')
+    tool('stage_tokens.py', session, folder, d + '/tokens.json')
+    for x in ('run.json', 'compliance.json'):
+        shutil.copyfile(folder + '/' + x, d + '/' + x)
+    return d
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('settings')
-    ap.add_argument('--partial', action='store_true')
-    ap.add_argument('--accept-missing', action='store_true', help='go on although some batches were given out twice without a readable reply')
+    ap.add_argument('--accept-missing', action='store_true', help='go on although some batches were given out twice without a valid reply')
     ap.add_argument('--only', default='')
     a = ap.parse_args()
     cfg = read_json(a.settings)
     at = lambda x: os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(a.settings)), x)).replace('\\', '/')
-    out, collected = at(cfg['out']) + ('_partial' if a.partial else ''), at(cfg['collected'])
-    man, seen, only = {'questions': {}, 'baseline_answers': at(os.path.join(cfg['baseline'], 'answers.csv'))}, {}, [x for x in a.only.split(',') if x]
-    with open(at(cfg['registry']), encoding='utf-8') as f:
-        lines = [x.strip().split('|') for x in f if x.strip() and not x.startswith('#')]
-    for name, _, q, cond, rep, *_ in lines:
-        label = cond + ('_r' + rep if rep and rep != '1' else '')
-        folder = '%s/%s_%s' % (collected, q, label)
+    out, only = at(cfg['out']), [x for x in a.only.split(',') if x]
+    table = read_csv(at(cfg['eligibility']))
+    with open(at(cfg['attempts']), encoding='utf-8') as f:
+        rows = [x.rstrip('\r\n').split('\t') for x in f if x.strip()]
+    attempts = [dict(zip(rows[0], r)) for r in rows[1:]]
+    base = at(cfg['baseline'])
+    prompts = {n: prompt_text(n, at(cfg['prompts'])) for n in ('JUDGE_PROMPT.md', 'GROUP_PROMPT.md')}
+    man = {'questions': {}, 'held': {}, 'notes': {}}
+    tasks, gtasks, rows, built, cover = collections.defaultdict(list), [], [], [], []
+    stopped = []
+    for q in cfg['questions']:
         if only and q not in only:
             continue
-        seen.setdefault(q, {})[label] = 0
-        if not os.path.exists(folder + '/run.json') or not read_json(folder + '/run.json').get('looks_complete'):
+        use, held, notes = ready(q, cfg, at, table, attempts)
+        if 'BASE' in use:
+            why = base_state(verification(base), q, '%s/solutions/%s_BASE.jsonl' % (base, q))
+            if why:
+                held.append('BASE: ' + why)
+        if held:
+            man['held'][q] = '; '.join(held)
+            print('%s: held, %s' % (q, man['held'][q]))
             continue
-        refs, sol, tok = ('%s/%s/%s_%s.%s' % (out, d, q, label, e) for d, e in (('refs', 'json'), ('solutions', 'jsonl'), ('tokens', 'json')))
-        for p in (refs, sol, tok):
-            os.makedirs(os.path.dirname(p), exist_ok=True)
-        session = at(cfg['sessions']) + '/' + name
-        tool('build_refs.py', session, folder, refs)
-        tool('extract_solutions.py', folder, sol, '--refs', refs)
-        tool('stage_tokens.py', session, folder, tok)
-        seen[q][label] = 1
-        e = man['questions'].setdefault(q, {'input': at('%s/%s_input.json' % (cfg['inputs'], q.replace('-', ''))), 'solutions': {}, 'runs': {}, 'tokens': {}})
-        e['solutions'][label], e['runs'][label], e['tokens'][label] = sol, folder, tok
-    for q, e in man['questions'].items():
-        p = at('%s/solutions/%s_BASE.jsonl' % (cfg['baseline'], q))
-        if os.path.exists(p):
-            e['solutions']['BASE'] = p
-    mpath = out + '/manifest.json'
-    write_json(mpath, man)
-
-    prompts = ['--prompts', at(cfg['prompts'])] if cfg.get('prompts') else []
-    tasks, gtasks, rows, built = collections.defaultdict(list), [], [], []
-    for q in seen:
-        have = man['questions'].get(q, {}).get('solutions', {})
-        lack = [x for x in NEEDED if x not in have]
-        if not have or (lack and not a.partial):
-            print('%s: waits for %s' % (q, ', '.join(lack)))
+        src = {}  # name inside inputs/ -> file now
+        src['question.json'] = at('%s/%s_input.json' % (cfg['inputs'], q.replace('-', '')))
+        for label in use:
+            if label == 'BASE':
+                src['BASE/solutions.jsonl'] = '%s/solutions/%s_BASE.jsonl' % (base, q)
+                src['BASE/verification.csv'] = base + '/verification.csv'
+                continue
+            d = extract(q, label, cfg, at, attempts, table, out)
+            s = read_json(d + '/solutions.jsonl.summary.json')
+            cover.append({'question': q, 'run': label, 'raw_ideas': s['raw_ideas'], 'solutions': s['solutions'], **s.get('coverage', {}), 'unmatched_entries': len(s.get('unresolved_entries', [])),
+                          'families_lost': s.get('families_lost', ''), 'resolved': int(bool(s.get('resolved'))), 'ids_listed_by_server': s.get('checks', {}).get('unique_ids_listed_by_server', ''),
+                          'same_idea_count': s.get('checks', {}).get('raw_idea_count_matching', ''), 'notes': '; '.join(s['notes'])})
+            if not s.get('resolved'):
+                (notes if cfg.get('accept_unresolved') else held).append('%s: raw ideas not traced to solutions, see coverage.csv' % label)
+            for x in ('solutions.jsonl', 'solutions.jsonl.raw.jsonl', 'solutions.jsonl.coverage.csv', 'tokens.json', 'run.json', 'compliance.json'):
+                src['%s/%s' % (label, x)] = d + '/' + x
+        if held:
+            man['held'][q] = '; '.join(held)
+            print('%s: held, %s' % (q, man['held'][q]))
             continue
-        work = '%s/work/%s' % (out, q)
-        bpath = os.path.join(work, 'private', 'batches.json')
-        replies = os.path.isdir(work + '/verdicts') and os.listdir(work + '/verdicts')
-        old = read_json(bpath) if os.path.exists(bpath) else None
-        want = {k: sha(p) for k, p in have.items()}
-        prompt_sha = hashlib.sha256(prompt_text('JUDGE_PROMPT.md', at(cfg['prompts']) if cfg.get('prompts') else None).encode()).hexdigest()
-        same = old and old['source_sha256'] == want and old['prompt_sha256'] == prompt_sha
-        if old and not same and replies:
-            print('%s: NOT REBUILT, replies exist but the solutions or the prompt changed since the batches were made' % q)
-        elif not same:
-            print(tool('make_batches.py', mpath, q, work, '--force', *prompts)[1][-1])
+        want = {**{k: sha(p) for k, p in src.items()}, **{k: hashlib.sha256(t.encode()).hexdigest() for k, t in prompts.items()}}
+        top = '%s/work/%s' % (out, q)
+        made = sorted((int(x[1:]) for x in (os.listdir(top) if os.path.isdir(top) else []) if re.fullmatch(r'v\d+', x)))
+        last = '%s/v%d' % (top, made[-1]) if made else None
+        if last and read_json(last + '/inputs/sources.json') == want:
+            work, n = last, made[-1]
+            bad = check_lock(work)
+            if bad:
+                stopped.append(q)
+                print('%s: STOPPED, v%d differs from its lock: %s' % (q, n, '; '.join(bad[:8])))
+                man['held'][q] = 'locked files were changed'
+                continue
+            print('%s: v%d unchanged' % (q, n))
         else:
-            print('%s: batches unchanged' % q)
-        os.makedirs(work + '/verdicts', exist_ok=True)
-        os.makedirs(work + '/groups', exist_ok=True)
-        plan = read_json(bpath)
+            n = made[-1] + 1 if made else 1
+            work = '%s/v%d' % (top, n)
+            for k, p in src.items():
+                os.makedirs(os.path.dirname('%s/inputs/%s' % (work, k)), exist_ok=True)
+                shutil.copyfile(p, '%s/inputs/%s' % (work, k))
+            write_json(work + '/inputs/sources.json', want)
+            runs = [x for x in use if x != 'BASE']
+            write_json(work + '/manifest.json', {'questions': {q: {
+                'input': 'inputs/question.json', 'sources': use, 'solutions': {x: 'inputs/%s/solutions.jsonl' % x for x in use}, 'runs': {x: 'inputs/' + x for x in runs},
+                'tokens': {x: 'inputs/%s/tokens.json' % x for x in runs}, 'verification': 'inputs/BASE/verification.csv', 'locked': ['inputs/BASE/verification.csv', 'inputs/sources.json']}}})
+            print('v%d %s' % (n, tool('make_batches.py', work + '/manifest.json', q, work, '--prompts', at(cfg['prompts']))[1][-1]))
+            if last:
+                print('%s: inputs changed (%s), v%d is kept and v%d starts without replies' % (
+                    q, ', '.join(sorted(k for k in set(want) | set(read_json(last + '/inputs/sources.json')) if want.get(k) != read_json(last + '/inputs/sources.json').get(k))), made[-1], n))
+        for x in ('verdicts', 'groups'):
+            os.makedirs(work + '/' + x, exist_ok=True)
+        man['questions'][q] = {'work': os.path.relpath(work, out).replace('\\', '/'), 'version': n, 'sources': use}
+        man['notes'][q] = '; '.join(notes)
+        plan = read_json(work + '/private/batches.json')
         states = []
         for b in plan['batches']:
-            src, dst = '%s/judge/%s.md' % (work, b['batch']), '%s/verdicts/%s.json' % (work, b['batch'])
-            tasks[b['round']].append((b['batch'], src, dst))
-            states.append(state(b['batch'], src, dst)[0])
-            rows.append({'kind': 'judge', 'question': q, 'round': b['round'], 'batch': b['batch'], 'items': len(b['keys']), 'seed': b['seed'],
-                         'prompt_sha256': plan['prompt_sha256'], 'batch_sha256': b['sha256'], 'file_unchanged': int(sha(src) == b['sha256'])})
-        if 'open' not in states or a.accept_missing:  # every batch is answered, or was asked twice
-            print(tool('merge_verdicts.py', mpath, q, work, *prompts, *(['--accept-missing'] if set(states) != {'done'} else []))[1][0])
-            groups = read_json(os.path.join(work, 'private', 'group_batches.json'))
+            f, dst = '%s/judge/%s.md' % (work, b['batch']), '%s/verdicts/%s.json' % (work, b['batch'])
+            tasks[b['round']].append((b['batch'], f, dst))
+            states.append(state(b['batch'], f, dst)[0])
+            rows.append({'kind': 'judge', 'question': q, 'version': n, 'round': b['round'], 'batch': b['batch'], 'items': len(b['keys']), 'seed': b['seed'],
+                         'prompt_sha256': plan['prompt_sha256'], 'batch_sha256': b['sha256']})
+        if 'open' not in states and (set(states) == {'done'} or a.accept_missing):
+            print(tool('merge_verdicts.py', work + '/manifest.json', q, work, *(['--accept-missing'] if set(states) != {'done'} else []))[1][0])
+            groups = read_json(work + '/private/group_batches.json')
+            gs = []
             for g in groups['batches']:
-                src, dst = '%s/group/%s.md' % (work, g['batch']), '%s/groups/%s.json' % (work, g['batch'])
-                gtasks.append((g['batch'], src, dst))
-                rows.append({'kind': 'group', 'question': q, 'round': g['round'], 'batch': g['batch'], 'items': len(g['keys']), 'seed': g['seed'],
-                             'prompt_sha256': groups['prompt_sha256'], 'batch_sha256': g['sha256'], 'file_unchanged': int(sha(src) == g['sha256'])})
-            if all(state(g['batch'], '%s/group/%s.md' % (work, g['batch']), '%s/groups/%s.json' % (work, g['batch']))[0] != 'open' for g in groups['batches']):
+                f, dst = '%s/group/%s.md' % (work, g['batch']), '%s/groups/%s.json' % (work, g['batch'])
+                gtasks.append((g['batch'], f, dst))
+                gs.append(state(g['batch'], f, dst)[0])
+                rows.append({'kind': 'group', 'question': q, 'version': n, 'round': g['round'], 'batch': g['batch'], 'items': len(g['keys']), 'seed': g['seed'],
+                             'prompt_sha256': groups['prompt_sha256'], 'batch_sha256': g['sha256']})
+            if set(gs) <= {'done'}:
                 built.append(q)
+        elif 'open' not in states:
+            print('%s: %d batches have no valid reply after the retry; --accept-missing goes on without them' % (q, states.count('given up')))
+    write_json(out + '/manifest.json', man)
+    write_csv(out + '/held.csv', [{'question': q, 'reason': w} for q, w in man['held'].items()], ['question', 'reason'])
+    write_csv(out + '/coverage.csv', cover, ['question', 'run', 'raw_ideas', 'solutions', 'merged', 'not grouped', 'several', 'missing', 'unmatched_entries', 'families_lost', 'resolved',
+                                             'ids_listed_by_server', 'same_idea_count', 'notes'])
     for r in sorted(tasks):
         task_files(out, 'round%d_tasks.tsv' % r, 'leader_round%d.txt' % r, tasks[r], cfg['agent'])
     if gtasks:
         task_files(out, 'group_tasks.tsv', 'leader_group.txt', gtasks, cfg['agent'])
-    write_csv(out + '/batch_manifest.csv', rows, ['kind', 'question', 'round', 'batch', 'items', 'seed', 'prompt_sha256', 'batch_sha256', 'file_unchanged'])
+    write_csv(out + '/batch_manifest.csv', rows, ['kind', 'question', 'version', 'round', 'batch', 'items', 'seed', 'prompt_sha256', 'batch_sha256'])
     extra = ['--exclusions', at(cfg['exclusions'])] if cfg.get('exclusions') else []
-    if built:
-        print('analysis: ' + tool('analyze.py', mpath, out + '/work', out + '/analysis', '--layout-questions', ','.join(cfg['questions']), *extra)[1][-1])
+    if built and not stopped:
+        folder = 'analysis_' + '_'.join('%sv%d' % (q.replace('-', ''), man['questions'][q]['version']) for q in built)
+        print('%s: %s' % (folder, tool('analyze.py', out + '/manifest.json', out + '/work', out + '/' + folder, '--layout-questions', ','.join(cfg['questions']), *extra)[1][-1]))
     tool('latex_tables.py', out + '/tables/layout', *cfg['questions'])
-    print('batches: ' + (', '.join('round %d: %d' % (r, len(t)) for r, t in sorted(tasks.items())) or 'none') + '; grouping: %d' % len(gtasks))
+    for q in man['questions']:
+        c = collections.Counter(r['round'] for r in rows if r['question'] == q and r['kind'] == 'judge')
+        print('%s: sources %s; batches %s' % (q, ' '.join(man['questions'][q]['sources']), ', '.join('round %d: %d' % x for x in sorted(c.items()))))
+    print('batches: ' + (', '.join('round %d: %d' % (r, len(t)) for r, t in sorted(tasks.items())) or 'none') + '; grouping: %d; held: %d' % (len(gtasks), len(man['held'])))
+    sys.exit(3 if stopped else 0)
 
 
 if __name__ == '__main__':

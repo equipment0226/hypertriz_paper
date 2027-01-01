@@ -2,6 +2,7 @@
 import collections
 import csv
 import glob
+import hashlib
 import json
 import os
 import re
@@ -158,28 +159,146 @@ def added_rows(run):
 
 
 def group_entries(run):
-    """Every variant of the first grouping, in order, plus ideas no group took."""
+    """Every variant of the first grouping, in order, and the ideas a group took.
+
+    First come, first served, as the server does it: groups are read in order, the variants of a
+    group before its partial_refs, which go to the group's first variant. An idea stays where it is
+    named first; a variant left with no idea is dropped. Checked against the idea counts the server
+    lists for the choice of solutions (see unique_ids in the output of build_refs.py)."""
     entries, used = [], set()
+
+    def take(refs):
+        new = [x for x in dict.fromkeys(str(x) for x in refs or []) if x not in used]
+        used.update(new)
+        return new
+
     for oid, a in run.of(GROUP_STAGE):
         for gi, g in enumerate(a.get('groups') or []):
-            first = len(entries)
-            for vi, v in enumerate(g.get('variants') or []):
-                refs = [str(x) for x in v.get('refs') or []]
-                used.update(refs)
+            vs = [(vi, v, take(v.get('refs'))) for vi, v in enumerate(g.get('variants') or [])]
+            vs = [x for x in vs if x[2]]
+            extra = take(g.get('partial_refs')) if vs else []
+            for n, (vi, v, refs) in enumerate(vs):
                 entries.append({'id': '%s/%d/%d' % (oid, gi, vi), 'name': v.get('name', ''),
                                 'intervention': g.get('intervention', ''), 'path': g.get('causal_path', ''),
-                                'actor': g.get('actor', ''), 'target': g.get('target', ''), 'refs': refs, 'partial': []})
-            if len(entries) > first:
-                entries[first]['partial'] = [str(x) for x in g.get('partial_refs') or []]
-    for e in entries:
-        e['partial'] = [x for x in e['partial'] if x not in used]
-        used.update(e['partial'])
+                                'actor': g.get('actor', ''), 'target': g.get('target', ''), 'refs': refs, 'partial': extra if not n else []})
     return entries, used
+
+
+# ------------------------------------------------------------------ eligibility of a run
+RUN_CHECKS = ('completion', 'input', 'settings', 'models', 'helper_tools', 'replay', 'depth_2_off', 'one_local_problem_per_scope')
+
+
+def read_exceptions(path):
+    return read_json(path) if path else {'entries': []}
+
+
+def scope_of(text):
+    m = re.match(r'S\d+', str(text))
+    return m.group(0) if m else ''
+
+
+def run_state(info, comp, exceptions):
+    """{check: (state, [details])} with state pass | not applicable | excepted | fail.
+
+    An exception holds for one run id and names the single replay entries and scopes it explains.
+    Anything beyond them is a failure of its own."""
+    allow = [e for e in exceptions.get('entries') or [] if e.get('run_id') and e['run_id'] == info.get('run_id')]
+    ok_replay = {(x['stage'], x['label']) for e in allow for x in (e.get('allowed') or {}).get('replay') or []}
+    ok_scope = {x for e in allow for x in (e.get('allowed') or {}).get('one_local_problem_per_scope') or []}
+    res = {}
+    for c in RUN_CHECKS:
+        x = comp.get(c) or {}
+        v = x.get('verdict')
+        if c == 'replay' and not x:
+            base = info.get('condition') == 'A' and (info.get('repeat') or 1) == 1
+            res[c] = ('not applicable', []) if base else ('fail', ['no replay check'])
+        elif v in ('pass', 'not applicable'):
+            res[c] = (v, [])
+        elif c == 'replay':
+            diff = [(e.get('stage'), e.get('label'), e.get('reason') or '') for e in x.get('entries') or [] if not e.get('identical')]
+            rest = ['%s %s: %s' % d for d in diff if d[:2] not in ok_replay or d[2] != 'content differs']
+            rest += ['%s: outside the list' % o for o in x.get('orders_of_replayed_stages_outside_list') or []]
+            if x.get('question_differs') or not x.get('entries') or (not diff and not rest):
+                rest.append('the replay list does not fit the run')
+            res[c] = ('fail', rest) if rest else ('excepted', ['%s %s: %s' % d for d in diff])
+        elif c == 'one_local_problem_per_scope' and v == 'violation':
+            own = [p for p in x.get('problems') or [] if scope_of(p)]
+            rest = [p for p in own if scope_of(p) not in ok_scope]
+            orders = x.get('orders_on_added_pairs') or []
+            rest += ['%s rests on an added pair' % o for o in orders if scope_of(o) not in ok_scope]
+            rest += [p for p in x.get('problems') or [] if not scope_of(p) and not re.match(r'\d+ orders rest on added pairs$', p)]
+            if not own and not orders:
+                rest.append('violation without a named scope')
+            res[c] = ('fail', rest) if rest else ('excepted', own + ['%d orders on them' % len(orders)])
+        else:
+            res[c] = ('fail', [str(p) for p in x.get('problems') or x.get('why_not') or []] or [str(v or 'not checked')])
+            if c == 'helper_tools':
+                res[c] = ('fail', sorted(x.get('outside_allowed') or {}) or [str(v)])
+    return res
+
+
+def sha_file(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for part in iter(lambda: f.read(1 << 20), b''):
+            h.update(part)
+    return h.hexdigest()
+
+
+def base_state(rows, q, solutions):
+    """'' when the single-call answer may be used, else why not: one row of the verification table,
+    passed, whose hash is that of the solution file."""
+    mine = [r for r in rows or [] if r['question'] == q]
+    if rows is None:
+        return 'no verification table'
+    if len(mine) != 1:
+        return 'no verification row' if not mine else 'verified %d times' % len(mine)
+    r = mine[0]
+    if r.get('pass') != '1':
+        bad = [k for k, v in r.items() if v == '0' and k not in ('pass', 'solutions', 'output_tokens', 'answer_chars')]
+        return 'verification failed: ' + ', '.join(bad)
+    if not solutions or not os.path.exists(solutions):
+        return 'no solution file'
+    if not r.get('solutions_sha256'):
+        return 'the verification row has no file hash'
+    return '' if r['solutions_sha256'] == sha_file(solutions) else 'solution file differs from the verified one'
+
+
+def verification(folder):
+    p = os.path.join(folder, 'verification.csv') if folder else ''
+    return read_csv(p) if p and os.path.exists(p) else None
+
+
+def baseline_ok(folder, questions):
+    rows = verification(folder)
+    return {q: base_state(rows, q, os.path.join(folder, 'solutions', q + '_BASE.jsonl')) for q in questions}
+
+
+# ------------------------------------------------------------------ the lock of one set of batches
+def write_lock(work, files):
+    """private/lock.json: the hash of every file a set of batches rests on, by path relative to work."""
+    rel = {os.path.relpath(p, work).replace('\\', '/'): sha_file(p) for p in files}
+    write_json(os.path.join(work, 'private', 'lock.json'), {'files': dict(sorted(rel.items()))})
+
+
+def check_lock(work):
+    """Differences between the lock and the files now on disk; empty when nothing changed."""
+    p = os.path.join(work, 'private', 'lock.json')
+    if not os.path.exists(p):
+        return ['no lock file']
+    bad = []
+    for rel, want in read_json(p)['files'].items():
+        f = os.path.join(work, rel)
+        if not os.path.exists(f):
+            bad.append('%s: missing' % os.path.basename(rel))
+        elif sha_file(f) != want:
+            bad.append('%s: changed' % os.path.basename(rel))
+    return bad
 
 
 def first_sentence(s, limit=150):
     s = re.sub(r'\s+', ' ', str(s or '')).strip()
-    m = re.match(r'(.+?[.!?다])(?=\s|$)', s)
+    m = re.match(r'(.+?[.!?])(?=\s|$)', s)
     return (m.group(1) if m else s)[:limit]
 
 

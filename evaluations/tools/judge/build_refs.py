@@ -82,24 +82,58 @@ def main():
         if squash(e['intervention']) == squash(e['name']):  # the server prints such a name once
             names[squash(e['name'])].append(e)
     heads = {r['ref']: squash(r['item'].get('idea', ''))[:60] for r in raw}
-    reviews, unmatched = {}, []
+    head_of = lambda e: heads.get((e['refs'] or ['?'])[0]) or '?'
+    parsed = {}
     for oid, text in sections.items():
-        if '[entries]' not in text:
-            continue
+        if '[entries]' in text:
+            parsed[oid] = [(ref, (re.search(r'^  name: (.*)$', body, re.M) or ['', ''])[1].strip().strip('"'),
+                            (re.search(r'^  principle: (.*)$', body, re.M) or ['', ''])[1].strip().strip('"'), squash(body.split('original:', 1)[-1]))
+                           for ref, body in items(text, 'ref')]
+    # A long list is reviewed in parts and the families of the parts are reviewed once more. Entries of
+    # that second review carry the principle of their family; entries of the first review never do.
+    levels = {oid: 2 if any(x[2] for x in es) else 1 for oid, es in parsed.items()}
+    reviews, unmatched, unsure = {}, [], []
+    by_id = {e['id']: e for e in entries}
+
+    def pick(oid, ref, c, taken):
+        c = [x for x in c if x not in taken] or c
+        if len(c) > 1:
+            unsure.append(oid + ':' + ref)
+        return c[0] if c else None
+
+    for oid in [o for o in parsed if levels[o] == 1]:
         m = {}
-        for ref, body in items(text, 'ref'):
-            name = re.search(r'^  name: (.*)$', body, re.M)
-            orig = squash(body.split('original:', 1)[-1])
+        for ref, name, _, orig in parsed[oid]:
             if name:
-                n = name[1].strip().strip('"')
-                c = names.get(squash(n), [])
-                if len(c) > 1:
-                    c = [e for e in c if e['refs'] and orig.startswith(heads.get(e['refs'][0], '?'))] or c
-                hit = c[0]['id'] if c else None
+                c = names.get(squash(name), [])
+                c = [e['id'] for e in c if orig.startswith(head_of(e))] or [e['id'] for e in c]
             else:
-                c = [r for r, h in heads.items() if h and orig.startswith(h) and r not in used]
-                c = c or [r for r, h in heads.items() if h and orig.startswith(h)]
-                hit = 'raw/' + c[0] if c else None
+                c = [r for r, h in heads.items() if h and orig.startswith(h)]
+                c = ['raw/' + r for r in ([r for r in c if r not in used] or c)]
+            hit = pick(oid, ref, c, set(m.values()))
+            if hit:
+                m[ref] = hit
+            else:
+                unmatched.append(oid + ':' + ref)
+        reviews[oid] = m
+    # what the first reviews handed on: each family under its lead, and each entry no family names
+    passed = []  # (target, principle, head of the lead's text)
+    first = [o for o in reviews]
+    text_of = lambda t: heads.get(t[4:], '?') if t.startswith('raw/') else head_of(by_id[t])
+    for oid in first:
+        m, said = reviews[oid], set()
+        for i, f in enumerate(run.answers[oid].get('families') or []):
+            lead = str(f.get('lead', ''))
+            said.update(str(x) for x in [lead] + list(f.get('same') or []) + list(f.get('options') or []))
+            if lead in m:
+                passed.append(('family/%s/%d' % (oid, i), squash(f.get('principle', '')), text_of(m[lead])))
+        passed += [(t, '', text_of(t)) for e, t in m.items() if e not in said]
+    for oid in [o for o in parsed if levels[o] == 2]:
+        m = {}
+        for ref, _, principle, orig in parsed[oid]:
+            c = [x for x in passed if orig.startswith(x[2])]
+            c = [t for t, p, _ in c if p == squash(principle)] or [t for t, _, _ in c]
+            hit = pick(oid, ref, c, set(m.values()))
             if hit:
                 m[ref] = hit
             else:
@@ -113,7 +147,7 @@ def main():
     res = {'question': run.question, 'run': run.label,
            'idea_numbering': {'refs_seen': idea_seen, 'refs_matching_rule': idea_hit, 'not_matching': sorted(set(wrong), key=natural),
                               'raw_ideas_in_answers': len(raw)},
-           'reviews': reviews, 'entries_not_matched': unmatched, 'unique_ids': uids}
+           'levels': levels, 'reviews': reviews, 'entries_not_matched': unmatched, 'entries_with_two_candidates': unsure, 'unique_ids': uids}
     write_json(out, res)
     print('%s %s: U refs %d/%d match the numbering rule; E refs matched %d, not matched %d; unique ids listed %d' % (
         run.question, run.label, idea_hit, idea_seen, sum(map(len, reviews.values())), len(unmatched), len(uids)))

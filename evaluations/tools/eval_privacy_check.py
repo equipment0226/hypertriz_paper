@@ -6,7 +6,8 @@ usage: python -I eval_privacy_check.py <collected folder> [<sessions folder>]
 Looks in every output file for file-system paths, local URLs, e-mail addresses,
 UUIDs, the account names of this machine (read at run time), connector ids, and -
 when the raw sessions are given - any sentence of 25+ characters from the server's
-instruction text. Prints file, rule and count (never the matched text); exit code 1 if anything is found.
+instruction text. Prints file, rule and count (never the matched text); exit code 1 if anything is found,
+2 if there is nothing to check (no folder, no file, or no raw session where one was named).
 """
 import glob
 import json
@@ -67,9 +68,21 @@ def prompt_sentences(root):
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    if len(sys.argv) < 2:
+        print(__doc__)
+        return 2
     root = sys.argv[1]
+    if len(sys.argv) > 2 and not glob.glob(os.path.join(glob.escape(sys.argv[2]), '**', '*.jsonl'), recursive=True):
+        print('NOTHING CHECKED: no session record in the sessions folder')
+        return 2
     sents = prompt_sentences(sys.argv[2]) if len(sys.argv) > 2 else set()
     files = [p for p in glob.glob(os.path.join(glob.escape(root), '**', '*'), recursive=True) if os.path.isfile(p)]
+    if not files:
+        print('NOTHING CHECKED: no file in the target folder')
+        return 2
+    if len(sys.argv) > 2 and not sents:
+        print('NOTHING CHECKED: no server sentence found in the sessions folder')
+        return 2
     bad = 0
     for p in files:
         raw = open(p, encoding='utf-8', errors='replace').read()
