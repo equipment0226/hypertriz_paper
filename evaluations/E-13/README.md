@@ -1,6 +1,6 @@
 # E-13 리포트에 적힌 DOI의 실재 여부
 
-- 논문의 자리: 4장 평가(후단 지식의 충실도), 3장의 리포트 절에서 한 번 가리킨다.
+- 논문의 자리: 4.7절, 4.12절 타당성 위협(최상위 README 2.3절의 표). 3장의 리포트 절에서 한 번 가리킨다. 연구 질문 3(수렴의 충실도)에 쓴다.
 - 물음: 웹 검색을 끈 21개 실행의 최종 리포트에 적힌 DOI가 실제로 등록된 번호인가, 등록된 문헌이 리포트가 설명한 그 문헌인가.
 - 상태: 측정 끝(2027-01-01). 방법, 분류 규칙, 검산, 한계는 `METHOD.md`에 있다.
 
@@ -30,6 +30,66 @@ Q-018: 데이터베이스가 지닌 DOI 18개(같은 문헌 17, 미등록 1), �
 - 등록된 346개 가운데 246개는 AI 판정자 하나가 읽고 정했다. 사람의 확인이 필요하다.
 - "데이터베이스가 지닌 DOI"는 같은 번호가 데이터베이스의 출처 식별자에 있다는 뜻이다. 실행이 그 번호를 거기서 가져왔다는 직접 기록은 아니다.
 
+## 대상과 조건
+
+- 대상: 21개 실행의 최종 리포트와 결과 표에 적힌 DOI 전부(표본을 뽑지 않음). 발생 611건, 고유 577개다. 정규 20개 실행과 Q-018을 따로 집계하며, 두 묶음에 함께 나온 DOI가 6개 있다.
+- 리포트를 쓴 모델: Q-018은 `claude-haiku-4-5-20251001`(로그에 있음). 나머지 20건의 모델명: 기록 없음. 21건 모두 웹 검색 호출은 0건이다(`../../logs_README.md`).
+- 추출, 조회, 규칙 분류, 집계는 모델을 부르지 않는 스크립트가 한다. 조회는 등록기관의 공개 API만 쓴다.
+- 규칙으로 정하지 못한 246개는 AI 에이전트 한 명이 읽고 정했다. 그 에이전트의 모델 ID, 지시문, 쓸 수 있던 도구: 기록 없음.
+
+## 절차
+
+`OUT`은 저장소 밖의 빈 폴더이고 `OUT/tables`를 미리 만들어 둔다. 저장소 최상위에서 돌린다.
+
+```
+python -I evaluations/E-13/extract_dois.py . OUT
+python -I evaluations/E-13/fetch_registry.py OUT/occurrences_raw.json evaluations/E-13/raw   # 네트워크를 쓴다. raw/가 있으면 건너뛰어도 된다
+python -I evaluations/E-13/link_context.py OUT/occurrences_raw.json OUT/linked.json
+python -I evaluations/E-13/score_rule.py OUT/linked.json evaluations/E-13/raw OUT/scored.json
+python -I evaluations/E-13/make_tables.py OUT/scored.json OUT/urls.json evaluations/E-13/decisions.tsv evaluations/E-13/raw OUT/tables
+python -I evaluations/E-13/verify_tables.py OUT/tables
+python -I evaluations/E-13/recheck.py OUT/tables   # 네트워크를 쓴다
+```
+
+사후 분석은 `db_match.py <doi_unique.csv> <doi_occurrences.csv> <경영 데이터베이스> <공학 데이터베이스> <out.json>`이다. 두 데이터베이스 파일은 공개하지 않으므로 저장소만으로는 다시 계산할 수 없다.
+
 ## 파일
 
-`summary.json`(집계), `doi_unique.csv`, `doi_occurrences.csv`, `decisions.tsv`(읽고 정한 판정의 이유), `recheck.json`(검산), `raw/`(등록기관 응답), 스크립트 일곱 개와 `db_match.py`.
+| 파일 | 내용과 열 |
+| --- | --- |
+| `METHOD.md` | 방법, 분류 규칙, 검산, 한계 |
+| `summary.json` | 집계. 정규 20개 실행, Q-018, 21건 전체, 문항별 수와 윌슨 구간 |
+| `doi_unique.csv` | 고유 DOI마다 한 줄. `doi`, `class`(A 등록 같은 문헌, B 등록 다른 문헌, C 미등록, D 잘림), `decided_by`, `registered_title`, `registered_first_author`, `registered_year`, `registered_venue`, `claimed_text`, `rule_score_title_overlap`, `rule_claimed_title_overlap`, `year_check`, `first_author_named`, `reason`, `registrant`, `metadata_source`, `link_certainty`, `digit_run_suffix`, `occurrences`, `questions`, `checked_at_utc` |
+| `doi_occurrences.csv` | 리포트에 나온 자리마다 한 줄. `occurrence_id`, `question`, `location`, `doi`, `class`, `printed_as`, `form`, `cleaning`, `list_title`, `text_before`, `text_after`, `link_certainty` |
+| `decisions.tsv` | 읽고 정한 판정. 제목 줄이 없고 세로줄(U+007C)로 나눈 세 칸이 판정, `occurrence_id`, 이유다. 247줄 가운데 246줄이 판정이고, `N`으로 시작하는 한 줄은 규칙이 정한 DOI에 붙인 메모다 |
+| `recheck.json` | 재조회 결과. `all_unregistered`(231개), `ten`(무작위 10개), `checked_at_utc` |
+| `raw/` | 등록기관 응답 577개. 파일 이름은 DOI의 SHA-256 앞 16자리 |
+| `db_match.json` | 사후 분석의 집계 |
+| 스크립트 일곱 개와 `db_match.py` | 위 "절차"의 순서 |
+
+## 점검과 결과
+
+| 점검 | 결과 |
+| --- | --- |
+| `doi_unique.csv`에서 수와 구간을 다시 계산(`verify_tables.py`) | 236개 항목이 모두 `summary.json`과 같다 |
+| 무작위 10개를 다른 방식으로 재조회 | 10개 모두 같다 |
+| 미등록 231개를 다른 조회로 재조회 | 모두 "DOI does not exist" |
+| `raw/`와 `decisions.tsv`로 표를 처음부터 다시 만듦(2027-01-01, `RECORD_LOG.md`를 쓸 때) | `summary.json`, `doi_unique.csv`, `doi_occurrences.csv`가 저장소의 것과 같다 |
+
+## 계획과 달라진 점
+
+[`../DEVIATIONS.md`](../DEVIATIONS.md)의 13행(사후 분석)이다. E-13은 실행 계획서(`_protocol/PROTOCOL.md`)에 없는 평가다. 측정 전에 저장소에 있던 것은 최상위 README의 계획 한 줄(커밋 `ce4c836`, 17:03 +0900)이고, 조회는 17:40 +0900에 시작했으며, 분류 규칙은 결과와 함께 커밋했다(`287be7b`). 그래서 분류 규칙은 사전 등록된 것이 아니다.
+
+## 다시 검증하는 방법
+
+```
+python -I evaluations/E-13/verify_tables.py evaluations/E-13
+```
+
+기대하는 출력은 `sum of occurrence column equals rows: True | comparisons 236 | mismatches 0`이다. 전체를 다시 만들려면 위 "절차"를 네트워크 단계만 빼고 돌려 `OUT/tables`의 세 파일을 저장소의 것과 견준다. 판정을 검증하려면 `doi_unique.csv`에서 `decided_by`가 `read`인 줄의 `claimed_text`, `registered_title`, `reason`을 읽는다.
+
+## 한계와 아직 하지 않은 것
+
+- 사람의 확인과 두 번째 판정자와의 일치도가 없다. A 52개와 B 일부를 사람이 확인해야 한다.
+- 문헌이 리포트의 주장을 뒷받침하는지는 재지 않았다.
+- 나머지 한계는 `METHOD.md`에 있다. `METHOD.md`의 한계에서 확인하지 못했다고 한 서지의 출처는 그 뒤의 사후 분석이 일부 다룬다.

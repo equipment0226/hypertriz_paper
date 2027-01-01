@@ -1,0 +1,195 @@
+# 평가 기록 일지
+
+평가 기록을 저장소에 올릴 때마다 **무슨 평가를 어떻게 했는지**를 커밋 단위로 적는다. 이 저장소만 가진 사람이 평가를 하나씩 교차 검증할 수 있게 하려는 것이다.
+
+- **규칙: 앞으로 평가 기록을 올릴 때마다(push) 이 파일의 맨 아래에 항목을 더한다.** 항목이 없는 평가 기록은 올리지 않는다.
+- 항목의 칸은 여섯이다: 평가 번호, 더한 것, 만든 방법, 점검과 결과, 방법이 적힌 곳, 다시 검증하는 방법.
+- 저장소에서 확인되는 것만 적는다. 저장소에 남아 있지 않은 것은 `기록 없음`이라고 적고, 그 단계를 실행한 사람이 채운다. 짐작으로 채우지 않는다.
+- 시각은 git의 작성 시각(한국 시간, +0900)이다. 커밋한 시각이지 실행한 시각이 아니다.
+- "이 일지를 쓸 때 다시 확인함"은 2027-01-01에 커밋 `10b29eb`의 파일로 명령을 다시 돌려 본 결과다(Python 3.15.3, 네트워크를 쓰지 않음, 돌린 모델은 `claude-opus-5-6`). 그 커밋을 만들 때의 점검 기록과 구별해 적는다.
+- "작성 도구"는 커밋 메시지의 공동 작성자 줄에 적힌 이름이다. 평가에 쓴 생성 모델이나 심사 모델이 아니다.
+- 명령의 `REPO`는 저장소 폴더, `OUT`은 저장소 밖의 빈 폴더다. 명령은 저장소 최상위에서 돌린다.
+
+## 지금까지의 상태
+
+| 평가 | 기록 상태(커밋 `10b29eb` 기준) | 결과 |
+| --- | --- | --- |
+| E-13 | 측정과 표까지 저장소에 있다 | 있음(`E-13/README.md`). 사람의 확인은 아직 없다 |
+| MA-01 ~ MA-06 | 계획, 표본 번호, 묶음의 해시, 지시문, 스크립트를 고정했다. 심사는 진행 중이다 | 아직 없음 |
+| AB-01, AB-02, AB-03, AB-07, AB-13 | 계획, 표본, 작업자 규칙, 심사 방법, 도구를 고정했다. 실행은 진행 중이고 실행 기록은 아직 저장소에 없다 | 아직 없음 |
+| JR-01 | 일치도를 내는 방법만 MA와 AB의 계획서에 있다. 폴더는 아직 없다 | 아직 없음 |
+| E-04 | AI 예비 판정 통합 문서가 있다(커밋 `20cf295`) | 예비 결과만 있음. 상태는 `계획` 그대로다 |
+
+---
+
+## 1부. 평가의 바탕이 되는 자료
+
+`evaluations/` 폴더가 생기기 전의 커밋이다. 아래 평가들이 이 자료를 입력으로 쓴다.
+
+### 1. `506bfe9` 2027-01-01 09:50:36 / `726d6d1` 2027-01-01 10:11:14
+
+- **평가 번호**: 없음(MA, E-13, E-04의 입력).
+- **더한 것**: `506bfe9`는 21문항의 결과 표(`Q-NNN/Q-NNN_ideas.xlsx`)와 리포트(`Q-NNN/Q-NNN_totalreport.html`), 평가셋(`total evalset.xlsx`)이다. `726d6d1`은 결과 표 21개를 바꾸었다.
+- **만든 방법**: 운영 서버에서 21문항을 실행한 결과다(`logs_README.md`). Q-018의 모델은 `claude-haiku-4-5-20251001`, 웹 검색 꺼짐으로 로그에 남아 있다. 나머지 20건의 모델명과 웹 검색 설정: 기록 없음(서버 저장소에서 확인해야 한다고 `logs_README.md`에 적혀 있다). 결과 표를 바꾼 까닭과 만든 명령: 기록 없음.
+- **점검과 결과**: 커밋할 때의 점검은 기록 없음. 로그와의 대조는 아래 2번에 있다.
+- **방법이 적힌 곳**: `logs_README.md`, 평가셋의 `읽기안내` 시트.
+- **다시 검증하는 방법**: `git show --stat 726d6d1`이 `21 files changed`를 낸다. 결과 표와 리포트의 개수는 MA의 추출 스크립트로 다시 센다(9번).
+
+### 2. `f19e6ea` 2027-01-01 13:33:58 (병합 `d57efdd` 13:44:27), `4d26066` 14:04:28
+
+- **평가 번호**: 없음(단계별 규모와 비용, MA의 입력). 작성 도구: Claude Fable 5.2(`f19e6ea`).
+- **더한 것**: 문항마다 실행 로그(`Q-NNN/logs/`), 원 논문 PDF와 서지(`original_question_source.md`), 최상위의 `logs_index.csv`, `late_stage_index.csv`, `effect_search_summary.csv`, `evalset_source_check.csv`, `evalset_source_check.md`, `logs_README.md`. `4d26066`은 빠져 있던 Q-011의 PDF다.
+- **만든 방법**: 서버 로그에서 받아 문항과 실행을 대응시켰다. 대응 규칙은 `logs_README.md`의 "문항과 실행을 대응시킨 방법"에 있다. 로그를 표로 바꾼 스크립트와 명령: 기록 없음.
+- **점검과 결과**: 검토를 통과한 안의 수를 로그와 결과 표에서 맞췄다. 1,823건과 1,822건이고 Q-005만 1건 다르다. 결과 표의 아이디어 ID는 21문항 모두 그 실행의 검토 완료 기록에 있다. Q-011 PDF의 SHA-256은 `4d26066`의 커밋 메시지에 있다.
+- **방법이 적힌 곳**: `logs_README.md`, `evalset_source_check.md`.
+- **다시 검증하는 방법**: `sha256sum Q-011/original_question_Q011.pdf`를 `git show -s 4d26066`의 값과 견준다. 건수는 `logs_index.csv`의 `ideas_in_repo_sheet`와 `counts_match` 열로 본다.
+
+### 3. `956331a` 2027-01-01 14:15:31 / `07163ee` 14:32:05 / `735df3e` 15:54:11
+
+- **평가 번호**: E-04의 기준 자료.
+- **더한 것**: `956331a`는 문항마다 논문 저자의 해결안 대조표(`Q-NNN/Q-NNN-original_ideas.xlsx`, 21개)다. 기존 203개 항목을 논문과 대응시키고 대안 19개를 더했으며, 합쳐져 있던 Q-016의 안 두 쌍을 다시 나누었다. `07163ee`는 확인한 224개 해결안을 평가셋에 맞춰 넣었다. `735df3e`는 출처 표기와 판본 메모를 고쳤다.
+- **만든 방법**: 대조한 사람이나 모델, 절차의 명령: 기록 없음.
+- **점검과 결과**: `735df3e`의 커밋 메시지에 "평가 문항, 실행 입력, 로그, 생성 결과, 점수는 그대로"라고 적혀 있다. 그 점검의 출력: 기록 없음.
+- **방법이 적힌 곳**: 대조표의 `원문 해결안`(판정과 원문 위치), `평가셋 대조`, `문항과 출처` 시트. 평가셋의 `읽기안내` 시트.
+- **다시 검증하는 방법**: 대조표의 `원문 위치` 열을 따라 논문 PDF를 연다. `git show --stat 735df3e`에 리포트(`Q-NNN_totalreport.html`), 결과 표(`Q-NNN_ideas.xlsx`), `Q-NNN/logs/`, 평가셋이 없어야 한다.
+
+### 4. `20cf295` 2027-01-01 15:29:34
+
+- **평가 번호**: E-04의 예비 판정.
+- **더한 것**: 문항별 대조 문서 21개(`Q-NNN/Q-NNN_ideas_evaluation.xlsx`)와 통합 문서(`HyperTRIZ_21_ideas_evaluation.xlsx`).
+- **만든 방법**: 논문 해결안 224개와 도구안 1,822개를 같은 문항 안에서 견주었다(20,855쌍). AI가 묶음 단위로 분류하고 일치, 혼동, 보류 쌍을 개별 근거로 덮어썼다. Q-032의 376쌍만 쌍마다 다시 보았다. 판정한 모델의 ID, 지시문, 스크립트와 명령: 기록 없음.
+- **점검과 결과**: 통합 문서의 `읽는 법` 시트가 "AI 예비 평가이며 독립된 사람 평가와 일치도는 재지 않았다"고 밝힌다. 채택 원안 134개 가운데 핵심 일치 21개가 `평가 요약` 시트의 예비 값이다.
+- **방법이 적힌 곳**: 통합 문서의 `읽는 법`, `자료 범위`, `차기 평가 제안` 시트.
+- **다시 검증하는 방법**: 통합 문서의 `판정 결과`와 `매칭 근거` 시트에서 원안별 근거를 읽고 리포트의 같은 ID와 견준다. 스크립트로 다시 계산하는 방법: 기록 없음. MA 평가는 이 판정을 쓰지 않는다(`MA/INVENTORY.md`).
+
+---
+
+## 2부. `evaluations/`의 기록
+
+### 5. `311271c` 2027-01-01 16:37:50
+
+- **평가 번호**: 계획서(AB-01, AB-02, AB-03, AB-07, AB-13). 작성 도구: Claude Fable 5.2.
+- **더한 것**: 실행 계획서(`_protocol/PROTOCOL.md`), 문항 표본(`sample.json`)과 추출 코드(`draw_sample.py`), 조건 A, B, C, D의 작업자 규칙과 단일 호출 작업자 규칙(`worker_rules/`), `evaluations/README.md`.
+- **만든 방법**: 표본은 Q-018을 뺀 20문항을 최종 검토 아이디어 수로 아래 10개와 위 10개로 나누고 시드 20270101로 3개씩 뽑았다. 입력은 `Q-NNN/logs/idea_origin_stats.json`이다. 명령(코드의 인자로 읽은 것): `python -I evaluations/_protocol/draw_sample.py REPO [출력 파일]`. 계획서가 정한 생성 모델은 `claude-haiku-4-5-20251001`, 심사 모델은 Claude Sonnet 5.6이다.
+- **점검과 결과**: 커밋할 때의 점검은 기록 없음. 이 일지를 쓸 때 다시 확인함: 표본을 다시 뽑은 파일이 `sample.json`과 같다.
+- **방법이 적힌 곳**: `_protocol/PROTOCOL.md`, `_protocol/README.md`.
+- **다시 검증하는 방법**: `python -I evaluations/_protocol/draw_sample.py . OUT/sample.json`의 결과를 `sample.json`과 견준다(실행 순서 Q-004, Q-001, Q-007, Q-003, Q-006, Q-013). `git diff 311271c HEAD -- evaluations/_protocol/PROTOCOL.md`는 아무것도 내지 않아야 한다.
+
+### 6. `ce4c836` 2027-01-01 17:03:07
+
+- **평가 번호**: 전체 목록(AB, MA, JR-01, E-13, E-04). 작성 도구: Claude Fable 5.2.
+- **더한 것**: 최상위 `README.md`(평가와 논문 절의 대응표), `DEVIATIONS.md`(1~3행), `evaluations/README.md` 고침.
+- **만든 방법**: 문서 작성. 실행이나 측정은 없다. 3행의 시범 실행(Q-030, `quick`)은 모델이 Haiku 4.5로 확인됐다고 적혀 있다. 그 실행의 번호와 기록 파일: 기록 없음.
+- **점검과 결과**: 기록 없음.
+- **방법이 적힌 곳**: `README.md` 2절, `DEVIATIONS.md`.
+- **다시 검증하는 방법**: `git show ce4c836:README.md`에서 MA, JR-01, E-13의 상태가 모두 `계획`인 것을 본다. 이 평가들이 결과보다 먼저 목록에 올랐다는 근거다.
+
+### 7. `c3784fc` 2027-01-01 17:23:55
+
+- **평가 번호**: 계획서 변경 1(AB 전체), 도구. 작성 도구: Claude Fable 5.2.
+- **더한 것**: `_protocol/AMENDMENT-01.md`(앞 단계를 공유하는 설계), `worker_rules/replay-template.md`, `tools/`의 수집 도구(`eval_collect.py`, `eval_collect_all.sh`, `eval_snapshot.sh`), 재생 목록 작성 도구(`make_replay.py`), 공개 전 점검(`eval_privacy_check.py`), `tools/README.md`. `DEVIATIONS.md` 4~5행.
+- **만든 방법**: 계획서대로 독립으로 돌린 Q-004의 네 실행에서 문제를 나눈 수(A 2, B 3, C 2, D 1)와 규칙 위반(B는 범위 9개 가운데 4개, D는 4개 가운데 3개)을 보고 설계를 바꾸었다. 그 네 실행의 번호와 조건 준수 점검 파일: 기록 없음(`runs_unshared/`에 둔다고 적혀 있으나 아직 저장소에 없다). 도구의 명령은 `tools/README.md`에 있다.
+- **점검과 결과**: 어떤 해법도 심사하기 전에 바꾸었다고 `AMENDMENT-01.md`에 적혀 있다. 도구를 시험한 기록: 기록 없음.
+- **방법이 적힌 곳**: `_protocol/AMENDMENT-01.md`, `tools/README.md`.
+- **다시 검증하는 방법**: 위 수치는 `runs_unshared/`가 올라온 뒤 `compliance.json`으로 확인한다. 지금은 저장소만으로 확인할 수 없다.
+
+### 8. `35a887d` 2027-01-01 17:33:09
+
+- **평가 번호**: AB-13(입력 방식), AB의 재생 절차. 작성 도구: Claude Fable 5.2.
+- **더한 것**: 파일을 한 번 읽고 답하는 단일 호출 작업자 규칙(`worker_rules/baseline-h45r.md`), `make_replay.py`에 재생을 마치면 끝내는 규칙 한 줄. `DEVIATIONS.md` 6~7행.
+- **만든 방법**: 단일 호출의 지시문 파일은 평가셋에서 스크립트로 만든다고 적혀 있다. 그 스크립트와 입력 파일(`eval_inputs/`): 기록 없음.
+- **점검과 결과**: Q-004 조건 C에서 재생 작업자가 재생 뒤에도 주문을 풀었고, 그 실행의 깊이 2 자원은 0개였다고 적혀 있다. 근거 파일: 기록 없음(실행 기록이 아직 없다).
+- **방법이 적힌 곳**: `DEVIATIONS.md` 6~7행, `worker_rules/baseline-h45r.md`.
+- **다시 검증하는 방법**: 실행 기록이 올라온 뒤 그 실행의 `summary.json`에서 `resources`의 깊이 2 수를 본다.
+
+### 9. `bc8fe22` 2027-01-01 18:21:21
+
+- **평가 번호**: MA-01 ~ MA-06(사전 등록). 작성 도구: Claude Opus 5.6.
+- **더한 것**: `MA/`의 계획서, 기록 목록(`INVENTORY.md`), 표본 번호(`sample_ids.csv`, 4,749개), 표본 크기 표, 묶음의 해시(`manifest.json`, 세 회차 615개), 칸을 비운 표 36개. `tools/ma/`의 추출, 표본, 묶음, 병합, 분석 스크립트와 심사 지시문 6개, 심사자 정의.
+- **만든 방법**: 입력은 21건의 리포트, 결과 표, 로그, 평가셋이다. 명령은 `tools/ma/README.md`의 "순서"에 있다. `extract_reports.py` → `sample_items.py` → `make_batches.py` → `make_tasks.py` → `make_label_sheets.py` → `latex_tables.py` → `write_docs.py` → `selftest.py` 순서다. 시드는 20270101이다. 심사 모델은 `claude-sonnet-5-6`으로 정했고 이 커밋에는 판정이 없다.
+- **점검과 결과**: 커밋 메시지와 계획서에 "판정은 한 건도 없다"고 적혀 있다. `selftest.py`를 커밋할 때 돌린 결과: 기록 없음. 이 일지를 쓸 때 다시 확인함: 처음부터 다시 만든 `manifest.json`, `sample_ids.csv`, `sampling_table.csv`, `inventory_counts.csv`, `order_check.csv`, 빈 표 36개, `PROTOCOL.md`가 저장소의 것과 같다(줄바꿈 차이 제외). `INVENTORY.md`는 공개하지 않는 효과 이름 대조 표가 있어야 나오는 문장 하나(70.5%)만 다르다. `manifest.json`에 적힌 스크립트 14개와 지시문 6개의 해시가 지금 파일과 같다. `selftest.py`는 `17 of 17 checks passed`를 냈다(난수로 만든 판정이며 평가 결과가 아니다).
+- **방법이 적힌 곳**: `MA/PROTOCOL.md`, `MA/INVENTORY.md`, `tools/ma/README.md`, `MA/README.md`.
+- **다시 검증하는 방법**: 아래 명령 뒤에 `OUT/judging/manifest.json`을 `MA/manifest.json`과 견준다. 마지막 명령의 첫머리에 `items 4749 batches per round {'MA-01': 11, 'MA-02': 18, 'MA-03': 38, 'MA-04': 65, 'MA-05': 53, 'MA-06': 20} total 615`가 나온다.
+
+```
+python -I evaluations/tools/ma/extract_reports.py REPO OUT
+python -I evaluations/tools/ma/sample_items.py OUT/items OUT/sample
+python -I evaluations/tools/ma/make_batches.py OUT/sample/sample.jsonl OUT/contexts.json OUT/judging
+```
+
+### 10. `1dbf6e5` 2027-01-01 18:23:21
+
+- **평가 번호**: AB(재생, Q-004, Q-001), AB-13 보충, E-13 사후 분석. 작성 도구: Claude Fable 5.2.
+- **더한 것**: `DEVIATIONS.md` 8~13행. `make_replay.py`에 '읽는 사람이 찾을 것' 단계, 단계 이름과 표지를 함께 맞추는 규칙, 되돌아온 재생 답을 그대로 다시 내는 규칙, `REPLAY_ALLOW_INSIDE` 확인.
+- **만든 방법**: 생성 모델은 `claude-haiku-4-5-20251001`(계획서와 작업자 정의). 이 행들에 적힌 실행 번호는 `ht-20270101-083919-046377`(버림)과 `ht-20270101-085010-3f8170`(씀, Q-004 D)이다. 재생 목록 파일과 그 해시, 재생 목록을 만든 명령줄의 실제 인자: 기록 없음.
+- **점검과 결과**: Q-004 D에서 재생한 답 11개 가운데 10개가 출처와 같다고 적혀 있다. `compliance.json`이 아직 저장소에 없어 저장소만으로 확인할 수 없다.
+- **방법이 적힌 곳**: `DEVIATIONS.md` 8~13행, `make_replay.py`의 첫머리.
+- **다시 검증하는 방법**: 실행 기록이 올라온 뒤 그 실행의 `compliance.json`에서 `replay`의 `compared`가 11, `identical`이 10인지 본다.
+
+### 11. `13668db` 2027-01-01 18:27:21
+
+- **평가 번호**: AB의 심사(AB-01, AB-02, AB-03, AB-07, AB-13), JR-01에 쓸 일치도. 작성 도구: Claude Opus 5.6.
+- **더한 것**: `AB/_judging/`의 심사 계획서, 심사 지시문과 묶기 지시문, 심사 에이전트 정의, 제외 목록. `tools/judge/`의 해법 추출, 묶음, 병합, 분석 스크립트.
+- **만든 방법**: 심사 모델은 `claude-sonnet-5-6`, 도구는 Read와 Write, 3회, 묶음은 25개 이하, 시드 20270101로 정했다. 명령은 `tools/judge/README.md`의 "쓰는 순서"에 있다. 이 커밋에는 묶음도 판정도 없다.
+- **점검과 결과**: `selftest.py`를 돌린 결과: 기록 없음. `tools/judge/` 스크립트의 해시 목록: 기록 없음(지시문 두 개의 해시만 계획서에 있다). 이 일지를 쓸 때 다시 확인함: 지시문 두 개의 SHA-256이 계획서의 값과 같다. 자체 점검은 실제 실행의 해법 파일이 있어야 돌아가서 지금 저장소만으로는 돌릴 수 없다.
+- **방법이 적힌 곳**: `AB/_judging/JUDGE_PROTOCOL.md`, `tools/judge/README.md`, `AB/_judging/README.md`.
+- **다시 검증하는 방법**: 아래 명령이 `36ba82b6…`(심사)와 `23c7f50e…`(묶기)로 시작하는 값을 낸다.
+
+```
+tr -d '\r' < evaluations/AB/_judging/JUDGE_PROMPT.md | sha256sum
+tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
+```
+
+### 12. `287be7b` 2027-01-01 18:27:31
+
+- **평가 번호**: E-13(측정과 사후 분석). 작성 도구: Claude Fable 5.2.
+- **더한 것**: `E-13/` 전체: 방법, 결과, 등록기관 응답 577개(`raw/`), DOI 표 두 개, 읽고 정한 판정(`decisions.tsv`), 집계(`summary.json`), 검산(`recheck.json`), 스크립트 여덟 개, 사후 분석(`db_match.json`). 최상위 README의 E-13 상태를 `측정 끝(2027-01-01)`으로 고쳤다.
+- **만든 방법**: 입력은 21건의 리포트와 결과 표다. 모델을 부르지 않는 스크립트로 DOI를 뽑고 doi.org, Crossref, DataCite에 물었다. 조회는 2027-01-01T08:40:59Z부터 09:05:59Z까지, 검산의 재조회는 09:14:41Z에 끝났다. 낱말 규칙으로 정하지 못한 246개는 AI 에이전트 한 명이 읽고 정했다. 그 에이전트의 모델 ID와 지시문: 기록 없음. 명령의 순서는 `E-13/METHOD.md`와 `E-13/README.md`에 있다.
+- **점검과 결과**: `verify_tables.py`의 비교 236개가 모두 같았다. 무작위 10개 재조회가 모두 같았다. 미등록 231개를 다른 조회로 다시 물어 모두 "DOI does not exist"였다. 이 일지를 쓸 때 다시 확인함: `verify_tables.py`가 불일치 0을 냈고, `raw/`와 `decisions.tsv`로 처음부터 다시 만든 `summary.json`, `doi_unique.csv`, `doi_occurrences.csv`가 저장소의 것과 같다.
+- **방법이 적힌 곳**: `E-13/METHOD.md`, 사후 분석은 `DEVIATIONS.md` 13행. 분류 규칙은 측정보다 먼저 커밋되지 않았다. 측정 전에 저장소에 있던 것은 최상위 README의 계획 한 줄(`ce4c836`)이다.
+- **다시 검증하는 방법**: `python -I evaluations/E-13/verify_tables.py evaluations/E-13`이 `sum of occurrence column equals rows: True | comparisons 236 | mismatches 0`을 낸다. 전체를 다시 만드는 명령은 `E-13/README.md`에 있다. 사후 분석은 공개하지 않는 데이터베이스 파일이 있어야 다시 계산된다.
+
+### 13. `e544f23` 2027-01-01 18:29:49
+
+- **평가 번호**: 도구(MA와 AB의 심사 감사). 작성 도구: Claude Opus 5.6.
+- **더한 것**: `tools/judge/audit_judges.py`와 그 설명 한 줄. 심사가 끝난 뒤 세션 기록에서 심사자의 모델, 쓴 도구, 읽고 쓴 파일을 확인한다.
+- **만든 방법**: `python -I audit_judges.py <세션 사본 폴더> <작업 목록> <out.csv> [--model claude-sonnet-5-6] [--agent-type ma-judge-s56]`.
+- **점검과 결과**: 시험하거나 실제로 돌린 결과: 기록 없음.
+- **방법이 적힌 곳**: 스크립트의 첫머리, `tools/judge/README.md`.
+- **다시 검증하는 방법**: 세션 기록의 원본은 공개하지 않으므로 저장소만으로는 돌릴 수 없다. 심사가 끝나면 이 도구가 낸 CSV를 함께 올려야 한다.
+
+### 14. `10b29eb` 2027-01-01 18:39:58
+
+- **평가 번호**: AB의 재생 절차와 Q-001 B, AB-13 보충, MA의 심사 진행 방식. 작성 도구: Claude Fable 5.2.
+- **더한 것**: 재생 관문(`tools/replay_gate.sh`), `make_replay.py`에 재생 답을 고치지 않는 규칙과 한 번에 주문 하나만 내는 규칙. `DEVIATIONS.md` 14~17행.
+- **만든 방법**: Q-001 조건 B의 첫 실행(`ht-20270101-091322-fdde3b`)에서 재생한 답 11개 가운데 2개가 바뀐 것이 수집 스크립트의 대조에서 드러나 그 실행을 버렸다. 다시 시작한 실행의 번호: 기록 없음.
+- **점검과 결과**: 관문을 시험한 기록: 기록 없음. Q-018 보충 답의 작업자가 입력 파일을 두 번 읽은 것을 도구 기록에서 확인했다고 적혀 있다. 그 기록 파일: 기록 없음.
+- **방법이 적힌 곳**: `DEVIATIONS.md` 14~17행, `replay_gate.sh`의 첫머리.
+- **다시 검증하는 방법**: 관문은 로컬 세션 기록이 있어야 돈다. 저장소에서는 실행 기록이 올라온 뒤 `compliance.json`의 `replay`에서 `compared`와 `identical`이 같은지 본다.
+
+### 15. 이 일지와 README를 더한 커밋
+
+- 커밋 번호와 시각은 `git log --diff-filter=A --date=iso -- evaluations/RECORD_LOG.md`로 본다.
+- **평가 번호**: 문서(전체). 작성 도구: Claude Opus 5.6.
+- **더한 것**: 이 파일, `_protocol/README.md`, `AB/README.md`, `AB/_judging/README.md`, `MA/README.md`. `evaluations/README.md`, `E-13/README.md`, `tools/README.md`, `tools/judge/README.md`, `tools/ma/README.md`에는 빠진 항목을 더했고 최상위 README에는 이 일지의 위치를 적었다.
+- **만든 방법**: 저장소의 파일과 git 이력만 읽고 썼다. 새로 측정한 것은 없고 결과 수치, 계획서, 지시문, 스크립트는 고치지 않았다.
+- **점검과 결과**: 위 항목의 "이 일지를 쓸 때 다시 확인함"에 적은 것을 돌렸다. `python -I evaluations/tools/eval_privacy_check.py evaluations`에서 이 커밋이 더하거나 고친 파일에 걸린 것은 없다. 다른 파일에서 걸리는 것은 점검 스크립트 자신의 정규식, 셸 변수, `E-13`에 실린 논문 저자의 흔한 성이다. 마지막 것은 이 점검을 돌리는 컴퓨터의 계정 이름에 따라 달라진다.
+- **방법이 적힌 곳**: 이 파일의 첫머리.
+- **다시 검증하는 방법**: 위 명령들을 그대로 돌린다.
+
+---
+
+## 다음 항목의 틀
+
+```
+### <번호>. `<커밋>` <날짜와 시각>
+
+- **평가 번호**:
+- **더한 것**: 파일과 폴더
+- **만든 방법**: 모델 ID, 입력, 스크립트, 실제로 돌린 명령(로컬 경로는 REPO와 OUT으로 바꾼다), 시작과 끝 시각
+- **점검과 결과**: 돌린 점검과 그 출력. 돌리지 않았으면 그렇게 적는다
+- **방법이 적힌 곳**:
+- **다시 검증하는 방법**: 명령과 기대하는 출력
+```
+
+커밋 번호는 커밋한 뒤에야 정해지므로, 같은 커밋에 넣는 항목에는 커밋 메시지의 첫 줄을 적고 다음에 올릴 때 번호를 채운다.

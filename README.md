@@ -14,6 +14,7 @@
 | `evaluations/_protocol/` | 실행 전에 고정한 계획서, 문항 표본, 조건별 작업자 규칙 |
 | `evaluations/runs/` | 대조 실험의 실행 기록. 여러 평가가 같은 실행을 같이 쓰므로 한 곳에 둔다 |
 | `evaluations/DEVIATIONS.md` | 계획서를 고정한 뒤 달라진 점 |
+| `evaluations/RECORD_LOG.md` | 평가 기록 일지. 커밋마다 무슨 평가를 어떻게 했고 어떻게 다시 검증하는지 |
 | `evaluations/tools/` | 세션 기록에서 실행 기록을 뽑는 수집 도구, 조건 준수 점검, 재생 목록 작성 도구 |
 | `evaluations/runs_unshared/` | 설계를 바꾸기 전 Q-004의 B, C, D(분석에 쓰지 않음)의 조건 준수 점검 결과 |
 

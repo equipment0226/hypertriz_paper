@@ -59,3 +59,28 @@ python -I selftest.py <시험 폴더> A=solutions/Q-004_A.jsonl [B=... D=...] [-
 ## 공개할 때
 
 `work/<문항>/private/`에는 해법의 출처가 들어 있다. 심사가 끝나기 전에는 심사 세션이 읽을 수 있는 곳에 두지 않고, 끝난 뒤에 함께 공개한다. 세션 기록의 원본은 올리지 않는다.
+
+## 평가의 자리와 조건
+
+- 대조 실험(AB-01, AB-02, AB-03, AB-07, AB-13)의 심사와 분석에 쓴다. 논문의 연구 질문 2(확장의 값)이며, 토큰당 값은 연구 질문 4에도 쓴다. 절 번호는 [`../../AB/README.md`](../../AB/README.md)의 표를 따른다.
+- 대상과 표본, 심사 모델(`claude-sonnet-5-6`), 도구, 산출물의 열 이름은 [`../../AB/_judging/README.md`](../../AB/_judging/README.md)에 있다.
+- **지금 상태: 스크립트만 고정했다(커밋 `13668db`, 감사 도구는 `e544f23`). 심사도 분석 결과도 아직 없다.**
+
+`audit_judges.py`의 명령과 출력은 이렇다.
+
+```
+python -I audit_judges.py <세션 사본 폴더> <작업 목록> <out.csv> [--model claude-sonnet-5-6] [--agent-type ab-judge-s56]
+```
+
+`--agent-type`의 기본값은 MA의 심사자(`ma-judge-s56`)이므로 대조 실험에서는 꼭 적는다. 출력 CSV의 열은 `role`, `agent`, `batch`, `agent_type`, `models`, `tools`, `reads`, `writes`, `handback_chars`, `finished`, `flags`다. 걸린 것이 있으면 종료 코드 1이다.
+
+## 점검, 달라진 점, 다시 검증하는 방법
+
+- `selftest.py`와 `audit_judges.py`를 돌린 결과: 기록 없음. 자체 점검은 실제 실행의 해법 파일(`extract_solutions.py`의 출력)이 있어야 돈다. 실행 기록이 올라온 뒤 돌려 출력을 `RECORD_LOG.md`에 적는다.
+- 달라진 점은 [`../../DEVIATIONS.md`](../../DEVIATIONS.md)에 적는다. 심사와 분석 스크립트에 해당하는 행은 아직 없다.
+- 심사 답이 올라온 뒤 `merge_verdicts.py <manifest.json> <문항> <작업 폴더>`와 `analyze.py <manifest.json> <작업 루트> <출력 폴더> --exclusions <exclusions.json>`을 다시 돌려 공개한 표와 견준다.
+- 스크립트의 해시 목록: 기록 없음. 심사 뒤에 고쳤는지는 `git log -- evaluations/tools/judge`로 본다.
+
+## 한계와 아직 하지 않은 것
+
+심사 방법의 한계는 `JUDGE_PROTOCOL.md` 7절에 있다. `build_refs.py`, `stage_tokens.py`, `verify_baseline.py`, `audit_judges.py`는 공개하지 않는 세션 기록을 읽으므로 저장소만으로는 다시 돌릴 수 없고, 출력만 확인할 수 있다.

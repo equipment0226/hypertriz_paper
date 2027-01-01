@@ -48,3 +48,20 @@ python -I analyze.py OUT/sample/sample.jsonl OUT/merged/merged.jsonl OUT/merged/
 - `judging/key_map.jsonl`, `sample/`, `human_labels/label_map.csv`는 심사자에게 보이지 않는다.
 - 묶음에 아이디어 번호나 문항 번호가 보이면 `make_batches.py`가 멈춘다.
 - 해시는 줄바꿈을 LF로 맞추어 계산한다.
+
+## 평가의 자리와 조건
+
+- MA-01 ~ MA-06에 쓴다. 논문의 절, 연구 질문, 대상과 표본, 심사 모델, 산출물의 열 이름은 [`../../MA/README.md`](../../MA/README.md)에 있다.
+- **지금 상태: 스크립트와 지시문을 고정했다(커밋 `bc8fe22`). 심사는 진행 중이고 결과는 아직 없다.**
+
+## 점검, 달라진 점, 다시 검증하는 방법
+
+- 해시: 이 폴더의 스크립트와 `sampling_plan.json`, `prompts/`의 SHA-256이 `../../MA/manifest.json`의 값과 같아야 한다(줄바꿈은 LF로 맞춤). 2027-01-01에 모두 같은 것을 확인했다.
+- 자체 점검: `selftest.py`의 마지막 줄이 `17 of 17 checks passed`여야 한다. 2027-01-01에 그렇게 나왔다. 난수 판정이므로 평가 결과가 아니다.
+- 재현: "순서"의 첫 세 명령으로 만든 `OUT/judging/manifest.json`이 `../../MA/manifest.json`과 같아야 한다.
+- 달라진 점: [`../../DEVIATIONS.md`](../../DEVIATIONS.md) 17행. 한 번에 띄우는 심사자가 20으로 늘었으나 `make_tasks.py`가 만드는 지시문은 고치지 않았다. 회차를 이끄는 세션에 준 실제 지시문: 기록 없음.
+- 심사자 감사는 `../judge/audit_judges.py`로 한다. 아직 돌린 기록 없음.
+
+## 한계와 아직 하지 않은 것
+
+`write_docs.py`로 `INVENTORY.md`를 다시 만들면 효과 이름 대조 문장 하나가 빠진다. 그 문장의 근거인 목록은 공개하지 않는다. `extract_stage_records.py`는 조건 A 실행이 끝난 뒤에 쓰며 아직 실제 자료에 돌린 기록 없음.

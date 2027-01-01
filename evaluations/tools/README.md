@@ -1,5 +1,9 @@
 # 평가 실행 기록 수집 도구
 
+대조 실험([`../AB/README.md`](../AB/README.md))의 세션 기록에서 공개할 실행 기록을 뽑고, 조건을 지켰는지 점검하고, 재생 목록을 만든다. 논문의 연구 질문 2(확장의 값)와 4(비용과 쓰임)에 쓰는 수치의 바탕이다. 절 번호는 본문 확정 뒤 기재.
+
+**지금 상태: 도구만 있다. 이 도구로 뽑은 실행 기록(`../runs/`)은 아직 저장소에 없다.**
+
 Python 3 표준 라이브러리만 쓴다. 세션 기록의 원본(JSONL)에는 서버 지침과 로컬 경로가 들어 있으므로 저장소에 올리지 않는다. 올리는 것은 수집기가 만든 폴더뿐이다.
 
 ## 쓰는 순서
@@ -64,3 +68,41 @@ python -I tools/eval_privacy_check.py <출력 루트> <세션 루트>  # 올리�
 ## 싣지 않는 것
 
 서버 지침과 고치라는 안내의 글, 파일 경로와 로컬 주소, 계정 이름, 전자우편, 세션 ID, 연결 식별자. 서버 응답에서는 주문 번호, 단계 이름, 결과만 쓴다. 단, `--status-file`과 `--report-file`로 준 글은 위의 값만 지우고 나머지는 그대로 싣는다.
+
+## 재생 목록과 관문
+
+같은 문항의 실행들이 앞 단계의 답을 공유하게 하는 도구다. 설계는 [`../_protocol/AMENDMENT-01.md`](../_protocol/AMENDMENT-01.md)에 있다.
+
+```
+python -I tools/make_replay.py <stage1|analysis> <출처 실행의 수집 폴더> <작업자 이름> <a|b|c|d> <작업자 정의 폴더> <재생 목록 json> [<조건 A의 수집 폴더>]
+bash tools/replay_gate.sh <재생 작업자 이름> <문항> <조건> <회차 또는 -> <재생 목록 json>
+```
+
+- `make_replay.py`: `stage1`은 문제 재정의까지, `analysis`는 문제 확장 분석까지의 답을 재생 목록으로 만든다. `analysis`에서는 원래의 문제와 IFR 쌍이 아닌 국소 문제를 지운다. 서버가 받아들인 답만 쓴다. 안쪽 괄호를 고쳐 읽은 답은 `REPLAY_ALLOW_INSIDE`에 주문 번호를 적어야만 쓴다. 끝에 지운 국소 문제의 수와 목록의 SHA-256 앞 16자리를 낸다.
+- 재생 목록의 항목: `question`, `source_condition`, `source_run`, `kind`, `removed_added_local_problems`, `stop_after`, `entries`(`stage`, `label`, `answer`).
+- `replay_gate.sh`: 재생 작업자가 끝난 바로 뒤에 돌린다. 재생한 답이 모두 같으면 `GATE PASS n/n`, 아니면 `GATE FAIL`과 다른 항목의 이름을 낸다. 로컬 세션 기록이 있어야 하며 환경 변수 `EVAL_SCRATCH`, `EVAL_ROOT`, `EVAL_PROJECT_DIR`을 쓴다.
+
+## 평가별 도구
+
+| 폴더 | 쓰는 평가 |
+| --- | --- |
+| [`ma/`](ma/README.md) | MA-01 ~ MA-06 |
+| [`judge/`](judge/README.md) | 대조 실험의 심사와 분석. `audit_judges.py`는 MA의 심사자 감사에도 쓴다 |
+
+## 점검과 결과
+
+- 공개 전 점검은 `eval_privacy_check.py`다. 걸린 것이 있으면 종료 코드 1이다. 지금 저장소에서는 점검 스크립트 자신의 정규식, 셸 스크립트의 폴더 변수, E-13 자료에 있는 논문 저자의 성이 걸린다. 계정 이름 규칙은 점검하는 컴퓨터의 계정 이름을 쓰므로 컴퓨터마다 결과가 다를 수 있다.
+- 수집기와 관문을 시험한 기록: 기록 없음.
+
+## 계획과 달라진 점
+
+[`../DEVIATIONS.md`](../DEVIATIONS.md)의 1행(저장 위치), 5행과 7~9행(재생 규칙), 10행(고쳐 읽은 답), 14~15행(재생 관문)이다.
+
+## 다시 검증하는 방법
+
+세션 기록의 원본은 공개하지 않으므로 수집 단계는 저장소만으로 다시 돌릴 수 없다. 실행 기록이 올라오면 `orders.csv`와 `answers/`에서 `summary.json`의 수를 다시 세고, `replay.json`의 답을 `answers/`의 같은 단계와 표지의 답과 견주어 `compliance.json`의 `replay`를 확인한다.
+
+## 한계와 아직 하지 않은 것
+
+- 실행 기록이 없어 이 도구의 출력을 저장소에서 확인할 수 없다.
+- `eval_collect.py`의 첫머리가 가리키는 `EVAL_COLLECT_README.md`는 이 파일이다.
