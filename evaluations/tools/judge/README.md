@@ -36,6 +36,7 @@ python -I selftest.py <시험 폴더> A=solutions/Q-004_A.jsonl [B=... D=...] [-
 | `stage_tokens.py` | 실행의 출력 토큰을 단계별로 나눈다 |
 | `build_all.py` | 위 과정을 한 번에 돌린다 |
 | `check_verdicts.py` | 작업 목록에서 답이 없거나 형식이 틀린 묶음을 찾는다. 판정 내용은 보여 주지 않는다 |
+| `audit_judges.py` | 심사가 끝난 뒤 세션 기록에서 심사자마다 모델, 쓴 도구, 읽고 쓴 파일이 맡긴 묶음과 답 파일뿐인지, 이끄는 세션이 묶음이나 답을 열었는지 확인한다 |
 | `latex_tables.py` | 비교마다 CSV와 LaTeX 배열. 값이 없는 배치도 만든다 |
 | `make_batches.py` | 한 문항의 해법을 모두 섞어 출처 표시를 지우고 25개 이하의 묶음을 회차마다 다른 순서로 만든다 |
 | `merge_verdicts.py` | 세 회차를 합쳐 다수결을 내고 출처를 붙인다. 읽지 못한 판정이 있으면 `missing.csv`에 적고 종료 코드 2로 끝난다. 다 읽히면 유용 해법의 원리 묶기 자료를 만든다 |
