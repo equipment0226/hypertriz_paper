@@ -1,0 +1,2 @@
+﻿module,group,type,criterion,items,items_with_3_votes,unanimous_share,pairwise_agreement,fleiss_kappa,low_agreement,items_without_result,two_votes_differ
+MA-04b,regular,solution_pair,same,1160,1160,0.9095,0.9397,0.8875,,0,0

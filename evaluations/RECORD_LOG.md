@@ -230,7 +230,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `AB/_judging/JUDGE_PROTOCOL.md`, `AB/REVIEW_RESPONSE.md`, `tools/README.md`, `tools/judge/README.md`, `DEVIATIONS.md`의 마지막 여섯 행.
 - **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py`의 마지막 줄이 `v2: 48 as expected, 0 not`이다. `sha256sum evaluations/AB/_judging/JUDGE_PROMPT.md`의 값이 `batch_manifest.csv`의 `prompt_sha256` 열과 같다. 적격성 표와 묶음은 실행 폴더가 있어야 다시 만들 수 있으므로 다음 커밋부터 된다.
 
-### 21. "Add raw ideas per track and path from the server's step records" 2027-01-01 22:35 무렵
+### 21. `a01de3e` "Add raw ideas per track and path from the server's step records" 2027-01-01 22:35 무렵
 
 - **평가 번호**: 평가가 아니라 운영 실행의 기술 통계다(논문 그림 3.2, 3.6과 트랙 비중의 근거). 작성 도구: Claude Fable 5.2.
 - **더한 것**: `TRACK-COUNTS/`(`README.md`, `raw_ideas_by_track.csv`, `per_question.csv`, `track_totals_20.csv`). 고친 것: `README.md`(안내표 한 행), 이 일지(20번 항목의 커밋 번호).
@@ -238,6 +238,27 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검과 결과**: 21개 실행 모두에서 12칸의 합이 병합 단계에 들어간 건수와 같았다. 20문항의 합은 43,273건, 병합 뒤 고유 해법의 합은 1,644건으로 논문의 값과 같다. Q-018은 6,436 + 7,064 = 13,500건이다. 연구자가 같은 로그에서 따로 조회한 Q-018의 열두 칸, 경로별 합계, 비율(47.67%, 52.33%)과 같았다. `python -I evaluations/tools/eval_privacy_check.py evaluations/TRACK-COUNTS`는 `4 files checked, 9 rules, 0 server sentences compared, 0 findings`을 냈다.
 - **방법이 적힌 곳**: `TRACK-COUNTS/README.md`.
 - **다시 검증하는 방법**: 저장소만으로는 로그에서 다시 셀 수 없다(원문 비공개, 서버 보존 7일). 표 안의 검산은 된다: `per_question.csv`에서 Q-018을 뺀 `raw_ideas`의 합이 43,273, `unique_after_merge`의 합이 1,644이고, 모든 행의 `sum_equals_merge_input`이 `yes`다.
+
+### 22. "Add MA-04b, the masked re-judging of the merge pairs, with the comparison to MA-04" 2027-01-01 22:50 무렵
+
+- **평가 번호**: MA-04b(형식을 가린 병합 심사). 작성 도구: Claude Opus 5.6.
+- **더한 것**: `MA/ma04b/`의 `README.md`, `verdicts/`(판정 파일 141개), `key_map.jsonl`, `verdict_tables/`, `merged/`, `results/`, `audit/`, `scripts/`. 고친 것: `MA/METHOD.md`(5절의 상태, 9절을 더함), `DEVIATIONS.md` 한 행, README의 MA 상태 칸. `manifest.json`, `mask_report.csv`, `mask_check*.csv`는 커밋 `c0db5fb`에서 그대로다.
+- **만든 방법**:
+  - 모델: 심사자와 이끄는 세션 모두 `claude-sonnet-5-6`. 세 회차, 회차마다 47묶음, 열 명씩.
+  - 입력: 정규 20문항의 1,160쌍(MA-04와 같은 쌍). 이름 한 줄씩. 지시문 `tools/ma/prompts/MA-04b.md`.
+  - 시각(UTC): 1회차 12:31:26~12:43:59, 2회차 12:54:27~13:07:27, 3회차 12:54:21~13:06:46.
+  - 명령: `MA/METHOD.md` 9절의 `run_ma04b.sh`, `collect_ma04b.py`, `compare_ma04.py`. 회차의 완결은 `check_verdicts.py <작업 목록>`, 감사는 `audit_judges.py <세션 사본> <작업 목록> <out.csv> --agent-type ma-judge-s56`.
+- **점검과 결과**:
+  - `check_verdicts.py`: 세 회차 모두 `verdict files: 47 of 47`, `missing (0)`, `unreadable (0)`.
+  - `merge_verdicts.py`: `items 1160 read problems 0 {}`. 미정 0.
+  - `audit_judges.py`: 세 회차 모두 `judges 47: clean 47, flagged 0`. 이끄는 세션은 `read a batch or verdict file: none found`.
+  - `compare_ma04.py`가 판정 파일에서 따로 센 값이 `results/precision.csv`의 16개 비율과 모두 같았다.
+  - 커밋된 저장소의 사본에 이 파일들을 얹고 리포트에서부터 다시 만들어 `results/`, `merged/`, `verdict_tables/`가 같은 것을 확인했다.
+  - 심사자 141명 모두의 문맥에 작업 폴더의 메모 색인이 있었다. 판정의 답을 알리는 내용은 없었다.
+- **방법이 적힌 곳**: `MA/METHOD.md` 5절과 9절, `DEVIATIONS.md`의 마지막 MA 행.
+- **다시 검증하는 방법**: `MA/METHOD.md` 9절의 명령. `compare_ma04.py`의 마지막 줄이 `pairs 1160, with three votes in both 1160`이고 세 번의 `diff`에 출력이 없다.
+- **검토(Claude Fable 5.2)**: 회차별 판정 표(`verdict_tables/`)에서 쌍마다 다수결을 따로 다시 세어 대조표 네 줄(다른 버전 43, 121, 236. 가까운 이웃 17, 172, 211. 무작위 0, 2, 58. 함께 담은 것 21, 111, 168)과 세 표가 모두 같은 쌍 1,055/1,160을 확인했다. 저장소 사본에서 `compare_ma04.py`를 다시 돌린 결과는 마지막 줄이 `pairs 1160, with three votes in both 1160`이었다. `python -I evaluations/tools/eval_privacy_check.py evaluations/MA`는 `901 files checked, 9 rules, 0 server sentences compared, 2 findings`을 냈고, 두 건은 셸 스크립트 첫 줄의 `#!/usr/bin/env`다.
+- **알아 둘 점**: 판정과 이름표 대응표(`key_map.jsonl`)를 함께 올렸다. 사람이 같은 쌍을 판정할 때는 이름표를 새로 매긴 판정지를 써야 한다.
 
 ---
 

@@ -1,0 +1,17 @@
+﻿kind,outcome,pairs,questions,MA-04_yes,MA-04_pct,MA-04b_yes,MA-04b_pct,difference_pp,difference_boot_low,difference_boot_high,same_verdict_in_both_pct
+other_version,same solution,400,20,41,10.2,43,10.8,0.5,-2.5,3.8,73.5
+other_version,same or overlapping,400,20,217,54.2,164,41.0,-13.2,-18.2,-8.2,73.5
+other_version,different,400,20,183,45.8,236,59.0,13.2,8.2,18.2,73.5
+other_version,different or overlapping,400,20,359,89.8,357,89.2,-0.5,-3.8,2.5,73.5
+nearest_neighbour,same solution,400,20,38,9.5,17,4.2,-5.2,-8.0,-2.9,75.5
+nearest_neighbour,same or overlapping,400,20,233,58.2,189,47.2,-11.0,-16.0,-6.1,75.5
+nearest_neighbour,different,400,20,167,41.8,211,52.8,11.0,6.1,16.0,75.5
+nearest_neighbour,different or overlapping,400,20,362,90.5,383,95.8,5.2,2.9,8.0,75.5
+random_control,same solution,60,20,0,0.0,0,0.0,0.0,0.0,0.0,95.0
+random_control,same or overlapping,60,20,5,8.3,2,3.3,-5.0,-10.0,0.0,95.0
+random_control,different,60,20,55,91.7,58,96.7,5.0,0.0,10.0,95.0
+random_control,different or overlapping,60,20,60,100.0,60,100.0,0.0,0.0,0.0,95.0
+also_covers,same solution,300,16,36,12.0,21,7.0,-5.0,-8.0,-2.1,72.0
+also_covers,same or overlapping,300,16,161,53.7,132,44.0,-9.7,-15.8,-3.7,72.0
+also_covers,different,300,16,139,46.3,168,56.0,9.7,3.7,15.8,72.0
+also_covers,different or overlapping,300,16,264,88.0,279,93.0,5.0,2.1,8.0,72.0
