@@ -215,7 +215,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `E-13/METHOD.md`, `E-13/README.md`, `_verification/README.md`, `CT-01/README.md`, `DEVIATIONS.md` 30~41행, 각 스크립트의 첫머리.
 - **다시 검증하는 방법**: `python -I evaluations/E-13/verify_tables.py evaluations/E-13`이 비교한 항목 2,959개가 모두 같다고 내고, 다르면 종료 코드 1을 낸다. `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`이 `44 of 44 checks passed`를 낸다. E-13의 표를 처음부터 다시 만드는 명령은 `E-13/README.md`에 있다. 완료 응답 시각과 멈춘 구간은 세션 기록이 있어야 해서 저장소만으로는 다시 읽을 수 없다.
 
-### 20. "Amend the AB judging protocol before the first verdict, add the corrected tools, tests and the eligibility table" 2027-01-01 22:25 무렵
+### 20. `c044515` "Amend the AB judging protocol before the first verdict, add the corrected tools, tests and the eligibility table" 2027-01-01 22:25 무렵
 
 - **평가 번호**: 대조 실험 AB(AB-01, AB-02, AB-03, AB-07, AB-13)의 실행 기록 수집, 적격성, 심사 준비. 결과 수치는 이 커밋에 없다. 작성 도구: 도구 수정, 시험, 검토에 대한 답, 적격성 표는 Claude Opus 5.6. 심사 계획 개정 1, 이탈 기록의 새 세 행, 실행 현황 3절, 이 항목은 Claude Fable 5.2.
 - **더한 것**: `AB/REVIEW_RESPONSE.md`(외부 검토에 대한 항목별 답), `AB/eligibility/`(`eligibility.csv`, `eligibility.md`), `AB/_judging/main/`(`manifest.json`, `batch_manifest.csv`, `coverage.csv`, `held.csv`), `tools/eval_eligibility.py`, `tools/replay_gate.py`, `tools/ab_update.sh`, `tools/ab_attempts.tsv`(시도 35건: 고른 것 26, 버린 것 9), `tools/judge/exclusions.json`, `tools/tests/ab/`(시험과, 고치기 전 도구의 사본 `before/`). 고친 것: `AB/_judging/JUDGE_PROTOCOL.md`(개정 1), `AB/_judging/exclusions.json`(Q-007 조건 B를 더해 두 건), `AB/_judging/README.md`(상태 줄), `AB/STATUS.md`(3절), `tools/`의 `eval_collect.py`, `eval_collect_all.sh`, `eval_privacy_check.py`, `eval_snapshot.sh`, `make_replay.py`, `make_leader.py`, `replay_gate.sh`, `README.md`, `tools/judge/`의 스크립트 12개와 `README.md`, `DEVIATIONS.md`(여섯 행).
@@ -229,6 +229,15 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검과 결과**: `python -I evaluations/tools/tests/ab/run.py`는 마지막 줄에 `v2: 48 as expected, 0 not`을 냈다(저장소 사본에서 실행, 종료 코드 0). 이름이 `_ok`로 끝나는 6개는 대조 시험이고, 나머지 42개는 검토가 지적한 결함 하나씩에 대응한다. `python -I evaluations/tools/eval_privacy_check.py evaluations`는 파일 1,482개에서 43건을 냈다. 이 커밋이 더하거나 고친 파일에 걸린 것은 스크립트 첫 줄의 `#!/usr/bin/env`, 상대 경로 조각(`/private/…`, `.claude/agents`, `.claude/projects`), 시험용 자리표시자 `mcp__x__`, Git Bash의 일반 설치 경로, 이 일지에 인용한 같은 첫 줄뿐이다. 고치기 전 `replay_gate.sh`의 로컬 사본에는 작업 폴더 경로가 있어 올리지 않았고, 앞 커밋에 공개한 판을 `tools/tests/ab/before/`에 두었다. 나머지는 앞 항목들에 적은 것과 같다(E-13 자료의 저자 이름 등).
 - **방법이 적힌 곳**: `AB/_judging/JUDGE_PROTOCOL.md`, `AB/REVIEW_RESPONSE.md`, `tools/README.md`, `tools/judge/README.md`, `DEVIATIONS.md`의 마지막 여섯 행.
 - **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py`의 마지막 줄이 `v2: 48 as expected, 0 not`이다. `sha256sum evaluations/AB/_judging/JUDGE_PROMPT.md`의 값이 `batch_manifest.csv`의 `prompt_sha256` 열과 같다. 적격성 표와 묶음은 실행 폴더가 있어야 다시 만들 수 있으므로 다음 커밋부터 된다.
+
+### 21. "Add raw ideas per track and path from the server's step records" 2027-01-01 22:35 무렵
+
+- **평가 번호**: 평가가 아니라 운영 실행의 기술 통계다(논문 그림 3.2, 3.6과 트랙 비중의 근거). 작성 도구: Claude Fable 5.2.
+- **더한 것**: `TRACK-COUNTS/`(`README.md`, `raw_ideas_by_track.csv`, `per_question.csv`, `track_totals_20.csv`). 고친 것: `README.md`(안내표 한 행), 이 일지(20번 항목의 커밋 번호).
+- **만든 방법**: 운영 서버의 로그를 2027-01-01(UTC 12시대)에 조회했다. 읽은 것은 실행의 단계 완료 기록이다. 정규 실행과 같은 기간의 실행 33건에서 468행(아이디어를 펼치는 단계 12개, 병합 입력, 병합 뒤 고유 해법, 문제 나누기), Q-018 실행에서 91행이다. 집계는 단계 이름을 트랙과 경로로 옮겨 더하고 병합 입력과 견준다. 문항과 실행은 `Q-XXX/logs/run_mapping.json`으로 맞췄다. 로그 원문과 집계 스크립트에는 제품의 코드 노드 이름이 있어 올리지 않았다.
+- **점검과 결과**: 21개 실행 모두에서 12칸의 합이 병합 단계에 들어간 건수와 같았다. 20문항의 합은 43,273건, 병합 뒤 고유 해법의 합은 1,644건으로 논문의 값과 같다. Q-018은 6,436 + 7,064 = 13,500건이다. 연구자가 같은 로그에서 따로 조회한 Q-018의 열두 칸, 경로별 합계, 비율(47.67%, 52.33%)과 같았다. `python -I evaluations/tools/eval_privacy_check.py evaluations/TRACK-COUNTS`는 `4 files checked, 9 rules, 0 server sentences compared, 0 findings`을 냈다.
+- **방법이 적힌 곳**: `TRACK-COUNTS/README.md`.
+- **다시 검증하는 방법**: 저장소만으로는 로그에서 다시 셀 수 없다(원문 비공개, 서버 보존 7일). 표 안의 검산은 된다: `per_question.csv`에서 Q-018을 뺀 `raw_ideas`의 합이 43,273, `unique_after_merge`의 합이 1,644이고, 모든 행의 `sum_equals_merge_input`이 `yes`다.
 
 ---
 
