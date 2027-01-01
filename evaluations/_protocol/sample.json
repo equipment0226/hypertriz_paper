@@ -1,0 +1,71 @@
+{
+ "seed": 20270101,
+ "excluded": [
+  "Q-018"
+ ],
+ "rule": "Take final_reviewed_ideas from Q-XXX/logs/idea_origin_stats.json for the 20 questions other than Q-018; sort ascending (ties by code); lower 10 and upper 10; rng = random.Random(seed); rng.sample(lower, 3); rng.sample(upper, 3); rng.shuffle(lower picks + upper picks) gives the run order.",
+ "final_reviewed_ideas": {
+  "Q-030": 19,
+  "Q-008": 20,
+  "Q-012": 20,
+  "Q-007": 21,
+  "Q-016": 24,
+  "Q-014": 25,
+  "Q-011": 29,
+  "Q-003": 31,
+  "Q-006": 39,
+  "Q-032": 47,
+  "Q-001": 54,
+  "Q-009": 56,
+  "Q-010": 78,
+  "Q-013": 84,
+  "Q-017": 116,
+  "Q-004": 120,
+  "Q-019": 163,
+  "Q-002": 178,
+  "Q-005": 191,
+  "Q-031": 250
+ },
+ "lower": [
+  "Q-030",
+  "Q-008",
+  "Q-012",
+  "Q-007",
+  "Q-016",
+  "Q-014",
+  "Q-011",
+  "Q-003",
+  "Q-006",
+  "Q-032"
+ ],
+ "upper": [
+  "Q-001",
+  "Q-009",
+  "Q-010",
+  "Q-013",
+  "Q-017",
+  "Q-004",
+  "Q-019",
+  "Q-002",
+  "Q-005",
+  "Q-031"
+ ],
+ "picked_lower": [
+  "Q-006",
+  "Q-007",
+  "Q-003"
+ ],
+ "picked_upper": [
+  "Q-001",
+  "Q-013",
+  "Q-004"
+ ],
+ "run_order": [
+  "Q-004",
+  "Q-001",
+  "Q-007",
+  "Q-003",
+  "Q-006",
+  "Q-013"
+ ]
+}
