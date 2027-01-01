@@ -291,7 +291,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검**: `python -I evaluations/tools/eval_privacy_check.py evaluations/AB`가 `317 files checked, 9 rules, 0 server sentences compared, 0 findings`을 냈다. 이번에는 결과를 읽은 뒤 커밋했다.
 - **다시 검증하는 방법**: 위 명령. `git diff 0229f97 HEAD -- evaluations/AB/_judging/main/audit`에서 바뀐 칸이 `agent`, `tools`, `flags`뿐인지 본다.
 
-### 25. "Resolve the three held AB questions: corrected tools, tests, eligibility and the locked judging inputs" 2027-01-01 23:05 무렵
+### 25. `e1e8456` "Resolve the three held AB questions: corrected tools, tests, eligibility and the locked judging inputs" 2027-01-01 23:05 무렵
 
 - **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13 가운데 Q-007, Q-006, Q-013의 심사 준비. 판정은 아직 없다. 작성 도구: Claude Opus 5.6 하위 에이전트(도구 수정, 까닭 조사, 묶음 제작), Claude Fable 5.2(검토, 점검, 기록).
 - **더한 것**: `AB/_judging/add1/`(`manifest.json`, `batch_manifest.csv`, `coverage.csv`, `held.csv`), `AB/REVIEW_RESPONSE_add1.md`, `tools/judge/join_parts.py`. 고친 것: `tools/eval_collect.py`, `tools/ab_update.sh`, `tools/README.md`, `tools/judge/`의 `judge_lib.py`, `build_refs.py`, `extract_solutions.py`, `build_all.py`, `README.md`, `tools/tests/ab/run.py`, `AB/eligibility/`의 두 표, `AB/README.md`, `AB/_judging/README.md`(11절), `AB/STATUS.md`(7절), `DEVIATIONS.md`(한 행), 이 일지(24번 항목의 커밋 번호).
@@ -309,6 +309,17 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `AB/REVIEW_RESPONSE_add1.md`, `AB/_judging/README.md` 11절, `tools/judge/README.md`.
 - **다시 검증하는 방법**: `python -I evaluations/tools/tests/ab/run.py v2`. 묶음의 해시는 판정과 함께 묶음 파일을 올린 뒤 `add1/batch_manifest.csv`와 견준다.
 - **알아 둘 점**: 이 커밋은 판정 전의 잠금이다. `add1/batch_manifest.csv`의 45줄이 첫 판정보다 먼저 저장소에 있어야 한다. 규칙을 정한 때가 먼저 심사한 세 문항의 판정 뒤라는 점은 `DEVIATIONS.md`에 적었다.
+
+### 26. "Add the coverage of reference solutions by the summary picks against random lists of the same size" 2027-01-01 23:20 무렵
+
+- **평가 번호**: E-04(원안 대응)의 사후 분석. 작성 도구: Claude Fable 5.2.
+- **더한 것**: `SUMMARY-COVERAGE/`(README와 표 셋), `tools/summary_coverage.py`, `tools/xlsx_min.py`. 고친 것: `evaluations/README.md`(한 행), 최상위 `README.md`(E-04 행의 상태), 이 일지(25번 항목의 커밋 번호).
+- **무엇을 어떻게**: 정규 20문항의 `Q-XXX/Q-XXX_ideas_evaluation.xlsx`에서 `전수 대조` 시트의 쌍 판정과 `최종 추천` 시트의 Child ID를 읽어, 채택 원안 129건이 전체 후보, 요약 선정안, 같은 수의 무작위 목록에 대응하는 수를 세었다. 새 판정과 모델 호출은 없다. 무작위의 기대값은 초기하 분포의 식으로, 분포의 범위는 50,000번 추출로 냈다(시드 20270101).
+- **까닭**: 외부 검수(2027-01-01)가 이 비교와 수치를 제시했다. 논문에 쓰기 전에 저장소의 자료로 독립해 다시 계산했다.
+- **점검과 결과**: 엄격 대응은 전체 20, 요약 3, 무작위 기대 2.69(가운데 95%는 0~6). 완화 대응은 전체 85, 요약 23, 무작위 기대 22.90(15~32). 쌍 17,257개의 판정별 수, 보류만 있는 원안 2건, 요약에 남은 엄격 대응 3건의 문항이 검수의 값과 같다. 저장소 사본에서 스크립트를 다시 돌려 표 셋이 올린 것과 같음을 확인했다. Q-019의 핵심 요약 호출 실패는 `Q-019/logs/unfinished_items.csv`에서 확인했다. 개인정보 점검은 `4 files checked, 9 rules, 0 server sentences compared, 0 findings`.
+- **방법이 적힌 곳**: `SUMMARY-COVERAGE/README.md`.
+- **다시 검증하는 방법**: `python -I evaluations/tools/summary_coverage.py . OUT` 뒤 `diff -r OUT evaluations/SUMMARY-COVERAGE`.
+- **알아 둘 점**: 계획에 없던 사후 분석이다. 쌍 판정은 AI의 것이고 사람의 판정과 견주지 않았다. 비교 상대는 전체 목록에서 고르게 뽑은 목록이다. 이 항목을 처음 올린 커밋에는 스크립트를 다시 돌릴 때 생긴 파이썬 캐시 파일 하나가 실수로 들어갔고, 그 파일에 작업 컴퓨터의 경로가 있었다. 올린 직후 그 커밋을 캐시 파일이 없는 커밋으로 바꿔 올렸고(이 브랜치에서 한 번뿐인 강제 push), 최상위 `.gitignore`에 캐시 폴더를 더했다. 나머지 내용은 같다.
 
 ---
 
