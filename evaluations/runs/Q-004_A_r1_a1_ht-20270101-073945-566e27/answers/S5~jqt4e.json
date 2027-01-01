@@ -1,0 +1,181 @@
+{
+ "scope_id": "S5",
+ "components": [
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "엔진의 동력을 로터리·쟁기에 일정하게 전달하고 부하 변동에 대응",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "[ENV-S1-R33][습식 클러치 제어][추론] 습식 클러치 두 세트의 결합·분리 타이밍과 제어 신호에 따른 슬립 제어 가능성",
+    "[ENV-S1-R44][유압 응답][추론] 클러치 제어 밸브의 응답 속도와 유압 동력의 전달 속도"
+   ]
+  },
+  {
+   "name": "300마력급 트랙터 엔진",
+   "type": "SUPERSYSTEM",
+   "role": "시스템에 동력 공급 및 RPM 제어",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "[ENV-S1-R36][RPM 측정·제어][추론] 엔진 회전수의 즉각적인 측정 및 부하 변동에 따른 RPM 저하 속도의 예측 가능성"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 부하를 발생시키는 작업기",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 부하를 발생시키는 작업기",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "동력 입력축",
+   "type": "TOOL",
+   "role": "엔진 출력을 변속기로 전달",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "동력 출력축",
+   "type": "TOOL",
+   "role": "변속기 출력을 로터리·쟁기로 전달",
+   "resource_basis": [
+    "ENV-S1-R31"
+   ]
+  },
+  {
+   "name": "습식 클러치 두 세트",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 토크를 선택적으로 전달",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "제어 신호를 유압으로 변환하여 클러치 결합 상태 제어",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "동력 출력축",
+   "effect": "HARMFUL",
+   "note": "부하 급증(토양 저항)으로 출력축 토크 저항 증가 → 입력축 RPM 급하락"
+  },
+  {
+   "subject": "쟁기",
+   "object": "동력 출력축",
+   "effect": "HARMFUL",
+   "note": "부하 급증(토양 저항)으로 출력축 토크 저항 증가 → 입력축 RPM 급하락"
+  },
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "effect": "MIXED",
+   "note": "제어 신호로 클러치 토크 제어하지만, 응답 속도 한계로 인해 부하 급변에 즉시 대응 불가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "action": "일정한 토크로 동력 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "출력축 토크",
+   "problem_link": "부하 변동으로 인한 속도 흔들림",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R30",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "[기계전달][추론] ENV-S1-R30/ENV-S1-R31/ENV-S1-R33: 습식 클러치의 토크 전달 비는 (실제 전달 토크)/(엔진 출력 토크) = (클러치 결합도, 0~1)×(마찰 효율)이고, 완전 결합(결합도=1)일 때만 슬립 최소이나, 부하 토크 급증 시 입력축 RPM 저하는 불가피하다"
+   ]
+  },
+  {
+   "function_id": "S5-F2",
+   "subject": "습식 클러치 두 세트",
+   "object": "동력 입력축",
+   "action": "제어 신호에 따라 토크 전달 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "토크 전달비(클러치 결합도)",
+   "problem_link": "부하 급변에 즉시 대응 불가",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][습식 클러치 제어][추론] 습식 클러치 두 세트의 결합·분리 타이밍과 제어 신호에 따른 슬립 제어 가능성"
+   ],
+   "physics_basis": [
+    "[슬립 동력손실][필연] ENV-S1-R28/ENV-S1-R33: 클러치 슬립 구간(결합도<1)에서 동력 손실은 ΔP=τ_eng·(ω_eng-ω_load)이고, 슬립 구간 단축(제어 신호 빠름)과 동력 손실 최소(완전 결합)는 상충한다"
+   ]
+  },
+  {
+   "function_id": "S5-F3",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "action": "제어 신호를 유압으로 변환하여 클러치 결합도 조절",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "유압 제어 신호",
+   "problem_link": "응답 속도 한계로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "[ENV-S1-R44][유압 응답][추론] 클러치 제어 밸브의 응답 속도와 유압 동력의 전달 속도"
+   ],
+   "physics_basis": [
+    "[동력평형][필연] ENV-S1-R30/ENV-S1-R31/ENV-S1-R38/ENV-S1-R40: 부하 급증(τ_load↑) → 출력축 저항↑ → 입력축 RPM 급하락(ω_eng↓) → 동력 손실 구간 발생; 완전 결합 하에서도 ω_eng↓는 피할 수 없으므로 속도 흔들림 발생"
+   ]
+  },
+  {
+   "function_id": "S5-F4",
+   "subject": "300마력급 트랙터 엔진",
+   "object": "동력 입력축",
+   "action": "부하 변동에 따른 RPM 자동 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "엔진 RPM",
+   "problem_link": "제어 신호 타이밍의 모순",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[동력평형][필연] ENV-S1-R30/ENV-S1-R31/ENV-S1-R38/ENV-S1-R40: 부하 급증(τ_load↑) → 출력축 저항↑ → 입력축 RPM 급하락(ω_eng↓) → 동력 손실 구간 발생; 완전 결합 하에서도 ω_eng↓는 피할 수 없으므로 속도 흔들림 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S5-TR1",
+   "target_component": "클러치 제어 밸브",
+   "function_id": "S5-F3",
+   "rule": "D",
+   "reason": "부하 변동의 선측 제어를 위해 부하 감지 신호를 환경 자원으로 활용하여 RPM 저하를 기다리지 않고 즉시 제어 신호 생성 가능하면, 클러치 제어 밸브의 유압 응답 속도 한계를 부분 완화할 수 있다.",
+   "replacement_component": "",
+   "uses_resources": [
+    "[ENV-S1-R45][부하 감지][조건부] 부하 감지 신호(센서 존재 시)와 신호 지연 시간(일반적으로 수십 ms)"
+   ]
+  }
+ ]
+}

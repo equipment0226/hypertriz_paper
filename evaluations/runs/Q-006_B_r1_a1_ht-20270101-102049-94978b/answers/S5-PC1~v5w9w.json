@@ -1,0 +1,13 @@
+{
+ "pc_id": "S5-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    9
+   ],
+   "reason": "초기 응답 구간과 목표값 수렴 구간에서 필요한 제어 특성이 다르므로, 시점에 따라 비례 이득을 동적으로 조정하면 빠른 응답과 오버슈트 방지를 각각 달성한다."
+  }
+ ]
+}

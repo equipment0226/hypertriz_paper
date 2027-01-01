@@ -1,0 +1,574 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "교반식 회분 반응기에서의 온도 제어 및 열 전달 시스템",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "교반식 회분 반응기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "NIPAM 단량체",
+   "resource_type": "화학물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "MBAA 가교제",
+   "resource_type": "화학물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "APS 개시제",
+   "resource_type": "화학물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "SDS 안정제",
+   "resource_type": "화학물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "수용매",
+   "resource_type": "유체",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "외부 전기 히터",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "",
+   "depth": 0,
+   "name": "온도 제어기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "반응기 용기",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1.1",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "용기 벽의 열전도율 및 두께",
+   "resource_type": "성질",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1.2",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "반응기 내부 표면(액체 접촉면)",
+   "resource_type": "면적",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "교반기(임펠러)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.2.1",
+   "parent_id": "R2.2",
+   "depth": 2,
+   "name": "교반 속도(300 rpm)",
+   "resource_type": "운전조건",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.2.2",
+   "parent_id": "R2.2",
+   "depth": 2,
+   "name": "임펠러 설계(날개 형태, 설치 높이)",
+   "resource_type": "기하",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.3",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "반응기 자켓(외부 가열 인터페이스)",
+   "resource_type": "구조",
+   "basis": "inferred",
+   "condition": "외부 히터 사용 시"
+  },
+  {
+   "resource_id": "R2.3.1",
+   "parent_id": "R2.3",
+   "depth": 2,
+   "name": "자켓 내 열매체 유동 경로",
+   "resource_type": "채널",
+   "basis": "inferred",
+   "condition": "외부 히터 사용 시"
+  },
+  {
+   "resource_id": "R2.4",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "반응기 내부 구조 강화부",
+   "resource_type": "선택부품",
+   "basis": "conditional",
+   "condition": "온도 균일성 개선을 위해 설치된 경우"
+  },
+  {
+   "resource_id": "R2.4.1",
+   "parent_id": "R2.4",
+   "depth": 2,
+   "name": "배플(baffle) 또는 가이드",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "교반 흐름 개선용으로 필요한 경우"
+  },
+  {
+   "resource_id": "R2.4.2",
+   "parent_id": "R2.4",
+   "depth": 2,
+   "name": "내부 열교환 코일",
+   "resource_type": "구조",
+   "basis": "conditional",
+   "condition": "반응기 내부 직접 가열용으로 설치된 경우"
+  },
+  {
+   "resource_id": "R8.1",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "가열 소자(heating element)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.1.1",
+   "parent_id": "R8.1",
+   "depth": 2,
+   "name": "가열 전력 용량",
+   "resource_type": "성능",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.1.2",
+   "parent_id": "R8.1",
+   "depth": 2,
+   "name": "히터 표면과 열매체 사이의 열 흐름",
+   "resource_type": "과정",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.2",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "히터 제어 신호",
+   "resource_type": "제어",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.2.1",
+   "parent_id": "R8.2",
+   "depth": 2,
+   "name": "제어 신호의 응답 속도(on/off 또는 PWM)",
+   "resource_type": "운전특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.1",
+   "parent_id": "R9",
+   "depth": 1,
+   "name": "온도 센서(thermocouple 또는 RTD)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.1.1",
+   "parent_id": "R9.1",
+   "depth": 2,
+   "name": "센서 설치 위치",
+   "resource_type": "배치",
+   "basis": "inferred",
+   "condition": "측정 신호의 대표성을 좌우함"
+  },
+  {
+   "resource_id": "R9.1.2",
+   "parent_id": "R9.1",
+   "depth": 2,
+   "name": "센서 응답 시간",
+   "resource_type": "성능",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.2",
+   "parent_id": "R9",
+   "depth": 1,
+   "name": "제어 알고리즘(PID 또는 On-off)",
+   "resource_type": "로직",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.2.1",
+   "parent_id": "R9.2",
+   "depth": 2,
+   "name": "PID 파라미터(Kp, Ki, Kd)",
+   "resource_type": "매개변수",
+   "basis": "inferred",
+   "condition": "PID 제어 방식 사용 시"
+  },
+  {
+   "resource_id": "R9.2.2",
+   "parent_id": "R9.2",
+   "depth": 2,
+   "name": "제어 주기(sampling time)",
+   "resource_type": "운전특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7.1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "물의 열용량 및 열전도율",
+   "resource_type": "성질",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7.2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "반응 용액의 점도 및 밀도",
+   "resource_type": "성질",
+   "basis": "inferred",
+   "condition": "교반 효율에 영향"
+  },
+  {
+   "resource_id": "R7.3",
+   "parent_id": "R7",
+   "depth": 2,
+   "name": "액체의 유동 속도 분포",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": "온도 균일성을 좌우함"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "",
+   "depth": 0,
+   "name": "외부 환경(실내 공기)",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10.1",
+   "parent_id": "R10",
+   "depth": 1,
+   "name": "실내 온도 및 습도",
+   "resource_type": "조건",
+   "basis": "conditional",
+   "condition": "반응기 표면에서의 열손실에 영향"
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "",
+   "depth": 0,
+   "name": "반응기 열응답 특성",
+   "resource_type": "시간적성질",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11.1",
+   "parent_id": "R11",
+   "depth": 1,
+   "name": "시스템의 열시상수(thermal time constant)",
+   "resource_type": "매개변수",
+   "basis": "inferred",
+   "condition": "온도 제어 안정성의 기본 제약"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "",
+   "depth": 0,
+   "name": "중합 반응 발열",
+   "resource_type": "에너지",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12.1",
+   "parent_id": "R12",
+   "depth": 1,
+   "name": "단위 시간당 발열 속도",
+   "resource_type": "에너지유속",
+   "basis": "inferred",
+   "condition": "온도 상승 속도를 결정"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "교반식 회분 반응기의 온도장 균일성",
+   "key_problem": "반응기 내 온도 분포 불균일(ΔT max ~6.5°C, 표준편차 ~3.9°C) 및 국부 과열·오버슈트로 인한 광중합 불안정성",
+   "ifr": "반응기 내부의 액체가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 25°C 초기상태에서 40°C까지 승온한 뒤 35°C를 2시간 동안 수용 범위 내에서 유지하면서 온도 편차를 스스로 줄인다. 그때 액체 전체는 목표 온도 ±2°C 범위 내에 있고 다양한 구역이 거의 같은 온도를 갖는다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "외부 히터와 반응기 자켓",
+     "key_problem": "외부 히터에서 공급되는 열이 자켓 내 열매체를 통해 반응기에 전달되는 과정에서 열유속 제어의 불균일성 및 응답 지연",
+     "ifr": "외부 전기 히터가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 온도 제어기의 신호를 받는 동안 반응기 자켓에 공급되는 열을 스스로 조절하여 과도한 열 입력으로 인한 국부 과열을 방지한다. 그때 히터의 출력은 필요한 만큼만 공급되고 목표 온도 근처에서 진동 폭이 작아진다",
+     "resource_ids": [
+      "R8",
+      "R8.1",
+      "R8.1.1",
+      "R8.1.2",
+      "R8.2",
+      "R8.2.1",
+      "R2.3",
+      "R2.3.1"
+     ],
+     "operative_zone": "외부 히터 소자에서 반응기 자켓 열매체까지의 열 흐름 경로",
+     "operative_time": {
+      "before": "가열 시작 전 초기 설정 단계",
+      "during": "25°C에서 40°C로 승온하는 동안",
+      "after": "35°C 등온 구간에서 온도 제어 중"
+     },
+     "co_workers": [
+      "열교환기 열유속 제어 전문가",
+      "산업 온도 제어기 PID 튜닝 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "교반식 회분 반응기 내 액체",
+     "key_problem": "반응기 내 온도 분포 불균일로 인한 단위 부피당 광중합 반응 속도 편차 및 최종 입도 다분산",
+     "ifr": "반응기 내부의 액체가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 25°C 초기상태에서 40°C까지 승온한 뒤 35°C를 2시간 동안 수용 범위 내에서 유지하면서 온도 편차를 스스로 줄인다. 그때 액체 전체는 목표 온도 ±2°C 범위 내에 있고 다양한 구역이 거의 같은 온도를 갖는다",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R2.1",
+      "R2.1.1",
+      "R2.1.2",
+      "R2.2",
+      "R2.2.1",
+      "R2.2.2",
+      "R2.3",
+      "R2.3.1",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R7.1",
+      "R7.2",
+      "R7.3",
+      "R8",
+      "R8.1",
+      "R9",
+      "R9.1",
+      "R9.2",
+      "R11",
+      "R11.1",
+      "R12",
+      "R12.1"
+     ],
+     "operative_zone": "반응기 내부 80 mL 액체 전체(가열 벽 인접 고온역부터 중심 저온역까지)",
+     "operative_time": {
+      "before": "반응 시작 전 초기 액체 준비",
+      "during": "25°C에서 35°C로 가열되는 승온 구간 및 35°C에서 2시간 등온 유지 구간",
+      "after": "반응 완료 후 냉각 및 제품 회수"
+     },
+     "co_workers": [
+      "교반식 반응기 열유동 시뮬레이션 전문가",
+      "나노겔 합성 중합 반응 동역학 연구자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "교반기와 액체의 유동 경계",
+     "key_problem": "교반기에 의한 유동이 국소적이어서 고온역과 저온역 사이의 열 확산·혼합이 불충분하고, 특히 반응 발열로 인한 국부 과열 완화에 부족",
+     "ifr": "교반기가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 300 rpm의 회전 속도로 운전하는 동안 액체를 순환시켜 고온역과 저온역 사이의 열 교환을 촉진하면서 온도 편차를 스스로 줄인다. 그때 액체는 반응기 벽면까지 고르게 도달하고 고온과 저온의 구역 경계가 흐려진다",
+     "resource_ids": [
+      "R2.2",
+      "R2.2.1",
+      "R2.2.2",
+      "R7",
+      "R7.2",
+      "R7.3"
+     ],
+     "operative_zone": "교반기 회전축 주위 및 반응기 내부 액체 흐름 경로 전체",
+     "operative_time": {
+      "before": "교반 시작 전",
+      "during": "교반이 계속되는 전체 반응 구간",
+      "after": "교반 종료 후"
+     },
+     "co_workers": [
+      "교반 유동장 설계 및 CFD 해석 전문가",
+      "미세 혼합 및 열 확산 과정 연구자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "온도 센서와 제어 피드백 경로",
+   "key_problem": "온도 센서의 설치 위치가 반응기 내 특정 지점에만 국한되어 전체 액체 온도의 대표성 부족 및 제어 신호의 지연·과응답",
+   "ifr": "온도 제어기의 센서가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 35°C 등온 구간 동안 반응기 내 대표적 위치(또는 복수 위치)에서 온도를 감시하면서 제어 신호의 과응답 및 진동을 스스로 줄인다. 그때 피드백 신호는 반응기 내 평균 온도에 가깝고 제어 시스템의 응답이 안정적이다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "온도 센서의 설치 위치 및 피드백 신호",
+     "key_problem": "센서가 반응기 내 특정 구역(예: 벽면 또는 중심)의 국소 온도만 감시하여 제어 신호가 불안정하고 오버슈트 유발",
+     "ifr": "온도 제어기의 센서가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 35°C 등온 구간 동안 반응기 내 대표적 위치에서 온도를 감시하면서 제어 신호의 과응답 및 진동을 스스로 줄인다. 그때 피드백 신호는 반응기 내 평균 온도에 가깝고 제어 시스템의 응답이 안정적이다",
+     "resource_ids": [
+      "R9.1",
+      "R9.1.1",
+      "R9.1.2"
+     ],
+     "operative_zone": "온도 센서의 물리적 위치 및 감지 신호 전달 경로",
+     "operative_time": {
+      "before": "센서 설치 및 초기 교정",
+      "during": "35°C 등온 유지 구간 전체",
+      "after": "반응 완료 후 센서 판독값 기록"
+     },
+     "co_workers": [
+      "공정 계측 및 센서 배치 설계 전문가",
+      "제어 시스템 안정성 분석가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "제어 알고리즘과 히터 응답",
+     "key_problem": "PID 파라미터 튜닝 부족 또는 제어 주기가 느려서 온도 변화에 대한 히터의 응답이 지연되고 오버슈트·언더슈트 발생",
+     "ifr": "제어 알고리즘이 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 피드백 신호를 받는 동안 히터에 최적화된 제어 신호를 출력하여 목표 온도 근처에서 진동 폭을 스스로 줄인다. 그때 히터의 출력은 필요에 따라 신속하게 조절되고 온도는 ±1°C 범위 내에서 안정된다",
+     "resource_ids": [
+      "R9.2",
+      "R9.2.1",
+      "R9.2.2",
+      "R8.2.1"
+     ],
+     "operative_zone": "제어 신호 생성부터 히터 액추에이터까지의 피드백 루프",
+     "operative_time": {
+      "before": "제어기 초기 설정 및 튜닝",
+      "during": "35°C 등온 유지 구간에서의 연속 제어",
+      "after": "반응 완료 후 제어기 로그 확인"
+     },
+     "co_workers": [
+      "프로세스 제어 시스템 튜닝 전문가",
+      "반응 속도 및 열역학 모델링 연구자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "반응기 자켓과 내부 액체의 열 전달 경계",
+   "key_problem": "자켓과 내부 액체 사이의 열전달 저항이 크고 열매체 흐름이 불균일하여 반응기 벽면의 온도 편차 및 액체로의 열 전달 불균일",
+   "ifr": "반응기 자켓의 열매체 유동이 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 외부 히터에서 공급되는 열을 받는 동안 반응기 벽면 전체에 고르게 열을 전달하면서 국부 과열을 스스로 방지한다. 그때 벽면의 모든 부분이 거의 같은 온도를 가지고 내부 액체는 벽면을 통해 고르게 가열된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "반응기 자켓 내 열매체 흐름과 내부 액체의 접촉",
+     "key_problem": "자켓 내 열매체 흐름 분포가 불균일하거나 자켓과 액체 사이의 열전달 계수가 일정하지 않아 반응기 벽의 특정 부위에서 국부 고온 발생",
+     "ifr": "반응기 자켓의 열매체가 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 외부 히터에서 공급되는 열을 받는 동안 반응기 벽면 전체에 고르게 열을 전달하면서 국부 과열을 스스로 방지한다. 그때 벽면의 모든 부분이 거의 같은 온도를 가지고 내부 액체는 벽면을 통해 고르게 가열된다",
+     "resource_ids": [
+      "R2.3",
+      "R2.3.1",
+      "R2.1.2",
+      "R7.1"
+     ],
+     "operative_zone": "반응기 자켓 채널과 내부 액체가 만나는 열 전달 면",
+     "operative_time": {
+      "before": "가열 시작 전",
+      "during": "25°C에서 40°C로 승온하는 동안 및 35°C 등온 유지 구간",
+      "after": "반응 완료 후 냉각"
+     },
+     "co_workers": [
+      "열교환기 설계 및 열전달 계수 측정 전문가",
+      "자켓식 반응기 최적화 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "반응기 벽면 온도와 내부 액체 열용량의 관계",
+     "key_problem": "반응기 벽면의 온도가 국부적으로 높을 때 인접한 액체 부피가 작아서 급속 가열되고 냉각 시간이 길어져 온도 편차 확대",
+     "ifr": "반응기 용기의 벽면이 시스템 복잡도와 유지보수 부담을 유의미하게 증가시키지 않으면서 유해한 영향을 일으키지 않고, 자켓에서 받은 열을 내부 액체에 천천히 방출하면서 국부 과열을 스스로 완화한다. 그때 벽의 열용량이 열 완충 역할을 하여 액체로의 급격한 온도 상승이 억제된다",
+     "resource_ids": [
+      "R2.1",
+      "R2.1.1",
+      "R7.1"
+     ],
+     "operative_zone": "반응기 용기 벽과 인접한 액체층",
+     "operative_time": {
+      "before": "가열 시작 전",
+      "during": "온도가 변하는 전체 구간",
+      "after": "반응 완료 후 냉각"
+     },
+     "co_workers": [
+      "금속 열전도 및 열저항 전문가",
+      "화학 반응기 열응답 특성 모델링 연구자"
+     ]
+    }
+   ]
+  }
+ ]
+}

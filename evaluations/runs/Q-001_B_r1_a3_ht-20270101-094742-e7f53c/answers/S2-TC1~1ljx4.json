@@ -1,0 +1,11 @@
+{
+ "tc_id": "S2-TC1",
+ "improve_parameter": {
+  "parameter_number": 39,
+  "parameter_name": "Productivity"
+ },
+ "worsen_parameter": {
+  "parameter_number": 20,
+  "parameter_name": "Use of energy by stationary object"
+ }
+}

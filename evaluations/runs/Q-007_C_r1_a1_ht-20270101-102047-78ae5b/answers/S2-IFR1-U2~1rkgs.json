@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-IFR1-U2",
+ "generalized_function": "설계 단계와 제조 준비 단계를 시간적으로 겹쳐 설정 시간 단축",
+ "cases": [
+  {
+   "leading_area": "제품 개발/제조 설계",
+   "title": "동시 엔지니어링(Concurrent Engineering) 기반 병렬 형상 분석",
+   "transferred_feature": "부품 CAD 설계 완료 후 휴지 시간에 형상 분석 자동화를 병렬 수행",
+   "adaptation_note": "CAD 완료 즉시 형상 분석 자동 실행(휴지 시간 활용), 가공 시작 시점에 좌표 설정 완료, 병렬화로 소요 시간 단축",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차 제조/다품종 소량 생산",
+   "title": "선행 제조 계획(Advanced Manufacturing Planning) 시스템",
+   "transferred_feature": "다음 배치 부품의 가공 계획을 현재 배치 가공 중에 미리 준비",
+   "adaptation_note": "CAD 완료 후 병렬로 형상 분석, 부품 특성 분류, 가공 파라미터 사전 설정, 배치 교체 시 즉시 가공 시작",
+   "source": ""
+  }
+ ],
+ "goal_change": "설계-제조 단계 병렬화로 10개 배치 준비 시간 250분 → 100분 이하(50% 단축 목표)",
+ "obstacle": "형상 분석 자동화 시스템의 반응 시간(부품당 5-10분) 검증 및 소프트웨어 개발"
+}

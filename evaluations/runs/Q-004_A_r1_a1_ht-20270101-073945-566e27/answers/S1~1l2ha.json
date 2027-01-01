@@ -1,0 +1,176 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "제어 신호로 입축의 회전과 토크를 출축으로 전달하거나 제어",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R17",
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "제어 신호를 유압으로 변환하여 마찰판을 누르는 힘 조절",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "클러치 제어 신호",
+   "type": "TOOL",
+   "role": "부하 변동에 따라 제어 프로그램에서 생성되어 밸브 작동 지시",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "윤활유",
+   "type": "TOOL",
+   "role": "유압 시스템 작동 유체 제공 및 마찰판의 윤활",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "입축",
+   "type": "TOOL",
+   "role": "클러치를 통해 받은 동력을 기어박스로 전달",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "기어박스",
+   "type": "PRODUCT",
+   "role": "입축 동력을 변속하여 출력축으로 전달",
+   "resource_basis": []
+  },
+  {
+   "name": "부하(로터리/쟁기)",
+   "type": "SUPERSYSTEM",
+   "role": "출축에 저항 토크 및 변동 제공",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클러치 제어 신호",
+   "object": "클러치 제어 밸브",
+   "effect": "USEFUL",
+   "note": "신호로 밸브 개구도를 제어하여 유압 흐름 시작"
+  },
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "유압을 마찰판을 누르는 힘으로 변환하여 토크 전달 강도 제어"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "입축",
+   "effect": "MIXED",
+   "note": "필요한 동력 전달과 슬립 구간의 에너지 손실이 함께 발생"
+  },
+  {
+   "subject": "윤활유",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "점도가 높으면 마찰계수와 토크 전달력 유지, 낮으면 유압 응답은 빠르지만 마찰계수 저하"
+  },
+  {
+   "subject": "부하(로터리/쟁기)",
+   "object": "입축",
+   "effect": "HARMFUL",
+   "note": "부하 급변으로 토크-부하 불균형 발생, 제어 지연으로 인한 RPM 저하 및 빈번한 결합·분리 필요"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "습식 클러치",
+   "object": "입축",
+   "action": "제어 신호에 따라 입축 회전과 토크를 출축으로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "출축의 회전 속도 및 토크",
+   "problem_link": "동력 전달 지속성 유지",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R17",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "습식 클러치",
+   "object": "입축",
+   "action": "슬립 구간에서 입출축의 회전 속도 차이를 열로 소산",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실, 윤활유 온도",
+   "problem_link": "빈번한 결합·분리로 인한 동력 손실 및 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R20",
+    "ENV-S1-R41",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "클러치 제어 신호",
+   "object": "클러치 제어 밸브",
+   "action": "부하 변동에 따라 신호 타이밍과 크기로 밸브 작동 지시",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호의 타이밍 및 크기 정밀도",
+   "problem_link": "부하 감지 신호 부재 시 선택적 제어(필요할 때만 결합·분리)의 정밀도 저하",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "action": "유압 신호를 마찰판을 누르는 유압으로 변환하여 토크 전달력 조절",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "마찰판 누르는 힘, 토크 전달력",
+   "problem_link": "유압 밸브의 ~100ms 응답 시간이 부하 급변을 따라가지 못하여 슬립 구간 확대",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "윤활유",
+   "object": "습식 클러치",
+   "action": "유압 전달 및 마찰판 간의 마찰 특성 제공",
+   "kind": "MIXED",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "제어 응답 속도와 마찰계수",
+   "problem_link": "윤활유 점도의 온도 의존성으로 인한 제어 응답과 마찰계수 동시 변동",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

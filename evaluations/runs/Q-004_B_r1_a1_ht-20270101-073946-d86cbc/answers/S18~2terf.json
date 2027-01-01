@@ -1,0 +1,180 @@
+{
+ "scope_id": "S18",
+ "components": [
+  {
+   "name": "부하",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 또는 쟁기의 토압을 제공하는 환경 입력",
+   "resource_basis": [
+    "ENV-S1-R71",
+    "ENV-S1-R72"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 신호를 감지하여 클러치 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R51",
+    "[ENV-S1-R51][신호생성][추론]"
+   ]
+  },
+  {
+   "name": "엔진 제어 시스템",
+   "type": "TOOL",
+   "role": "클러치 신호를 수신 및 처리하여 연료 분사 명령 생성",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "[ENV-S1-R2][신호처리][추론]"
+   ]
+  },
+  {
+   "name": "연료 분사 장치",
+   "type": "TOOL",
+   "role": "연료 분사량 조정 명령을 실행하여 토크 변화 유도",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "[ENV-S1-R47][응답성][추론]"
+   ]
+  },
+  {
+   "name": "엔진 토크",
+   "type": "PRODUCT",
+   "role": "연료 분사에 따라 생성되는 동력 출력",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부하",
+   "object": "변속 제어 시스템",
+   "effect": "USEFUL",
+   "note": "토양 저항 변동이 변속 제어 시스템의 부하 신호 감지를 유발"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "엔진 제어 시스템",
+   "effect": "MIXED",
+   "note": "클러치 신호 송신이 필요하지만 신호 대역폭 제한(125 kbps ~ 1 Mbps)과 필터링으로 인한 응답 지연이 함께 발생"
+  },
+  {
+   "subject": "엔진 제어 시스템",
+   "object": "연료 분사 장치",
+   "effect": "USEFUL",
+   "note": "클러치 신호 기반 연료 분사 명령 생성"
+  },
+  {
+   "subject": "연료 분사 장치",
+   "object": "엔진 토크",
+   "effect": "USEFUL",
+   "note": "연료 분사량 조정에 따른 토크 변화"
+  },
+  {
+   "subject": "부하",
+   "object": "엔진 토크",
+   "effect": "HARMFUL",
+   "note": "부하 변동 주기가 엔진 응답 속도(t_response: 10~50ms)보다 빠르면 토크가 부하 변동을 따라가지 못하여 작업 속도 흔들림 초래"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S18-F1",
+   "subject": "부하",
+   "object": "변속 제어 시스템",
+   "action": "토양 저항 신호 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "변속 제어 시스템의 입력 신호 크기",
+   "problem_link": "부하 변동을 감지하여 클러치 신호 생성의 기초 제공",
+   "resource_basis": [
+    "ENV-S1-R71",
+    "ENV-S1-R72"
+   ],
+   "physics_basis": [
+    "[부하변동][명시]로터리는 전체 동력의 70-80%를 소비하며 토양 저항은 경도·습도·로터리 깊이 변동에 따라 주기 또는 비주기적 변동"
+   ]
+  },
+  {
+   "function_id": "S18-F2",
+   "subject": "변속 제어 시스템",
+   "object": "엔진 제어 시스템",
+   "action": "부하 신호 기반 클러치 신호 생성 및 송신",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "엔진 제어 시스템의 제어 입력 신호 속도",
+   "problem_link": "신호 대역폭 제한(CAN 버스 125 kbps ~ 1 Mbps)으로 인한 갱신 주기 증가(10~50ms)와 신호 필터링 지연으로 부하 변동에 즉각 대응 불가",
+   "resource_basis": [
+    "ENV-S1-R51",
+    "[ENV-S1-R51][신호생성][추론]",
+    "ENV-S1-R68"
+   ],
+   "physics_basis": [
+    "[신호전달][추론]신호 갱신 주기 < t_response(연료분사→토크변화시간) 조건 필요",
+    "[신호대역폭][필연]CAN 버스 등 신호 채널 대역폭 제한에 따른 갱신 주기 제한(10~50ms)"
+   ]
+  },
+  {
+   "function_id": "S18-F3",
+   "subject": "엔진 제어 시스템",
+   "object": "연료 분사 장치",
+   "action": "클러치 신호를 기반으로 연료 분사 명령 생성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "연료 분사 명령의 응답 속도",
+   "problem_link": "신호 필터링(필터 시간 상수 τ)으로 인한 응답 지연 t_delay ∝ τ가 누적되어 부하 변동에 즉각 대응 불가",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "[ENV-S1-R2][신호처리][추론]"
+   ],
+   "physics_basis": [
+    "[신호노이즈필터링][조건부]필터 시간 상수 τ를 크게 하면 응답 지연 t_delay ∝ τ, 작게 하면 노이즈 민감도 증가"
+   ]
+  },
+  {
+   "function_id": "S18-F4",
+   "subject": "연료 분사 장치",
+   "object": "엔진 토크",
+   "action": "연료 분사량 조정을 통한 토크 변화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "엔진 토크의 변화율 및 응답 시간",
+   "problem_link": "엔진 구조상 연료 분사 명령 후 토크 변화까지 최소 10~50ms 지연(t_response)으로 인해 부하 변동 주기 < t_response 조건에서 토크 완전 대응 불가",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "[ENV-S1-R47][응답성][추론]",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": [
+    "[동특성][필연]연료 분사량 Q의 변화 → 연소실 피스톤 압력 → 크랭크축 토크 τ_engine의 동전달 함수 G(s)에서 일차 또는 이차 지연특성",
+    "[토크응답][필연]엔진 구조상 최소 10~50ms 지연"
+   ]
+  },
+  {
+   "function_id": "S18-F5",
+   "subject": "부하",
+   "object": "엔진 토크",
+   "action": "부하 변동이 토크 변화 속도를 초과하여 토크 부족 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "엔진 토크와 부하의 동적 일치",
+   "problem_link": "부하 변동 주기 T_load가 엔진 시스템의 총 응답 지연(신호 갱신 + 필터링 + 토크 응답)을 초과하면 작업 속도 흔들림 발생",
+   "resource_basis": [
+    "ENV-S1-R71",
+    "ENV-S1-R72",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": [
+    "[시간스케일불일치][필연]변속기 클러치 결합·분리 과정(수백ms) 중 엔진 토크 변화(수십ms)가 완료되므로 두 시간 스케일 동기화 필요",
+    "[부하변동][명시]로터리 회전속도에 따른 주기적 또는 비주기적 변동"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,134 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "TOOL",
+   "role": "토양과 접하면서 회전하여 토양을 뒤적으면서 토크 부하 발생",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R38",
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "TOOL",
+   "role": "토양과 접하면서 전진하여 토양을 뒤집으면서 토크 부하 발생",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "로터리와 쟁기의 작업 대상이면서 깊이별 경도 급변층으로 저항 제공",
+   "resource_basis": [
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "구동축",
+   "type": "TOOL",
+   "role": "로터리와 쟁기의 회전력 전달 및 부하 전달",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "토양",
+   "effect": "MIXED",
+   "note": "로터리가 토양을 경운하는 필요한 작용과 동시에 토양 저항으로 인한 토크 부하 발생"
+  },
+  {
+   "subject": "쟁기",
+   "object": "토양",
+   "effect": "MIXED",
+   "note": "쟁기가 토양을 뒤집는 필요한 작용과 동시에 토양 저항으로 인한 토크 부하 발생"
+  },
+  {
+   "subject": "토양",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "토양의 깊이별 경도 급변층이 로터리 토크 부하의 급변을 일으킴"
+  },
+  {
+   "subject": "토양",
+   "object": "쟁기",
+   "effect": "HARMFUL",
+   "note": "토양의 깊이별 경도 급변층이 쟁기 토크 부하의 급변을 일으킴"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "로터리",
+   "object": "토양",
+   "action": "회전하면서 토양을 뒤적음",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토양 뒤적임 정도, 경운 깊이",
+   "problem_link": "로터리·쟁기가 밭을 경운하는 동안 작업 깊이를 유지",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "쟁기",
+   "object": "토양",
+   "action": "전진하면서 토양을 뒤집음",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토양 뒤집음 정도, 경운 깊이",
+   "problem_link": "로터리·쟁기는 흙을 일정하게 뒤집는다",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "토양",
+   "object": "로터리",
+   "action": "깊이별 경도 급변층이 접촉되면서 로터리 토크 부하를 급격히 증감",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "구동축 부하 변동폭",
+   "problem_link": "토양의 고르지 않은 깊이와 경도 변화가 급격한 부하 변동을 일으킴",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R38",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "토양",
+   "object": "쟁기",
+   "action": "깊이별 경도 급변층이 접촉되면서 쟁기 토크 부하를 급격히 증감",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "구동축 부하 변동폭",
+   "problem_link": "토양의 고르지 않은 깊이와 경도 변화가 급격한 부하 변동을 일으킴",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R40",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

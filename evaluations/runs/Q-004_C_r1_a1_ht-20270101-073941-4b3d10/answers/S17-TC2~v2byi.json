@@ -1,0 +1,11 @@
+{
+ "tc_id": "S17-TC2",
+ "improve_parameter": {
+  "parameter_number": 9,
+  "parameter_name": "Speed"
+ },
+ "worsen_parameter": {
+  "parameter_number": 16,
+  "parameter_name": "Duration of action of stationary object"
+ }
+}

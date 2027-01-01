@@ -1,0 +1,176 @@
+{
+ "scope_id": "S13-IFR1",
+ "components": [
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "부하 변동에 자동으로 대응하여 변속 비를 조정하고 토크 전달",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "변속 유압 제어 회로",
+   "type": "TOOL",
+   "role": "변속 타이밍을 결정하고 제어 명령을 습식 클러치로 전달 (응답 시간 500ms 이상, 부하 주기 1~2초)",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "[ENV-S1-R27][제어][추론] 변속 유압 제어 회로의 응답 특성, 유압 제어 알고리즘"
+   ]
+  },
+  {
+   "name": "클러치 제어 로직",
+   "type": "TOOL",
+   "role": "부하 변동을 감지하여 필요한 변속을 판별하고 타이밍 결정 (현재 판별 정확도 부족으로 불필요한 변속 많음)",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "선택된 변속 비에 따라 동력을 선택적으로 전달하며 슬립으로 에너지 소산",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R31"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 부하 특성 제공 (부하 변동 주기 1~2초, ±20%)",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "[ENV-S1-R35][제어][추론] 로터리 부하 변동 특성의 시간 주기성, 주파수 대역"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 부하 특성 제공 (토양 저항력 변화)",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][제어][추론] 쟁기 부하 변동 특성의 시간 주기성, 주파수 대역"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클러치 제어 로직",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "필요한 토크 전달과 함께, 부하 변동 주기(1~2초)가 변속 응답 시간(500ms 이상)보다 느려서 동일 주기 내에 여러 번 결합·분리 반복되어 에너지 손실 및 수명 저하 초래"
+  },
+  {
+   "subject": "로터리",
+   "object": "클러치 제어 로직",
+   "effect": "HARMFUL",
+   "note": "토양 조건 변화에 따른 부하 변동(±20%, 주기 1~2초)이 파워시프트 변속기의 빈번한 변속 요구 발생"
+  },
+  {
+   "subject": "쟁기",
+   "object": "클러치 제어 로직",
+   "effect": "HARMFUL",
+   "note": "토양 저항력 변화에 따른 부하 변동이 빈번한 변속 요구 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-IFR1-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "action": "부하 변동에 자동으로 대응하여 변속 비 조정 및 토크 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "변속기 출력 토크 안정성",
+   "problem_link": "부하 변동이 있는 동안 변속기의 토크 전달 기능 유지하며 습식 클러치 빈번한 결합·분리 제거",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F2",
+   "subject": "파워시프트 변속기",
+   "object": "쟁기",
+   "action": "부하 변동에 자동으로 대응하여 변속 비 조정 및 토크 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "변속기 출력 토크 안정성",
+   "problem_link": "부하 변동이 있는 동안 변속기의 토크 전달 기능 유지하며 습식 클러치 빈번한 결합·분리 제거",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F3",
+   "subject": "클러치 제어 로직",
+   "object": "파워시프트 변속기",
+   "action": "부하 변동 감지 및 필요한 변속 판별, 변속 타이밍 결정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "변속 판별 정확도, 변속 타이밍 (불필요한 변속 많음)",
+   "problem_link": "부하 변동 주기보다 느린 제어 응답으로 인한 불필요한 변속 판별 및 습식 클러치 빈번한 결합·분리",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[기계][조건부] ENV-S1-R28/ENV-S1-R3: 변속 응답 시간이 부하 변동 주기보다 길면 동일 주기 내 습식 클러치가 여러 번 체결·분리되어 에너지 손실 및 수명 저하 초래"
+   ]
+  },
+  {
+   "function_id": "S13-IFR1-F4",
+   "subject": "변속 유압 제어 회로",
+   "object": "습식 클러치",
+   "action": "변속 명령 전달 및 클러치 체결·분리 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 체결·분리 타이밍, 응답 속도",
+   "problem_link": "부하 변동에도 습식 클러치 신뢰성 유지하면서 변속기 토크 전달 기능 보존",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F5",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "부하 변동에 대응하여 토크를 선택적으로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "로터리 구동 토크 안정성",
+   "problem_link": "부하 변동이 있는 동안 변속기의 토크 전달 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F6",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "토크 전달 시 슬립으로 인한 에너지 손실 및 열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실, 윤활유 온도, 부품 수명",
+   "problem_link": "습식 클러치의 빈번한 결합·분리로 인한 에너지 손실 4% 초과 및 수명 저하",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "[열][조건부] ENV-S1-R3/ENV-S1-R29: 습식 클러치 슬립 에너지 Q = |τ|·|ω₁ - ω₂|·t에서 결합·분리 횟수 증가는 누적 열 발생량 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

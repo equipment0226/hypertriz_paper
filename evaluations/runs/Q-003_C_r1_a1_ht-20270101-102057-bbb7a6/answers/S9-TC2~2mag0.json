@@ -1,0 +1,11 @@
+{
+ "tc_id": "S9-TC2",
+ "improve_parameter": {
+  "parameter_number": 39,
+  "parameter_name": "Productivity"
+ },
+ "worsen_parameter": {
+  "parameter_number": 12,
+  "parameter_name": "Shape"
+ }
+}

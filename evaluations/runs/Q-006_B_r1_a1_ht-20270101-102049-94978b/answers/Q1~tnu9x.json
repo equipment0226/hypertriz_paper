@@ -1,0 +1,118 @@
+{
+ "parts": [],
+ "pairs": [
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "벽의 국부 고온 발생을 제어하여 온도 편차를 줄인다",
+   "relation": "other",
+   "difference": "위치 기반 섹션 제어(상-중-하)가 필요한 경우"
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "closest": "S2-U1-C1",
+   "shared": "제어 신호 응답 속도(PWM 주파수)를 동적으로 조정한다",
+   "relation": "other",
+   "difference": "편차 기반 피드백 제어(구간 기반 vs 연속)가 필요한 경우"
+  },
+  {
+   "child_id": "S5-U5-C1",
+   "closest": "S5-U1-C1",
+   "shared": "PID 제어 파라미터를 동적으로 조정하여 제어 성능을 개선한다",
+   "relation": "other",
+   "difference": "계층적 2-루프 구조(외부 느린 루프+내부 빠른 루프)가 필요한 경우"
+  },
+  {
+   "child_id": "S5-U3-C1",
+   "closest": "S5-U1-C1",
+   "shared": "온도 오차 크기에 따라 PID 파라미터(Kp, Ki, Kd)를 동적으로 조정한다",
+   "relation": "part",
+   "difference": "룩업 테이블로 여러 파라미터와 반응 단계를 함께 조정"
+  },
+  {
+   "child_id": "S5-U6-C1",
+   "closest": "S1-U11-C1",
+   "shared": "PI 제어 또는 제어 차수 제한으로 제어 안정성을 개선한다",
+   "relation": "other",
+   "difference": "부하 변동이 큰 구간에서만 차수를 제한할 필요가 있음"
+  },
+  {
+   "child_id": "S5-U4-C1",
+   "closest": "S5-U2-C1",
+   "shared": "저역통과 필터로 센서 신호를 전처리하여 제어 안정성을 개선한다",
+   "relation": "other",
+   "difference": "항시 노이즈 제거(구간 특화 과도 억제 vs 일반적 필터)"
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S1-U3-C1",
+   "shared": "",
+   "relation": "other",
+   "difference": "반응물 첨가 속도를 제어하여 반응 열 발생을 근본적으로 억제"
+  },
+  {
+   "child_id": "S2-U3-C1",
+   "closest": "S2-U1-C1",
+   "shared": "히터와 자켓 사이의 열 흐름을 제어하여 온도 제어 안정성을 개선한다",
+   "relation": "other",
+   "difference": "물리적 열 완충 물질이 필요한 경우(히터 응답 지연 심한 경우)"
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "closest": "S1-U1-C1",
+   "shared": "외부 환경 변수를 제어하여 내부 온도 제어 안정성을 개선한다",
+   "relation": "other",
+   "difference": "실험실 환경 제어 인프라(항온실)가 갖춰진 경우"
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S1-U3-C1",
+   "shared": "3개 이상의 온도 센서로 액체 내 국부 온도 편차를 감지한다",
+   "relation": "part",
+   "difference": "센서 배치만으로 편차 감지, 피드백 제어 로직 없음"
+  },
+  {
+   "child_id": "S2-U4-C1",
+   "closest": "S2-U1-C1",
+   "shared": "자켓 출구의 열 흐름을 제어하여 온도 제어 응답성을 개선한다",
+   "relation": "other",
+   "difference": "물리적 우회 밸브가 필요한 경우(히터 응답 지연이 심할 때)"
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "closest": "S3-U1-C1",
+   "shared": "임펠러 설계와 벽면 특성을 최적화하여 액체 유동과 벽-액체 열 전달을 강화한다",
+   "relation": "other",
+   "difference": "벽면의 기공 구조 또는 표면 특성을 제어할 수 있는 경우"
+  },
+  {
+   "child_id": "S1-U8-C1",
+   "closest": "S2-U1-C1",
+   "shared": "PWM 히터 제어 주파수를 설정하여 온도 제어를 최적화한다",
+   "relation": "other",
+   "difference": "단순한 저주파 주기 진동(고정)이 필요한 경우(동적 조정 불필요)"
+  },
+  {
+   "child_id": "S2-U5-C1",
+   "closest": "S2-U1-C1",
+   "shared": "제어 구간에 따라 제어 파라미터(비례, 적분)를 차등적으로 설정한다",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U9-C1",
+   "closest": "S1-U3-C1",
+   "shared": "온도 편차를 감지하여 제어 전략을 자동으로 조정한다",
+   "relation": "other",
+   "difference": "제어 대상 차이(교반 속도 vs 벽 온도 제어 전략)"
+  },
+  {
+   "child_id": "S1-U10-C1",
+   "closest": "S1-U11-C1",
+   "shared": "PID 파라미터를 체계적으로 튜닝하여 제어 성능을 개선한다",
+   "relation": "other",
+   "difference": ""
+  }
+ ],
+ "versions": []
+}

@@ -1,0 +1,184 @@
+{
+ "scope_id": "S14-IFR1",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "흙을 경운하며 부하 저항을 받는 작업기",
+   "resource_basis": [
+    "ENV-S1-R45",
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "흙",
+   "type": "SUPERSYSTEM",
+   "role": "로터리에 부하 저항력을 제공하는 작업 환경",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R51"
+   ]
+  },
+  {
+   "name": "로터리 회전 속도",
+   "type": "TOOL",
+   "role": "로터리가 흙에 접근하는 시간 기준 변화 속도로, 부하 변화 속도의 직접 결정인자",
+   "resource_basis": [
+    "ENV-S1-R32",
+    "ENV-S1-R60"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "로터리에 회전력을 공급하는 동력원",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R14",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "동력 전달 연쇄",
+   "type": "TOOL",
+   "role": "엔진의 회전력을 로터리에 전달",
+   "resource_basis": [
+    "ENV-S1-R49"
+   ]
+  },
+  {
+   "name": "부하 변화 속도",
+   "type": "TOOL",
+   "role": "단위 시간당 부하 변화량으로, 제어 시스템이 추적해야 할 동적 특성",
+   "resource_basis": [
+    "ENV-S1-R60",
+    "[ENV-S1-R60][부하 변화 속도][필연] 로터리 회전 주기에 비례하며, 회전 속도 제어로 조정 가능"
+   ]
+  },
+  {
+   "name": "부하 변화 주기",
+   "type": "TOOL",
+   "role": "부하가 일정한 패턴으로 반복되는 주기로, 변속 제어의 선제적 대응 가능성을 결정",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "흙",
+   "effect": "MIXED",
+   "note": "필요한 경운 작업 기능(부하 저항 극복)과 불규칙한 부하 변동이 함께 발생. 흙의 특성 변동(암층·자갈층)으로 인해 저항력이 불규칙하게 변함"
+  },
+  {
+   "subject": "로터리 회전 속도",
+   "object": "부하 변화 속도",
+   "effect": "MIXED",
+   "note": "회전 속도가 일정할 때 부하 변화 속도가 흙의 특성에만 좌우되어 주기화됨(개선). 회전 속도가 변동하면 dR/dt = (∂R/∂θ) × ω에서 ω 불규칙성이 누적되어 부하 변화 속도가 예측 불가능해짐(악화)"
+  },
+  {
+   "subject": "엔진",
+   "object": "로터리 회전 속도",
+   "effect": "MIXED",
+   "note": "엔진이 일정 RPM을 유지하면 로터리 회전 속도도 일정하게 유지 가능(개선). 부하 변동으로 엔진 회전수가 저절로 변하면 로터리 회전 속도도 변동하여 부하 변화 속도가 불규칙해짐(악화)"
+  },
+  {
+   "subject": "흙",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "부하 저항의 급격한 변동으로 엔진 회전수가 필연적으로 변동함. 제어 시스템의 응답 속도 제한으로 완전한 보상 불가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-IFR1-F1",
+   "subject": "로터리",
+   "object": "흙",
+   "action": "흙을 경운하며 일정한 깊이와 작업 속도 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "단위 시간당 경운량과 작업 속도의 규칙성",
+   "problem_link": "작업 속도 변동 최소화 및 변속 신뢰성 유지를 위한 필수 주기능",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[동역학][필연] ENV-S1-R46/ENV-S1-R60/ENV-S1-R62: 부하 변화 속도 = dR/dt = (∂R/∂θ) × (dθ/dt) = (∂R/∂θ) × ω_로터리"
+   ]
+  },
+  {
+   "function_id": "S14-IFR1-F2",
+   "subject": "엔진",
+   "object": "로터리 회전 속도",
+   "action": "일정 RPM 유지로 로터리 회전 속도 안정화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "로터리 회전 속도의 안정성(변동률)",
+   "problem_link": "부하 변화 속도의 불규칙성을 완화하기 위해 필요하지만 현재는 미흡함. 부하 변동으로 인해 엔진 회전수가 저절로 변함",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R44",
+    "ENV-S1-R49",
+    "ENV-S1-R32"
+   ],
+   "physics_basis": [
+    "[동역학][조건부] ENV-S1-R59/ENV-S1-R60: 로터리 회전 속도 일정 유지는 엔진 회전수 안정화 전제. 부하 변동으로 엔진 회전수가 저절로 변한다면, 속도 유지에 엔진 제어(또는 CVT)의 에너지 투입 필요"
+   ]
+  },
+  {
+   "function_id": "S14-IFR1-F3",
+   "subject": "흙",
+   "object": "엔진",
+   "action": "부하 저항의 급격한 변동으로 엔진 회전수를 변동시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "엔진 회전수 변동률",
+   "problem_link": "로터리 회전 속도 변동 유발",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R46",
+    "ENV-S1-R51"
+   ],
+   "physics_basis": [
+    "[동역학][필연] ENV-S1-R46/ENV-S1-R60/ENV-S1-R62: 부하 변화 속도가 빠르고 비주기적이면 엔진이 즉시 대응하지 못하고 회전수가 변동함"
+   ]
+  },
+  {
+   "function_id": "S14-IFR1-F4",
+   "subject": "엔진",
+   "object": "부하 변화 속도",
+   "action": "회전수 변동이 누적되어 부하 변화 속도의 불규칙성 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부하 변화 패턴의 규칙성(예측 가능성)",
+   "problem_link": "제어 시스템의 선제적 대응 불가능",
+   "resource_basis": [
+    "ENV-S1-R32",
+    "ENV-S1-R44",
+    "ENV-S1-R60"
+   ],
+   "physics_basis": [
+    "[제어 이론][필연] ENV-S1-R31/ENV-S1-R32: 깊이를 범위 내 유지하고 회전 속도 일정 유지 시, 부하 변화 패턴 주기화로 제어 시스템의 선제적 대응 가능"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S14-IFR1-TR1",
+   "target_component": "엔진",
+   "function_id": "S14-IFR1-F2",
+   "rule": "C",
+   "reason": "엔진 제어 시스템에 일정 RPM 유지 기능을 강화하거나 CVT를 도입하여 부하 변동으로 인한 엔진 회전수 변동을 억제하면, F2의 AUXILIARY 기능(로터리 회전 속도 안정화)이 NORMAL 수준으로 향상되고, 이에 따라 F3과 F4의 유해 기능(엔진 회전수 변동과 부하 변화 속도 불규칙화)이 완화되어 F1의 주기능(경운과 작업 속도 일정성)이 더 효과적으로 수행된다.",
+   "replacement_component": "엔진 제어 시스템 또는 CVT",
+   "uses_resources": [
+    "ENV-S1-R30",
+    "ENV-S1-R32"
+   ]
+  }
+ ]
+}

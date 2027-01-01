@@ -1,0 +1,22 @@
+{
+ "unique_id": "S6-U10",
+ "generalized_function": "재료 열팽창 계수 일치로 온도 변화에 따른 상대 위치 불변성 확보",
+ "cases": [
+  {
+   "leading_area": "정밀 광학 기기(천체망원경)",
+   "title": "저팽창 합금(Invar) 및 일치 계수 강철 조합 사용(Zeiss, 하젤)",
+   "transferred_feature": "주축과 고정 프레임을 Invar(팽창계수 ~0.5×10⁻⁶/°C)로 제작하여 온도 ±10°C 범위에서 치수 편차 최소화",
+   "adaptation_note": "항공우주 부품용 알루미늄 테이블과 강철 고정구 간 부분적 일치 불가능. 열보상 설계 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "반도체 장비 스테이지",
+   "title": "XY 스테이지 기준 판의 초저팽창 세라믹(Zerodur) 사용",
+   "transferred_feature": "기준 면을 Zerodur(팽창계수 ~0.05×10⁻⁶/°C)로 제작하여 온도 ±20°C에서 변형 거의 없음",
+   "adaptation_note": "세라믹의 취성 및 비용 고려. 알루미늄 부품과의 강성 차로 인한 정렬 오차 검증 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.075mm(열팽창 편차 약 25% 감소, 가정)",
+ "obstacle": "열팽창 일치 불완전으로 완전 제거 불가능"
+}

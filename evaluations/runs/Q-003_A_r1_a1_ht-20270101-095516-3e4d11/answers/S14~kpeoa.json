@@ -1,0 +1,137 @@
+{
+ "scope_id": "S14",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면에 접촉하여 기계적 절삭을 수행하며, 가압력과 접촉 면적이 절삭량과 연마열을 결정",
+   "resource_basis": [
+    "ENV-S1-R69",
+    "[ENV-S1-R69][금속가공][추론] 연마 휠의 입자 크기(100메시 ≈ 150 μm)와 롤 표면 기하학의 접촉 조건"
+   ]
+  },
+  {
+   "name": "작업자의 가압력 제어",
+   "type": "TOOL",
+   "role": "휠-롤 접촉력을 수작업으로 조절하여 단위 시간당 제거 깊이와 연마열 발생을 결정",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "[ENV-S1-R54][금속가공][필연] 휠의 가압력과 제거 깊이: 단위 시간당 재료 제거율은 가압력과 접촉 면적에 비례"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "PRODUCT",
+   "role": "절삭되는 대상이며, 강재 표면 온도 상승으로 인한 연화, 과변형, 과연마 피해에 노출",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "교정 롤 (100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm)"
+   ]
+  },
+  {
+   "name": "냉각 또는 윤활 시스템",
+   "type": "TOOL",
+   "role": "[조건부] 연마 중 발생한 열을 제거하여 강재 표면 온도 상승을 억제하고 표면 손상을 방지",
+   "resource_basis": [
+    "[조건부: ENV-S1-R59: 냉각 불충분 시 롤 표면 변형 또는 과열 가능성]"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "effect": "MIXED",
+   "note": "높은 가압력은 빠른 절삭을 수행하지만, 동시에 연마열을 급격히 증가시켜 강재 표면 연화 및 과연마 위험을 야기"
+  },
+  {
+   "subject": "작업자의 가압력 제어",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "적절한 가압력 제어로 절삭량과 열 발생 균형을 맞출 수 있으나, 수작업으로 인한 편차 가능성 높음"
+  },
+  {
+   "subject": "냉각 또는 윤활 시스템",
+   "object": "교정 롤",
+   "effect": "USEFUL",
+   "note": "연마 중 발생한 열을 제거하여 강재 표면 온도를 제어하고 표면 손상을 방지"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-F1",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "높은 가압력으로 단위 시간당 제거 깊이를 증가시켜 연마 시간 단축",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "연마 시간 (월 처리량 목표)",
+   "problem_link": "롤당 연마 시간 초과로 인한 월 처리량 부족 해결",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R69"
+   ],
+   "physics_basis": [
+    "[재료제거][필연] ENV-S1-R54/R69/R85: 가압력 p↑ → 단위 시간당 제거율 Q ∝ p↑ → 연마 시간 t↓(목표 개선)"
+   ]
+  },
+  {
+   "function_id": "S14-F2",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "높은 가압력과 휠 속도에서 발생한 마찰 열로 강재 표면 온도 상승",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "강재 표면 온도 및 손상 위험",
+   "problem_link": "강재 표면 연화, 과변형, 과연마로 인한 제약(표면 손상 금지) 위반",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R59"
+   ],
+   "physics_basis": [
+    "[열전달][필연] ENV-S1-R54/R59: 가압력 p↑ & 휠 속도 ω↑ → 마찰 일률 ∝ p·ω↑ → 연마열 H↑ → 표면 온도↑ → 강재 표면 연화·과변형·과연마 위험↑"
+   ]
+  },
+  {
+   "function_id": "S14-F3",
+   "subject": "냉각 또는 윤활 시스템",
+   "object": "교정 롤",
+   "action": "연마 중 발생한 열을 제거하여 강재 표면 온도를 제어하고 과열로 인한 손상 방지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "강재 표면 온도 및 손상 방지 정도",
+   "problem_link": "높은 가압력으로 인한 연마열 발생을 상쇄하여 표면 손상 제약을 충족",
+   "resource_basis": [
+    "ENV-S1-R59"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S14-TR1",
+   "target_component": "작업자의 가압력 제어",
+   "function_id": "S14-F1",
+   "rule": "C",
+   "reason": "자동화 또는 기계적 일정 가압력 제어 시스템이 작업자의 수작업 제어 기능을 수행할 수 있으므로, 수작업 제어를 제거하고 일정한 가압력을 유지하는 자동화 시스템으로 대체하면 제어 편차를 최소화하면서 연마 시간 단축 목표를 달성할 수 있다.",
+   "replacement_component": "자동화 또는 기계식 일정 가압력 제어 시스템",
+   "uses_resources": [
+    "신규 자원 제안: 자동 가압력 제어 시스템 (전동 액추에이터 또는 기계식 레귤레이터)"
+   ]
+  },
+  {
+   "candidate_id": "S14-TR2",
+   "target_component": "냉각 또는 윤활 시스템",
+   "function_id": "S14-F3",
+   "rule": "D",
+   "reason": "현재 냉각 또는 윤활 시스템이 부족하거나 불충분하므로, 환경에서 가용한 자원(예: 냉각수 공급, 윤활유 분무, 공기 냉각 등)을 활용하여 냉각 또는 윤활 기능을 강화하면 높은 가압력으로 인한 연마열을 효과적으로 제거하면서 강재 표면 손상 제약을 충족시킬 수 있다.",
+   "replacement_component": "강화된 냉각 또는 윤활 공급 시스템",
+   "uses_resources": [
+    "신규 자원 제안: 냉각수 또는 윤활유 자동 분무 시스템 (분무 속도 및 양 조절 가능)"
+   ]
+  }
+ ]
+}

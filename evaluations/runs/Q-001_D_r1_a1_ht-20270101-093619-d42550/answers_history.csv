@@ -1,0 +1,12 @@
+﻿order_id,stage,helper,submitted_at,outcome,answer_chars,parse,repair,confirmed_by
+Q1~266iw,문제 재정의,sub-1,2027-01-01T09:36:57.051Z,accepted,922,strict,,reply
+Q1~d6i9k,읽는 사람이 찾을 것,sub-1,2027-01-01T09:37:49.042Z,accepted,2956,raw_decode,,reply
+S-P1~e88l3,자원과 범위 분석,sub-1,2027-01-01T09:37:49.042Z,accepted,7278,raw_decode,,reply
+S-P2~l2ze3,자원과 범위 분석,sub-1,2027-01-01T09:38:20.155Z,accepted,7283,strict,,reply
+scopes4~lkuuu,분석할 범위 고르기,sub-1,2027-01-01T09:38:54.456Z,accepted,35,strict,,reply
+S1~247j7,문제 확장 분석,sub-1,2027-01-01T09:38:54.456Z,accepted,2776,strict,,reply
+S7~1ym6g,문제 확장 분석,sub-1,2027-01-01T09:38:54.456Z,accepted,1098,strict,,reply
+S2~1rjiy,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,2100,strict,,reply
+S3~2jpm3,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,1906,strict,,reply
+S6~6ywc4,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,991,strict,,reply
+S10~2u21c,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,3304,strict,,reply

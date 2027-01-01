@@ -1,0 +1,154 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "가속도계 센서",
+   "type": "TOOL",
+   "role": "도난 시도 시 진동/충격 신호 수집",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "신호 처리 알고리즘",
+   "type": "TOOL",
+   "role": "수집한 신호에서 거짓 경보를 제거하고 도난 판별",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "마이크로컨트롤러",
+   "type": "TOOL",
+   "role": "신호 처리 로직 실행 및 경보 구동",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "경보 시스템",
+   "type": "TOOL",
+   "role": "도난 판별 신호에 따라 부저 또는 스피커 구동",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "도난 신호",
+   "type": "PRODUCT",
+   "role": "센서가 감지하는 대상",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ]
+  },
+  {
+   "name": "기기 전체",
+   "type": "SUPERSYSTEM",
+   "role": "모든 신호 처리가 2초 이내에 완료되어야 함",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "가속도계 센서",
+   "object": "신호 처리 알고리즘",
+   "effect": "USEFUL",
+   "note": "센서 신호의 주파수 특성(5~50Hz 도난 신호 vs <5Hz 또는 >100Hz 노이즈)을 기반으로 거짓 경보 필터링"
+  },
+  {
+   "subject": "신호 처리 알고리즘",
+   "object": "마이크로컨트롤러",
+   "effect": "MIXED",
+   "note": "복잡한 알고리즘은 거짓 경보 감소(유용)하지만 연산 시간 증가로 2초 제약 위반 위험(유해)"
+  },
+  {
+   "subject": "마이크로컨트롤러",
+   "object": "경보 시스템",
+   "effect": "USEFUL",
+   "note": "판별 결과에 따라 경보 신호 송출"
+  },
+  {
+   "subject": "기기 전체",
+   "object": "신호 처리 알고리즘",
+   "effect": "MIXED",
+   "note": "2초 응답 시간 제약이 알고리즘 복잡도를 제한하여 거짓 경보 제어와 상충"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "가속도계 센서",
+   "object": "도난 신호",
+   "action": "도난 시도의 진동/충격 신호 수집",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "도난 신호의 수집 완전성",
+   "problem_link": "2초 이내 도난 판별 기초 신호 수집",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": [
+    "[신호 처리][필연] 저가형 센서의 노이즈는 ±5~10% 불확실성. 단순 임계값만으로는 거짓 경보 >10%. 스펙트럼 필터링(5~50Hz 강조)과 동적 임계값 알고리즘 적용 시 <2% 거짓 경보 달성. 구현 부담: MCU 연산 ~5~10ms 추가."
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "신호 처리 알고리즘",
+   "object": "도난 신호",
+   "action": "환경 노이즈와 도난 신호를 구분하여 거짓 경보 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "거짓 경보 율(목표 <2%)",
+   "problem_link": "신뢰성 있는 도난 판별",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "[신호 처리][필연] ENV-S1-R13/R44/R47: 저가 MCU 연산 능력 제한. 단순 필터(이동 평균) 지연 ~5ms, 복잡한 FFT 지연 ~50~100ms. 2초 응답 내 총 지연이 ~100~200ms 범위에 들어가야 하므로 간단한 알고리즘과 복잡한 알고리즘의 조합 필요."
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "마이크로컨트롤러",
+   "object": "경보 시스템",
+   "action": "신호 처리 완료 후 2초 이내 경보 구동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "경보 응답 시간(목표 2초 이내)",
+   "problem_link": "신속한 경보 발생",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[응답 시간][필연] ENV-S1-R47/R46: 2초 이내 응답은 신호 수집(0.5~1초)+신호 처리(0.1초)+경보 구동(0.05초)의 합. 신호 수집 시간 단축 시 거짓 경보 증가, 신호 처리 시간 단축 시 알고리즘 단순화로 거짓 경보 증가. 2초 내에서 최적 균형 필요."
+   ]
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "신호 처리 알고리즘",
+   "object": "마이크로컨트롤러",
+   "action": "복잡한 신호 처리 알고리즘 실행으로 인한 연산 시간 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "신호 처리 시간 및 배터리 소비",
+   "problem_link": "2초 응답 시간 제약과 거짓 경보 제어 간 상충",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R44"
+   ],
+   "physics_basis": [
+    "[신호 처리][필연] ENV-S1-R13/R44/R47: 저가 MCU 연산 능력 제한. 단순 필터(이동 평균) 지연 ~5ms, 복잡한 FFT 지연 ~50~100ms. 2초 응답 내 총 지연이 ~100~200ms 범위에 들어가야 하므로 간단한 알고리즘과 복잡한 알고리즘의 조합 필요."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

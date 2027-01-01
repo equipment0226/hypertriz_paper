@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U2",
+ "generalized_function": "간헐적(펄스) 에너지 주입으로 충돌 에너지 피크값 저감 및 침전층 동적 교란",
+ "cases": [
+  {
+   "leading_area": "석유·가스 채굴 및 심공 드릴링",
+   "title": "펄스 드릴링 (Pulse drilling)",
+   "transferred_feature": "유압 펄스의 간헐 에너지로 암석 침식 피크 완화 및 칩 제거 교반",
+   "adaptation_note": "드릴 로드의 축 방향 펄스를 기류의 시간 변조(0.5~1초 주기)로 변환; duty cycle(40~65%)과 펄스 강도(피크 속도 25~30m/s) 설정 필요; 소블레노이드 밸브 응답 시간(20~50ms) 확인",
+   "source": ""
+  },
+  {
+   "leading_area": "항공우주 및 제트 추진",
+   "title": "제트 엔진 버스트 제어 (Jet engine thrust vectoring with pulse control)",
+   "transferred_feature": "연료 분사의 간헐 제어로 추력 변동 에너지 스파이크 완화",
+   "adaptation_note": "엔진 제어 시스템의 펄스 주파수(20~100Hz) 설정을 기류 펄스 주기(0.5~1초)로 확대 적용; 송풍기 인버터 제어 알고리즘 개발 필요; 연속 속도 30m/s 기준에서 펄스폭 조절(60~65% duty cycle)",
+   "source": ""
+  }
+ ],
+ "goal_change": "20mm/년 → 5mm/년 이하 (펄스 기류로 침식 에너지 피크 약 75% 감소, duty cycle 60% 기준 처리량 유지)",
+ "obstacle": "펄스 주기·주파수·duty cycle 최적화에 따른 총 처리량 감소(35~40%) 보상 필요"
+}

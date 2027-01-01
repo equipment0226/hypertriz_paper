@@ -1,0 +1,148 @@
+{
+ "parts": [
+  {
+   "child_id": "S3-IFR1-U1-C1",
+   "has": [
+    "연장 직관부 배관(900~1500mm)으로 기류 체류 시간 확대",
+    "점성 경계층 성장과 난류 횡확산에 의한 속도 분포 균일화",
+    "곡관 입구 저속 영역(v<20m/s) 완전 제거",
+    "펌프 제어(압력 상향 또는 유량 제어)로 기류 속도 30m/s 유지"
+   ]
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "has": [
+    "제트 노즐(0.8-1.5mm, 3-5개) 천공 설치로 저속 영역 입자 편향",
+    "흡입 포트(1.0-2.0mm, 3-5개)로 침착 입자 선택 제거",
+    "외부 펌프 및 프로포셀 밸브로 동적 에너지 공급·제어"
+   ]
+  },
+  {
+   "child_id": "S8-IFR1-U1-C1",
+   "has": [
+    "곡관 입구 직전(200-300mm)에 기류 균일화 구조 설치",
+    "불균일성 계수 ξ를 0.45에서 ≤0.15로 저감",
+    "5가지 옵션(베인/스웰/천공판/분배판/벤투리) 중 선택 설치"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "외벽 90-180도 침식 집중 영역에 우레탄·에라스토머 코팅 4mm 부착",
+    "프라이머-코팅-초마광 표면 처리 3단계 구현",
+    "부착력 ≥1.5MPa 확보로 박리 방지"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "VFD 동적 제어로 부하 단계별 기류 속도 조절(낮 30m/s, 밤 20-25m/s)",
+    "입구 확산기(확대각 3-4도, 길이 300mm)로 기류 점진적 저감",
+    "역흐름 청소 밸브(2-4시간 주기)로 침착층 자동 제거"
+   ]
+  },
+  {
+   "child_id": "S6-U1-C1",
+   "has": [
+    "직관부 내벽에 저마찰 코팅(PTFE μ=0.05-0.08 또는 DLC μ=0.02-0.04) 도포",
+    "코팅 두께 1-5μm, 공차 ±0.5μm, 부착력 검증",
+    "마찰 손실 f값 30-50% 저감으로 기류 속도 유지·개선"
+   ]
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "has": [
+    "곡관 입구 격벽(구멍 0.5mm-3mm 단계적) 설치로 1-5mm 침착 용이 입자 선별",
+    "차압 센서 기반 역청소 자동화(ΔP>500-1000Pa 시 활성화)",
+    "누적 입자 챔버로 정기 배출하여 기류 통로 유지"
+   ]
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S3-IFR1-U1-C2",
+   "closest": "S3-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "스페이스 제약이 심해 900mm 연장 불가능하고, 펌프 출구에서 곡관까지 거리가 100mm 이하인 경우에 선택"
+  },
+  {
+   "child_id": "S3-IFR1-U1-C3",
+   "closest": "S3-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "기존 곡관의 초기 침식 깊이가 5~8mm(심각한 상태)일 때, 근본 원인 제거보다 초기 악화 방지를 우선하는 경우에 병렬 적용"
+  },
+  {
+   "child_id": "S1-U3-C2",
+   "closest": "S1-U3-C1",
+   "verdict": "stay",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C3",
+   "closest": "S1-U3-C1",
+   "verdict": "stay",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-IFR1-U1-C2",
+   "closest": "S8-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C2",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C3",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C4",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C5",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C6",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C2",
+   "closest": "S6-U1-C1",
+   "verdict": "stay",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U1-C2",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": ""
+  }
+ ]
+}

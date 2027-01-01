@@ -1,0 +1,128 @@
+{
+ "scope_id": "S5",
+ "components": [
+  {
+   "name": "모바일 앱",
+   "type": "TOOL",
+   "role": "주차 위치의 위험도 정보를 클라우드 서버에서 조회하여 사용자에게 시각적으로 제시",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "[ENV-S1-R57][인터페이스 디자인][추론] 위험도 수준을 사용자가 직관적으로 이해할 수 있도록 표현하는 시각적 디자인 언어(색상 코드·아이콘·수치·텍스트)"
+   ]
+  },
+  {
+   "name": "클라우드 서버",
+   "type": "TOOL",
+   "role": "도난 기록을 저장·집계하여 구역별·시간대별 위험도 통계를 계산하고 모바일 앱에 제공",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][데이터 인프라][필연] 과거 도난 사건의 GPS 좌표를 저장하고 구역별·시간대별로 집계하여 위험도 통계를 계산하는 클라우드 서버 및 데이터 파이프라인"
+   ]
+  },
+  {
+   "name": "사용자",
+   "type": "SUPERSYSTEM",
+   "role": "주차 위치 선택 판단 및 기기 강화 모니터링 활성화 여부 결정",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "주차 위치",
+   "type": "PRODUCT",
+   "role": "위험도 정보가 제시되고 사용자가 선택하는 대상",
+   "resource_basis": [
+    "ENV-S1-R52"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클라우드 서버",
+   "object": "모바일 앱",
+   "effect": "MIXED",
+   "note": "도난 기록의 위험도 통계를 계산·제공하지만, 저장 기간 연장으로 인한 쿼리 부하 증가는 앱 응답 속도 저하를 초래한다"
+  },
+  {
+   "subject": "모바일 앱",
+   "object": "사용자",
+   "effect": "USEFUL",
+   "note": "주차 위치의 위험도 정보를 시각적으로 표현하여 사용자의 판단을 돕는다"
+  },
+  {
+   "subject": "모바일 앱",
+   "object": "주차 위치",
+   "effect": "USEFUL",
+   "note": "주차 위치 입력 후 GPS 좌표 기반으로 위험도 정보를 조회·제시한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-F1",
+   "subject": "모바일 앱",
+   "object": "사용자",
+   "action": "주차 위치의 과거 도난 기록 또는 위험도 정보 제시",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "위험도 정보의 신뢰도 및 최신성",
+   "problem_link": "주차 환경의 도난 위험도 판단 정보 부족",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "[ENV-S1-R57][인터페이스 디자인][추론] 위험도 수준을 사용자가 직관적으로 이해할 수 있도록 표현하는 시각적 디자인 언어(색상 코드·아이콘·수치·텍스트)"
+   ],
+   "physics_basis": [
+    "[정보 인지][추론] 사용자의 정보 처리 과정: 앱 화면의 위험도 표시(색상·아이콘·수치) → 사용자의 뇌에서 정보 해석 → 주차 선택 판단"
+   ]
+  },
+  {
+   "function_id": "S5-F2",
+   "subject": "클라우드 서버",
+   "object": "모바일 앱",
+   "action": "도난 기록의 구역별·시간대별 위험도 통계 계산",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "위험도 정보의 신뢰도",
+   "problem_link": "신뢰할 수 있는 위험도 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][데이터 인프라][필연] 과거 도난 사건의 GPS 좌표를 저장하고 구역별·시간대별로 집계하여 위험도 통계를 계산하는 클라우드 서버 및 데이터 파이프라인"
+   ],
+   "physics_basis": [
+    "[데이터 집계][추론] 도난 기록의 시공간 분포: 특정 주차 좌표 주변 반경 R(예: 100m) 내에서 시간 T(예: 3개월) 동안 발생한 도난 사건 수 → 위험도 점수 = 사건 수 / (구역 면적 × 기간). 위험도 점수가 높을수록 주차 환경의 도난 위협도 높음"
+   ]
+  },
+  {
+   "function_id": "S5-F3",
+   "subject": "모바일 앱",
+   "object": "클라우드 서버",
+   "action": "앱 쿼리로 인한 서버 부하 및 응답 지연",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "앱 로딩 시간",
+   "problem_link": "저장 기간 연장으로 인한 쿼리 부하 증가 및 앱 로딩 시간 초과(3초 이상)",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[인터페이스 성능][추론] 앱 로딩 시간: 사용자가 주차 위치 입력 후 서버 쿼리·위험도 계산·화면 렌더링까지의 총 시간(일반적으로 3초 이내 권장)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S5-TR1",
+   "target_component": "클라우드 서버",
+   "function_id": "S5-F2",
+   "rule": "C",
+   "reason": "모바일 앱에서 최근 도난 기록의 로컬 캐시를 유지하고 위험도 통계를 계산하면, 클라우드 서버의 저장 용량 제약을 완화하고 쿼리 부하를 줄여 앱 응답 속도를 개선할 수 있다. 단, 서버의 최신 도난 기록을 정기적으로 모바일 앱에 동기화하고 로컬 저장 용량이 충분해야 한다.",
+   "replacement_component": "모바일 앱",
+   "uses_resources": [
+    "ENV-S1-R57"
+   ]
+  }
+ ]
+}

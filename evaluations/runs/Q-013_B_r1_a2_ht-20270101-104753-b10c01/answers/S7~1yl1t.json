@@ -1,0 +1,242 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "도난 시도 신호",
+   "type": "SUPERSYSTEM",
+   "role": "주차 상태 중 비정상 진동/충격으로 나타나는 외부 물리 신호",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ]
+  },
+  {
+   "name": "가속도계 센서",
+   "type": "TOOL",
+   "role": "도난 시도 신호(진동/충격)를 감지하여 전기 신호로 변환, 모션 감지를 위해 필요할 수 있음",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "[ENV-S1-R38][조건부] 가속도계(3축 가속도 센서); 조건: 모션 감지를 위해 필요할 수 있음"
+   ]
+  },
+  {
+   "name": "모션 감지 알고리즘",
+   "type": "TOOL",
+   "role": "센서 신호에서 5~50Hz 도난 신호와 환경 노이즈 구분, 스펙트럼 특성 차이를 이용한 필터링",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][신호 처리][추론] 모션 감지 알고리즘의 거짓 경보 판별 기능: 환경 노이즈(바람·자동차 진동 <5Hz 또는 >100Hz)와 도난 시도(5~50Hz 강도)의 진동 스펙트럼 특성 차이를 이용한 필터링"
+   ]
+  },
+  {
+   "name": "마이크로컨트롤러",
+   "type": "TOOL",
+   "role": "센서 신호를 버퍼링하고 모션 감지 알고리즘 및 신호 처리 로직 실행, 2초 제약 내 판별 가능",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][신호 처리][추론] 마이크로컨트롤러의 저전력 신호 처리 능력: 수십ms 단위 신호 버퍼를 활용한 일괄 분석으로 2초 제약 내 판별 가능"
+   ]
+  },
+  {
+   "name": "신호 처리 로직",
+   "type": "TOOL",
+   "role": "모션 감지 결과와 동적 임계값 설정을 이용하여 도난 여부 최종 판별, <2% 거짓 경보율 달성",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "[ENV-S1-R47][신호 처리][추론] 신호 처리 로직의 거짓 경보 제어: 이동 평균 및 동적 임계값 설정으로 저가 부품의 노이즈 수준 내 <2% 거짓 경보율 달성 가능"
+   ]
+  },
+  {
+   "name": "스피커/부저",
+   "type": "TOOL",
+   "role": "신호 처리 결과(도난 판별)를 받아 음향 경보 발생",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "도난 시도 신호",
+   "object": "가속도계 센서",
+   "effect": "USEFUL",
+   "note": "필요한 신호 감지, 센서의 물리적 입력 제공"
+  },
+  {
+   "subject": "가속도계 센서",
+   "object": "모션 감지 알고리즘",
+   "effect": "MIXED",
+   "note": "필요한 신호 제공(개선) vs 노이즈 ±5~10% 포함(악화)"
+  },
+  {
+   "subject": "모션 감지 알고리즘",
+   "object": "신호 처리 로직",
+   "effect": "USEFUL",
+   "note": "필터링된 신호 특성 제공, 판별 기초 제공"
+  },
+  {
+   "subject": "신호 처리 로직",
+   "object": "마이크로컨트롤러",
+   "effect": "USEFUL",
+   "note": "도난 판별 결과 생성, 경보 구동 신호 기반 제공"
+  },
+  {
+   "subject": "마이크로컨트롤러",
+   "object": "스피커/부저",
+   "effect": "USEFUL",
+   "note": "판별 결과 기반 경보 구동 신호 전달"
+  },
+  {
+   "subject": "마이크로컨트롤러",
+   "object": "가속도계 센서",
+   "effect": "USEFUL",
+   "note": "센서 주기적 활성화로 배터리 소비 제어"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "도난 시도 신호",
+   "object": "가속도계 센서",
+   "action": "비정상 진동/충격 신호 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "센서 감지 신호 강도",
+   "problem_link": "도난 시도 감지의 물리적 근거",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "가속도계 센서",
+   "object": "마이크로컨트롤러",
+   "action": "진동/충격 신호를 전기 신호로 감지 및 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "MCU 입력 신호 품질 및 신뢰도",
+   "problem_link": "저가 센서의 노이즈는 거짓 경보를 5~10% 이상 발생시킴, <2% 제약 미충족",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": [
+    "저가형 센서의 노이즈는 ±5~10% 불확실성. 단순 임계값만으로는 거짓 경보 >10%."
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "모션 감지 알고리즘",
+   "object": "마이크로컨트롤러",
+   "action": "센서 신호에서 5~50Hz 도난 신호와 환경 노이즈 구분",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 판별 정확도",
+   "problem_link": "거짓 경보 제어의 핵심 알고리즘, 스펙트럼 필터링으로 <2% 달성 가능",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "스펙트럼 필터링(5~50Hz 강조)과 동적 임계값 알고리즘 적용 시 <2% 거짓 경보 달성. 구현 부담: MCU 연산 ~5~10ms 추가."
+   ]
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "신호 처리 로직",
+   "object": "마이크로컨트롤러",
+   "action": "모션 감지 결과와 동적 임계값을 이용하여 도난 여부 최종 판별",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "판별 결과의 신뢰성 및 응답 시간",
+   "problem_link": "<2% 거짓 경보를 유지하면서 2초 이내 응답 달성, 알고리즘 복잡도와 연산 시간의 양립",
+   "resource_basis": [
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "간단한 필터(이동 평균) 지연 ~5ms, 복잡한 FFT 지연 ~50~100ms. 2초 응답 내 총 지연이 ~100~200ms 범위에 들어가야 함."
+   ]
+  },
+  {
+   "function_id": "S7-F5",
+   "subject": "마이크로컨트롤러",
+   "object": "스피커/부저",
+   "action": "비정상 신호 판별 결과 기반 음향 경보 구동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경보 발생 여부 및 응답 시간",
+   "problem_link": "도난 시도 신호의 정확한 판별과 2초 이내 응답, 2초 내 신호 수집(0.5~1초)+신호 처리(0.1초)+경보 구동(0.05초)의 합",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F6",
+   "subject": "가속도계 센서",
+   "object": "마이크로컨트롤러",
+   "action": "센서의 노이즈로 인한 거짓 신호 생성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거짓 경보율",
+   "problem_link": "저가 센서의 ±5~10% 노이즈로 인한 거짓 경보 발생, 온도 변화에 따른 출력 변동",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F7",
+   "subject": "모션 감지 알고리즘",
+   "object": "마이크로컨트롤러",
+   "action": "알고리즘 복잡도로 인한 MCU 연산 시간 및 배터리 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응답 시간 및 배터리 수명",
+   "problem_link": "알고리즘 복잡도 증가는 거짓 경보 감소(개선)하지만 응답 시간과 배터리 소비 증가(악화), 2초 응답 및 30일 배터리 제약 위반 위험",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "저가 MCU 연산 능력 제한으로 인한 기술적·물리적 모순"
+   ]
+  },
+  {
+   "function_id": "S7-F8",
+   "subject": "마이크로컨트롤러",
+   "object": "가속도계 센서",
+   "action": "센서 주기적 활성화로 저전력 모드 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "배터리 소비량",
+   "problem_link": "30일 배터리 수명 제약 유지, 항상 활성화 시 배터리 부족(360mAh/day vs 필요 11,000mAh)",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F9",
+   "subject": "신호 처리 로직",
+   "object": "마이크로컨트롤러",
+   "action": "신호 처리 연산 수행으로 인한 연산 시간 및 전력 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응답 시간 및 배터리 소비",
+   "problem_link": "신호 처리 로직의 복잡도와 2초 응답 시간 제약, 거짓 경보 제어와 배터리 수명 간 양립 불가능",
+   "resource_basis": [
+    "ENV-S1-R47"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

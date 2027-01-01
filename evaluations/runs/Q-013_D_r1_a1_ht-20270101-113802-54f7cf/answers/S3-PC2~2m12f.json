@@ -1,0 +1,21 @@
+{
+ "pc_id": "S3-PC2",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    16
+   ],
+   "reason": "GPS 정확도 10m과 탐퍼 응답 2초 등 핵심 성능이 필수인 부품(GPS 칩, MCU, 센서)만 중급 사양으로 선택하고, 케이싱, 수동 부품, 저속 연결부 등은 저가 등급으로 구성하면 RM215 원가 제약 내에서 성능 요구를 양립시킨다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "전체 부품 비용 구조를 차별화하여 강도(30%) + 필수 성능(40%) + 저가 부분(30%)으로 분리하면, 동일 RM215 예산에서 기능별 우선순위에 따라 원가 배분을 최적화하여 양립 불가능한 두 요구를 동시에 충족한다."
+  }
+ ]
+}

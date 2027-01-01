@@ -1,0 +1,213 @@
+{
+ "parts": [
+  {
+   "child_id": "S7-U7-C1",
+   "has": [
+    "고압 에어 노즐(3-4개, 3-5 bar)로 유체 제트 항력으로 부스러기 탈리",
+    "PLC/타이머 제어로 롤 유입 신호 자동 기류 분사 활성화",
+    "덕트+필터(5-10 μm)로 탈리된 부스러기 포집 및 역청소 자동화",
+    "열풍 또는 냉풍 드라이어로 연마 부위 수분 제거(1-2분)",
+    "기류 분사 3-4분 + 건조 1-2분의 자동 시퀀스로 롤당 4-6분 사전 제거 단계 구현"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "거칠기 측정 설비(스타일러스 프로파일로메터 또는 광학 카메라)로 객관적 Ra 값 자동 측정",
+    "PLC/산업용 PC에서 측정값을 기준(Ra ≤ 0.6 μm) 자동 비교하여 합격/불합격 판정",
+    "20개 포인트(원주 4개 × 축 5개) 자동 스캔으로 거칠기 편차 감지",
+    "피드백 제어로 측정값 기반 연마 파라미터 자동 조정(선택사항)",
+    "검사 판정 일관성 및 객관성 확보로 인간 편차 제거"
+   ]
+  },
+  {
+   "child_id": "S16-U2-C1",
+   "has": [
+    "초음파식 가습기로 습도 RH 60-70% 조성하여 정전기 약화(대표 목표)",
+    "송풍기(VFD) + 다중 노즐 헤드로 단계별 기류(0.5/1.0/1.5 m/s) 제어",
+    "습도 센서(±3%, <30초 응답) + 기류 센서로 피드백 제어 및 ±10% 일정성 유지",
+    "챔버식 구성 + 롤 저속 회전(1-5 rpm) 또는 헤드 스캔으로 길이/원주 방향 균일 처리",
+    "초음파 또는 막 기반 제습기로 최종 RH < 50% 건조 달성"
+   ]
+  },
+  {
+   "child_id": "S7-IFR1-U6-C1",
+   "has": [
+    "프로파일/선형 레일(공차 ±0.05 mm, CNC 연삭)로 롤 길이 방향 거리·각도 일정성 확보",
+    "선형 베어링 슬라이더로 헤드 자동 추종 및 기하 편차 ±0.05 mm 내 유지",
+    "스프링(500-1000 N/mm) 또는 유압 실린더로 접촉 압력 200-500 N ±10% 제어",
+    "거칠기 센서(비접촉식) + PLC로 실시간 모니터링 및 파라미터 자동 조정",
+    "냉각 시스템(공기 또는 액체)으로 연마부 온도 < 60°C 유지하여 열손상 방지"
+   ]
+  },
+  {
+   "child_id": "S16-U1-C1",
+   "has": [
+    "강기류 노즐(5-10개, 거리 20-30 mm, 슬릿 또는 원형) 1.75 m/s 목표 + 약기류 채널(0.4 m/s)의 공간적 차등 배치",
+    "VFD + PLC로 강·약기류 각각 독립 제어 및 선택적 물리적 차단판 설치",
+    "기류 속도 센서(2-4개, hot-wire anemometer) + 차압 센서로 피드백 제어(±5% 일정성 목표)",
+    "강기류는 부착 입자로 직접 향함(15-30° 각도), 약기류는 수직 또는 역방향으로 재부착 방지",
+    "덕트 분기 + 선택적 자동 여과 장치로 포획·분리 및 재부착 방지"
+   ]
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S7-U7-C2",
+   "closest": "S7-U7-C1",
+   "verdict": "stay",
+   "difference": "정전기 필드 또는 도전성 코팅으로 기류 방식을 대체하되, 자동 제어 및 포집 시스템은 선택적. 부착력 약화의 다른 물리 원리로 같은 목표 달성."
+  },
+  {
+   "child_id": "S7-U7-C3",
+   "closest": "S7-U7-C1",
+   "verdict": "stay",
+   "difference": "롤 표면 코팅 또는 윤활로 부착력 감소(기류 탈리 대신). 기류·정전기 방식보다 원가 낮고 유지보수 단순하나 사전 코팅 비용 발생."
+  },
+  {
+   "child_id": "S16-U2-C2",
+   "closest": "S16-U2-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-IFR1-U6-C2",
+   "closest": "S7-IFR1-U6-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S16-U1-C2",
+   "closest": "S16-U2-C1",
+   "verdict": "move",
+   "difference": "수직 기류만 유지하고 롤 길이 구간별 차등 속도 제어로 기류 강도 변동. 2중 기류의 복합성 제거하되 부위별 제어 복잡도 증가."
+  },
+  {
+   "child_id": "S16-U1-C3",
+   "closest": "S16-U1-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C2",
+   "closest": "S1-U3-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C3",
+   "closest": "S1-U3-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C4",
+   "closest": "S1-U3-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U6-C2",
+   "closest": "S7-U6-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U2-C2",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "검사 팀 2인 병렬 또는 병렬 라인 운영으로 수기준 판정 강화. 단일 작업자 대신 객관성·일관성 증대."
+  },
+  {
+   "child_id": "S12-U4-C2",
+   "closest": "S12-U4-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U5-C2",
+   "closest": "S12-U5-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U1-C2",
+   "closest": "S13-U1-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-IFR1-U1-C2",
+   "closest": "S7-IFR1-U1-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-IFR1-U2-C2",
+   "closest": "S7-IFR1-U2-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U3-C2",
+   "closest": "S7-U3-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U3-C3",
+   "closest": "S7-U3-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U1-C2",
+   "closest": "S7-U1-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C2",
+   "closest": "S7-U2-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C3",
+   "closest": "S7-U2-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C2",
+   "closest": "S7-U4-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S19-U1-C2",
+   "closest": "S19-U1-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S10-U2-C2",
+   "closest": "S10-U2-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U5-C2",
+   "closest": "S13-U5-C1",
+   "verdict": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U6-C2",
+   "closest": "S13-U6-C1",
+   "verdict": "part",
+   "difference": ""
+  }
+ ]
+}

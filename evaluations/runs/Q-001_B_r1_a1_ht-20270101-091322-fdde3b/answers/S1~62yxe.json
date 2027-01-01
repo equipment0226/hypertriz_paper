@@ -1,0 +1,139 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류의 곡률 경로를 제공하고 원심 환경을 형성",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "기-고 2상 유동",
+   "type": "TOOL",
+   "role": "석탄 입자를 운반하며 곡관의 곡률에 따라 속도 분포를 형성",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "기류 경계면이자 입자 충돌 대상",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 부유되어 이송되며 운동에너지를 가지는 침식 주체",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "부유된 입자의 운반 기능 수행"
+  },
+  {
+   "subject": "기-고 2상 유동",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "속도 분포의 불균일성(외측 고속 영역)으로 인한 입자 충돌 에너지 증가"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고운동 에너지로 벽 침식 유발"
+  },
+  {
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "effect": "MIXED",
+   "note": "곡률 경로 제공(USEFUL for 이송), 원심력 유발로 속도 불균일(HARMFUL for 침식)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "action": "부유 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치·거리",
+   "problem_link": "이송 기능 필수 유지",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기-고 2상 유동",
+   "object": "관벽",
+   "action": "속도 분포 불균일성(외측 고속)으로 침식 환경 조성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "침식 속도·깊이",
+   "problem_link": "외측 고속 유동 영역이 침식의 근본 원인",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R5",
+    "ENV-S1-R50"
+   ],
+   "physics_basis": [
+    "곡관 원심력으로 인한 외측 속도 증가",
+    "입자-기류 상호작용 및 슬립 속도"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "action": "운동에너지로 벽 충돌·침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "침식 깊이·가속도",
+   "problem_link": "외측 입자의 고운동 에너지가 침식 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R5",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "입자-벽 충돌 에너지와 침식"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "action": "곡률 경로 제공 및 원심 환경 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "유동 경로·속도 분포",
+   "problem_link": "이송 기능 수행 필수 요소",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R7"
+   ],
+   "physics_basis": [
+    "곡관 원심력으로 인한 기류 외측 편향"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

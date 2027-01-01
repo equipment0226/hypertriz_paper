@@ -1,0 +1,112 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면과 접촉하여 오염물을 제거하고 표면 거칠기를 개선",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마를 받아 오염물이 제거되고 거칠기가 개선되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "오염물",
+   "type": "PRODUCT",
+   "role": "롤 표면에 달라붙어 있다가 연마로 제거되는 대상",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "SUPERSYSTEM",
+   "role": "연마 휠과 롤의 접촉 압력과 회전 속도를 제어",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "접촉 압력이 높을수록 오염물 제거 효율이 증가하지만, 동시에 표면 손상(스크래칭, 버닝)의 위험도 증가한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "연마 휠",
+   "object": "오염물",
+   "action": "접촉하여 오염물 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거율",
+   "problem_link": "오염물 완전 제거 필요",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "표면 거칠기 개선",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "표면 거칠기 기준(Ra ≤ 0.6 μm) 달성 필수",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "접촉 압력과 회전 속도 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "접촉 압력, 회전 속도",
+   "problem_link": "롤당 120분 이내에 목표 제거량과 거칠기 기준을 동시에 달성하기 위한 제어",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F4",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉 압력 증가로 인한 표면 손상(스크래칭, 버닝)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기 편차, 표면 손상",
+   "problem_link": "접촉 압력을 증가시켜 연마 시간을 단축하려 할 때 표면 손상으로 인한 거칠기 기준 미달 초래",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

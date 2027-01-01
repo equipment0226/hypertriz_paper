@@ -1,0 +1,20 @@
+{
+ "pc_id": "S4-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    19
+   ],
+   "reason": "교반 강도 300 rpm은 점도가 낮은 초기 단계에서는 높은 혼합 강도(열 균일화)를 제공하고, 점도 증가 단계에서는 기존 에너지 범위 내 운전되므로 조건(반응 진행 단계)에 따라 두 요구를 구분 충족"
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "초기 승온 단계 (25°C → 35°C)에서는 열 균일화를 위해 유동 강도가 필요하고, 35°C 유지 단계에서는 에너지 효율을 위해 기본 교반만 유지하도록 시점을 나누면 동적 조절로 두 요구 충족"
+  }
+ ]
+}

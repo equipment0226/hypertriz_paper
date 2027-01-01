@@ -1,0 +1,100 @@
+{
+ "scope_id": "S9",
+ "components": [
+  {
+   "name": "스트립",
+   "type": "PRODUCT",
+   "role": "교정 롤과 접촉하여 편평하게 만들어지는 가공 대상",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "TOOL",
+   "role": "스트립과 접촉하여 편평하게 만드는 공정 장치",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ]
+  },
+  {
+   "name": "부스러기",
+   "type": "SUPERSYSTEM",
+   "role": "스트립과 롤의 마찰로부터 발생하여 롤 표면에 부착하는 오염물",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "스트립",
+   "object": "교정 롤",
+   "effect": "MIXED",
+   "note": "필요한 편평 기능 제공과 동시에 마찰로 인한 부스러기 발생이 함께 발생"
+  },
+  {
+   "subject": "부스러기",
+   "object": "교정 롤",
+   "effect": "HARMFUL",
+   "note": "롤 표면의 거칠기 요철에 기계적으로 박혀 표면 거칠기 편차 악화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S9-F1",
+   "subject": "교정 롤",
+   "object": "스트립",
+   "action": "접촉 압력으로 편평하게 만듦",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "스트립의 평면성",
+   "problem_link": "라인 구동 중 스트립 편평화 기능 유지: 스트립을 편평하게 만드는 기능을 유지하면서 부스러기 부착 현상을 없앤다는 IFR의 필수 조건",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-F2",
+   "subject": "스트립",
+   "object": "부스러기",
+   "action": "교정 롤과의 마찰로 인해 부스러기를 발생시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부스러기 발생량",
+   "problem_link": "스트립으로부터 떨어진 금속 입자와 부스러기 발생: 접촉 압력과 이송 속도 증가에 따라 부스러기 발생량 증가로 거칠기 편차 야기",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R19",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[접촉 압력-부스러기 발생][필연] 스트립-롤 접촉 압력 증가 → 마찰 증가 → 스트립과 롤에서 떨어진 부스러기 발생량 증가"
+   ]
+  },
+  {
+   "function_id": "S9-F3",
+   "subject": "부스러기",
+   "object": "교정 롤",
+   "action": "정전기력과 기계적 걸림으로 롤 표면에 달라붙음",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "롤 표면 거칠기",
+   "problem_link": "부스러기의 롤 표면 부착: 거칠기 요철에 박힌 부스러기로 인해 로컬 거칠기가 기준 초과 → 표면 거칠기 불합격 (Ra 0.73–1.23 μm > 0.6 μm)",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "[정전기·기계적 부착][필연] 스트립과 롤의 접촉 중 마찰으로 정전기가 축적되며, 절연성 알루미늄 부스러기는 정전기력과 요철에의 기계적 걸림으로 롤 표면에 부착된다",
+    "[표면 거칠기 효과][필연] 현재 롤 표면 Ra 0.73–1.23 μm일 때 부스러기는 거칠기 요철의 깊이에 박혀 제거 저항이 증가; 목표 Ra ≤ 0.6 μm이라도 부스러기가 부착되면 로컬 거칠기가 기준을 초과한다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

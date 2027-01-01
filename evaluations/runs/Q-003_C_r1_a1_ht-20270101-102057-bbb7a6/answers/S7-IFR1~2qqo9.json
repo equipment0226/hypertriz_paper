@@ -1,0 +1,113 @@
+{
+ "scope_id": "S7-IFR1",
+ "components": [
+  {
+   "name": "손 움직임 조절",
+   "type": "TOOL",
+   "role": "연마 휠과 롤 표면 사이의 접촉 압력을 조절함",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R45"
+   ]
+  },
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "절삭 입자로 롤 표면을 연마하여 거칠기를 제거함",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "[ENV-S1-R41][명시] 연마 휠(100메시)의 절삭 입자 크기, 경도, 마모 특성; 최종 거칠기(Ra)에 직접 영향"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 휠에 의해 절삭되어 거칠기가 제어되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][명시] 롤 표면(100Cr6 강); 거칠기 편차의 직접 대상"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "손 움직임 조절",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "작업자의 손 움직임으로 연마 휠의 접촉 압력을 조절하지만, 수작업이므로 일정한 압력 유지가 어려워 불균일한 접촉이 발생함"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "연마 휠의 절삭으로 롤 표면의 거칠기를 제거함"
+  },
+  {
+   "subject": "손 움직임 조절",
+   "object": "롤 표면",
+   "effect": "HARMFUL",
+   "note": "접촉 압력 편차로 인해 절삭 깊이가 변하여 길이 방향 거칠기 편차 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-IFR1-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "절삭하여 거칠기 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기 (Ra)",
+   "problem_link": "표면 거칠기 불합격 (Ra 0.73–1.23 μm > 0.6 μm)과 거칠기 편차",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마학][필연] ENV-S1-R41: 연마는 휠의 절삭 입자가 롤 표면을 미세하게 절삭하는 작용; 절삭 깊이와 간격이 최종 거칠기(Ra)를 결정; 휠 마모로 절삭 특성 점진적 변화",
+    "[표면학][필연] ENV-S1-R39: Ra(산술 평균 거칠기)는 표면의 미세한 봉우리와 계곡의 산술 평균 높이; 절삭 입자 크기, 간격, 접촉 압력에 의해 결정됨"
+   ]
+  },
+  {
+   "function_id": "S7-IFR1-F2",
+   "subject": "손 움직임 조절",
+   "object": "연마 휠",
+   "action": "접촉 압력 조절",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "접촉 압력",
+   "problem_link": "수작업 연마로 인한 접촉 압력 편차로 길이 방향 거칠기 불균일",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R45",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": [
+    "[공정제어][명시] ENV-S1-R44: 작업자의 기술 및 경험(5년 이상); 연마 휠과 롤의 접촉 방식(압력, 속도, 방향) 조절 능력",
+    "[공정제어][필연] ENV-S1-R44: 작업자의 경험이 5년 이상이라도 수작업으로는 롤 길이 방향 전체(2500~4000 mm)에서 일정한 압력 유지 불가능; 압력 편차 불가피"
+   ]
+  },
+  {
+   "function_id": "S7-IFR1-F3",
+   "subject": "손 움직임 조절",
+   "object": "롤 표면",
+   "action": "접촉 압력 편차로 인해 길이 방향 거칠기 불균일 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "길이 방향 거칠기 편차",
+   "problem_link": "수작업 연마로 인한 접촉 압력 편차로 길이 방향 거칠기 불균일",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R45",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[공정제어][필연] ENV-S1-R44: 작업자의 경험이 5년 이상이라도 수작업으로는 롤 길이 방향 전체(2500~4000 mm)에서 일정한 압력 유지 불가능; 압력 편차 불가피"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

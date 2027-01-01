@@ -1,0 +1,101 @@
+{
+ "scope_id": "S6-IFR1",
+ "components": [
+  {
+   "name": "여닫는 조작부",
+   "type": "TOOL",
+   "role": "한 번의 손동작으로 잠그고 푼다",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "감시 켜기 조작",
+   "type": "TOOL",
+   "role": "잠금과 별개로 감시를 시작한다",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "감시 상태",
+   "type": "PRODUCT",
+   "role": "켜지거나 꺼지는 대상",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "이용자",
+   "type": "SUPERSYSTEM",
+   "role": "수 초 안에 조작한다",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R29"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "감시 켜기 조작",
+   "object": "감시 상태",
+   "effect": "MIXED",
+   "note": "조작하면 켜지고 빠뜨리면 꺼진 채 남는다"
+  },
+  {
+   "subject": "이용자",
+   "object": "여닫는 조작부",
+   "effect": "USEFUL",
+   "note": "잠금 동작"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-IFR1-F1",
+   "subject": "감시 켜기 조작",
+   "object": "감시 상태",
+   "action": "감시를 켠다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "켜짐 누락률",
+   "problem_link": "감시가 꺼진 채 떠남",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[인간공학][추론] ENV-S1-R13/R29: 잠금과 별개의 조작 단계가 늘수록 빠뜨리는 비율이 늘고, 동작에 딸려 일어나는 일은 빠뜨리지 않음"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F2",
+   "subject": "이용자",
+   "object": "여닫는 조작부",
+   "action": "여닫는다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "조작 횟수",
+   "problem_link": "한 번의 손동작 유지",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S6-IFR1-TR1",
+   "target_component": "감시 켜기 조작",
+   "function_id": "S6-IFR1-F1",
+   "rule": "C",
+   "reason": "여닫는 조작부의 닫힘 동작이 감시 시작 신호를 겸하면 별도 조작을 없앨 수 있으며, 운반 중 닫힘을 가르는 조건이 필요하다.",
+   "replacement_component": "여닫는 조작부",
+   "uses_resources": [
+    "ENV-S1-R19",
+    "ENV-S1-R38"
+   ]
+  }
+ ]
+}

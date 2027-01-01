@@ -1,0 +1,80 @@
+{
+ "scope_id": "S14",
+ "components": [
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "저항 토크를 발생시키는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "TOOL",
+   "role": "토양과 접하며 저항 토크를 받아 부하 변동이 발생",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "TOOL",
+   "role": "토양과 접하며 저항 토크를 받아 부하 변동이 발생",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R37"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "토양",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "토양 저항력이 급변하여 로터리 부하 토크를 급변시킴. 로터리는 동력의 70~80%를 소비하므로 부하 변동이 동력전달축의 토크 변동을 주도."
+  },
+  {
+   "subject": "토양",
+   "object": "쟁기",
+   "effect": "HARMFUL",
+   "note": "토양 저항력이 급변하여 쟁기 부하 토크를 급변시킴. 쟁기 부하는 동력의 20~30%를 차지."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-F1",
+   "subject": "토양",
+   "object": "로터리",
+   "action": "저항 토크 급변 작용",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 부하 토크",
+   "problem_link": "토양 저항력의 급격한 변동이 로터리/쟁기 부하를 급변시킬 가능성",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S14-F2",
+   "subject": "토양",
+   "object": "쟁기",
+   "action": "저항 토크 급변 작용",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "쟁기 부하 토크",
+   "problem_link": "토양 저항력의 급격한 변동이 로터리/쟁기 부하를 급변시킬 가능성",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

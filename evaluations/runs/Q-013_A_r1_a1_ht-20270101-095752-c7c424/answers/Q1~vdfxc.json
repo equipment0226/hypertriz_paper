@@ -1,0 +1,223 @@
+{
+ "parts": [
+  {
+   "child_id": "S11-IFR1-U1-C1",
+   "has": [
+    "GPS 칩이 GDOP 값을 계산하여 신호 환경(GDOP <5 vs GDOP >6)을 판정한다",
+    "MCU가 히스테리시스 로직으로 GPS 수신 주기를 2시간(신호 우수) 또는 30분~1시간(신호 약함)으로 동적 조정한다",
+    "도난 감지 신호 발생 시 MCU가 GPS 주기를 5분으로 단축하여 추적 정확도를 극대화한다",
+    "배터리 2000-2500mAh가 1시간 주기 GPS 수신(30초, ~70mA)을 30일 유지한다"
+   ]
+  },
+  {
+   "child_id": "S6-IFR1-U1-C1",
+   "has": [
+    "MCU의 NVIC가 센서 인터럽트를 최고 우선순위(0)로 설정하여 도난 감지 시 <100ms 내 즉시 격리된다",
+    "초저전력 센서(1-2mA) + 정밀 센서(30mA, 1초)의 2단계 구조가 2초 응답 목표를 달성한다",
+    "GPIO PWM이 부저를 500Hz 1초 구동하여 음향 경보를 발생시킨다",
+    "MCU 비동기 백그라운드 태스크가 타이머 기반 GPS(우선순위 2) + 네트워크(우선순위 3)를 병렬 처리한다",
+    "EEPROM에 GPS 좌표 13B씩(타임스탐프 4B + GPS 8B + 상태 1B) 20~30 기록을 저장하여 네트워크 복구 시 동기화한다"
+   ]
+  },
+  {
+   "child_id": "S11-U3-C1",
+   "has": [
+    "기계식 U-lock(500N+)이 자전거 프레임을 물리적으로 고정한다",
+    "IoT 모듈(GPS/배터리/센서)이 3M VHB 테이프로 자전거에 부착되어 자물쇠와 물리적으로 분리된다",
+    "근접 센서(홀 센서/가속도계)가 자물쇠 상태(잠금/해제/탐퍼)를 감지하여 MCU에 신호를 보낸다",
+    "펌웨어가 1시간 주기 사이클(GPS 부팅 5초 + 신호 획득 20초 + 좌표 전송 2초 + 슬립)로 저전력 운영한다",
+    "FFT 기반 비선형 조화 분석이 자물쇠 절단음/타격음(2-5Hz 새 주파수)을 도난 신호로 구분한다",
+    "총중량 430-490g이 500g 제약을 만족한다"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "3축 가속도계 INT1/INT2가 MCU GPIO_INT에 직결되어 침입 임계값(500-750mg) 초과 시 즉시 웨이크업 신호를 보낸다",
+    "MCU가 STM32L0 STOP 모드(1-10μA) 깊은 슬립에서 GPIO ISR로 웨이크되어 <1ms 응답한다",
+    "버퍼에 20-50ms 디바운싱을 거쳐 거짓 신호 필터 후 양성 신호로 GPS 웨이크 신호를 GPIO_GPS_EN으로 전송한다",
+    "최대 5분 GPS 수신 후 자동 슬립으로 복귀하여 일일 웨이크 시간을 14.4분 이하로 제한한다"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "STM32L0 MCU(RM15-20, 슬립 1-10μA)가 전체 시스템 제어와 저전력 슬립 모드를 관리한다",
+    "NEO-6M GPS(RM15-20, 웜 스타트 30-60초)가 주기적 위치 신호(NMEA)를 출력한다",
+    "LSM6DS3/MPU-6050 가속도계(RM5-10, 1-2mA)가 I2C로 자전거 흔들림/들어올림 신호를 감지한다",
+    "800mAh LiPo 배터리(RM35-45) + ABS 케이싱(RM20-30) + PCB/커넥터(RM15)가 총 부품 원가를 RM181-221로 유지한다"
+   ]
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S11-IFR1-U1-C2",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-IFR1-U1-C3",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-IFR1-U1-C4",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "신호 겸용 설계로 MCU GPIO 핀 1개를 절감할 수 있다"
+  },
+  {
+   "child_id": "S11-IFR1-U1-C5",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "사용자가 주차/정상/도난 모드를 명시적으로 선택할 때 앱 제어 편의성이 높다"
+  },
+  {
+   "child_id": "S11-IFR1-U1-C6",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-IFR1-U1-C7",
+   "closest": "S1-IFR1-U1-C7",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-IFR1-U1-C8",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "두 주기의 동기화로 MCU 불필요한 웨이크업 횟수를 줄여 에너지 절감 가능하다"
+  },
+  {
+   "child_id": "S6-IFR1-U1-C2",
+   "closest": "S6-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "음향+진동+시각 다중 경보는 주변 음성 환경이나 청각 장애 환경에서 인지도를 높인다"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C2",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C3",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C4",
+   "closest": "S11-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C5",
+   "closest": "S1-U2-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C6",
+   "closest": "S1-U2-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C7",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "무게 제약(500g) 내에서 저전력 설계 실현 가능성을 강조한다"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C8",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C9",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C10",
+   "closest": "S14-U1-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C11",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C12",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C13",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C14",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "PCB 단순화와 자동 조립으로 제조 원가를 5-10% 절감할 수 있다"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C2",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "고주파 vs 저주파 분석과 선형 충격 기법을 결합하면 환경 노이즈 구분 정확도를 95% 이상으로 향상시킨다"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C3",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U2-C4",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "온도 보정 알고리즘을 추가하면 저가 센서의 온도 드리프트(-10~+50°C)를 ±2% 수준으로 제어할 수 있다"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C5",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U2-C6",
+   "closest": "S1-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "주파수 대역을 명시적으로 분리(저주파<5Hz, 도난 5-50Hz, 고주파>100Hz)하면 필터 설계와 검증이 체계적으로 진행된다"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "고정되어 절삭을 받으며 불규칙 형상으로 인해 조와 불완전하게 밀착되는 대상",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "고정구 조",
+   "type": "TOOL",
+   "role": "부품을 고정하고 응력을 전달",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "대체 고정 기술",
+   "type": "TOOL",
+   "role": "자성, 접착식, 상변화식 등으로 부품 형상에 적응하여 균등 응력 분배",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "고정구 조",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "필요한 부품 고정 기능과 불균등하게 분포된 응력으로 인한 국부 변형이 함께 발생한다. 부품의 불규칙 형상과 조의 제한된 기하학(평면/단순 곡면)으로 인해 특정 점이나 모서리에만 접촉하여 응력 집중 야기."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "고정구 조",
+   "object": "부품",
+   "action": "절삭 중 부품 고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치와 방향 안정성",
+   "problem_link": "부품을 고정하고 절삭 정밀도를 유지하는 기본 기능",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "고정구 조",
+   "object": "부품",
+   "action": "부품 표면에 불균등 응력 분포 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응력 집중도 및 국부 변형",
+   "problem_link": "클램핑 응력이 부품 표면에 불균등하게 분포하여 국부적 변형 발생",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R36",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S3-TR1",
+   "target_component": "고정구 조",
+   "function_id": "S3-F1",
+   "rule": "C",
+   "reason": "기존 고정구 조의 불균등 응력 분포 문제(F2)를 제거하기 위해 자성, 접착식, 상변화식 고정 기술로 대체할 수 있다. 이들은 부품 형상에 더 잘 적응하여 응력을 균등하게 분배할 수 있으며, 부품 고정 기능(F1)을 유지하면서 응력 집중을 줄일 수 있다. 단, 각 기술의 실제 적용 가능성, 절삭 환경 내구성, 비용을 확인 필요.",
+   "replacement_component": "대체 고정 기술",
+   "uses_resources": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ]
+}

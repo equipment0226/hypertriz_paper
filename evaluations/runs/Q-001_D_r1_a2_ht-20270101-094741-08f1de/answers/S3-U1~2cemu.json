@@ -1,0 +1,22 @@
+{
+ "unique_id": "S3-U1",
+ "generalized_function": "음향 또는 자기장 에너지로 속도 분포 재배열 및 입자 부양력 조절",
+ "cases": [
+  {
+   "leading_area": "초음파 기술 및 산업 청소",
+   "title": "초음파 음향 부양 및 입자 조절 (Ultrasonic acoustic radiation pressure levitation)",
+   "transferred_feature": "초음파 스탠딩 웨이브 음장의 방사력으로 입자 부양 및 속도 재분배, TRIZ 효과 1.3 음향 방사력 원리",
+   "adaptation_note": "주파수 20~100kHz 범위에서 음압 강도 조절; 기류 속도 30m/s에서의 음향 부양력 검증(부양력 ≥ 입자 무게); 초음파 송신기(소노트로드) 기류 방향 수직 설치; 음향 스탠딩 웨이브 간격(파장/2)이 곡관 직경 200mm보다 작아야 함",
+   "source": "effects.json#1.3"
+  },
+  {
+   "leading_area": "에너지·플라즈마 기술",
+   "title": "자기유체동역학(MHD) 유동 제어 (Magnetohydrodynamic flow control)",
+   "transferred_feature": "자기장으로 도체 또는 자성 입자의 속도 재분배 및 흐름 안정화",
+   "adaptation_note": "자성 입자 코팅이나 첨가 필요(0.1~1mm 자성 입자); 자기장 강도 0.5~2T에서 기류 제어성(30m/s) 검증; 자석 냉각 및 에너지 소비(추가 5~15%) 확인; 출구에서 자성 입자 분리·제거 방법 확립",
+   "source": ""
+  }
+ ],
+ "goal_change": "20mm/년 → 5mm/년 이하 (속도 분포 재배열로 침식 에너지 피크 약 70~80% 감소, 외측 속도 제어)",
+ "obstacle": "초음파/자기장 주파수·강도 최적화 및 에너지 소비 증가(15~25%) 대비 침식 감소 효과 검증 필요"
+}

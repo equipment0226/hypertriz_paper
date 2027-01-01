@@ -1,0 +1,469 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "트랙터 동력전달계",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력 디젤 엔진",
+   "resource_type": "기계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "엔진 블록",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "연료 분사 장치",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-3",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "흡배기 시스템",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-4",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "연소열에너지",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-5",
+   "parent_id": "R2-2",
+   "depth": 2,
+   "name": "디젤 연료",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "기계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "습식 클러치 제어 유압부",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "변속기어 세트",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-3",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "변속 제어 시스템",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-4",
+   "parent_id": "R3-1",
+   "depth": 2,
+   "name": "유압유",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-5",
+   "parent_id": "R3-3",
+   "depth": 2,
+   "name": "클러치 결합분리 신호",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "변속기 제어 시스템에서 생성"
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "습식 클러치 두 세트",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 디스크 A",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 디스크 B",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-3",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 구동 유압계",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-4",
+   "parent_id": "R4-3",
+   "depth": 2,
+   "name": "유압유",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-5",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 접합 속도",
+   "resource_type": "성능",
+   "basis": "explicit",
+   "condition": "클러치 유압 제어 신호로 결정"
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "로터리축",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "로터리칼날",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-3",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "깊이 조절 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-4",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "로터리 회전속도",
+   "resource_type": "성능",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-5",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "흙의 저항력",
+   "resource_type": "환경부하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "쟁기날",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "쟁기 프레임",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-3",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "흙의 저항력",
+   "resource_type": "환경부하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기계-유압식 CVT",
+   "resource_type": "기계",
+   "basis": "explicit",
+   "condition": "평가 대상"
+  },
+  {
+   "resource_id": "R7-1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "기계식 변속부",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "유압식 제어부",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-3",
+   "parent_id": "R7-2",
+   "depth": 2,
+   "name": "고압 유압 부품",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "고가공 정밀도 필요"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "최종감속기",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: 동력전달계의 기본 구성"
+  },
+  {
+   "resource_id": "R8-1",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "감속기어",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8-2",
+   "parent_id": "R8-1",
+   "depth": 2,
+   "name": "토크 증폭",
+   "resource_type": "성능",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "",
+   "depth": 0,
+   "name": "동력축 연결부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: 변속기와 최종감속기 연결"
+  },
+  {
+   "resource_id": "R9-1",
+   "parent_id": "R9",
+   "depth": 1,
+   "name": "카디안 조인트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "트랙터 동력전달계",
+   "key_problem": "로터리 부하 변동으로 작업 평활성 악화",
+   "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 경운 중에 흙의 저항이 변해도 최종감속기로 출력되는 토크와 속도를 스스로 안정적으로 유지한다. 그때 트랙터 주행 속도는 부하 변동에도 불구하고 일정하다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "트랙터 동력전달계",
+     "key_problem": "로터리 부하 변동으로 작업 평활성 악화",
+     "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 경운 중에 흙의 저항이 변해도 최종감속기로 출력되는 토크와 속도를 스스로 안정적으로 유지한다. 그때 트랙터 주행 속도는 부하 변동에도 불구하고 일정하다.",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+     ],
+     "operative_zone": "엔진에서 최종감속기까지의 동력 전달 경로",
+     "operative_time": {
+      "before": "작업 시작 전 변속기 단수 선택 및 클러치 결합 준비",
+      "during": "로터리 경운 중 부하가 계속 변동하는 상태",
+      "after": "작업 종료 후 엔진 감속 및 클러치 분리"
+     },
+     "co_workers": [
+      "농업기계 동력전달 설계 엔지니어",
+      "변속기 시스템 신뢰성 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "습식 클러치 두 세트와 부하 변동의 관계",
+     "key_problem": "클러치 결합·분리가 빈번하여 동력 손실 및 신뢰성 악화",
+     "ifr": "습식 클러치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 경운 중에 부하가 변동해도 결합과 분리 사이의 전환에서 토크 연속성을 스스로 유지한다. 그때 동력은 손실 없이 로터리로 전달된다.",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R3-5",
+      "R4-5",
+      "R5-5"
+     ],
+     "operative_zone": "클러치 디스크의 접합면",
+     "operative_time": {
+      "before": "부하 변동 발생 전",
+      "during": "클러치 결합·분리가 일어나는 동안",
+      "after": "클러치 결합이 완성된 후"
+     },
+     "co_workers": [
+      "습식 클러치 제어 시스템 전문가",
+      "마찰 동역학 연구자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리가 흙과 만나는 경계",
+   "key_problem": "로터리 깊이 변동으로 저항력이 급변할 가능성",
+   "ifr": "로터리 깊이 조절 기구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 경운하는 동안 흙의 경도가 변해도 로터리 깊이를 스스로 일정하게 유지한다. 그때 로터리는 목표 깊이에서 벗어나지 않는다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리가 흙과 만나는 경계",
+     "key_problem": "로터리 깊이 변동으로 저항력이 급변할 가능성",
+     "ifr": "로터리 깊이 조절 기구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 경운하는 동안 흙의 경도가 변해도 로터리 깊이를 스스로 일정하게 유지한다. 그때 로터리는 목표 깊이에서 벗어나지 않는다.",
+     "resource_ids": [
+      "R5",
+      "R5-3",
+      "R5-5",
+      "R5-2"
+     ],
+     "operative_zone": "로터리칼날과 흙이 접촉하는 깊이 영역",
+     "operative_time": {
+      "before": "로터리가 흙에 들어가기 전",
+      "during": "로터리가 흙을 경작하는 동안",
+      "after": "로터리가 흙에서 나온 후"
+     },
+     "co_workers": [
+      "로터리 기구학 설계자",
+      "토양 저항력 분석 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "엔진과 파워시프트 변속기 사이의 동력 전달",
+   "key_problem": "엔진 토크 변동이 변속기에 과부하를 줄 가능성",
+   "ifr": "엔진이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 부하가 변해도 변속기로 입력되는 토크와 회전속도를 스스로 안정적으로 유지한다. 그때 엔진은 로터리의 부하 변동에 즉시 반응하지 않는다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "엔진과 파워시프트 변속기 사이의 동력 전달",
+     "key_problem": "엔진 토크 변동이 변속기에 과부하를 줄 가능성",
+     "ifr": "엔진이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 부하가 변해도 변속기로 입력되는 토크와 회전속도를 스스로 안정적으로 유지한다. 그때 엔진은 로터리의 부하 변동에 즉시 반응하지 않는다.",
+     "resource_ids": [
+      "R2",
+      "R3",
+      "R3-1",
+      "R5-5"
+     ],
+     "operative_zone": "엔진 출력축과 변속기 입력축의 인터페이스",
+     "operative_time": {
+      "before": "로터리가 흙에 접근하기 전",
+      "during": "로터리 저항이 급변하는 동안",
+      "after": "부하가 안정된 후"
+     },
+     "co_workers": [
+      "엔진 동역학 전문가",
+      "변속기 입력 토크 제어 엔지니어"
+     ]
+    }
+   ]
+  }
+ ]
+}

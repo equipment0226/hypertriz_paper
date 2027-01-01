@@ -1,0 +1,98 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "감시 단말",
+   "type": "TOOL",
+   "role": "(조건부) 잠긴 동안 생존 신호를 보낸다",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "전지",
+   "type": "TOOL",
+   "role": "신호 송신에 전하를 준다",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "휴대전화",
+   "type": "SUPERSYSTEM",
+   "role": "(조건부) 신호의 시각을 받아 감시 상태를 보여 준다",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  },
+  {
+   "name": "주인의 상태 인식",
+   "type": "PRODUCT",
+   "role": "자전거가 지켜지는지에 대한 화면 정보를 받는다",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "감시 단말",
+   "object": "휴대전화",
+   "effect": "USEFUL",
+   "note": "살아 있음을 알린다"
+  },
+  {
+   "subject": "휴대전화",
+   "object": "주인의 상태 인식",
+   "effect": "MIXED",
+   "note": "침묵을 안전으로 보이면 잘못 알린다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "휴대전화",
+   "object": "주인의 상태 인식",
+   "action": "감시 상태를 사실대로 알린다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "감시 중단 인지 지연",
+   "problem_link": "조용해져도 안전하다고 여김",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "감시 단말",
+   "object": "휴대전화",
+   "action": "생존 신호를 보낸다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 수신 간격",
+   "problem_link": "침묵 판정의 근거",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-IFR1-TR1",
+   "target_component": "감시 단말",
+   "function_id": "S1-IFR1-F2",
+   "rule": "B",
+   "reason": "휴대전화가 약속된 시각의 부재를 스스로 판정하면 추가 확인 송신을 줄일 수 있으나 단말의 최소 주기 신호는 남아야 하는 조건부 후보이다.",
+   "replacement_component": "휴대전화",
+   "uses_resources": [
+    "ENV-S1-R57"
+   ]
+  }
+ ]
+}

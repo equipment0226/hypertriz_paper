@@ -1,0 +1,20 @@
+{
+ "pc_id": "S9-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "멀리서 찾을 때는 큰 출력으로 보내고 주인 전화가 연결된 뒤에는 출력을 단계적으로 낮추어 자리를 좁힌다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    28
+   ],
+   "reason": "주인이 근처에서 단말의 부저를 원격으로 울려 소리로 찾으면 출력으로 분해능을 얻을 필요가 없다."
+  }
+ ]
+}

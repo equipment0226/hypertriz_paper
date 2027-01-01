@@ -1,0 +1,16 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    1,
+    3,
+    4,
+    7,
+    17
+   ],
+   "reason": "곡관 외측(high-impact zone)에서는 침식을 방지하기 위해 저속 유동을 유지하고, 내측(저속 구간)에서는 입자 침전을 억제하기 위해 고속 유동을 유지하여, 같은 기류 유속 변수에서 침식과 막힘을 동시에 제어한다."
+  }
+ ]
+}

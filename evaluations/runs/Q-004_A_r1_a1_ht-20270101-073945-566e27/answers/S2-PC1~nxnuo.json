@@ -1,0 +1,13 @@
+{
+ "pc_id": "S2-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    15
+   ],
+   "reason": "기어 변속 요청이 감지되면 스로틀을 미리 올려 엔진 RPM을 선제적으로 상승시켜 변속기 입력축과의 동기화를 용이하게 하고, 변속 완료 후 부하 보상을 통해 RPM 변동을 억제하여 안정성을 유지한다."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pc_id": "S7-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    17
+   ],
+   "reason": "부품의 기능적 참조면(가공 기준)과 설정용 기준점(자동 인식 기준)을 구별하여, 불규칙 형상은 유지하면서 CAM 시스템이 인식할 수 있는 기하학적 특징점(코너, 모서리, 곡률 변화점)을 국부적으로 명확히 한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    24,
+    23
+   ],
+   "reason": "비전 센서와 CAM 소프트웨어의 실시간 피드백 기반 자동 인식을 통해 부품의 명시적 참조면 요구를 불필요하게 만들고, 불규칙 형상을 그대로 유지하면서 자동 좌표 설정을 구현한다."
+  }
+ ]
+}

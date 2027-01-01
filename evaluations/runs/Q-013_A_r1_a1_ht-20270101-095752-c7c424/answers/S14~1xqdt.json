@@ -1,0 +1,156 @@
+{
+ "scope_id": "S14",
+ "components": [
+  {
+   "name": "저전력 펌웨어 제어 시스템",
+   "type": "TOOL",
+   "role": "슬립/웨이크업으로 GPS 칩과 MCU 주기적 활성화, 도난 감지 시 GPIO 인터럽트 기반 즉시 GPS 활성화",
+   "resource_basis": [
+    "ENV-S1-R116",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "GPS 칩셋",
+   "type": "TOOL",
+   "role": "위성 신호 수신 및 초기 위치 획득, TTFF 20~60초 기준",
+   "resource_basis": [
+    "ENV-S1-R85",
+    "[ENV-S1-R85][신호처리][조건부] GPS 칩의 초기 수렴 시간(TTFF): 저가형 20~60초; A-GPS 기술 적용 시 TTFF 단축 가능"
+   ]
+  },
+  {
+   "name": "배터리 셀",
+   "type": "TOOL",
+   "role": "저전력 모드 및 GPS 활성 시간 동안 누적 에너지 공급",
+   "resource_basis": [
+    "ENV-S1-R91",
+    "[ENV-S1-R91][에너지][필연] 배터리 셀의 용량-무게-비용 관계; 목표 30일 유지를 위한 필요 용량 계산"
+   ]
+  },
+  {
+   "name": "칼만 필터 알고리즘",
+   "type": "TOOL",
+   "role": "과거 위치와 현재 신호 가중치 결합으로 정확도 불확실도 계산 및 최적 GPS 수신 주기 결정",
+   "resource_basis": [
+    "ENV-S1-R112",
+    "[ENV-S1-R112][신호처리][추론] 칼만 필터 알고리즘으로 과거 위치와 현재 신호 가중치 결합; 정확도 불확실도(σ) 계산 및 최적 수신 주기 결정"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "저전력 펌웨어 제어 시스템",
+   "object": "GPS 칩셋",
+   "effect": "USEFUL",
+   "note": "슬립/웨이크업 신호로 GPS 칩을 주기적으로 활성화하여 에너지 소비 제어 및 정기적 신호 수신 가능"
+  },
+  {
+   "subject": "GPS 칩셋",
+   "object": "배터리 셀",
+   "effect": "HARMFUL",
+   "note": "신호 수신 시 약 100mA 전류 소비로 배터리 수명 악화"
+  },
+  {
+   "subject": "저전력 펌웨어 제어 시스템",
+   "object": "배터리 셀",
+   "effect": "USEFUL",
+   "note": "99% 이상 슬립 모드 유지(1-10μA)로 기본 소비 최소화, 배터리 수명 연장"
+  },
+  {
+   "subject": "칼만 필터 알고리즘",
+   "object": "GPS 칩셋",
+   "effect": "USEFUL",
+   "note": "신호 수신 데이터와 과거 위치 가중치 결합으로 정확도 불확실도 계산 및 최적 주기 결정"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-F1",
+   "subject": "저전력 펌웨어 제어 시스템",
+   "object": "GPS 칩셋",
+   "action": "주기적 슬립/웨이크업으로 GPS 칩 활성화 및 비활성화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "GPS 수신 간격(Δt_gps)",
+   "problem_link": "GPS 10m 정확도 유지를 위한 주기적 신호 수신 필요",
+   "resource_basis": [
+    "ENV-S1-R116",
+    "ENV-S1-R85"
+   ],
+   "physics_basis": [
+    "[에너지·제어][필연] 배터리 수명 방정식: T = Q / (I_base + I_gps·f_gps·t_active); Q=배터리용량(mAh), I_gps≈100mA, f_gps=1/Δt_gps(수신주기의 역수), t_active=TTFF+처리시간≈65초"
+   ]
+  },
+  {
+   "function_id": "S14-F2",
+   "subject": "GPS 칩셋",
+   "object": "배터리 셀",
+   "action": "신호 수신 시 약 100mA 전류 소비",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 평균 소비 전류(I_avg)",
+   "problem_link": "GPS 주기 단축(정확도 향상) 시 배터리 수명 악화 - trade_off의 악화 측",
+   "resource_basis": [
+    "ENV-S1-R85",
+    "ENV-S1-R91"
+   ],
+   "physics_basis": [
+    "[에너지·제어][필연] Δt_gps ↓(30분→15분으로 2배 단축) → GPS 칩 활성 주기 2배↑ → 배터리 평균 소비전류 I_gps 2배↑ → 배터리 수명 T = Q/I_avg에서 수명↓(30일→15일 약 절반)"
+   ]
+  },
+  {
+   "function_id": "S14-F3",
+   "subject": "저전력 펌웨어 제어 시스템",
+   "object": "배터리 셀",
+   "action": "슬립 모드에서 기본 전류를 1-10μA 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기본 소비 전류(I_base)",
+   "problem_link": "배터리 에너지 예산 내에서 필수 기본 소비 최소화로 정기적 GPS 수신 주기 확장 가능",
+   "resource_basis": [
+    "ENV-S1-R116",
+    "ENV-S1-R44",
+    "ENV-S1-R91"
+   ],
+   "physics_basis": [
+    "[저전력 설계][필연] 저전력 MCU 슬립 전류 1-10μA vs 활성 30-100mA (1000배 차이). 슬립 시간 99% 이상 유지 시 평균 전류가 활성 전류의 1% 이하로 감소"
+   ]
+  },
+  {
+   "function_id": "S14-F4",
+   "subject": "칼만 필터 알고리즘",
+   "object": "저전력 펌웨어 제어 시스템",
+   "action": "과거 위치 가중치와 신호 강도로 최적 GPS 수신 주기 계산 및 제시",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 수신 주기(Δt_gps) - 에너지와 정확도 동시 최적화 파라미터",
+   "problem_link": "GPS 정확도 불확실도(σ_position ≤ 10m)와 배터리 수명(30일) 동시 달성을 위한 최적 주기 결정",
+   "resource_basis": [
+    "ENV-S1-R112",
+    "ENV-S1-R116"
+   ],
+   "physics_basis": [
+    "[신호처리·제어][필연] GPS 정확도 불확실도: σ_position = f(σ_measurement, Δt_gps, 동작모델). 칼만 필터에서 과거 위치 가중치 P_predict ↑ → 긴 주기 보상, 하지만 P_predict ↑ 과도 → 신호변화 반응 느림. 최적 주기: σ_position ≤ 10m을 만족하는 최대 Δt_gps"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S14-TR1",
+   "target_component": "GPS 칩셋",
+   "function_id": "S14-F1",
+   "rule": "D",
+   "reason": "A-GPS 기술이나 저장된 에피메리스 데이터를 적용하지 않고 기본 GPS 칩으로 동작할 경우, 칼만 필터의 과거 위치 가중치를 높여 긴 수신 주기에서도 σ_position ≤ 10m을 유지할 수 있다. 에피메리스 갱신 및 A-GPS 연결 오버헤드(TTFF 단축 효과)를 제거해도 주기 1시간 이상에서도 기본 목표 달성 가능하며, 저가 설계 원가 절감 및 네트워크 의존성 제거 이점이 있다.",
+   "replacement_component": "칼만 필터 알고리즘",
+   "uses_resources": [
+    "ENV-S1-R112",
+    "ENV-S1-R116"
+   ]
+  }
+ ]
+}

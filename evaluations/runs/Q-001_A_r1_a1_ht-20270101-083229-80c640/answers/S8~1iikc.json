@@ -1,0 +1,95 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "항침식 코팅",
+   "type": "TOOL",
+   "role": "석탄 입자 충돌 에너지를 탄성·소성 변형으로 흡수하여 기질에 전달되는 에너지 감소",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "곡관 기질",
+   "type": "TOOL",
+   "role": "항침식 코팅이 벗겨진 부위 또는 코팅이 없는 부위에서 입자 충돌을 직접 수용",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R15"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "곡관 외벽에 운동 에너지를 전달하여 침식 유발",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "입자 충돌 에너지",
+   "type": "SUPERSYSTEM",
+   "role": "코팅의 두께와 특성으로 결정되는 에너지 흡수 능력에 영향",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "[ENV-S1-R37][재료][추론] 항침식 코팅의 탄성 계수(Young's modulus)와 두께; 에너지 흡수 계수 = ½ × (재료 강도)² / (탄성 계수)"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "항침식 코팅",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "코팅이 완전하고 기질과 접착력이 우수하면 입자 충돌 에너지의 일부를 흡수하거나 산란시켜 기질로 전달되는 에너지 감소"
+  },
+  {
+   "subject": "항침식 코팅",
+   "object": "곡관 기질",
+   "effect": "MIXED",
+   "note": "코팅이 입자로부터 기질을 보호하지만 코팅과 기질의 접착력이 약하거나 코팅에 손상이 있으면 손상 부위 주변에서 응력 집중 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "항침식 코팅",
+   "object": "석탄 입자",
+   "action": "충돌 에너지를 탄성·소성 변형으로 흡수",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기질로 전달되는 침식 에너지(E_transmit = E_impact × (1 - 흡수율))",
+   "problem_link": "입자 충돌로 인한 침식 방어",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R6",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "[재료][필연] 코팅된 표면의 에너지 흡수: 입자 충돌 에너지의 일부는 코팅에 의해 탄성·소성 변형으로 흡수되고, 나머지만 기질로 전달된다(조건: 코팅이 완전하고 기질과 접착력 우수); 흡수율 = 1 - (E_transmit / E_impact)"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "항침식 코팅",
+   "object": "곡관 기질",
+   "action": "코팅 손상 부위 주변에 응력 집중 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "기질의 국부 응력 및 침식 가속 속도",
+   "problem_link": "코팅의 완전성 부재 시 침식 초기 단계에서 손상 부위 주변의 응력 집중",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R4",
+    "ENV-S1-R15"
+   ],
+   "physics_basis": [
+    "[표면][추론] 초기 표면 거칠기와 침식 속도: 부드러운 초기 표면 → 초기 단계 침식 완화; 하지만 침식 진행되면 거칠기 증가 → 응력 집중 → 침식 가속"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

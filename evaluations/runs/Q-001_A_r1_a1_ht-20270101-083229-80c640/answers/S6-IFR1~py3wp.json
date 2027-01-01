@@ -1,0 +1,111 @@
+{
+ "scope_id": "S6-IFR1",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기-고 2상 유동의 방향을 변경하고 내벽에서 외벽까지 속도 분포를 결정",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R31",
+    "ENV-S1-R70"
+   ]
+  },
+  {
+   "name": "기-고 2상 유동",
+   "type": "PRODUCT",
+   "role": "곡관을 통과하며 속도 분포 불균일로 인한 침식 대상",
+   "resource_basis": [
+    "ENV-S1-R56"
+   ]
+  },
+  {
+   "name": "기존 배관 네트워크",
+   "type": "SUPERSYSTEM",
+   "role": "곡관의 R 값 변경을 제약하는 호환성 기준 제공",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "[ENV-S1-R4][곡관 설계][조건부] 기존 배관 네트워크와의 호환성: 기존 곡관을 새로운 R값으로 교체 시 피팅·연결부 변경 필요. 교체 불가 구간 존재 가능성"
+   ]
+  },
+  {
+   "name": "설치 공간",
+   "type": "SUPERSYSTEM",
+   "role": "곡관 길이 증가에 따른 설치 필요 공간을 제약",
+   "resource_basis": [
+    "ENV-S1-R70",
+    "[ENV-S1-R31][곡관 설계][필연] ENV-S1-R31/R70: 설치 공간 제약. 곡관 길이 증가는 배관 네트워크 총 길이 증가. 산업 설비에서 설치 공간 부족 시 R 증가 제약. R=1D→R=3D 변경 시 필요 공간 약 2~3배 증가"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "effect": "MIXED",
+   "note": "곡관의 곡률 반경이 유동을 필요한 방향으로 안내하지만 동시에 속도 분포 비균일성(외벽 고속, 내벽 저속)을 유발하여 외벽 침식을 가속"
+  },
+  {
+   "subject": "곡관",
+   "object": "설치 공간",
+   "effect": "HARMFUL",
+   "note": "곡률 반경 증가는 속도 균일화에 필요하지만 곡관 길이 증가로 설치 공간 부족을 초래하여 R 값 최적화를 제약"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-IFR1-F1",
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "action": "곡선 경로로 유동 방향 변경 및 기함 속도 방향 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "유동 방향 및 기함 원심 가속도(u²/R)",
+   "problem_link": "곡관을 통과하는 동안 이송 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R56"
+   ],
+   "physics_basis": [
+    "[배관 설계][필연] ENV-S1-R31/R70/R56: 곡률 반경 R 증가→곡관 길이 L↑→마찰 손실 f×L/D×ρv²/2↑. 동시에 곡각 손실 K↓(느슨한 곡률). 총 압력강하는 두 항의 합이므로 R 증가 시 감소 가능(곡각 손실 감소>마찰 손실 증가)"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F2",
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "action": "곡률에 따른 속도 차이 발생 및 외벽 고속 유동 유지",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "외벽-내벽 속도 차(ΔU)",
+   "problem_link": "곡률 반경/직경 비(R/D)가 작아 속도 분포 비균일로 인한 국부적 침식",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R70"
+   ],
+   "physics_basis": [
+    "[기-고 2상 유동][필연] 곡관 내 기류 원심력: 기류가 곡관의 곡률을 따라가면서 외측으로 밀려나 외측 기류 속도 > 내측 기류 속도 형성 (조건: 동일 곡관 기하, 입구 유속 동일, 뉴턴 유체); 속도 차 ΔU ∝ 원심 가속도(u²/R)"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F3",
+   "subject": "곡관",
+   "object": "설치 공간",
+   "action": "기하학적 길이 확대로 필요 설치 공간 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 길이 및 필요 배관 네트워크 총 길이",
+   "problem_link": "설치 공간 제약과 호환성 문제로 R/D 비 증가 불가능",
+   "resource_basis": [
+    "ENV-S1-R70"
+   ],
+   "physics_basis": [
+    "[배관 설계][필연] ENV-S1-R70: 곡관 총 길이: R 증가 시 L ≈ π/2×(R+D/2)로 선형 증가. R=1D에서 L≈2.36D, R=3D에서 L≈5.5D (약 2.3배 증가)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

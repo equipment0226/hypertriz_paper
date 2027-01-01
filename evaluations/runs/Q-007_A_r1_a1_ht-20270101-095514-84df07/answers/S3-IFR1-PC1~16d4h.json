@@ -1,0 +1,21 @@
+{
+ "pc_id": "S3-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    9
+   ],
+   "reason": "부품 로딩 시에는 탄성 패드의 탄성계수를 낮춰 불규칙 형상에 적응하고, 절삭 시작 후에는 동적으로 강성을 높여 부품의 미끄러짐을 방지한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5,
+    12
+   ],
+   "reason": "전체 고정 시스템은 강성을 유지하되, 부품과의 접촉 인터페이스인 탄성 패드는 부분적으로 저탄성 특성을 유지하여 형상 적응과 미끄러짐 방지를 동시에 달성한다."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "부하 센서",
+   "type": "TOOL",
+   "role": "로터리 부하 변동을 감지하고 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][조건부] 부하 센서 및 신호; 조건: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능"
+   ]
+  },
+  {
+   "name": "신호 필터",
+   "type": "TOOL",
+   "role": "신호 지연을 보정하고 필터링하여 과도한 명령 방지",
+   "resource_basis": [
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ]
+  },
+  {
+   "name": "변속 제어 알고리즘",
+   "type": "TOOL",
+   "role": "부하 신호를 처리하여 변속 명령 생성 및 제어",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 동력 전달 변환",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 수행 중 부하 변동 발생",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][명시] 로터리 변동 부하; 조건: 흙 저항의 변동으로 인한 동적 부하"
+   ]
+  },
+  {
+   "name": "트랙터 동력계",
+   "type": "SUPERSYSTEM",
+   "role": "로터리를 구동하는 상위 시스템",
+   "resource_basis": [
+    "파워시프트 변속기를 통한 트랙터 동력전달계"
+   ]
+  },
+  {
+   "name": "간접 토크 추정 시스템",
+   "type": "TOOL",
+   "role": "엔진 신호로부터 부하를 추정하여 제공",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][조건부] 부하 센서 및 신호; 조건: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부하 센서",
+   "object": "변속 제어 알고리즘",
+   "effect": "MIXED",
+   "note": "필요한 부하 신호 전달과 신호 샘플링 지연이 함께 발생"
+  },
+  {
+   "subject": "신호 필터",
+   "object": "변속 제어 알고리즘",
+   "effect": "USEFUL",
+   "note": "신호 지연을 보정하여 알고리즘의 명령 생성 정확도 개선"
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "필요한 변속 명령과 과도한 명령 촉발이 함께 발생"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "effect": "USEFUL",
+   "note": "필요한 동력 전달 변환"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "부하 센서",
+   "object": "로터리",
+   "action": "부하 변동 감지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부하 신호의 정확도",
+   "problem_link": "부하 변동이 감지되어야 변속 제어 필요",
+   "resource_basis": [
+    "ENV-S1-R22"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "변속 제어 알고리즘",
+   "object": "습식 클러치",
+   "action": "부하 신호를 처리하여 변속 명령 생성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "변속 명령의 적시성 및 정확도",
+   "problem_link": "부하 변동이 감지되자마자 과도하지 않은 필요한 변속 명령만 발생하여 클러치 동작 빈도 최소화 필요",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R22: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능] [제어신호][조건부] ENV-S1-R22/R23/R46/R60: 부하 변동(dL/dt)이 센서 샘플링 주기(Δt_sensor) 내에서 감지되지 않으면 신호 지연(Δt_total = Δt_sensor + Δt_process)이 누적되고, Δt_total > T_change이면 제어 명령이 뒤따라가므로 불필요한 변속 명령 과도성 초래"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "신호 필터",
+   "object": "변속 제어 알고리즘",
+   "action": "신호 지연 보정 및 필터링",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "신호 지연 시간",
+   "problem_link": "신호 지연으로 인한 과도한 변속 명령 방지",
+   "resource_basis": [
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "변속 명령에 따라 동력 전달 비율 변환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "동력 전달 비율",
+   "problem_link": "변속이 이루어져야 함",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F5",
+   "subject": "부하 센서",
+   "object": "변속 제어 알고리즘",
+   "action": "신호 샘플링 및 처리 지연 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "제어 신호 지연시간",
+   "problem_link": "부하 신호 처리 지연으로 인한 제어 명령 과도성",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][제어신호][조건부] 부하 센서의 신호 샘플링 주기와 신호 처리 지연 시간"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R22: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능] [제어신호][조건부] ENV-S1-R22/R23/R46/R60: 부하 변동(dL/dt)이 센서 샘플링 주기(Δt_sensor) 내에서 감지되지 않으면 신호 지연(Δt_total = Δt_sensor + Δt_process)이 누적되고, Δt_total > T_change이면 제어 명령이 뒤따라가므로 불필요한 변속 명령 과도성 초래"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F6",
+   "subject": "변속 제어 알고리즘",
+   "object": "습식 클러치",
+   "action": "과도한 변속 명령 촉발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "변속 명령 빈도",
+   "problem_link": "부하 신호 처리 지연으로 인한 변속 제어 알고리즘의 과도한 변속 명령 촉발",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-IFR1-TR1",
+   "target_component": "부하 센서",
+   "function_id": "S1-IFR1-F1",
+   "rule": "D",
+   "reason": "[조건부] 간접 토크 추정 시스템이 엔진 신호로부터 부하를 추정하여 제공할 수 있다면, 부하 센서를 제거해도 부하 감지 기능(S1-IFR1-F1)을 유지할 수 있으며, 동시에 신호 샘플링 지연(S1-IFR1-F5)도 제거할 수 있다.",
+   "replacement_component": "간접 토크 추정 시스템",
+   "uses_resources": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][조건부] 부하 센서 및 신호; 조건: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능"
+   ]
+  },
+  {
+   "candidate_id": "S1-IFR1-TR2",
+   "target_component": "신호 필터",
+   "function_id": "S1-IFR1-F3",
+   "rule": "B",
+   "reason": "IFR에서 '부하 신호 처리 지연으로 인한 변속 명령 과도성을 스스로 없앤다'고 요구하므로, 변속 제어 알고리즘이 신호 지연 보정과 필터링 기능을 스스로 수행할 수 있다면, 별도의 신호 필터를 제거해도 신호 필터링 기능(S1-IFR1-F3)을 유지할 수 있다.",
+   "replacement_component": "변속 제어 알고리즘",
+   "uses_resources": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ]
+  }
+ ]
+}

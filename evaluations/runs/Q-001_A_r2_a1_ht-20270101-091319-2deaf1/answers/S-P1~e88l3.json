@@ -1,0 +1,291 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공압 이송 시스템의 곡관 부위",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 공압 이송 시스템",
+   "resource_type": "설비",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "곡관",
+   "resource_type": "배관",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "관벽",
+   "resource_type": "표면",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "석탄 입자",
+   "resource_type": "물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기-고 2상 유동",
+   "resource_type": "유동",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "곡관 본체",
+   "resource_type": "배관",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1-1",
+   "parent_id": "R1-1",
+   "depth": 2,
+   "name": "내벽 표면",
+   "resource_type": "표면",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1-2",
+   "parent_id": "R1-1",
+   "depth": 2,
+   "name": "곡률 반지름",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": "1D(직경의 1배)"
+  },
+  {
+   "resource_id": "R1-2",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "속도 분포",
+   "resource_type": "유동특성",
+   "basis": "inferred",
+   "condition": "외측은 빠르고 내측은 느린 흐름 패턴"
+  },
+  {
+   "resource_id": "R1-2-1",
+   "parent_id": "R1-2",
+   "depth": 2,
+   "name": "외측 고속 흐름",
+   "resource_type": "유동",
+   "basis": "inferred",
+   "condition": "곡관 외측에서 발생"
+  },
+  {
+   "resource_id": "R1-2-2",
+   "parent_id": "R1-2",
+   "depth": 2,
+   "name": "내측 저속 흐름",
+   "resource_type": "유동",
+   "basis": "inferred",
+   "condition": "곡관 내측에서 발생"
+  },
+  {
+   "resource_id": "R1-3",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "침식 현상",
+   "resource_type": "마모프로세스",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-3-1",
+   "parent_id": "R1-3",
+   "depth": 2,
+   "name": "외측 관벽 침식",
+   "resource_type": "마모",
+   "basis": "explicit",
+   "condition": "고속 입자 충돌로 인함"
+  },
+  {
+   "resource_id": "R1-3-2",
+   "parent_id": "R1-3",
+   "depth": 2,
+   "name": "내측 입자 침전",
+   "resource_type": "축적",
+   "basis": "explicit",
+   "condition": "저속 흐름에서 발생"
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "송풍 장치",
+   "resource_type": "기계",
+   "basis": "inferred",
+   "condition": "기류 속도 30m/s 제공"
+  },
+  {
+   "resource_id": "R2-1-1",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "기류 속도 제어",
+   "resource_type": "제어",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "곡관 재질",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": "초기 벽 두께 12mm"
+  },
+  {
+   "resource_id": "R3-1-1",
+   "parent_id": "R3-1",
+   "depth": 2,
+   "name": "내마모성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 크기",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "0.1~10mm 범위"
+  },
+  {
+   "resource_id": "R5-1-1",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "입자 속도",
+   "resource_type": "운동",
+   "basis": "inferred",
+   "condition": "기류에 의해 가속됨"
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "기류 특성",
+   "resource_type": "유체",
+   "basis": "explicit",
+   "condition": "30m/s 설계 속도"
+  },
+  {
+   "resource_id": "R6-1-1",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "기류 점성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "공압 이송 시스템의 곡관 부위",
+   "key_problem": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 이송 기능을 유지하면서 외측 관벽이 입자 충돌로 침식되는 것을 스스로 제거한다. 그때 기류는 흐르고 입자는 부딪히지 않는다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "공압 이송 시스템의 곡관 부위",
+     "key_problem": "곡관 부위 관벽의 국부적 침식 및 마모",
+     "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 이송 기능을 유지하면서 외측 관벽이 입자 충돌로 침식되는 것을 스스로 제거한다. 그때 기류는 흐르고 입자는 부딪히지 않는다",
+     "resource_ids": [
+      "R1",
+      "R1-1",
+      "R1-1-1",
+      "R1-2",
+      "R1-2-1",
+      "R1-2-2",
+      "R1-3",
+      "R1-3-1",
+      "R5",
+      "R5-1",
+      "R5-1-1",
+      "R6",
+      "R6-1",
+      "R6-1-1"
+     ],
+     "operative_zone": "곡관 내부, 특히 외측 관벽",
+     "operative_time": {
+      "before": "입자가 곡관에 들어가기 전 단계",
+      "during": "기류와 입자가 곡관을 통과하는 동안",
+      "after": "침식된 관벽이 점진적으로 손상되는 과정"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "입자 충돌 침식 연구자",
+      "배관 재료 강도 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "속도 분포 불균일성",
+   "key_problem": "곡관의 급격한 방향 전환이 기-고 2상 유동의 속도 분포를 불균일하게 함",
+   "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 이송 기능을 유지하면서 외측과 내측 속도 분포의 불균일성을 스스로 완화한다. 그때 기류는 모든 방향에서 균등하게 흐른다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "속도 분포 불균일성",
+     "key_problem": "곡관의 급격한 방향 전환이 기-고 2상 유동의 속도 분포를 불균일하게 함",
+     "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 이송 기능을 유지하면서 외측과 내측 속도 분포의 불균일성을 스스로 완화한다. 그때 기류는 모든 방향에서 균등하게 흐른다",
+     "resource_ids": [
+      "R1",
+      "R1-1-2",
+      "R1-2",
+      "R1-2-1",
+      "R1-2-2",
+      "R2-1-1",
+      "R6",
+      "R6-1"
+     ],
+     "operative_zone": "곡관 내부 유동 전체",
+     "operative_time": {
+      "before": "곡관 입구에서의 기류 속도 제어 단계",
+      "during": "기류가 곡관을 통과하면서 방향 전환하는 동안",
+      "after": "곡관 출구에서의 속도 분포 확인"
+     },
+     "co_workers": [
+      "CFD 유동해석 엔지니어",
+      "2상 유동 역학 연구자",
+      "곡관 유동 설계자"
+     ]
+    }
+   ]
+  }
+ ]
+}

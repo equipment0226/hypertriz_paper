@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U3",
+ "generalized_function": "비균일 속도 분포를 내부 구조 요소로 재분배하여 유동 균등화",
+ "cases": [
+  {
+   "leading_area": "냉동공조·열교환 산업",
+   "title": "나선형 코일(Helical coil) 또는 헬리코이드 튜브",
+   "transferred_feature": "곡관 내 유동을 원심 방향으로 분산시켜 내·외측 속도 편차 완화",
+   "adaptation_note": "곡관 곡률 반지름(1D), 피치 설계(30~50mm 범위), 스테인리스강 또는 내마모 소재 선택, 입자 통과성 확보(간격 ≥3mm), 3개월 주기 점검",
+   "source": ""
+  },
+  {
+   "leading_area": "수처리·환경공학",
+   "title": "포러스 분산판(Porous distribution plate)",
+   "transferred_feature": "물을 여러 채널로 균등하게 분배하여 하류 속도 불균일성 제거 및 침전 저감",
+   "adaptation_note": "공기-고체 2상 유동 특성에 맞게 공경 크기 선정, 격자 간격으로 입자 침전 방지(≥3mm), 역청소 시 내구성 확인, 유지보수 용이성 검토",
+   "source": ""
+  }
+ ],
+ "goal_change": "곡관 부위 연간 마모 20mm → 5mm 이하로 저감, 배관 수명 약 0.6년에서 2.4년 이상으로 연장",
+ "obstacle": "유동 분산 요소가 입자 침전으로 막혀 정기 청소 필수, 유지보수 복잡도 급증"
+}

@@ -1,0 +1,133 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "부하 변동에 따라 동력을 전달하거나 단절하여 변속 수행",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "유압 제어 밸브",
+   "type": "TOOL",
+   "role": "부하 신호에 따라 습식 클러치의 합분리를 제어",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ]
+  },
+  {
+   "name": "마찰판",
+   "type": "TOOL",
+   "role": "클러치 슬립 중 토크 차이를 마찰으로 전달",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ]
+  },
+  {
+   "name": "부하 검지 센서",
+   "type": "TOOL",
+   "role": "부하 토크 변동을 감지하여 제어 밸브에 제어 신호 제공",
+   "resource_basis": [
+    "[ENV-S1-R3][제어][추론] 파워시프트 변속기의 부하 토크 및 속도 검지 센서의 피드백 지연시간"
+   ]
+  },
+  {
+   "name": "행성 기어열",
+   "type": "PRODUCT",
+   "role": "변속 제어를 거쳐 동력이 전달되는 출력 부분",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "습식 클러치",
+   "object": "행성 기어열",
+   "effect": "MIXED",
+   "note": "필요한 동력 전달과 슬립으로 인한 에너지 손실이 함께 발생"
+  },
+  {
+   "subject": "유압 제어 밸브",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "부하 변동 신호에 따라 클러치 상태를 제어"
+  },
+  {
+   "subject": "부하 검지 센서",
+   "object": "유압 제어 밸브",
+   "effect": "USEFUL",
+   "note": "부하 정보를 제공하여 선제적 제어 가능성 제공"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "습식 클러치",
+   "object": "행성 기어열",
+   "action": "입력 토크를 출력 토크로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토크 전달 비율",
+   "problem_link": "필요한 변속 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "습식 클러치",
+   "object": "행성 기어열",
+   "action": "슬립 중 에너지 손실 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "에너지 손실",
+   "problem_link": "부하 변동으로 인한 빈번한 합분리로 인한 동력 손실과 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": [
+    "[에너지 손실][필연] ENV-S1-R4/ENV-S1-R16: 클러치 슬립 중 에너지 손실 = (입력 토크 - 출력 토크) × 출력 각속도 × 슬립 시간; 토크 차이가 크거나 슬립 시간이 길수록 손실이 크다"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "유압 제어 밸브",
+   "object": "습식 클러치",
+   "action": "부하 변동에 따라 클러치 합분리 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 응답 시간",
+   "problem_link": "변속 속도와 슬립 량 최소화를 통한 에너지 손실 감소",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ],
+   "physics_basis": [
+    "[제어 응답성][필연] ENV-S1-R15: 밸브의 응답 시간이 짧을수록 변속 시간과 토크 단절 시간 감소 가능; 응답 시간이 너무 짧으면 제어 오버슈트 발생 가능성으로 슬립량 증가"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "부하 검지 센서",
+   "object": "유압 제어 밸브",
+   "action": "부하 변동을 선제적으로 감지하여 제어 신호 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 선제성",
+   "problem_link": "제어 지연시간 제약으로 인한 선제 대응 한계; 검지 지연시간 + 제어 지연시간의 합이 부하 변동 주기보다 작아야 유효",
+   "resource_basis": [
+    "[ENV-S1-R3][제어][추론] 파워시프트 변속기의 부하 토크 및 속도 검지 센서의 피드백 지연시간"
+   ],
+   "physics_basis": [
+    "[선제 제어][조건부] ENV-S1-R3/ENV-S1-R4/ENV-S1-R15: 부하 토크의 변화를 선제적으로 검지하여 제어하면 토크 차이 감소 가능; 검지 지연시간 + 제어 지연시간의 합이 부하 변동 주기보다 작아야 유효"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

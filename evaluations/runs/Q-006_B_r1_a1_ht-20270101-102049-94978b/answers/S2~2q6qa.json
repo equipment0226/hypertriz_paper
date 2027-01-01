@@ -1,0 +1,152 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "히터 제어 신호",
+   "type": "SUPERSYSTEM",
+   "role": "온도 제어기로부터 받은 신호로 가열 소자의 출력을 변조하는 입력",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "가열 소자",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 열을 발생시키고 자켓 열매체에 전달하는 히터 부품",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ]
+  },
+  {
+   "name": "자켓 열매체",
+   "type": "PRODUCT",
+   "role": "가열 소자에서 열을 받아 반응기에 전달하는 열 전달 매체",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "자켓 채널",
+   "type": "TOOL",
+   "role": "[조건부] 단순한 구조(일직선 또는 기본 나선형)일 때 입구의 유동 불균형으로 인해 로컬 열전달계수의 비대칭 유발",
+   "resource_basis": [
+    "[열전달][조건부] ENV-S1-R30/ENV-S1-R34: 자켓 채널이 단순 구조(입구에서 출구로의 일직선 또는 기본 나선형)일 때, 입구에서의 유동 불균형으로 인해 일부 채널의 유속이 높고 다른 채널의 유속이 낮은 '채널링(channeling)' 현상 발생"
+   ]
+  },
+  {
+   "name": "반응기",
+   "type": "SUPERSYSTEM",
+   "role": "자켓 열매체로부터 열을 받아 반응을 진행하고 온도를 유지하는 시스템",
+   "resource_basis": [
+    "교반식 회분 반응기; NIPAM 단량체; MBAA 가교제; APS 개시제; SDS 안정제; 수용매"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "히터 제어 신호",
+   "object": "가열 소자",
+   "effect": "USEFUL",
+   "note": "신호에 따라 가열 소자의 출력을 변조하여 자켓 열 공급 제어 가능"
+  },
+  {
+   "subject": "가열 소자",
+   "object": "자켓 열매체",
+   "effect": "USEFUL",
+   "note": "발생된 열을 자켓 열매체에 전달하여 온도 상승 유발"
+  },
+  {
+   "subject": "자켓 열매체",
+   "object": "반응기",
+   "effect": "USEFUL",
+   "note": "전달받은 열을 반응기에 제공하여 반응기 내 물질의 온도 제어"
+  },
+  {
+   "subject": "히터 제어 신호",
+   "object": "자켓 열매체",
+   "effect": "HARMFUL",
+   "note": "신호 응답 속도의 물리적 한계(히터 열 시상수, PWM 주파수 상한)로 인해 제어 지연 발생하여 온도 오버슈트와 제어 불안정성 야기"
+  },
+  {
+   "subject": "자켓 채널",
+   "object": "자켓 열매체",
+   "effect": "HARMFUL",
+   "note": "[조건부] 채널 구조가 단순할 때 입구 유동 불균형으로 인해 로컬 열전달 불균일 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "가열 소자",
+   "object": "자켓 열매체",
+   "action": "제어 신호에 따라 히터 출력 전력을 조절하여 자켓에 공급되는 열의 크기를 변조",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "자켓에 공급되는 열유속 및 열매체 온도 변화율",
+   "problem_link": "신호 응답 속도의 물리적 한계로 인해 출력 제어의 시간 해상도 부족하여 정밀한 온도 제어 불가",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "ENV-S1-R18",
+    "ENV-S1-R33",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R35/ENV-S1-R33: 제어 신호의 PWM 주파수에는 물리적 상한(반도체 드라이버의 최대 스위칭 속도, 일반적으로 10~100kHz)이 있으므로, 히터 열 시상수(통상 수십 초~수분)와의 불일치 불가피",
+    "[제어][조건부] ENV-S1-R35/ENV-S1-R33: 제어 신호의 PWM 주파수가 히터 열 시상수보다 훨씬 높으면 히터 표면 온도는 PWM 비율에 거의 비례하지만, 주파수가 낮으면 히터의 열 관성으로 인해 수초 지연 발생하여 온도 오버슈트 유발"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "자켓 열매체",
+   "object": "반응기",
+   "action": "자켓 채널을 통해 전달받은 열을 반응기에 공급",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응기 내 물질의 온도",
+   "problem_link": "주기능인 온도 제어를 최종 목표인 반응기에 구현하되, 자켓 출구 온도의 응답 지연은 물리적 한계로 불가피",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[열전달][필연] ENV-S1-R33/ENV-S1-R35: 제어 신호의 응답 속도가 높아도(예: 100Hz PWM), 자켓 열용량과 히터 소자의 열 저장으로 인해 자켓 출구 온도(반응기로 유입되는 열매체 온도)의 응답 지연은 불가피하다(2~10초 수준)"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "가열 소자",
+   "object": "자켓 열매체",
+   "action": "신호 응답 속도의 물리적 한계로 인해 제어 지연되어 과도한 열을 방출하여 자켓 열매체의 온도 오버슈트와 제어 불안정성 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "자켓 열매체 온도(오버슈트, 진동)",
+   "problem_link": "응답 지연으로 인한 온도 오버슈트 및 목표 온도 근처에서의 진동 증가",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R35/ENV-S1-R33: 동일 제어 주기 내 히터 평균 출력은 PWM 비율×최대 전력으로 결정. 제어 신호 응답 속도가 느리면 출력 변화의 시간 단계가 커져, 목표 온도 근처에서 ±2~5°C 진동 가능",
+    "[제어][필연] ENV-S1-R35/ENV-S1-R33: 자켓의 유한한 열용량으로 인해 응답이 지나치게 빠르면 역으로 제어 불안정성과 진동이 증가"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "자켓 채널",
+   "object": "자켓 열매체",
+   "action": "[조건부] 단순한 채널 구조에서 입구의 유동 불균형으로 인해 일부 채널의 유속이 높고 다른 채널의 유속이 낮아 로컬 열전달계수가 비대칭으로 변함",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "자켓 열매체의 로컬 온도 분포(열유속 불균형)",
+   "problem_link": "열유속 제어의 불균일성으로 인한 반응기 내 불균일한 온도 분포",
+   "resource_basis": [
+    "[열전달][조건부] ENV-S1-R30/ENV-S1-R34: 자켓 채널이 단순 구조(입구에서 출구로의 일직선 또는 기본 나선형)일 때, 입구에서의 유동 불균형으로 인해 일부 채널의 유속이 높고 다른 채널의 유속이 낮은 '채널링(channeling)' 현상 발생. 높은 유속 채널에서는 대류계수 증가로 열전달 강화(Nusselt~Re^n, n=0.5~0.8), 저유속 채널에서는 열전달 약화"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

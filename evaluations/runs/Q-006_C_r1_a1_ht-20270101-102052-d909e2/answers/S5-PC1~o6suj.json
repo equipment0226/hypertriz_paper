@@ -1,0 +1,22 @@
+{
+ "pc_id": "S5-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    19
+   ],
+   "reason": "제어 게인 Kp는 초기 승온 단계 (25°C 투입 → 35°C)에서는 반응 속도 확보를 위해 크게, 35°C 유지 단계에서는 오버슈트 방지를 위해 작게 설정하도록 운전 단계(조건)별로 구분하면 동일 Kp로 두 요구를 동시 충족"
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    10,
+    15
+   ],
+   "reason": "온도 상승 초기에는 제어 신호 타이밍을 선결(feedforward)로 설정점보다 앞당겨 오버슈트를 억제하고, 완료 단계에서는 설정점 기준 피드백으로 전환하면 시점별 최적 제어 모드 선택으로 두 요구 충족"
+  }
+ ]
+}

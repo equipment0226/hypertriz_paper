@@ -1,0 +1,200 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "잠금 기구",
+   "type": "TOOL",
+   "role": "자전거를 물리적으로 고정하고 500N 이상의 절단 저항성 제공",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "물리적 침입 및 절단 시도를 감지",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "GPS 수신기 모듈",
+   "type": "TOOL",
+   "role": "위성 신호를 수신하여 자전거의 위치 정보를 주기적으로 기록",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "마이크로컨트롤러",
+   "type": "TOOL",
+   "role": "탐퍼 센서 신호를 처리하고 침입 감지 시 알림 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "전체 시스템에 필요한 에너지 공급",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "전력 관리 회로",
+   "type": "TOOL",
+   "role": "배터리 에너지를 최적화하고 저전력 모드 제어",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "침입 감지 알림을 모바일 네트워크를 통해 사용자에게 전송",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "케이싱",
+   "type": "TOOL",
+   "role": "내부 전자 부품을 보호하고 방수 및 내구성 확보",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "보안 기능의 대상이 되는 자전거",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "잠금 기구",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "자전거를 물리적으로 고정하여 도난 저항성 제공"
+  },
+  {
+   "subject": "탐퍼 센서",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "침입 시도 감지로 즉각적인 알림 발동"
+  },
+  {
+   "subject": "GPS 수신기 모듈",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "도난 발생 시 위치 추적 가능"
+  },
+  {
+   "subject": "마이크로컨트롤러",
+   "object": "무선 통신 모듈",
+   "effect": "USEFUL",
+   "note": "침입 신호 처리 후 알림 신호 전달"
+  },
+  {
+   "subject": "배터리",
+   "object": "마이크로컨트롤러",
+   "effect": "MIXED",
+   "note": "필요한 에너지 공급하나 용량 제약으로 인해 기능 제한 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "잠금 기구",
+   "object": "자전거",
+   "action": "물리적으로 고정하여 절단 저항성 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "절단 저항성(500N 이상)",
+   "problem_link": "기존 자전거 잠금장치의 기본 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "탐퍼 센서",
+   "object": "자전거",
+   "action": "물리적 침입 및 절단 시도 감지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "침입 감지 민감도",
+   "problem_link": "도난 감지 2초 이내 응답",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R14][센서][필연] 탐퍼 센서 출력 지연(1-10ms, MEMS 가속도계), 신호 필터링 시간(10-50ms, 저역 통과 필터)"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "GPS 수신기 모듈",
+   "object": "자전거",
+   "action": "주기적으로 위성 신호를 수신하여 위치 정보 기록",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "위치 정확도(10m 이내 목표)",
+   "problem_link": "도난 후 GPS 추적, 배터리 30일 수명 제약으로 인한 주기 제한",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[통신][필연] GPS 위치 정확도 ∝ 신호 처리 시간; 수신 시간 t_rx↑ → 신호 적분 기간↑ → 정확도↑, 동시에 t_rx↑ → 에너지 소비↑"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "마이크로컨트롤러",
+   "object": "무선 통신 모듈",
+   "action": "탐퍼 센서 신호를 처리하고 침입 감지 시 알림 신호 생성 및 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 처리 속도",
+   "problem_link": "침입 감지 후 2초 이내 알림 생성 및 전송",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[제어][필연] 침입 감지 응답 시간 = t_감지 + t_MCU_활성화 + t_처리 + t_전송"
+   ]
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "전력 관리 회로",
+   "object": "배터리",
+   "action": "배터리 에너지를 최적화하고 저전력 모드로 전환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "에너지 효율",
+   "problem_link": "배터리 30일 수명 달성을 위한 에너지 절감",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ],
+   "physics_basis": [
+    "[에너지][필연] 저전력 모드와 활성 모드의 전환으로 인한 전력 소비 프로파일"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

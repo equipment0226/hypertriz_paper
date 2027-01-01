@@ -1,0 +1,354 @@
+{
+ "condition": "C",
+ "depth_2_off": {
+  "required": true,
+  "depth_2_resources": 0,
+  "deeper_or_missing_depth": 0,
+  "resources_deeper_than_1": 0,
+  "scopes_citing_depth_2_resource": 0,
+  "problems": [],
+  "verdict": "pass"
+ },
+ "one_local_problem_per_scope": {
+  "required": false,
+  "scopes_analysed": 6,
+  "missing_scopes": [],
+  "scopes_with_more_than_one": 5,
+  "which": {
+   "S1": 2,
+   "S13": 2,
+   "S4": 2,
+   "S14": 2,
+   "S10": 2
+  },
+  "original_pairs": {
+   "S1": 1,
+   "S10": 1,
+   "S13": 1,
+   "S14": 1,
+   "S17": 1,
+   "S4": 1
+  },
+  "added_pairs": [
+   "S1-IFR1",
+   "S10-IFR1",
+   "S13-IFR1",
+   "S14-IFR1",
+   "S4-IFR1"
+  ],
+  "orders_spent_on_added_pairs": 48,
+  "orders_on_added_pairs": [
+   "S1-IFR1-PC1-SEP-BYPASS~20d98",
+   "S1-IFR1-PC1-SEP-SATISFY~u6ves",
+   "S1-IFR1-PC1-SEP-SYSTEM_LEVEL~12mq9",
+   "S1-IFR1-PC1-SEP-TIME~1ycfe",
+   "S1-IFR1-PC1~1mdyu",
+   "S1-IFR1-TC1~12cr0",
+   "S1-IFR1-TC1~1kbdk",
+   "S1-IFR1~1276r",
+   "S1-IFR1~1ysmd",
+   "S1-IFR1~2ecdj",
+   "S10-IFR1-PC1-SEP-BYPASS~18fxg",
+   "S10-IFR1-PC1-SEP-CONDITION~160qb",
+   "S10-IFR1-PC1-SEP-SATISFY~20l38",
+   "S10-IFR1-PC1-SEP-SYSTEM_LEVEL~1a5su",
+   "S10-IFR1-PC1-SEP-TIME~11ar0",
+   "S10-IFR1-PC1~28nnb",
+   "S10-IFR1-TC1~2mk7v",
+   "S10-IFR1-TC1~7l6m2",
+   "S10-IFR1~1d6f3",
+   "S10-IFR1~6jkc6",
+   "S10-IFR1~wgeja",
+   "S13-IFR1-PC1-SEP-CONDITION~2f70g",
+   "S13-IFR1-PC1-SEP-TIME~1m4pn",
+   "S13-IFR1-PC1~adb83",
+   "S13-IFR1-TC1~146e5",
+   "S13-IFR1-TC1~2lbee",
+   "S13-IFR1~1ua5w",
+   "S13-IFR1~1yyu6",
+   "S13-IFR1~2qty2",
+   "S14-IFR1-PC1-SEP-SPACE~2lrxs",
+   "S14-IFR1-PC1-SEP-SYSTEM_LEVEL~2q212",
+   "S14-IFR1-PC1~182ai",
+   "S14-IFR1-TC1~2b3bo",
+   "S14-IFR1-TC1~2n47a",
+   "S14-IFR1~2jb12",
+   "S14-IFR1~s6v84",
+   "S14-IFR1~ty7t5",
+   "S4-IFR1-PC1-SEP-BYPASS~22wi4",
+   "S4-IFR1-PC1-SEP-CONDITION~1k0xb",
+   "S4-IFR1-PC1-SEP-SATISFY~tt8mb",
+   "S4-IFR1-PC1-SEP-SYSTEM_LEVEL~22tta",
+   "S4-IFR1-PC1-SEP-TIME~1ejkk",
+   "S4-IFR1-PC1~79m5d",
+   "S4-IFR1-TC1~20p8g",
+   "S4-IFR1-TC1~d5t7g",
+   "S4-IFR1~1p9ny",
+   "S4-IFR1~t0qgm",
+   "S4-IFR1~xps9t"
+  ],
+  "problems": [],
+  "verdict": "not applicable"
+ },
+ "helper_tools": {
+  "allowed": [
+   "mcp__hypertriz__triz_lookup",
+   "mcp__hypertriz__triz_next",
+   "mcp__hypertriz__triz_search_effects",
+   "mcp__hypertriz__triz_status",
+   "mcp__hypertriz__triz_submit"
+  ],
+  "outside_allowed": {},
+  "verdict": "pass"
+ },
+ "input": {
+  "input_code_matches_question": true,
+  "question_identical": true,
+  "constraints_expected": false,
+  "constraints_identical": true,
+  "verdict": "pass"
+ },
+ "settings": {
+  "problems": [],
+  "verdict": "pass"
+ },
+ "models": {
+  "lead_models": [
+   "claude-haiku-4-5-20251001"
+  ],
+  "registered_replay_agent": null,
+  "helpers": [
+   {
+    "name": "sub-1",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-2",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-3",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-4",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-5",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-6",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-7",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-8",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 5
+   },
+   {
+    "name": "sub-9",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-10",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 7
+   },
+   {
+    "name": "sub-11",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 21
+   },
+   {
+    "name": "sub-12",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-13",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 13
+   },
+   {
+    "name": "sub-14",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 6
+   },
+   {
+    "name": "sub-15",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 7
+   },
+   {
+    "name": "sub-16",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 7
+   },
+   {
+    "name": "sub-17",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 10
+   }
+  ],
+  "problems": [],
+  "verdict": "pass"
+ },
+ "completion": {
+  "server_completion_response": false,
+  "closing_line": null,
+  "orders_not_settled": {
+   "S13-IFR1~2qty2": "not_answered",
+   "S14~16lty": "not_answered",
+   "S1~1ectz": "not_answered",
+   "S4~ye3dt": "not_answered",
+   "S10-IFR1-PC1-SEP-BYPASS~18fxg": "not_answered",
+   "S10-IFR1-PC1-SEP-CONDITION~160qb": "not_answered",
+   "S10-IFR1-PC1-SEP-SYSTEM_LEVEL~1a5su": "not_answered",
+   "S13-IFR1-PC1-SEP-CONDITION~2f70g": "not_answered",
+   "S4-IFR1-PC1-SEP-SATISFY~tt8mb": "not_answered",
+   "S1-IFR1-PC1-SEP-BYPASS~20d98": "not_answered",
+   "S1-IFR1-PC1-SEP-SATISFY~u6ves": "not_answered",
+   "S4-IFR1-PC1-SEP-BYPASS~22wi4": "not_answered",
+   "S4-IFR1-PC1-SEP-CONDITION~1k0xb": "not_answered",
+   "S4-IFR1-PC1-SEP-SYSTEM_LEVEL~22tta": "not_answered",
+   "S1-IFR1-PC1-SEP-SYSTEM_LEVEL~12mq9": "not_answered",
+   "S1-PC1-SEP-BYPASS~1m8d7": "not_answered",
+   "S1-PC1-SEP-SYSTEM_LEVEL~7s4ya": "not_answered",
+   "S17-PC1-SEP-BYPASS~2bf1b": "not_answered",
+   "S17-PC1-SEP-SYSTEM_LEVEL~20ybc": "not_answered",
+   "S13-IFR1-TC1~2lbee": "not_answered",
+   "S13-TC1~218kr": "not_answered",
+   "S14-TC1~26785": "not_answered",
+   "S17-TC1~2llil": "not_answered",
+   "S1-IFR1-TC1~1kbdk": "not_answered",
+   "S14-IFR1-TC1~2b3bo": "not_answered",
+   "S17-TC2~1j26b": "not_answered",
+   "S4-IFR1-TC1~20p8g": "not_answered",
+   "S10-IFR1~6jkc6": "not_answered"
+  },
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": false,
+  "why_not": [
+   "no completion response from the server",
+   "28 orders not settled"
+  ],
+  "verdict": "violation"
+ }
+}

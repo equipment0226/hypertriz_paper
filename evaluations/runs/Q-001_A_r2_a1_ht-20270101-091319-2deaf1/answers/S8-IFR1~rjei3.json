@@ -1,0 +1,114 @@
+{
+ "scope_id": "S8-IFR1",
+ "components": [
+  {
+   "name": "직관부 배관",
+   "type": "TOOL",
+   "role": "기류를 완전히 발달된 상태로 만들어 곡관 입구의 속도 분포를 균일화",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "입자를 운반하고 곡관을 통과하는 매체; 속도 분포 특성이 이차 유동 악화도 결정",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "PRODUCT",
+   "role": "기류와 입자가 통과하는 주요 수송 경로; 원심력으로 인해 이차 순환 유동 형성",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ]
+  },
+  {
+   "name": "입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 곡관을 통과하며 운반되는 대상",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "직관부 배관",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "충분한 길이의 직관부는 기류를 완전히 발달시켜 속도 분포를 균일화하고, 부족한 길이는 불균일한 분포를 곡관으로 유입시킨다"
+  },
+  {
+   "subject": "기류",
+   "object": "곡관",
+   "effect": "MIXED",
+   "note": "균일한 속도 분포는 이차 순환 유동의 악화도를 최소화하지만, 원심력 자체는 필연적으로 외속도 > 내속도 차이를 유지하므로 완전한 균일화는 물리적으로 불가능"
+  },
+  {
+   "subject": "곡관",
+   "object": "입자",
+   "effect": "MIXED",
+   "note": "이차 순환 유동이 약할수록 입자의 외벽 쏠림이 줄어들어 침착 위험 감소, 하지만 외벽 근처 저속 영역 자체는 필연적으로 형성"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-IFR1-F1",
+   "subject": "직관부 배관",
+   "object": "기류",
+   "action": "기류를 완전히 발달된 상태로 만들어 속도 분포 균일화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "속도 분포의 비균일 지수",
+   "problem_link": "곡관 입구의 불균일한 속도 분포로부터 악화된 이차 유동으로 인한 침착 확대",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[유동 해석][조건부] 직관부에서 완전히 발달된 유동은 입구 길이 L_e ≈ 0.05·Re·d 이상에서 달성되며, 이 조건에서 입구의 불균일한 속도 분포가 완전히 소거된다"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F2",
+   "subject": "기류",
+   "object": "곡관",
+   "action": "곡관 내 이차 순환 유동의 악화도 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "이차 순환 유동 강도 및 외벽 저속 영역 크기",
+   "problem_link": "속도 분포 불균일성이 작을수록 이차 유동이 설계 기준에 가깝게 형성되어 외벽 침착 완화",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R57",
+    "ENV-S1-R62"
+   ],
+   "physics_basis": [
+    "[유동 해석][조건부] 곡관 입구의 속도 분포 불균일성이 작을수록, 곡관 내 딘 이차 유동이 설계 기준에 더 가깝게 형성되며, 외벽 저속 영역도 예측 가능한 범위에서 형성된다"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F3",
+   "subject": "곡관",
+   "object": "입자",
+   "action": "이차 순환 유동의 약화로 외벽 저속 영역 방향의 횡유동 약화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "입자의 외벽 방향 유도 강도",
+   "problem_link": "외벽 저속 영역으로 유도되는 입자 수 감소로 침착 기회 완화",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ],
+   "physics_basis": [
+    "[유체역학][필연] 딘 수 De = Re√(d/2R)가 작아질수록 이차 순환 유동 강도 약화, 외벽 방향 횡유동 감소로 입자 외벽 유도 약화"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

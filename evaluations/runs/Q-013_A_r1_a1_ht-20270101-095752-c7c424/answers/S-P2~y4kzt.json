@@ -1,0 +1,855 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "저가형 IoT 스마트 자전거 잠금장치",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 자전거 잠금장치",
+   "resource_type": "참고 시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거",
+   "resource_type": "위성 시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "말레이시아 자전거 이용자",
+   "resource_type": "사용자",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "IoT 기술",
+   "resource_type": "기술 자원",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "GPS 기술",
+   "resource_type": "기술 자원",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배터리 기술",
+   "resource_type": "기술 자원",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "잠금 메커니즘",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.1",
+   "parent_id": "R8",
+   "depth": 2,
+   "name": "모터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "전동 잠금 구현에 필수"
+  },
+  {
+   "resource_id": "R8.2",
+   "parent_id": "R8",
+   "depth": 2,
+   "name": "기어 및 동력전달",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "회전력 전달에 필수"
+  },
+  {
+   "resource_id": "R8.3",
+   "parent_id": "R8",
+   "depth": 2,
+   "name": "로킹 핀 또는 볼트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "기계적 고정에 필수"
+  },
+  {
+   "resource_id": "R8.4",
+   "parent_id": "R8",
+   "depth": 2,
+   "name": "기계적 강도 (재료 특성)",
+   "resource_type": "성질",
+   "basis": "inferred",
+   "condition": "500N 강도 요구"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "제어 전자부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.1",
+   "parent_id": "R9",
+   "depth": 2,
+   "name": "마이크로컨트롤러 (MCU)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "모든 제어에 필수"
+  },
+  {
+   "resource_id": "R9.2",
+   "parent_id": "R9",
+   "depth": 2,
+   "name": "센서 인터페이스 회로",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "탐퍼 감지에 필수"
+  },
+  {
+   "resource_id": "R9.3",
+   "parent_id": "R9",
+   "depth": 2,
+   "name": "전원 관리 IC",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "배터리 수명 최적화에 필수"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "GPS 수신 모듈",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "GPS 추적 기능에 필수"
+  },
+  {
+   "resource_id": "R10.1",
+   "parent_id": "R10",
+   "depth": 2,
+   "name": "GPS 칩셋",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "위성 신호 수신에 필수"
+  },
+  {
+   "resource_id": "R10.2",
+   "parent_id": "R10",
+   "depth": 2,
+   "name": "GPS 안테나",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "신호 수신 강도 확보에 필수"
+  },
+  {
+   "resource_id": "R10.3",
+   "parent_id": "R10",
+   "depth": 2,
+   "name": "신호 처리 회로",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "정확도 계산에 필수"
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "무선 통신 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "모바일 앱 연결에 필수"
+  },
+  {
+   "resource_id": "R11.1",
+   "parent_id": "R11",
+   "depth": 2,
+   "name": "Bluetooth/BLE 칩",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "모바일 제어 시 저가 선택지"
+  },
+  {
+   "resource_id": "R11.2",
+   "parent_id": "R11",
+   "depth": 2,
+   "name": "NB-IoT/2G 칩",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "GPS 데이터 서버 전송에 필수 여부 설계 단계에서 결정"
+  },
+  {
+   "resource_id": "R11.3",
+   "parent_id": "R11",
+   "depth": 2,
+   "name": "안테나",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "신호 송수신에 필수"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "배터리",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12.1",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "배터리 셀 (리튬 이온/LiPo)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "충방전 특성으로 30일 수명 구현"
+  },
+  {
+   "resource_id": "R12.2",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "충전 회로",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "안정적 충방전에 필수"
+  },
+  {
+   "resource_id": "R12.3",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "전력 관리 및 저전력 모드",
+   "resource_type": "기능",
+   "basis": "inferred",
+   "condition": "30일 수명 달성에 필수"
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "탐퍼 감지 센서",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13.1",
+   "parent_id": "R13",
+   "depth": 2,
+   "name": "기계식 스위치",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "제거 감지 방식 선택 시"
+  },
+  {
+   "resource_id": "R13.2",
+   "parent_id": "R13",
+   "depth": 2,
+   "name": "모션/가속도 센서",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "충격 감지 방식 선택 시"
+  },
+  {
+   "resource_id": "R13.3",
+   "parent_id": "R13",
+   "depth": 2,
+   "name": "신호 처리 알고리즘",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "2초 반응 시간 구현에 필수"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "외함",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14.1",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "외형 물질 (알루미늄/플라스틱)",
+   "resource_type": "재료",
+   "basis": "inferred",
+   "condition": "강도와 비용 트레이드오프: 저가 우선시 플라스틱"
+  },
+  {
+   "resource_id": "R14.2",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "방수 구조",
+   "resource_type": "설계",
+   "basis": "inferred",
+   "condition": "실외 사용 환경 고려"
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "소프트웨어 및 서비스",
+   "resource_type": "무형 자산",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15.1",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "펌웨어",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "모든 기능 제어에 필수"
+  },
+  {
+   "resource_id": "R15.2",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "모바일 앱",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "사용자 인터페이스 제공"
+  },
+  {
+   "resource_id": "R15.3",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "클라우드 서버 및 데이터 저장",
+   "resource_type": "인프라",
+   "basis": "inferred",
+   "condition": "GPS 기록 및 도난 알림 기능에 필수"
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "프레임",
+   "resource_type": "구조",
+   "basis": "inferred",
+   "condition": "잠금장치 부착 포인트"
+  },
+  {
+   "resource_id": "R16.1",
+   "parent_id": "R16",
+   "depth": 2,
+   "name": "부착 포인트",
+   "resource_type": "인터페이스",
+   "basis": "explicit",
+   "condition": "EU 또는 시드튜브 규격"
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "스마트폰 및 네트워크 접근",
+   "resource_type": "기기",
+   "basis": "inferred",
+   "condition": "IoT 제어에 필수"
+  },
+  {
+   "resource_id": "R17.1",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "모바일 앱 설치 환경",
+   "resource_type": "환경",
+   "basis": "explicit",
+   "condition": "iOS 또는 Android"
+  },
+  {
+   "resource_id": "R17.2",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "인터넷 연결",
+   "resource_type": "인프라",
+   "basis": "explicit",
+   "condition": "4G 또는 WiFi"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "구매 의사 및 예산 제약",
+   "resource_type": "경제 조건",
+   "basis": "explicit",
+   "condition": "78.2%가 RM399 이하 선호"
+  },
+  {
+   "resource_id": "R18.1",
+   "parent_id": "R18",
+   "depth": 2,
+   "name": "RM215 부품 원가 제약",
+   "resource_type": "재정 상한",
+   "basis": "explicit",
+   "condition": "목표값, 소매가 RM399와의 마진 필요"
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "센서 및 제어 기술",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19.1",
+   "parent_id": "R19",
+   "depth": 2,
+   "name": "센서 종류 및 신호 처리",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": "탐퍼, 모션, 기계식 스위치 등 선택"
+  },
+  {
+   "resource_id": "R19.2",
+   "parent_id": "R19",
+   "depth": 2,
+   "name": "저전력 제어 알고리즘",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": "30일 배터리 수명 구현에 필수"
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "무선 네트워크 기술",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20.1",
+   "parent_id": "R20",
+   "depth": 2,
+   "name": "BLE 또는 WiFi 기술",
+   "resource_type": "기술",
+   "basis": "conditional",
+   "condition": "근거리 제어용 저비용 선택"
+  },
+  {
+   "resource_id": "R20.2",
+   "parent_id": "R20",
+   "depth": 2,
+   "name": "NB-IoT 또는 2G/4G 기술",
+   "resource_type": "기술",
+   "basis": "conditional",
+   "condition": "원거리 GPS 데이터 전송용; 비용-성능 선택 단계"
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "GPS 하드웨어",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21.1",
+   "parent_id": "R21",
+   "depth": 2,
+   "name": "GPS 칩셋 (저가형)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: GPS 기술 구현에 필수; 저가 선택지 존재"
+  },
+  {
+   "resource_id": "R21.2",
+   "parent_id": "R21",
+   "depth": 2,
+   "name": "GPS 신호 수신 환경",
+   "resource_type": "환경",
+   "basis": "conditional",
+   "condition": "실외 환경에서만 신호 수신 가능; 실내/차고에서는 신호 약함"
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위치 데이터 처리",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22.1",
+   "parent_id": "R22",
+   "depth": 2,
+   "name": "위치 계산 알고리즘",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "GPS 정확도 10m 달성에 필수"
+  },
+  {
+   "resource_id": "R22.2",
+   "parent_id": "R22",
+   "depth": 2,
+   "name": "서버 기반 추적 시스템",
+   "resource_type": "인프라",
+   "basis": "inferred",
+   "condition": "도난 후 GPS 기록 저장 및 사용자 앱 표시에 필수"
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "배터리 하드웨어 및 선택",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R23.1",
+   "parent_id": "R23",
+   "depth": 2,
+   "name": "배터리 타입 (LiPo vs Li-ion) 및 용량 선택",
+   "resource_type": "부품 선택",
+   "basis": "inferred",
+   "condition": "에너지 밀도와 비용 트레이드오프: LiPo가 저가, 하지만 안정성 고려 필요"
+  },
+  {
+   "resource_id": "R23.2",
+   "parent_id": "R23",
+   "depth": 2,
+   "name": "DC-DC 컨버터 및 전력 변환",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "다중 전압 레일 필요 시; 저가 설계시 단일 레일 고려"
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "전력 관리 기술",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R24.1",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "저전력 모드 제어 (슬립/웨이크업)",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "30일 배터리 수명 구현에 필수; 주기적 GPS 수신 및 센서 체크 알고리즘"
+  },
+  {
+   "resource_id": "R24.2",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "충전 회로 및 전력 흐름 관리",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "안정적 전원 공급에 필수"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "저가형 IoT 스마트 자전거 잠금장치",
+   "key_problem": "부품 원가 RM215 미만이라는 제약하에서 5개 성능 목표(잠금 강도 500N, 배터리 30일, GPS 정확도 10m, 탐퍼 경보 2초, 총중량 500g)를 동시에 충족하기 어려움",
+   "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 외출 중에 부품 원가 RM215 미만이라는 제약을 유지하면서 도난 방지·GPS 추적·탐퍼 경보의 모든 기능을 동시에 요구 수준으로 제공하지 못하는 것을 스스로 제거한다. 그때 기능은 모두 요구 수준이고 원가는 목표 이내다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "사용자 기대 기능과 제품 제약의 관계",
+     "key_problem": "사용자는 도난 방지와 GPS 추적을 최우선으로 기대하지만, 저가 제약으로 모든 기능을 동시에 구현할 수 없을 가능성",
+     "ifr": "사용자 기대 기능이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거를 외출할 때 스마트폰에서 모니터링할 수 있는 기능을 유지하면서 기능 부족으로 도난을 방지하지 못하는 것을 스스로 제거한다. 그때 자전거는 안전하고 기능은 우선순위대로 제공된다.",
+     "resource_ids": [
+      "R4",
+      "R17",
+      "R18",
+      "R18.1"
+     ],
+     "operative_zone": "모바일 앱 인터페이스와 사용자 기대",
+     "operative_time": {
+      "before": "구매 전 기능 확인 및 설명서 검토",
+      "during": "실제 외출 중 자전거 모니터링",
+      "after": "도난 발생 후 GPS 추적 및 알림"
+     },
+     "co_workers": [
+      "저가 IoT 제품 설계 전문가",
+      "자전거 사용자 행동 및 보안 인식 연구자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "저가형 IoT 스마트 자전거 잠금장치 설계 제약",
+     "key_problem": "부품 원가 RM215 미만이면서 동시에 잠금 강도 500N, 배터리 30일, GPS 10m, 경보 2초, 무게 500g을 모두 충족하기 기술적으로 어려움. GPS와 배터리가 원가와 무게 구성에서 큰 비중을 차지함",
+     "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 외출 중에 강도 500N 이상의 기계적 보안과 GPS 10m 정확도 및 배터리 30일 수명을 유지하면서 부품 원가 RM215 미만, 총중량 500g 미만이라는 제약을 동시에 충족하지 못하는 것을 스스로 제거한다. 그때 각 부품은 저비용-고성능 선택으로 최적화되고, 필수 기능 우선화를 통해 제약을 내에 두게 된다.",
+     "resource_ids": [
+      "R1",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R18.1"
+     ],
+     "operative_zone": "자전거에 부착된 잠금장치 전체; 모바일 앱-서버 연결",
+     "operative_time": {
+      "before": "부품 선정 및 설계 단계; 프로토타입 비용 검증",
+      "during": "제조 및 판매; 일상적 사용 및 도난 발생 시",
+      "after": "도난 후 추적 및 회수; A/S 및 배터리 교체"
+     },
+     "co_workers": [
+      "저가 스마트락 설계 엔지니어",
+      "IoT 하드웨어 원가 분석 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "잠금 강도 500N 구현과 부품 비용의 트레이드오프",
+     "key_problem": "강도 500N을 저가 부품(예: 알루미늄 외형, 저사양 모터)으로 구현하려면 기계 설계 복잡도가 올라가거나 부품비가 올라갈 가능성",
+     "ifr": "잠금 메커니즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 시도 중에 500N 이상의 기계적 강도를 유지하면서 부품 원가를 초과하는 것을 스스로 제거한다. 그때 강도는 충분하고 원가는 최소다.",
+     "resource_ids": [
+      "R8",
+      "R8.1",
+      "R8.2",
+      "R8.3",
+      "R8.4",
+      "R14",
+      "R14.1"
+     ],
+     "operative_zone": "잠금 기구의 물리적 강도 부분 (로킹 핀, 모터, 기어, 외형 강도)",
+     "operative_time": {
+      "before": "부품 선정 및 기계 설계 단계",
+      "during": "도난 시도 중 접촉 및 파괴 시도",
+      "after": "도난 방지 확인"
+     },
+     "co_workers": [
+      "기계 설계 및 강도 분석 전문가",
+      "저가 금속 및 플라스틱 재료 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "GPS 정확도 10m과 배터리 30일 수명의 에너지 소비 트레이드오프",
+     "key_problem": "GPS 모듈이 10m 정확도 달성을 위해 주기적으로 신호를 수신해야 하는데, 이는 배터리를 빠르게 소모함. 배터리 용량을 늘리면 무게와 비용이 증가함",
+     "ifr": "GPS 수신 모듈이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 외출 중에 GPS 10m 정확도를 유지하면서 배터리 30일 수명을 달성하지 못하는 것을 스스로 제거한다. 그때 정확도와 수명은 모두 목표이고, 저전력 펌웨어 알고리즘과 최적 GPS 수신 주기로 두 목표를 동시에 만족한다.",
+     "resource_ids": [
+      "R10",
+      "R10.1",
+      "R10.2",
+      "R10.3",
+      "R12",
+      "R12.1",
+      "R12.3",
+      "R15.1",
+      "R21",
+      "R21.1",
+      "R22.1",
+      "R24.1"
+     ],
+     "operative_zone": "GPS 모듈의 신호 수신 및 배터리 전력 소비",
+     "operative_time": {
+      "before": "펌웨어 및 GPS 수신 알고리즘 설계 단계",
+      "during": "자전거 외출 중 주기적 위치 기록",
+      "after": "도난 발생 후 GPS 추적 기록 확인"
+     },
+     "co_workers": [
+      "저전력 GPS 펌웨어 설계 전문가",
+      "배터리 에너지 최적화 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "탐퍼 경보 2초 반응과 배터리 저전력의 트레이드오프",
+     "key_problem": "탐퍼 감지를 2초 이내에 반응시키려면 센서와 MCU가 항상 깨어있거나 빈번히 깨어나야 하는데, 이는 배터리 소모를 가속화함",
+     "ifr": "탐퍼 감지 센서 회로가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 외출 중에 2초 이내 반응을 유지하면서 배터리 소모를 최소화하지 못하는 것을 스스로 제거한다. 그때 반응 속도는 2초 이내이고 배터리 수명은 30일을 초과한다. 이를 위해 초저전력 웨이크-업 인터럽트 회로를 도입한다.",
+     "resource_ids": [
+      "R13",
+      "R13.1",
+      "R13.2",
+      "R13.3",
+      "R9.2",
+      "R12",
+      "R24.1"
+     ],
+     "operative_zone": "탐퍼 센서 회로와 전력 관리 회로 (특히 인터럽트 라인)",
+     "operative_time": {
+      "before": "회로 및 펌웨어 설계 단계",
+      "during": "외출 중 대기 상태",
+      "after": "도난 시도 감지 시 알림"
+     },
+     "co_workers": [
+      "저전력 마이크로컨트롤러 설계 전문가",
+      "센서 인터럽트 최적화 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "총중량 500g 유지와 배터리 용량 선택의 제약",
+     "key_problem": "배터리 용량을 늘려 30일 수명을 확보하려면 무게가 증가할 가능성. 또한 GPS 모듈, 무선 통신 모듈, 외형 강도 유지로 인한 누적 무게로 500g을 초과할 가능성",
+     "ifr": "부품 선정 및 조립이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 설계 단계에서 총중량 500g 미만을 유지하면서 부품 원가 RM215 미만이라는 제약을 동시에 만족하지 못하는 것을 스스로 제거한다. 그때 무게는 500g 미만이고 원가는 RM215 미만이다. 이를 위해 초경량 배터리, 소형 GPS 모듈, 경량 외형 소재(플라스틱) 선택으로 해결한다.",
+     "resource_ids": [
+      "R12",
+      "R12.1",
+      "R10",
+      "R10.1",
+      "R14",
+      "R14.1",
+      "R11",
+      "R11.1",
+      "R11.2"
+     ],
+     "operative_zone": "부품 선정 단계 및 최종 조립체 무게 검증",
+     "operative_time": {
+      "before": "부품 선정 및 설계",
+      "during": "제조 및 QC 검사",
+      "after": "사용자 휴대성 만족도"
+     },
+     "co_workers": [
+      "경량 설계 엔지니어",
+      "부품 선정 및 원가 분석 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "무선 통신 기술 선택 (BLE vs 셀룰러)",
+   "key_problem": "GPS 데이터를 서버로 전송하기 위해 셀룰러(NB-IoT/2G/4G) 모듈을 추가하면 부품 원가와 무게가 크게 증가함. BLE 만으로는 원거리 서버 연결이 불가능",
+   "ifr": "무선 통신 모듈이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, GPS 기록을 저장하는 동안 부품 원가 RM215를 유지하면서 원거리 서버 연결 기능을 제공하지 못하는 것을 스스로 제거한다. 그때 근처에서는 BLE로 제어하고, 원거리 GPS 추적은 자전거 내부 저장소에 기록 후 WiFi/4G 근처에서만 동기화하거나, 저가형 NB-IoT 모듈 또는 LoRaWAN을 선택한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "무선 통신 기술 선택 (근거리 vs 원거리)",
+     "key_problem": "BLE만으로는 원거리 서버 전송이 불가능하고, 셀룰러 추가는 원가 증가. WiFi 기반 위치 정보 (스마트폰 기반) 활용 가능성 검토",
+     "ifr": "무선 통신 기술 선택이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 추적 중에 부품 원가 RM215를 유지하면서 GPS 또는 WiFi 위치 정보를 서버로 전송하지 못하는 것을 스스로 제거한다. 그때 근거리는 BLE, 원거리는 WiFi 또는 저가 셀룰러로 이원화하여 원가를 최적화한다.",
+     "resource_ids": [
+      "R11",
+      "R11.1",
+      "R11.2",
+      "R11.3",
+      "R20",
+      "R20.1",
+      "R20.2"
+     ],
+     "operative_zone": "무선 통신 모듈 선택 및 네트워크 연결 방식",
+     "operative_time": {
+      "before": "기술 검토 및 프로토타입 단계",
+      "during": "필드 테스트 및 도난 시 추적",
+      "after": "GPS 기록 저장 및 사용자 앱 표시"
+     },
+     "co_workers": [
+      "IoT 통신 프로토콜 설계 전문가",
+      "저가 셀룰러 모듈 선택 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "GPS 정확도 대안 기술 (위성 GPS vs WiFi/기지국 기반 위치 추정)",
+   "key_problem": "전용 GPS 모듈과 안테나는 비용(USD 30~50)과 에너지 소비가 크다. 스마트폰의 위치 정보(WiFi/기지국 기반 위치, Google Location Services 등)를 활용하면 비용 절감 가능",
+   "ifr": "위치 추정 기술 선택이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 후 자전거 추적 중에 부품 원가 RM215를 유지하면서 GPS 10m 정확도를 달성하지 못하는 것을 스스로 제거한다. 그때 비용은 절감되고, 정확도는 WiFi/기지국 기반 위치 추정(수십 m 수준)과 서버 기반 마지막 알려진 위치 + 사용자 스마트폰 근처 검색(BLE) 조합으로 실용 수준 달성한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "위치 추정 기술 선택: 위성 GPS vs WiFi/기지국 vs 스마트폰 연동",
+     "key_problem": "GPS 모듈 제거 시 부품 원가는 크게 절감되지만 정확도 저하. 스마트폰 위치 정보 활용으로 부품비 절감과 정확도 트레이드오프",
+     "ifr": "위치 추정 기술이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 추적 중에 부품 원가 RM215를 유지하면서 도난 자전거의 위치를 추정 가능 수준으로 제공하지 못하는 것을 스스로 제거한다. 그때 기본 설계는 스마트폰 위치(WiFi/기지국) + 탈취 방지 블루투스 신호로 하고, 프리미엄 버전에만 GPS 모듈 추가하여 비용 최적화와 기능 차별화를 동시에 달성한다.",
+     "resource_ids": [
+      "R10",
+      "R10.1",
+      "R10.2",
+      "R11.1",
+      "R17",
+      "R17.2",
+      "R21",
+      "R22.1",
+      "R22.2"
+     ],
+     "operative_zone": "위치 파악 방식 선택 및 서버 백엔드 설계",
+     "operative_time": {
+      "before": "기술 검토 및 설계 방향 결정",
+      "during": "도난 후 자전거 추적",
+      "after": "회수율 평가 및 사용자 만족도"
+     },
+     "co_workers": [
+      "무선 위치 추정 기술 전문가",
+      "스마트폰 위치 API 연동 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "기본/프리미엄 모듈화 설계 (2-버전 전략)",
+   "key_problem": "모든 요구사항을 RM215에서 충족할 수 없으므로, 기본 버전(BLE + WiFi 위치 추정)과 프리미엄 버전(GPS + NB-IoT)로 분리하여 비용-기능 스펙트럼 제공",
+   "ifr": "모듈화된 설계 접근이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기본/프리미엄 두 가지 구성 옵션에서 기본 버전은 RM215 이내, 프리미엄 버전은 RM350~400으로 설정하면서 모든 사용자의 요구를 충족하지 못하는 것을 스스로 제거한다. 그때 기본 모델은 저가층의 도난 방지 기본 요구를 만족하고, 프리미엄 모델은 GPS 추적이 필요한 고가층 사용자 요구를 만족한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "기본/프리미엄 2-버전 전략",
+     "key_problem": "모든 기능을 RM215에서 구현 불가능. 비용-기능 선택지를 제공함으로써 시장 세분화 및 고객 만족도 향상",
+     "ifr": "모듈화된 설계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 판매 단계에서 저가층과 프리미엄층 모두의 도난 방지 요구를 만족하면서 RM215 단일 설계 제약에서 벗어나는 것을 스스로 제거한다. 그때 기본 버전은 RM215 이내, 프리미엄 버전은 RM350 이하로 두 세그먼트 모두 수익성 있는 판매를 달성한다.",
+     "resource_ids": [
+      "R1",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R18.1"
+     ],
+     "operative_zone": "제품 설계 및 판매 전략",
+     "operative_time": {
+      "before": "시장 조사 및 제품 라인업 결정",
+      "during": "기본/프리미엄 두 모델 동시 판매",
+      "after": "판매량 및 고객 만족도 평가"
+     },
+     "co_workers": [
+      "IoT 제품 포트폴리오 관리 전문가",
+      "시장 세분화 및 가격 책정 전략가"
+     ]
+    }
+   ]
+  }
+ ]
+}

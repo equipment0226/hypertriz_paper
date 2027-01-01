@@ -1,0 +1,273 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기를 통한 트랙터 동력전달계",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력급 트랙터 엔진",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "습식 클러치 1세트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "파워시프트 변속기의 구성 요소"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "습식 클러치 2세트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "파워시프트 변속기의 2세트 결합·분리 방식 구조"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "변속 제어 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "클러치 결합·분리를 제어하는 필수 요소"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "동력전달 기어",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "엔진에서 로터리·쟁기로 동력을 전달하는 기구학적 요소"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "엔진 동력 300마력",
+   "resource_type": "에너지",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "엔진 회전수 변화",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": "부하 변동에 따른 엔진의 동적 특성"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터리 소비 동력(70-80%)",
+   "resource_type": "에너지",
+   "basis": "explicit",
+   "condition": "로터리 경운 시"
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터리 부하 변동(±25%)",
+   "resource_type": "힘",
+   "basis": "explicit",
+   "condition": "밭 조건 변화에 따른 부하 변동률"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "쟁기 부하 변동(±20%)",
+   "resource_type": "힘",
+   "basis": "explicit",
+   "condition": "밭 토양 조건에 따른 부하 변동률"
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "밭의 부하 변동",
+   "resource_type": "외부환경",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "클러치 결합·분리 빈도",
+   "resource_type": "작용",
+   "basis": "inferred",
+   "condition": "부하 변동에 따른 파워시프트 변속기의 제어 빈도"
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "동력 손실",
+   "resource_type": "성능지표",
+   "basis": "explicit",
+   "condition": "클러치 결합·분리 과정에서의 에너지 손실 5-10%"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "작업 속도 변동",
+   "resource_type": "성능지표",
+   "basis": "explicit",
+   "condition": "로터리·쟁기 부하 변동에 따른 ±10-15% 변동"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "로터리 및 쟁기 작업 중 부하 변동에 따른 작업 속도 불안정",
+   "key_problem": "로터리 및 쟁기 작업 중 부하 변동으로 인한 작업 속도 불안정",
+   "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동 ±25% (로터리) 및 ±20% (쟁기) 환경에서 동력전달 기능을 유지하면서 작업 속도 변동을 ±5% 이내로 스스로 제한한다. 그때 로터리와 쟁기의 작업 속도는 부하 변동에도 불구하고 안정적으로 유지된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리 부하 변동과 변속기 출력 속도의 관계",
+     "key_problem": "로터리 부하 변동 ±25%로 인한 작업 속도 변동 ±10-15%",
+     "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리 부하 변동 감지 후 변속 명령 실행까지의 응답 시간을 최소화하면서 로터리 출력 속도를 ±5% 이내로 제한한다. 그때 로터리 부하가 변해도 변속기 출력 속도는 일정하게 유지된다",
+     "resource_ids": [
+      "R2",
+      "R4",
+      "R8",
+      "R12",
+      "R13",
+      "R18"
+     ],
+     "operative_zone": "로터리 부하 변동이 변속기 출력에 미치는 경로",
+     "operative_time": {
+      "before": "로터리 부하 변동 시작 전",
+      "during": "로터리 부하가 변동 중일 때",
+      "after": "작업 속도가 안정화된 후"
+     },
+     "co_workers": [
+      "농업 트랙터 로터리 부하 특성 전문가",
+      "변속기 응답 특성 설계자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "쟁기 부하 변동과 변속기 출력 속도의 관계",
+     "key_problem": "쟁기 부하 변동 ±20%로 인한 작업 속도 변동 ±10-15%",
+     "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 쟁기 부하 변동 특성(±20%)에 맞춰 제어 응답 시간을 설정하면서 쟁기 출력 속도를 ±5% 이내로 제한한다. 그때 쟁기 부하가 변해도 작업 속도는 일정하게 유지된다",
+     "resource_ids": [
+      "R2",
+      "R5",
+      "R8",
+      "R9",
+      "R14",
+      "R18"
+     ],
+     "operative_zone": "쟁기 부하 변동이 변속기 출력에 미치는 경로",
+     "operative_time": {
+      "before": "쟁기 부하 변동 시작 전",
+      "during": "쟁기 부하가 변동 중일 때",
+      "after": "작업 속도가 안정화된 후"
+     },
+     "co_workers": [
+      "농업용 쟁기 설계 전문가",
+      "변속 응답 특성 설계자"
+     ]
+    },
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "엔진 회전수 변화와 파워시프트 변속기 출력 속도",
+     "key_problem": "엔진 회전수 변화에 따라 변속기 출력 속도가 함께 변동할 가능성",
+     "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 엔진 회전수 변화를 감지한 후 변속기 기어비를 조정하면서 출력 속도를 일정하게 스스로 유지한다. 그때 엔진 회전수가 변해도 로터리·쟁기의 작업 속도는 변하지 않는다",
+     "resource_ids": [
+      "R3",
+      "R8",
+      "R11",
+      "R13",
+      "R14",
+      "R18"
+     ],
+     "operative_zone": "엔진 회전수 신호 수신부터 변속기 제어까지",
+     "operative_time": {
+      "before": "엔진 회전수가 변하기 전",
+      "during": "엔진 회전수 변화가 일어나는 동안",
+      "after": "변속기 기어비 조정 후"
+     },
+     "co_workers": [
+      "농업용 트랙터 엔진 제어 전문가",
+      "피드백 제어 알고리즘 설계자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "로터리와 쟁기의 부하 변동 특성 차이 처리",
+     "key_problem": "로터리 부하 ±25%와 쟁기 부하 ±20%의 서로 다른 변동 특성에 동일 제어로 대응하기 어려움",
+     "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 현재 작동 모드(로터리/쟁기)를 인식하여 부하 변동 특성에 맞춘 제어 파라미터를 스스로 선택한다. 그때 로터리와 쟁기 작업 모두에서 작업 속도 변동이 ±5% 이내로 제한된다",
+     "resource_ids": [
+      "R2",
+      "R4",
+      "R5",
+      "R8",
+      "R13",
+      "R14"
+     ],
+     "operative_zone": "변속 제어 시스템의 작동 모드 선택 및 파라미터 적용 영역",
+     "operative_time": {
+      "before": "작업 모드 변경 전",
+      "during": "현재 작업 모드에서 부하 변동 처리 중",
+      "after": "작업 완료 또는 모드 변경 후"
+     },
+     "co_workers": [
+      "농업 기계 운전 패턴 분석 전문가",
+      "적응형 제어 알고리즘 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

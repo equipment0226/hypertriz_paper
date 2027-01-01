@@ -1,0 +1,31 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    10,
+    15
+   ],
+   "reason": "연마를 다단계로 구성(1단계: 깊은 접촉으로 오염물 제거 → 2단계: 얕은 접촉으로 거칠기 조정)하면, 절삭 깊이를 단계별로 차등 적용하여 두 목표를 달성한다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    22,
+    28,
+    24
+   ],
+   "reason": "적응형 연마 기술(고속 또는 특수 휠)을 적용하거나 윤활-냉각 시스템을 강화하여, 동일 절삭 깊이에서도 오염물을 효율적으로 제거하면서 거칠기를 제어한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    1,
+    28
+   ],
+   "reason": "오염물을 연마 전에 미리 제거하는 선세정 공정을 추가하거나, 연마 휠 특성을 변경하면 모순이 불필요해진다."
+  }
+ ]
+}

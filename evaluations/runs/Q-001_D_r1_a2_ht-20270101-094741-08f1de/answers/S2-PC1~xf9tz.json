@@ -1,0 +1,23 @@
+{
+ "pc_id": "S2-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    9,
+    10
+   ],
+   "reason": "초기 운전 단계에서는 높은 송풍 동력으로 처리량 확보, 안정 단계에서는 동력을 제어하여 침식을 방지한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    17,
+    2,
+    3
+   ],
+   "reason": "송풍 동력은 유지하면서 곡관 형상 개선이나 가이드 설치로 기류 분포를 최적화하여 외측 고속 흐름의 에너지를 분산시킨다."
+  }
+ ]
+}

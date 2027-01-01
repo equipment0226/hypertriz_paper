@@ -1,0 +1,13 @@
+{
+ "pc_id": "S3-PC1",
+ "selections": [
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    4,
+    3
+   ],
+   "reason": "임펠러 전체 구조는 에너지 소비를 최소화하되, 국부적으로 특정 영역(날개 형태, 설치 위치)에서 선택적으로 혼합 강도를 높이면, 설계 제약 내에서 온도 균일성과 에너지 효율을 동시에 충족한다."
+  }
+ ]
+}

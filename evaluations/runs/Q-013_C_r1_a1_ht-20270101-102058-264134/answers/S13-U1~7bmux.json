@@ -1,0 +1,22 @@
+{
+ "unique_id": "S13-U1",
+ "generalized_function": "GPS 칩의 초기 고정 방식을 주차 정상 상태와 도난 감지 상태 간 동적으로 선택",
+ "cases": [
+  {
+   "leading_area": "드론 기술",
+   "title": "드론 GPS 모듈의 초기화 모드 자동 선택",
+   "transferred_feature": "전원 켜진 직후는 Cold start(완전 초기화, 30-60초), 이후는 Warm/Hot start(5-10초)로 자동 전환",
+   "adaptation_note": "드론은 비행 시작 전 GPS 고정 필수이나, 자전거는 저주기 주차 기록 중 Warm/Hot start만 선택(15-20mW), 도난 감지 후 고정확도 필요 시에만 Cold start 고려. ephemeris 데이터 주기적 갱신 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차 GPS",
+   "title": "차량 GPS 칩의 부팅 모드 및 절전 모드 병행",
+   "transferred_feature": "정상 주차 중 저전력 모드(Warm start), 네비게이션 필요 시 Cold start로 전환",
+   "adaptation_note": "자동차는 주행 전 수초 GPS 고정 허용이나, 자전거는 주차 중 30일 배터리 수명 요구이므로 저주기 기록에서 Warm/Hot start만 사용. 말레이시아 온도(25-30°C)에서 칩셋 저전력 특성 검증 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "배터리 30일 수명(원래 목표) → Cold start 제한으로 저주기 기록 중 에너지 소비 15-20% 감소 가정",
+ "obstacle": "GPS 칩셋 펌웨어의 모드 선택 제어 인터페이스 지원 여부와 ephemeris 데이터 만료 주기 관리"
+}

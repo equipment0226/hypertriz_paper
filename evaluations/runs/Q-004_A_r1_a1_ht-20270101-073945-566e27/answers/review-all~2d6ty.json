@@ -1,0 +1,256 @@
+{
+ "families": [
+  {
+   "principle": "윤활유 특성 변경으로 자동 점도 조절",
+   "lead": "E2",
+   "same": [
+    "E1"
+   ],
+   "options": []
+  },
+  {
+   "principle": "냉각 시스템 강화로 온도 제어",
+   "lead": "E3",
+   "same": [
+    "E62"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부위별 점도 구분으로 응답성과 토크 양립",
+   "lead": "E4",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기계식 부하 감지로 즉시 자동 조절",
+   "lead": "E5",
+   "same": [
+    "E6"
+   ],
+   "options": []
+  },
+  {
+   "principle": "센서 기반 부하 감지로 신호 확보",
+   "lead": "E7",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 패턴 분석과 선제 제어 로직",
+   "lead": "E12",
+   "same": [
+    "E13",
+    "E14"
+   ],
+   "options": []
+  },
+  {
+   "principle": "신호 필터 설계 또는 경로 최적화",
+   "lead": "E15",
+   "same": [
+    "E16",
+    "E17",
+    "E18",
+    "E19"
+   ],
+   "options": []
+  },
+  {
+   "principle": "누산기 추가 또는 제어 채널 확장",
+   "lead": "E20",
+   "same": [
+    "E21",
+    "E22"
+   ],
+   "options": []
+  },
+  {
+   "principle": "마찰판 소재 또는 구조 변경으로 특성 개선",
+   "lead": "E23",
+   "same": [
+    "E24"
+   ],
+   "options": []
+  },
+  {
+   "principle": "설계 기준 동적화로 제어 유연성 확보",
+   "lead": "E25",
+   "same": [
+    "E26"
+   ],
+   "options": []
+  },
+  {
+   "principle": "터보 차저로 토크 여유 확보",
+   "lead": "E27",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "제어 밸브 응답 속도 향상",
+   "lead": "E28",
+   "same": [
+    "E29",
+    "E30",
+    "E31"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 정보로 선제 제어",
+   "lead": "E32",
+   "same": [
+    "E33",
+    "E34",
+    "E35"
+   ],
+   "options": []
+  },
+  {
+   "principle": "스로틀 선행 조정으로 RPM 강하 완화",
+   "lead": "E36",
+   "same": [
+    "E37",
+    "E38",
+    "E39",
+    "E40",
+    "E41"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 급증 에너지 흡수·방출",
+   "lead": "E42",
+   "same": [
+    "E43",
+    "E44"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 기반 자동 깊이 조절",
+   "lead": "E45",
+   "same": [
+    "E46",
+    "E47",
+    "E48",
+    "E49",
+    "E50"
+   ],
+   "options": []
+  },
+  {
+   "principle": "토크 센서 피드백으로 동력 손실 최소화",
+   "lead": "E51",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "제어 신호 특성을 부하 단계별로 동적 변화",
+   "lead": "E52",
+   "same": [
+    "E53",
+    "E54",
+    "E55",
+    "E56"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 신호 구조화 또는 물리 현상 활용",
+   "lead": "E57",
+   "same": [
+    "E58",
+    "E59",
+    "E60",
+    "E61"
+   ],
+   "options": []
+  },
+  {
+   "principle": "저마찰 코팅으로 토크 부하 감소",
+   "lead": "E10",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 변동 주파수 정합으로 공진 회피",
+   "lead": "E11",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "마찰판 및 냉각 특성 강화",
+   "lead": "E63",
+   "same": [
+    "E64"
+   ],
+   "options": []
+  },
+  {
+   "principle": "센서 추가로 제어 정밀도 향상",
+   "lead": "E65",
+   "same": [
+    "E68"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 변동 속도 기반 선제 제어",
+   "lead": "E66",
+   "same": [
+    "E69"
+   ],
+   "options": []
+  },
+  {
+   "principle": "작업 조건별 제어 모드 자동 선택",
+   "lead": "E67",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "엔진-클러치 동시 제어 조율",
+   "lead": "E70",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 감지 신호 시스템 선택적 활성화",
+   "lead": "E71",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 변동 수준을 단계별로 분류",
+   "lead": "E72",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "작업 기구를 공간 구조화로 부하 완화",
+   "lead": "E73",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "로터리 날 형태 변경으로 토크 부하 완화",
+   "lead": "E74",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 신호를 엔진 제어부에 직접 전달",
+   "lead": "E75",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "제어 밸브를 사전 준비 상태로 설정",
+   "lead": "E76",
+   "same": [],
+   "options": []
+  }
+ ]
+}

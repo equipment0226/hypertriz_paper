@@ -1,0 +1,289 @@
+{
+ "parts": [
+  {
+   "child_id": "S4-IFR1-U2-C1",
+   "has": [
+    "부하 변동 속도·노이즈 수준을 실시간 판별하고 필터 파라미터 선택",
+    "Look-up table 기반 필터 차수·차단주파수 동적 설정",
+    "필터 계수를 1-5ms 구간에 걸쳐 점진적 변경으로 신호 연속성 보장"
+   ]
+  },
+  {
+   "child_id": "S6-U1-C1",
+   "has": [
+    "부하 변동 특성(로터리 ±25% 1-3초 vs 쟁기 ±20%)에 따른 dead-band 동적 임계값 설정",
+    "출력 속도 편차로 기어비 조정 필요 조건 판별",
+    "기어 변속 직전 현재 로터리 속도와의 state matching으로 과도 응답 억제"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "냉각 펌프(AC모터 1.5마력), 냉각 코어(케이스 내 클러치 판 주변 설치)",
+    "RTD 온도 센서로 냉각액 35-45°C 피드백 제어",
+    "변속 신호 빈도 모니터링(100ms 주기)으로 냉각 펌프 인버터 주파수 동적 제어"
+   ]
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "has": [
+    "로컬 MCU-1(습식 클러치 1세트 감압)·MCU-2(2세트 증압)와 각 로컬 센서(압력±5%, 온도±2°C)",
+    "PID 피드백 제어로 20-50ms 주기 소레노이드 밸브 PWM 출력",
+    "MCU-1과 MCU-2의 출력 신호 비교·CRC 검증·상한선/하한선 판정 투표 로직",
+    "기어 변속 직전 MCU-2 목표압력을 MCU-1 실제압력으로 초기화하는 상태 정합"
+   ]
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "has": [
+    "2세트 습식 클러치 유기계 마찰재 대신 복합 세라믹(불화바륨·유리섬유) 300~350개 판 교체",
+    "냉각 코어·펌프·열교환기·냉각액 설치로 슬립 중 최대 130°C를 50-60°C로 억제",
+    "ISO VG 46 광유 대신 ISO VG 50~68 합성유(PAO/에스테르, VI 150 이상) 교체",
+    "유압 라인 필터 교체 주기 500시간 → 250시간, 유압 펄스 흡수기 추가"
+   ]
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "has": [
+    "모터(배터리 구동 20-30kW), 슈퍼캐패시터(50-100F 350-400V), 플라이휠(회전관성 5-10 kg·m²)을 주행축에 토크 결합 기구로 병렬 연결",
+    "슈퍼캐패시터(<10ms 초단기), 배터리·모터(<50ms 중단기), 플라이휠(100-200ms 장기) 계층적 에너지 공급 알고리즘",
+    "부하 판별 ECU가 필요 로터리 동력 계산 후 주행 동력 부족 시 보조 동력 기동"
+   ]
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S2-IFR1-U3-C1",
+   "has": []
+  },
+  {
+   "child_id": "S4-IFR1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S2-IFR1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U9-C1",
+   "has": []
+  },
+  {
+   "child_id": "S2-IFR1-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S3-U3-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S7-IFR1-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "has": []
+  },
+  {
+   "child_id": "S7-IFR1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-U5-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U8-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-U3-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-IFR1-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "has": []
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-IFR1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S7-U2-C1",
+   "has": []
+  },
+  {
+   "child_id": "S3-IFR1-U1-C1",
+   "has": []
+  },
+  {
+   "child_id": "S7-U3-C1",
+   "has": []
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "has": []
+  },
+  {
+   "child_id": "S6-U4-C1",
+   "has": []
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S4-IFR1-U2-C2",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "동적 필터 파라미터 선택 대신 신뢰성 우선(강한 필터)·반응성 우선(약한 필터) 두 경로를 하드웨어 병렬로 구현, CPU 부하 없이 두 특성을 동시 유지할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C3",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "2×3 look-up table 대신 토크 변화율 기반 3단계 상태 구분으로 필터링 단순화, 계산 복잡도 감소 필요할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C4",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S4-IFR1-U2-C5",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "연속 주기 신호 처리 대신 부하 변동 감지 시만 처리하는 이벤트 기반 모드, CPU 부하 또는 전력 절감 필요할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C6",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "필터 파라미터 동적 조절 대신 토크 1차 변화율 임계값 초과 시 즉시 변속 명령, 거짓 신호 억제보다 응답 속도 우선할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C7",
+   "closest": "S1-U6-C1",
+   "verdict": "move",
+   "difference": "유압 펄스 흡수기 하드웨어 대신 디지털 신호 처리 알고리즘으로 유압 댐핑 구현, 초기 비용 절감 및 소프트웨어 갱신 유연성 필요할 때 선택"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C8",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "동적 필터 파라미터 선택 대신 고속·저속 2개 필터 채널 병렬 구성, 하드웨어 병렬화로 응답 속도 향상 필요할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C9",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "시간 영역 부하 변동 속도·노이즈 판별 대신 주파수 분석(FFT)으로 부하 변동 주파수 특성 분석, 주기성 강한 부하에서 정확도 향상 가능할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C10",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "단일 동적 필터 대신 저차 필터(초기 검출)와 고차 필터(확인) 2단계 결합, 거짓 신호 억제 강화 필요할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C11",
+   "closest": "S7-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": "필터 파라미터로 거짓 신호 억제 대신 다중 센서 신호 교차 검증, 센서 신뢰도 향상 필요할 때 선택"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C12",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S4-IFR1-U2-C13",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "stay",
+   "difference": "고정 A/D 샘플링 주기 대신 토크 센서 최고 주파수 분석으로 최적 샘플링 주기 설정, 정확도와 CPU 부하 균형 필요할 때 유리"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C14",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S4-IFR1-U2-C15",
+   "closest": "S4-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C2",
+   "closest": "S6-U1-C1",
+   "verdict": "stay",
+   "difference": "고정 dead-band 임계값 대신 부하 변동 속도·강도에 따라 동적 조정, 로터리(빠른 변동)와 쟁기(느린 변동) 동시 최적화 필요할 때 유리"
+  },
+  {
+   "child_id": "S6-U1-C3",
+   "closest": "S6-U2-C1",
+   "verdict": "move",
+   "difference": "dead-band 기반 기어비 조정 필요 조건 판별 대신 부하 변동 주기에 선제 동기화, 주기적 부하 변동 대응 속도 향상 필요할 때 선택"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C2",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "펌프 주파수 동적 제어로 냉각액 온도 조절 대신 냉각액 자체를 가열/냉각, 광범위 온도 환경(저온 기동)에서 안정성 필요할 때 유리"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C3",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "냉각 펌프 인버터 동적 제어 대신 냉각 용량 증대 또는 합성유 적용, 설계 단순화 및 제어 알고리즘 복잡도 감소 필요할 때 유리"
+  },
+  {
+   "child_id": "S3-U1-C2",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": "배터리·모터·슈퍼캐패시터·플라이휠 계층적 구조 대신 에어 스프링·축압기 에너지 축적, 저비용·간단한 구조 필요할 때 유리"
+  },
+  {
+   "child_id": "S3-U1-C3",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": "에너지 저장장치를 주행축에 연결 대신 로터리 축 또는 변속기 출력축에 직접 연결, 로터리 동력 버퍼링 또는 변속기 부하 완화 목표에 따라 선택"
+  }
+ ]
+}

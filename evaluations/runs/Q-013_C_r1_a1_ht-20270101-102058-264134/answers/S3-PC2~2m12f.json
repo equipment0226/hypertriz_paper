@@ -1,0 +1,12 @@
+{
+ "pc_id": "S3-PC2",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3
+   ],
+   "reason": "기본 GPS와 MCU는 저가 부품으로 원가 RM215 미만을 달성하고, 정확도 10m과 2초 응답이 필수적인 구간에서만 신호 처리 알고리즘 최적화(칼만 필터, AGPS 등) 또는 선택적 부품 업그레이드를 적용하여, 기능 요구에 따라 저가와 고성능 요구를 구별하여 충족한다."
+  }
+ ]
+}

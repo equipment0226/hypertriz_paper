@@ -1,0 +1,110 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "항침식 코팅",
+   "type": "TOOL",
+   "role": "입자의 충돌 에너지를 탄성·소성 변형으로 흡수하거나 산란시켜 기질에 전달되는 에너지 감소",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [ENV-S1-R37][재료][추론] 항침식 코팅의 탄성 계수(Young's modulus)와 두께; 에너지 흡수 계수 = ½ × (재료 강도)² / (탄성 계수)"
+   ]
+  },
+  {
+   "name": "곡관 벽",
+   "type": "TOOL",
+   "role": "입자를 수용하면서 이송 기능을 유지하지만 충돌로 인한 침식 대상",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R15",
+    "[ENV-S1-R15][표면][필연] 코팅된 표면의 초기 거칠기; 부드러운 표면(Ra < 1.6μm)일수록 침식 초기 단계 완화"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "곡관을 통과하면서 벽과 충돌하여 침식 에너지 전달",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R47"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "항침식 코팅",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "충돌하는 입자의 운동 에너지의 일부를 코팅에 의해 흡수하여 기질에 전달되는 에너지 감소"
+  },
+  {
+   "subject": "항침식 코팅",
+   "object": "곡관 벽",
+   "effect": "USEFUL",
+   "note": "벽을 덮어 입자의 직접 충돌을 차단하고 침식 확대 방지"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관 벽",
+   "effect": "HARMFUL",
+   "note": "높은 운동 에너지로 벽 표면을 충돌시켜 침식 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "항침식 코팅",
+   "object": "석탄 입자",
+   "action": "충돌 에너지 흡수 및 산란",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "기질로 전달되는 에너지 비율",
+   "problem_link": "코팅 두께가 불충분하면 입자 충돌 에너지의 과도한 부분이 기질로 전달되어 침식 심화",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [재료][필연] 코팅된 표면의 에너지 흡수: 입자 충돌 에너지의 일부는 코팅에 의해 탄성·소성 변형으로 흡수되고, 나머지만 기질로 전달된다(조건: 코팅이 완전하고 기질과 접착력 우수); 흡수율 = 1 - (E_transmit / E_impact)"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [재료][필연] 코팅된 표면의 에너지 흡수: 입자 충돌 에너지의 일부는 코팅에 의해 탄성·소성 변형으로 흡수되고, 나머지만 기질로 전달된다(조건: 코팅이 완전하고 기질과 접착력 우수); 흡수율 = 1 - (E_transmit / E_impact)"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "석탄 입자",
+   "object": "곡관 벽",
+   "action": "입자 충돌로 인한 침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "벽의 두께 및 표면 거칠기",
+   "problem_link": "곡관 벽의 재질 강도가 약하거나 항침식 코팅이 없으면 입자 충돌로 쉽게 침식되어 누적 손상 발생",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R47",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "항침식 코팅",
+   "object": "곡관 벽",
+   "action": "벽의 침식 방어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "벽이 노출되는 침식 위험도",
+   "problem_link": "코팅 두께가 불충분하거나 완전성이 결여되면 기질 벽이 부분적으로 노출되어 침식 가속",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [ENV-S1-R37][코팅][조건부] 코팅과 기질의 접착력(adhesion strength); 접착력이 약하면 코팅이 조기에 벗겨질 가능성",
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [ENV-S1-R37][코팅][조건부] 코팅의 내구성(수명); 코팅 종류와 운전 조건에 따라 결정(예: 경질 코팅은 3-5년 수명)"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R37: 선택적 구현 요소, 코팅이 있으면 존재] [표면][추론] 초기 표면 거칠기와 침식 속도: 부드러운 초기 표면 → 초기 단계 침식 완화; 하지만 침식 진행되면 거칠기 증가 → 응력 집중 → 침식 가속"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

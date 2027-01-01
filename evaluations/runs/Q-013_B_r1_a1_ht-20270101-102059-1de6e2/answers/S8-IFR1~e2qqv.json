@@ -1,0 +1,121 @@
+{
+ "scope_id": "S8-IFR1",
+ "components": [
+  {
+   "name": "단말 제어부",
+   "type": "TOOL",
+   "role": "(조건부) 상태를 읽어 추적 시작을 정하고 위치를 남긴다",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R69"
+   ]
+  },
+  {
+   "name": "가속도 센서",
+   "type": "TOOL",
+   "role": "(조건부) 이동 진동을 알린다",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R61"
+   ]
+  },
+  {
+   "name": "잠금 상태 검출부",
+   "type": "TOOL",
+   "role": "고리 닫힘 상태를 알린다",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "이동 행적",
+   "type": "PRODUCT",
+   "role": "기록되어야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R69"
+   ]
+  },
+  {
+   "name": "주인",
+   "type": "SUPERSYSTEM",
+   "role": "알림을 보고 추적을 명령한다",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "가속도 센서",
+   "object": "단말 제어부",
+   "effect": "MIXED",
+   "note": "이동 단서이지만 정상 접촉도 섞인다"
+  },
+  {
+   "subject": "주인",
+   "object": "단말 제어부",
+   "effect": "NEUTRAL",
+   "note": "명령이 늦으면 초기 행적이 빈다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-IFR1-F1",
+   "subject": "단말 제어부",
+   "object": "이동 행적",
+   "action": "초기 위치를 남긴다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "첫 기록 시각",
+   "problem_link": "명령 전 행적 공백",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R69"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-IFR1-F2",
+   "subject": "가속도 센서",
+   "object": "단말 제어부",
+   "action": "이동을 알린다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "도난 판정 시점",
+   "problem_link": "추적 시작 지연",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R61"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-IFR1-F3",
+   "subject": "잠금 상태 검출부",
+   "object": "단말 제어부",
+   "action": "잠금 상태를 알린다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "정상 이용 구분",
+   "problem_link": "오판 억제",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-IFR1-TR1",
+   "target_component": "잠금 상태 검출부",
+   "function_id": "S8-IFR1-F3",
+   "rule": "C",
+   "reason": "주인 전화의 근접 여부를 단말 제어부가 알 수 있다면 정상 이용 구분의 일부를 대신할 수 있으나 절단 후 상태를 가르는 데는 한계가 있다.",
+   "replacement_component": "단말 제어부",
+   "uses_resources": [
+    "ENV-S1-R55"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "로터리·쟁기에 동력 공급",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 감지 및 변속 신호 생성, 클러치 압력 제어로 변속기 출력 속도 조정",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][제어][추론] 변속 제어 시스템의 부하 감지·신호 처리·클러치 제어의 응답 지연시간"
+   ]
+  },
+  {
+   "name": "변속기",
+   "type": "TOOL",
+   "role": "엔진 회전수 변화에 맞춰 로터리·쟁기에 전달하는 속도 조정",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "부하를 발생시키며 작업 수행",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][동력전달][필연] 로터리 부하 변동의 속도 특성"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "부하를 발생시키며 작업 수행",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][동력전달][필연] 쟁기 부하 변동의 속도 특성"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "로터리 부하 변동이 엔진 회전수 변화를 유발하여 작업 속도 불안정의 직접 원인"
+  },
+  {
+   "subject": "쟁기",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "쟁기 부하 변동이 엔진 회전수 변화를 유발하여 작업 속도 불안정의 직접 원인"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "변속기",
+   "effect": "USEFUL",
+   "note": "변속기 출력 속도를 조정하여 로터리·쟁기의 작업 속도 안정화 시도"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "엔진",
+   "effect": "MIXED",
+   "note": "엔진 회전수 변화에 부분적으로 대응하여 제어 효과를 제공하나 응답 지연으로 불충분"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "변속 제어 시스템",
+   "object": "변속기",
+   "action": "부하 변동에 대응하여 변속기 출력 속도 조정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "출력 속도 안정성",
+   "problem_link": "작업 속도 안정화 필요",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R11",
+    "ENV-S1-R13",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[제어][추론] 부하 변동으로 인한 엔진 회전수 변화를 감지한 후 변속 제어 신호를 생성하고 클러치를 제어하기까지 지연"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "로터리",
+   "object": "엔진",
+   "action": "부하 토크 변화로 인한 엔진 회전수 변화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전수",
+   "problem_link": "작업 속도 불안정의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[동력전달][필연] 로터리의 부하 토크 T_load↑ → 엔진의 토크 평형에서 회전수 ω↓"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "쟁기",
+   "object": "엔진",
+   "action": "부하 토크 변화로 인한 엔진 회전수 변화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전수",
+   "problem_link": "작업 속도 불안정의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[동력전달][필연] 쟁기의 부하 토크 T_load↑ → 엔진의 토크 평형에서 회전수 ω↓"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "변속 제어 시스템",
+   "object": "엔진",
+   "action": "부하 변동에 따른 엔진 회전수 변화에 변속 신호로 부분적 대응",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "회전수 안정성",
+   "problem_link": "엔진 회전수 변화에 부분적 동기화",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[제어][추론] 센서 지연 + 신호 처리 지연 + 클러치 응답 지연으로 인한 총 응답 지연"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

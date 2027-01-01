@@ -1,0 +1,180 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "절삭 공구",
+   "type": "TOOL",
+   "role": "절삭력 및 절삭 진동 야기",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R21"
+   ]
+  },
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "절삭 및 변형의 대상",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "5052 알루미늄 합금 부품"
+   ]
+  },
+  {
+   "name": "고정구",
+   "type": "TOOL",
+   "role": "부품을 고정하고 고정구-부품 인터페이스의 강성·댐핑 특성으로 시스템 동특성 결정",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)",
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  },
+  {
+   "name": "기계 구조",
+   "type": "SUPERSYSTEM",
+   "role": "전체 시스템의 강성·감쇠 특성 결정",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R29",
+    "5축 머시닝센터"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭 공구",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "절삭력으로 인한 소재 제거(USEFUL)와 절삭 진동으로 인한 변형 야기(HARMFUL)가 동시 발생"
+  },
+  {
+   "subject": "절삭 공구",
+   "object": "고정구",
+   "effect": "MIXED",
+   "note": "절삭 진동 주파수 결정 및 고정구에 진동 전달"
+  },
+  {
+   "subject": "고정구",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "부품 고정 및 변형 제한, 고정구-부품 인터페이스의 강성·감쇠 특성으로 시스템 동특성 결정"
+  },
+  {
+   "subject": "기계 구조",
+   "object": "고정구-부품 시스템",
+   "effect": "USEFUL",
+   "note": "전체 기계 구조의 강성·감쇠가 시스템의 자연 주파수 및 공진 특성에 영향"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "절삭력으로 소재 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "소재 제거량",
+   "problem_link": "부품을 변형 없이 가공하기 위해 필요한 주기능",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": [
+    "절삭력 = k (비절삭력) × a (절삭 면적)"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "절삭 진동으로 인한 변형 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 변형량",
+   "problem_link": "절삭 진동 공진으로 인한 변형 급증",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R12",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": [
+    "절삭 진동 주파수와 고정구-부품 시스템의 자연 주파수 일치 시 공진 발생"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F3",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "절삭력으로 인한 변형 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 변형량",
+   "problem_link": "절삭력으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R12",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F4",
+   "subject": "고정구",
+   "object": "부품",
+   "action": "부품 고정하여 변형 제한",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부품 고정도",
+   "problem_link": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)",
+    "ENV-S1-R20",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F5",
+   "subject": "고정구",
+   "object": "부품",
+   "action": "인터페이스 강성으로 자연 주파수 상향",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "자연 주파수",
+   "problem_link": "고정구-부품 시스템의 자연 주파수 상향으로 절삭 진동 주파수와의 불일치 유도 (공진 회피)",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)",
+    "ENV-S1-R28",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "f_natural = 1/2π √(k/m); 부품 고정구 강성(k) ↑ → 자연 주파수 ↑"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F6",
+   "subject": "고정구",
+   "object": "부품",
+   "action": "인터페이스 댐핑으로 감쇠 증대",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "진동 감쇠 비율",
+   "problem_link": "고정구-부품 시스템의 감쇠 증대로 공진 시 변위 진폭 제어",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술",
+    "ENV-S1-R29",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "X_max = F_cut / (2 × m × ω × ζ); 감쇠 비율 ζ ↑ → 공진 시 진폭 X_max ↓"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-IFR1-U3",
+ "generalized_function": "설계 정보 흐름을 중간 단계 제거로 직접 연결하여 변환 시간 단축",
+ "cases": [
+  {
+   "leading_area": "3D 프린팅 자동화",
+   "title": "3D 프린팅 소프트웨어의 CAD-파라미터 직접 변환",
+   "transferred_feature": "설계 파일→제조 파라미터 자동 직접 변환",
+   "adaptation_note": "CAM 소프트웨어에 부품 기하학적 특성별 최적 고정 방식 룩업테이블 통합, 부품 CAD 입력시 최적 기술 자동 선택",
+   "source": ""
+  },
+  {
+   "leading_area": "제조 MES 시스템",
+   "title": "MES의 제품 스펙-공정 자동 매핑",
+   "transferred_feature": "설계 정보→제조 계획 자동 결정",
+   "adaptation_note": "항공 박벽 부품 기하학적 특성(불규칙도, 벽 두께) 자동 분석 알고리즘 개발, 최적 고정 조건 데이터베이스 구축",
+   "source": ""
+  }
+ ],
+ "goal_change": "부품당 설정 시간 25분→5분(가정), 정밀도 향상은 CAM 소프트웨어 정확도에만 의존",
+ "obstacle": "다양한 부품 형상별 최적 고정 조건 룩업테이블 구축·검증"
+}

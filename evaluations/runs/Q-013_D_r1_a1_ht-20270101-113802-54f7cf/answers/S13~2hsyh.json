@@ -1,0 +1,209 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "위성 신호 수신으로 현재 위치 초기화",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][명시] GPS 수신 모듈; 조건: 10m 정확도 필요",
+    "[ENV-S1-R37][GPS 기술][조건부] GNSS 저전력 모드 및 다중 위성 시스템 (GPS, GLONASS, Galileo): 신호 탐색 (Acquisition) vs 신호 추적 (Tracking) 모드의 에너지 차이"
+   ]
+  },
+  {
+   "name": "배터리 셀",
+   "type": "TOOL",
+   "role": "시스템 전원 공급 및 30일 에너지 저장",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][추론] 배터리 셀; 조건: 30일 수명 목표 달성 필수"
+   ]
+  },
+  {
+   "name": "펌웨어 (동적 주기 조절)",
+   "type": "TOOL",
+   "role": "GPS 주기를 주차중 저주기와 도난후 고주기 사이에서 동적 조절",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][명시] 펌웨어; 조건: 저전력 알고리즘",
+    "[ENV-S1-R39][펌웨어][필연] 동적 GPS 주기 조절 알고리즘: 주차중 저주기 (6시간) 및 도난 감지후 고주기 (1분) 자동 전환"
+   ]
+  },
+  {
+   "name": "도난 감지 센서",
+   "type": "TOOL",
+   "role": "도난 상태를 감지하여 펌웨어에 신호 전송으로 GPS 고주기 전환 촉발",
+   "resource_basis": [
+    "[주차 vs 이동 판별][조건부] 동적 주기 전환 알고리즘의 신뢰도: 도난 감지 센서의 오동작시 불필요한 고주기 전환 발생"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "GPS 위치가 기록되고 추적되는 대상",
+   "resource_basis": [
+    "자전거",
+    "기존 자전거 잠금장치"
+   ]
+  },
+  {
+   "name": "클라우드 저장소",
+   "type": "SUPERSYSTEM",
+   "role": "기록된 위치 데이터를 저장하고 추적을 관리",
+   "resource_basis": [
+    "GPS 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "배터리 셀",
+   "effect": "HARMFUL",
+   "note": "GPS 신호 탐색 및 추적 과정에서 25-30mW 소비하여 배터리 에너지 급속 소비 야기"
+  },
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "위성 신호로 초기 위치를 수신하여 자전거 위치 기록 및 추적의 기초 제공"
+  },
+  {
+   "subject": "펌웨어 (동적 주기 조절)",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "주차중 저주기와 도난후 고주기 사이 자동 전환으로 GPS 수신 에너지 절감"
+  },
+  {
+   "subject": "펌웨어 (동적 주기 조절)",
+   "object": "배터리 셀",
+   "effect": "USEFUL",
+   "note": "저주기 기록으로 GPS 수신 횟수를 줄여 배터리 30일 수명 달성 가능"
+  },
+  {
+   "subject": "도난 감지 센서",
+   "object": "펌웨어 (동적 주기 조절)",
+   "effect": "MIXED",
+   "note": "정상적으로는 도난 신호 전송으로 고주기 전환을 촉발(USEFUL)하지만, 오동작시 불필요한 고주기 전환으로 배터리 과다 소비(HARMFUL)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "action": "위성 신호 수신으로 현재 위치 초기화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치 좌표 (위도, 경도, 정확도)",
+   "problem_link": "GPS 정확도 10m 이내 요구 충족 필요",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "자전거"
+   ],
+   "physics_basis": [
+    "[GPS 에너지][필연] u-blox MAX-8M 기준 GPS 수신 에너지: Cold start (30-60초, 25-30mW) vs Warm start (5-10초, 15-20mW) vs Hot start (1-2초, 10mW)"
+   ]
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "GPS 수신 모듈",
+   "object": "배터리 셀",
+   "action": "에너지 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 에너지 소비량 (mW/day)",
+   "problem_link": "GPS 주기 증가로 배터리 소비 증가 → 30일 수명 달성 불가능",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "펌웨어 (동적 주기 조절)",
+   "object": "GPS 수신 모듈",
+   "action": "GPS 수신 주기의 동적 조절 및 모드 전환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 수신 주기 (저주기 6시간 → 고주기 1분 자동 전환)",
+   "problem_link": "주차중 저주기로 배터리 절감, 도난후 고주기로 정확도 확보를 위한 동적 전환",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R37",
+    "[ENV-S1-R39][펌웨어][필연] 동적 GPS 주기 조절 알고리즘: 주차중 저주기 (6시간) 및 도난 감지후 고주기 (1분) 자동 전환"
+   ],
+   "physics_basis": [
+    "[위치 정확도][조건부] GPS 정확도와 주기: 항상 수신시 5-10m (정확도) vs 1시간 주기 기록시 20-30m (누적 오차)"
+   ]
+  },
+  {
+   "function_id": "S13-F4",
+   "subject": "펌웨어 (동적 주기 조절)",
+   "object": "배터리 셀",
+   "action": "배터리 에너지 소비 최소화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "배터리 일일 에너지 소비량 (1.2-1.5A/day → 목표 이하)",
+   "problem_link": "저주기 기록으로 GPS 수신 횟수를 줄여 배터리 30일 수명 달성",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R11",
+    "[ENV-S1-R39][펌웨어][필연] 동적 GPS 주기 조절 알고리즘: 주차중 저주기 (6시간) 및 도난 감지후 고주기 (1분) 자동 전환"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F5",
+   "subject": "도난 감지 센서",
+   "object": "펌웨어 (동적 주기 조절)",
+   "action": "도난 상태를 감지하여 고주기 전환 신호 전송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 수신 주기 전환 신호",
+   "problem_link": "도난 감지 후 GPS 고주기 기록으로 정밀 추적 필요",
+   "resource_basis": [
+    "[주차 vs 이동 판별][조건부] 동적 주기 전환 알고리즘의 신뢰도: 도난 감지 센서의 오동작시 불필요한 고주기 전환 발생"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S13-TR1",
+   "target_component": "펌웨어 (동적 주기 조절)",
+   "function_id": "S13-F3",
+   "rule": "A",
+   "reason": "펌웨어의 동적 조절 기능이 제거되면 GPS 주기가 고정되어 배터리 30일과 정확도 10m을 동시에 충족할 수 없으므로 필수 기능; 제거 불가능",
+   "replacement_component": "",
+   "uses_resources": []
+  },
+  {
+   "candidate_id": "S13-TR2",
+   "target_component": "GPS 수신 모듈",
+   "function_id": "S13-F1",
+   "rule": "B",
+   "reason": "BASIC 기능(S13-F1)을 수행하므로 제거 불가능",
+   "replacement_component": "",
+   "uses_resources": []
+  },
+  {
+   "candidate_id": "S13-TR3",
+   "target_component": "도난 감지 센서",
+   "function_id": "S13-F5",
+   "rule": "B",
+   "reason": "펌웨어가 GPS 신호의 급격한 변화 (고속 이동 등) 또는 위치 패턴의 비정상적 변화를 자동으로 분석하여 도난을 감지할 수 있다면, 별도의 도난 감지 센서를 제거해도 도난 감지 기능을 유지하고 센서 오동작으로 인한 불필요한 고주기 전환 및 배터리 과다 소비를 방지할 수 있다.",
+   "replacement_component": "펌웨어 (동적 주기 조절)",
+   "uses_resources": [
+    "[주차 vs 이동 판별][조건부] 동적 주기 전환 알고리즘의 신뢰도"
+   ]
+  }
+ ]
+}

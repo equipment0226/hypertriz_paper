@@ -1,0 +1,138 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "정상 주차 중 저주기 GPS 기록 및 도난 감지 후 고주기 기록으로 위치 추적",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "펌웨어(동적 GPS 주기 조절)",
+   "type": "TOOL",
+   "role": "주차/도난 상태 판별 및 GPS 수신 주기 자동 조절",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "배터리 셀",
+   "type": "TOOL",
+   "role": "GPS 수신에 필요한 전력 공급, 30일 이상 운영 목표",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "위치 기록 및 추적 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "클라우드 저장소",
+   "type": "SUPERSYSTEM",
+   "role": "위치 데이터 기록 및 관리",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "배터리 셀",
+   "effect": "HARMFUL",
+   "note": "GPS 수신이 고전력 소비(약 1.2-1.5A/day)로 배터리 30일 목표 달성 어려움"
+  },
+  {
+   "subject": "펌웨어(동적 GPS 주기 조절)",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "주차/도난 상태에 따라 GPS 주기를 저주기(6시간)에서 고주기(1분)로 자동 전환하여 배터리와 정확도 최적화"
+  },
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "effect": "MIXED",
+   "note": "고주기 수신으로 정확도 향상(5-10m), 저주기는 누적 오차 증가(20-30m)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "action": "주기적 위치 기록 및 추적",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치 정확도 및 기록 주기",
+   "problem_link": "GPS 정확도 10m 이내 유지 및 배터리 30일 수명 동시 달성",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[GPS 에너지][필연] u-blox MAX-8M 기준 GPS 수신 에너지: Cold start (30-60초, 25-30mW) vs Warm start (5-10초, 15-20mW) vs Hot start (1-2초, 10mW); 초기 고정 시간 단축으로 에너지 절감"
+   ]
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "펌웨어(동적 GPS 주기 조절)",
+   "object": "GPS 수신 모듈",
+   "action": "GPS 주기 동적 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 수신 주기 및 배터리 소비",
+   "problem_link": "정상 주차 중 저주기로 배터리 절감 및 도난 감지 후 고주기로 정밀 추적",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[위치 정확도][조건부] GPS 정확도와 주기: 항상 수신시 5-10m (정확도) vs 1시간 주기 기록시 20-30m (누적 오차); 자전거 최대 속도 8.3 m/s → 1시간 변화는 30km 이상 불가능"
+   ]
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "GPS 수신 모듈",
+   "object": "배터리 셀",
+   "action": "고전력 소비",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 방전 속도",
+   "problem_link": "GPS 수신으로 인한 높은 전력 소비(약 1.2-1.5A/day)로 배터리 30일 목표 달성 어려움",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[GPS 에너지][필연] u-blox MAX-8M 기준 GPS 수신 에너지: Cold start (30-60초, 25-30mW) vs Warm start (5-10초, 15-20mW) vs Hot start (1-2초, 10mW)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S13-TR1",
+   "target_component": "GPS 수신 모듈",
+   "function_id": "S13-F3",
+   "rule": "D",
+   "reason": "상용 GPS 칩셋의 저전력 모드(Acquisition vs Tracking 모드 분리)를 활용하거나 GNSS 다중 위성 시스템(GPS, GLONASS, Galileo)을 동시 수신하여 신호 탐색 시간 단축 및 전력 소비 감소",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R37",
+    "[GPS 기술][조건부] GNSS 저전력 모드 및 다중 위성 시스템 (GPS, GLONASS, Galileo): 신호 탐색 (Acquisition) vs 신호 추적 (Tracking) 모드의 에너지 차이"
+   ]
+  },
+  {
+   "candidate_id": "S13-TR2",
+   "target_component": "펌웨어(동적 GPS 주기 조절)",
+   "function_id": "S13-F2",
+   "rule": "C",
+   "reason": "펌웨어 대신 IMU(가속도계) 또는 휠 인코더 기반 주행 거리 추정 알고리즘으로 주차/이동 상태 판별을 강화하여 불필요한 고주기 GPS 전환 감소 및 GPS 수신 횟수 절감",
+   "replacement_component": "",
+   "uses_resources": []
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "저가형 IoT 스마트 자전거 잠금장치",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 자전거 잠금장치",
+   "resource_type": "기계 장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거",
+   "resource_type": "기계 시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "말레이시아 자전거 이용자",
+   "resource_type": "인간 요소",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "IoT 기술",
+   "resource_type": "기술 체계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "GPS 기술",
+   "resource_type": "기술 체계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배터리 기술",
+   "resource_type": "기술 체계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공공장소 환경",
+   "resource_type": "상위 시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "기계 잠금 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "500N 이상 차단력 필요"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "전자 제어부",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "저가 MCU 기반"
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "GPS 수신 모듈",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "10m 정확도 필요"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "배터리 셀",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "30일 이상 지속 필요"
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "무선 통신 모듈",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "NB-IoT, LTE-M 또는 저전력 통신"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "탐퍼 센서",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "2초 이내 감지 및 알림 필요"
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "케이싱 및 외부 구조",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "방수, 500g 미만"
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "펌웨어",
+   "resource_type": "소프트웨어",
+   "basis": "explicit",
+   "condition": "저전력 알고리즘"
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "모바일 애플리케이션",
+   "resource_type": "소프트웨어",
+   "basis": "explicit",
+   "condition": "iOS/Android 지원"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "기계식 자물쇠",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "자전거 프레임",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "부착 구조",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "자전거 모델별 부착 포인트 차이"
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "휠",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "사용자 (소유자/운영자)",
+   "resource_type": "역할",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "원격 모니터링 기능",
+   "resource_type": "기능/서비스",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "데이터 저장 및 연결",
+   "resource_type": "기능/서비스",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R25",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위성 신호 수신",
+   "resource_type": "신호",
+   "basis": "conditional",
+   "condition": "신호 가용 지역 의존"
+  },
+  {
+   "resource_id": "R26",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위치 계산 알고리즘",
+   "resource_type": "알고리즘",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R27",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "배터리 화학",
+   "resource_type": "소재",
+   "basis": "explicit",
+   "condition": "Li-ion/Zn-Air 저가 옵션"
+  },
+  {
+   "resource_id": "R28",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "전력 관리 회로",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R29",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "햇빛과 강우 환경",
+   "resource_type": "환경 조건",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R30",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "이동통신 네트워크",
+   "resource_type": "인프라",
+   "basis": "conditional",
+   "condition": "지역별 커버리지 차이"
+  },
+  {
+   "resource_id": "R31",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "도난 위협",
+   "resource_type": "외부 요소",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "저가형 IoT 스마트 자전거 잠금장치",
+   "key_problem": "기존 자전거 잠금장치의 도난 후 GPS 추적 기능 부재",
+   "ifr": "저가형 IoT 스마트 자전거 잠금장치는, 부품 원가 RM215 및 총중량 500g 제약을 유지하면서, 자전거가 공공장소에 주차된 동안 기본 도난 방지 기능(500N 이상 기계 강도)을 확보하면서 도난 후 GPS 추적이 불가능한 상태를 스스로 제거한다. 그때 자전거는 물리적으로 보호되고 동시에 항상 위치가 추적되며, 탐퍼 감지는 2초 이내에 사용자에게 알려진다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "자전거와 공공장소의 도난 환경",
+     "key_problem": "공공장소의 도난 위협에 대한 물리적 차단과 동시에 GPS 추적이 불가능한 상태",
+     "ifr": "자전거가 주차된 공공장소는, 환경을 복잡하게 만들지 않고 유해한 영향 없이, 주차된 동안 자전거 점유 상태를 유지하면서 도난 위협에 대해 스스로 방어한다. 그때 자전거는 물리적으로 움직이지 못하면서 동시에 위치가 지속적으로 기록되고 추적된다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R8",
+      "R9",
+      "R11",
+      "R31"
+     ],
+     "operative_zone": "자전거가 주차된 공공장소 구역",
+     "operative_time": {
+      "before": "주차 전 위치 선정 및 기기 활성화",
+      "during": "자전거 주차 상태 유지 중",
+      "after": "도난 발생 및 추적 요청 후"
+     },
+     "co_workers": [
+      "자전거 도난 방지 시스템 설계자",
+      "공공장소 보안 인프라 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "저가형 IoT 스마트 자전거 잠금장치",
+     "key_problem": "부품 원가 RM215, 총중량 500g 제약 하에서 500N 기계 강도, 30일 배터리, 10m GPS 정확도, 2초 경보 동시 충족의 어려움",
+     "ifr": "저가형 IoT 스마트 자전거 잠금장치는, 설계의 복잡도를 불가피한 수준으로 제한하고 유해한 구현을 피하면서, 자전거 주차 상태에서 기본 차단 기능(500N 이상)을 안정적으로 유지하면서 도난 후 위치 추적이 불가능한 상태를 스스로 제거한다. 그때 자전거는 물리적으로 보호되고, 사용자는 항상 위치를 알 수 있으며, 도난 감지는 즉각적으로 알려진다.",
+     "resource_ids": [
+      "R1",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17"
+     ],
+     "operative_zone": "잠금장치 전체 (물리 부품과 전자 부품, 소프트웨어)",
+     "operative_time": {
+      "before": "자전거 주차 전 점검 및 활성화",
+      "during": "자전거 주차 상태 유지 중",
+      "after": "도난 감지 및 GPS 추적 단계"
+     },
+     "co_workers": [
+      "저가형 IoT 하드웨어 엔지니어",
+      "자물쇠 기계 강도 설계자",
+      "저전력 배터리 최적화 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "기계 잠금 강도와 전자 모듈의 부피/무게 트레이드오프",
+     "key_problem": "500N 강도를 위한 기계 구조는 무게를 증가시키고, GPS/배터리/통신 모듈의 부피를 제약하여 기능 저하 가능성",
+     "ifr": "기계 잠금 기구는, 케이싱과 전자부 배치를 불가피한 범위로 제한하고 구조적 단점을 유발하지 않으면서, 주차 상태에서 500N 이상의 차단력을 일관되게 유지하면서 전자부(GPS, 배터리, 통신 모듈)의 기능이 부피 제약으로 저하되는 것을 스스로 제거한다. 그때 기계부는 최소 부피로 최대 강도를 제공하고, 전자부는 모든 필수 기능을 완전하게 수행한다.",
+     "resource_ids": [
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R15",
+      "R28"
+     ],
+     "operative_zone": "케이싱 내 부품 배치와 기계 강도부",
+     "operative_time": {
+      "before": "설계 단계에서 부품 선정",
+      "during": "사용 중 기계 강도 유지",
+      "after": "부하 테스트 및 내구성 검증"
+     },
+     "co_workers": [
+      "기계 강도 및 재료 설계자",
+      "소형 케이싱 구조 최적화 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "사용자의 자전거 주차 및 앱 활성화 경계",
+   "key_problem": "사용자가 앱을 통해 모니터링을 올바르게 활성화하지 않으면 GPS 추적과 도난 감지가 불가능할 가능성",
+   "ifr": "모바일 애플리케이션은, 사용자의 추가 설정을 과도하게 요구하지 않으면서, 자전거 주차 시 앱을 통한 자동 활성화 상태를 명확하게 유지하면서 사용자 설정 누락으로 인한 모니터링 불가능 상태를 스스로 제거한다. 그때 앱은 간단한 터치로 모든 모니터링 기능이 즉시 활성화되고, 활성화 여부가 명확하게 표시되며 사용자에게 확인된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "사용자와 모바일 앱의 상호작용 (활성화) 경계",
+     "key_problem": "사용자가 앱에서 모니터링 기능을 제대로 활성화하지 않아 GPS 기록과 도난 감지 기능이 작동하지 않을 가능성",
+     "ifr": "모바일 애플리케이션은, 인터페이스를 과도하게 복잡하지 않으면서, 주차 시에 사용자가 쉽게 활성화할 수 있는 단순한 방식을 제공하면서 사용자의 설정 누락 또는 오류로 인한 모니터링 기능 비활성화를 스스로 제거한다. 그때 앱은 한 번의 터치로 모든 모니터링이 시작되고, 상태가 명확하게 화면에 표시되며, 설정 확인 알림이 즉시 전달된다.",
+     "resource_ids": [
+      "R4",
+      "R17",
+      "R23",
+      "R24"
+     ],
+     "operative_zone": "모바일 앱 인터페이스와 사용자의 상호작용 포인트",
+     "operative_time": {
+      "before": "주차 전 앱 확인",
+      "during": "주차 중 모니터링 유지",
+      "after": "도난 감지 시 사용자 알림"
+     },
+     "co_workers": [
+      "모바일 앱 UX/UI 디자이너",
+      "사용자 경험 및 교육 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "탐퍼 센서와 즉시 알림 기능의 경계",
+   "key_problem": "도난 시도 감지부터 사용자 알림까지 2초 이내 완료가 네트워크 지연과 배터리 소진의 영향을 받을 가능성",
+   "ifr": "탐퍼 센서는, 알림 시스템의 복잡도를 제한하고 네트워크 의존성을 최소화하면서, 도난 시도 감지부터 사용자 알림까지 2초 이내의 응답 시간을 일관되게 유지하면서 신호 지연 또는 배터리 부족으로 인한 알림 불가능 상태를 스스로 제거한다. 그때 센서는 물리적 움직임을 즉시 감지하고, 알림은 네트워크 상태와 무관하게 2초 이내에 사용자 기기에 도달한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "탐퍼 센서와 즉시 알림 기능",
+     "key_problem": "도난 감지 2초, 알림 전달 2초를 동시에 충족하면서 배터리를 30일 이상 유지하는 것의 어려움",
+     "ifr": "탐퍼 센서는, 알림 프로토콜을 불필요하게 복잡하지 않으면서, 도난 감지부터 사용자에게 알림이 도달하기까지 2초 이내의 총 응답 시간을 보장하면서 네트워크 지연이나 배터리 부족으로 인한 알림 실패를 스스로 제거한다. 그때 센서는 물리적 진동이나 이동을 즉각 감지하고, 로컬 알람과 원격 알림이 동시에 작동하며, 사용자는 2초 이내에 앱에서 도난 감지 알림을 받는다.",
+     "resource_ids": [
+      "R14",
+      "R10",
+      "R13",
+      "R23",
+      "R12"
+     ],
+     "operative_zone": "센서 감지부터 사용자의 모바일 기기까지의 알림 채널",
+     "operative_time": {
+      "before": "정상 주차 상태 모니터링",
+      "during": "도난 시도 감지 순간",
+      "after": "사용자 알림 수신 및 확인"
+     },
+     "co_workers": [
+      "센서 응답성 및 신호 처리 엔지니어",
+      "실시간 알림 시스템 및 네트워크 설계자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "GPS 모듈과 위치 기록/추적 기능의 경계",
+   "key_problem": "GPS 정확도 10m 유지와 30일 배터리 지속이라는 상충 요구: GPS 주기가 짧으면 정확도는 높지만 배터리 소진, 길면 배터리 절감이지만 정확도 저하 가능성",
+   "ifr": "GPS 수신 모듈은, 위치 기록 알고리즘을 불필요하게 복잡하지 않으면서, 주차 중과 도난 후 모두에서 10m 이내의 위치 정확도를 유지하면서 저전력 모드에서 정확도가 떨어지거나 배터리 수명이 단축되는 상태를 스스로 제거한다. 그때 주차 중에는 저주기 GPS 기록으로 배터리를 절감하고, 도난 감지 후에는 자동으로 고주기 기록으로 전환하여 정확한 추적을 수행한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "GPS 수신 모듈과 위치 기록 알고리즘",
+     "key_problem": "GPS 정확도 10m 이내 요구와 30일 배터리 지속 요구의 동시 충족: 주기적 GPS 수신은 배터리 소비의 주요 원인",
+     "ifr": "GPS 수신 모듈은, 위치 기록 방식을 과도하게 복잡하지 않으면서, 정상 주차 중과 도난 감지 후 모두에서 10m 이내의 위치 정확도를 일관되게 유지하면서 저전력 모드에서의 정확도 저하나 배터리 부족을 스스로 제거한다. 그때 주차 상태에서는 GPS 주기를 최소화하여 배터리를 절감하고, 도난 감지 신호를 받으면 즉시 고주기 기록으로 전환하여 자전거를 정밀 추적한다.",
+     "resource_ids": [
+      "R11",
+      "R25",
+      "R26",
+      "R12",
+      "R28",
+      "R16"
+     ],
+     "operative_zone": "GPS 신호 수신부터 클라우드 저장소까지의 위치 기록 채널",
+     "operative_time": {
+      "before": "주차 시작 시 GPS 초기화",
+      "during": "주차 중 저주기 GPS 기록 (에너지 절감)",
+      "after": "도난 감지 후 고주기 GPS 기록 (정밀 추적)"
+     },
+     "co_workers": [
+      "GPS 칩셋 저전력 최적화 엔지니어",
+      "적응형 위치 추적 알고리즘 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

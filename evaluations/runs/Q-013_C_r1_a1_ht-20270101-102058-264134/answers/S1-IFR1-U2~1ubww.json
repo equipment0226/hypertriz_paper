@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-IFR1-U2",
+ "generalized_function": "LoRaWAN/NB-IoT 등 저전력 프로토콜 내 절전 스케줄링 기능으로 GPS 수신 주기와 센서 모니터링을 자동 조절",
+ "cases": [
+  {
+   "leading_area": "IoT 저전력 광역 네트워크",
+   "title": "LoRaWAN Class B/C의 프로토콜 수준 절전 모드",
+   "transferred_feature": "프로토콜 내 class A(저전력, 높은 지연) / class B(중간) / class C(항상 수신) 선택으로 자동 에너지 제어",
+   "adaptation_note": "LoRaWAN은 분 이상 지연 수용이나, 자전거는 2초 내 응답 필수이므로 class C(항상 수신) 선택. 부품 원가(RM215 내) 내에서 LoRaWAN 모듈 추가 가능성과 말레이시아 커버리지 검증 필수. LTE 대비 저전력 이점 활용(GPS 주기 연장 5-10초 주기 유지)",
+   "source": ""
+  },
+  {
+   "leading_area": "저전력 광역 네트워크",
+   "title": "NB-IoT의 PSM(Power Saving Mode) 자동 스케줄링",
+   "transferred_feature": "프로토콜 수준에서 절전 모드 주기 자동 설정, GPS 및 센서 모니터링 주기 자동 조절",
+   "adaptation_note": "NB-IoT는 분 이상 주기 수용이나, 자전거는 연속 모니터링 필수이므로 절전 모드 최소화(수초 주기만 수용). 말레이시아 NB-IoT 커버리지 확인 필수. 프로토콜 수준 절전으로 인한 GPS 주기/센서 모니터링 자동 조절이 가능하나, 2초 응답 목표는 프로토콜 지연으로 미달성 우려",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(프로토콜 절전 스케줄링만으로는 2초 응답 목표 미달성, LTE 필수)",
+ "obstacle": "말레이시아 LoRaWAN/NB-IoT 커버리지 확인 및 프로토콜 지연으로 인한 2초 응답 목표 불가능"
+}

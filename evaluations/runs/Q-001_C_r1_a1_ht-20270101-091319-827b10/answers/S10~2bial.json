@@ -1,0 +1,132 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 수송되는 물질이며, 크기와 수분 특성이 침전 특성을 결정함",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][입자 크기][명시] 0.1~10mm 범위; 불균형한 분포"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "입자를 운반하고 분산시키는 매개체",
+   "resource_basis": [
+    "기존 공압 이송 시스템",
+    "기-고 2상 유동"
+   ]
+  },
+  {
+   "name": "곡관 입구",
+   "type": "TOOL",
+   "role": "입자가 기류와 함께 유입되고 분산되기 시작하는 접점",
+   "resource_basis": [
+    "곡관"
+   ]
+  },
+  {
+   "name": "입자 수분",
+   "type": "TOOL",
+   "role": "입자 특성 중 하나로 침전 확률에 영향을 미침",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "[ENV-S1-R30][입자 수분][추론] 석탄 입자의 수분 함량 변화; 침전 특성 영향"
+   ]
+  },
+  {
+   "name": "입자 선별·건조",
+   "type": "SUPERSYSTEM",
+   "role": "입자의 크기와 수분 특성을 사전에 제어하는 상위시스템",
+   "resource_basis": [
+    "[입자 선별 한계][필연] ENV-S1-R22: 0.1~10mm의 넓은 크기 범위에서 모든 입자를 동일하게 처리할 수 없으며, 선별 과정에서 일부 입자는 제외될 수 있음"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "입자를 운반하고 분산시킴"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관 입구",
+   "effect": "HARMFUL",
+   "note": "입자 크기와 수분 불균합으로 인해 일부 입자가 내측에 침전할 가능성"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "기류 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자 수송 속도와 분산도",
+   "problem_link": "입자가 들어오는 동안 기류 통과 기능을 유지",
+   "resource_basis": [
+    "기존 공압 이송 시스템",
+    "기-고 2상 유동"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "석탄 입자",
+   "object": "곡관 입구",
+   "action": "침전 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "내측 침전량",
+   "problem_link": "크기와 수분 불균합으로 인한 내측 침전 및 막힘",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R30",
+    "[ENV-S1-R22][입자 크기][명시] 0.1~10mm 범위; 불균형한 분포",
+    "[ENV-S1-R30][입자 수분][추론] 석탄 입자의 수분 함량 변화; 침전 특성 영향"
+   ],
+   "physics_basis": [
+    "[침전 확률][추론] ENV-S1-R22/ENV-S1-R30: 침전 가능성 P ∝ (d_p)^n × f(수분); 큰 입자+고수분 = 높은 침전 확률"
+   ]
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "곡관 입구",
+   "object": "석탄 입자",
+   "action": "균등 분산",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "입자 분산도",
+   "problem_link": "크기와 수분 불균합으로 인한 침전을 방지하며 기류 통과 기능을 유지",
+   "resource_basis": [
+    "곡관",
+    "ENV-S1-R22",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S10-TR1",
+   "target_component": "곡관 입구",
+   "function_id": "S10-F3",
+   "rule": "D",
+   "reason": "입자 크기와 수분을 사전에 제어하는 상위시스템 자원(입자 선별·건조)이 수행 가능하면, 곡관 입구에서의 분산 기능이 부분적으로 덜 필요해질 수 있다. 단, 입력의 선별 한계 제약에 따라 모든 입자를 제어할 수 없으므로 불균합이 완전히 제거될 수 없다.",
+   "replacement_component": "입자 선별·건조",
+   "uses_resources": [
+    "ENV-S1-R22",
+    "ENV-S1-R30",
+    "[입자 선별 한계][필연] ENV-S1-R22: 0.1~10mm의 넓은 크기 범위에서 모든 입자를 동일하게 처리할 수 없으며, 선별 과정에서 일부 입자는 제외될 수 있음"
+   ]
+  }
+ ]
+}

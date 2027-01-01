@@ -1,0 +1,23 @@
+{
+ "pc_id": "S8-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    4,
+    28,
+    35
+   ],
+   "reason": "고충돌 외벽 부위에만 고강도 재료를 선택적으로 적용하고, 저충돌 부위는 일반 재료로 유지하면, 기질 강도를 필요한 곳에만 강화하여 비용 효율을 유지하면서 침식 저항성을 확보할 수 있다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    22,
+    40
+   ],
+   "reason": "기질과 코팅의 접착력을 최적화하거나 단계적 재료 구성(gradient coating)을 적용하면, 코팅 벗겨짐을 방지하고 노출 부위의 응력 집중을 완화하여 비용 대비 침식 저항성을 높일 수 있다."
+  }
+ ]
+}

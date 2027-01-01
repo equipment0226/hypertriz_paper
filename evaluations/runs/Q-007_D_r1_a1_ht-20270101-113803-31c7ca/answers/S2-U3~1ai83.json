@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U3",
+ "generalized_function": "수십 Hz 미세 진동으로 접촉면 최적화하여 응력 주기적 해제",
+ "cases": [
+  {
+   "leading_area": "제조",
+   "title": "초음파 용접(ultrasonic welding)",
+   "transferred_feature": "초음파 진동(수십~수백 kHz)으로 접촉면 활성화, 마이크로 슬립 제거 → 접촉 최적화",
+   "adaptation_note": "고정구에 초음파 진동 헤드(수십 Hz, 마이크로 단위 진폭) 부착. 과도한 진동으로 부품/고정구 손상 방지. 진동 주파수·진폭 최적화 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "제조",
+   "title": "초음파 세척(ultrasonic cleaning)",
+   "transferred_feature": "초음파 진동으로 표면 세척, 마이크로 기포의 캐비테이션으로 접촉 저항 감소",
+   "adaptation_note": "고정 완료 후 절삭 시작 전 수십 Hz 미세 진동 인가. 접촉면 마이크로 슬립 제거 및 응력 주기적 해제. 진동 에너지로 접촉면 최적화",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm, 부품당 25분 → 26분(미세 진동 1분 추가, 설정 최소화)",
+ "obstacle": "과도한 진동이 부품·고정구 손상 위험, 초음파 헤드 추가 설치 비용, 진동 주파수·진폭 최적화 필수"
+}

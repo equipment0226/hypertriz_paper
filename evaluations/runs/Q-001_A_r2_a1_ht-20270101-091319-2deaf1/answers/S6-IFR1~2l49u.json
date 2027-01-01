@@ -1,0 +1,66 @@
+{
+ "scope_id": "S6-IFR1",
+ "components": [
+  {
+   "name": "직관부 배관",
+   "type": "TOOL",
+   "role": "점성 경계층 발달을 통해 유동의 속도 프로필을 형성하고 기류를 곡관 입구로 전달",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "기-고 2상 유동",
+   "type": "PRODUCT",
+   "role": "직관부를 통해 속도 프로필이 점진 발달되며 곡관으로 운반되는 대상",
+   "resource_basis": [
+    "기-고 2상 유동"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "직관부 배관",
+   "object": "기-고 2상 유동",
+   "effect": "MIXED",
+   "note": "직관부의 길이가 충분하면 점성 경계층 발달을 통해 균일한 속도 프로필 형성(USEFUL); 길이 증가에 따른 마찰 손실로 기류 속도 저하(HARMFUL)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-IFR1-F1",
+   "subject": "직관부 배관",
+   "object": "기-고 2상 유동",
+   "action": "점성 경계층 발달을 통해 외측 고속·내측 저속의 불균일 속도 프로필을 점진적으로 완화하여 균일한 속도 분포 형성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "속도 분포의 균일성",
+   "problem_link": "곡관 입구 직전의 직관부에서 유동이 완전히 발달되지 않아 불균일한 속도 분포가 유지될 가능성",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[유동발달][필연] ENV-S1-R27/ENV-S1-R33/ENV-S1-R39: 원관 내 완전히 발달한 유동 달성; 필요 길이 L_d ≈ 0.05Re·D(난류 Re>4000일 때 약 900~1500mm 필요)"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F2",
+   "subject": "직관부 배관",
+   "object": "기-고 2상 유동",
+   "action": "관벽의 마찰을 통해 기류의 운동 에너지를 손실시켜 기류 속도 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "기류 속도",
+   "problem_link": "직관부 길이 증가에 따른 마찰 손실 증가로 인한 곡관 입구 기류 속도 저하",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[마찰손실][필연] ENV-S1-R27/ENV-S1-R41/ENV-S1-R20: Darcy-Weisbach 방정식 ΔP_friction = f·(L/D)·(ρ·v²/2)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

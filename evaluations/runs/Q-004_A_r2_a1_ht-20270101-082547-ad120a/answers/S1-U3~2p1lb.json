@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U3",
+ "generalized_function": "마찰 접촉 면적 증가로 동력 수용 능력 증대",
+ "cases": [
+  {
+   "leading_area": "대형 자동차(트럭/버스)",
+   "title": "습식 클러치 판 개수·면적 증가",
+   "transferred_feature": "디스크 판의 개수와 면적을 증가시켜 단위 슬립당 토크 용량 증대",
+   "adaptation_note": "파워시프트 변속기의 클러치 판 개수 또는 면적 증가, 동일 슬립 시간에 더 큰 토크 전달",
+   "source": ""
+  },
+  {
+   "leading_area": "항공기 헬리콥터",
+   "title": "다단 다중 디스크 클러치",
+   "transferred_feature": "다중 디스크 구조로 높은 토크 용량과 신뢰성 동시 확보",
+   "adaptation_note": "변속기 내 판의 개수 증가 또는 판 표면적 확대, 슬립 에너지 분산",
+   "source": ""
+  }
+ ],
+ "goal_change": "동일 슬립 시간에 더 큰 토크 전달로 슬립 에너지 20-30% 감소",
+ "obstacle": "변속기 케이스 크기/질량 증가, 냉각 부하 증가, 부품 비용 상승"
+}

@@ -1,0 +1,329 @@
+{
+ "parts": [
+  {
+   "child_id": "S6-U1-C1",
+   "has": [
+    "산업용 카메라로 부품 기준점 자동 감지",
+    "로딩 지그로 위치 편차 제한(±5mm 이내)",
+    "3D 좌표 자동 계산 및 기준점 검증",
+    "CNC 소프트웨어 자동 인터페이스로 기준점 입력",
+    "부품당 총 설정 시간 5분 이내"
+   ]
+  },
+  {
+   "child_id": "S5-U1-C1",
+   "has": [
+    "절삭 중 부품 변형을 비접촉식 센서로 실시간 모니터링",
+    "측정 신호 필터링 및 기준값 설정",
+    "PID 피드백 제어 알고리즘으로 절삭 파라미터 동적 조절",
+    "절삭력 변화에 따른 클램핑력 자동 조정"
+   ]
+  },
+  {
+   "child_id": "S4-U1-C1",
+   "has": [
+    "부품 CAD에서 기하학적 불규칙도 자동 계산",
+    "FEA 또는 절삭 시험으로 절삭 특성 데이터 수집",
+    "각 고정 옵션별 가중 점수 계산 후 최적 선택",
+    "선형 근사 상태 방정식과 비용 함수로 클램핑 파라미터 최적화"
+   ]
+  },
+  {
+   "child_id": "S6-U6-C1",
+   "has": [
+    "절삭 단계를 그래프 노드로 모델링",
+    "단계 간 비용(고정구 교체 시간)정의",
+    "Dijkstra/A* 알고리즘으로 최단 경로 탐색",
+    "기하 제약 조건 검증 및 기하 제약 일관성 확인"
+   ]
+  },
+  {
+   "child_id": "S2-U5-C1",
+   "has": [
+    "기존 범용 고정구 유지 + 부품별 접착 기술 선택(PCM/자성/에폭시)",
+    "PCM 기술: 파라핀 왁스 + 온도 제어(5-7분 설정/제거)",
+    "자성 접착제: 자석 + 즉시/UV 경화(10-15분 최적화)",
+    "구조 에폭시: 항공우주 인증 + 열경화(3-5분 설정, 2-4시간 경화)"
+   ]
+  },
+  {
+   "child_id": "S6-U3-C1",
+   "has": [
+    "테이블에 에어 커플러 소켓 1개 + 정위 핀 3개 설치",
+    "고정구 인터페이스에 에어 커플러 플러그 + V자 슬롯 설계",
+    "에어 공급 시스템(6-8 bar) 및 제어",
+    "고정구/부품 조합별 기준점 좌표 저장 및 로드",
+    "고정구 교체 5단계(15-20초) + 좌표 로드(2초)"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S1-U1-C1",
+   "closest": "S5-U1-C1",
+   "shared": "절삭 중 센서 피드백 + 파라미터 자동 조절",
+   "relation": "other",
+   "difference": "S1-U1-C1은 절삭력 기반인데 S5-U1-C1은 변형 기반이므로 변형 직접 제어 가능"
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구에 기술 추가로 응력 분산",
+   "relation": "other",
+   "difference": "S1-U2-C1은 탄성 패드 물리 설계, S2-U5-C1은 화학 접착 기술"
+  },
+  {
+   "child_id": "S6-U2-C1",
+   "closest": "S6-U1-C1",
+   "shared": "프리셋 좌표 저장 및 로드로 설정 시간 단축",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U1-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 교체 후 정위성 유지",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구 개선 + 응력 분산",
+   "relation": "other",
+   "difference": "S2-U1-C1은 기하 설계(미소 버튼), S2-U5-C1은 화학 기술"
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "closest": "S2-U5-C1",
+   "shared": "자성 기술 적용으로 변형 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U2-C1",
+   "closest": "S6-U6-C1",
+   "shared": "절삭 단계 제어로 변형 제어",
+   "relation": "other",
+   "difference": "S5-U2-C1은 황삭/정삭 분할 + 휴지, S6-U6-C1은 순서 최적화로 고정구 교체 횟수 감소"
+  },
+  {
+   "child_id": "S11-U2-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 교체 후 자동 좌표 설정",
+   "relation": "other",
+   "difference": "S6-U3-C1은 프리셋 로드로 빠름, S11-U2-C1은 프로브 스캔으로 유연함"
+  },
+  {
+   "child_id": "S4-U2-C1",
+   "closest": "S4-U1-C1",
+   "shared": "CAD 기반 부품 분석 + 알고리즘",
+   "relation": "other",
+   "difference": "S4-U1-C1은 초기 자동 분석, S4-U2-C1은 운영 중 피드백 학습로 점진적 개선"
+  },
+  {
+   "child_id": "S11-U3-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 자동 정위",
+   "relation": "other",
+   "difference": "S6-U3-C1은 에어 커플러 + 기하 정위, S11-U3-C1은 자성 기술로 간단함"
+  },
+  {
+   "child_id": "S2-U3-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구 + 기술 추가로 변형 제어",
+   "relation": "other",
+   "difference": "S2-U3-C1은 미세 진동 물리 방법"
+  },
+  {
+   "child_id": "S4-U3-C1",
+   "closest": "S4-U1-C1",
+   "shared": "부품 특성 자동 분석 + 파라미터 설정",
+   "relation": "other",
+   "difference": "S4-U3-C1은 항복점 안전 설정 후 센서 피드백으로 단계적 최적화"
+  },
+  {
+   "child_id": "S5-U3-C1",
+   "closest": "S5-U1-C1",
+   "shared": "부품 변형 제어",
+   "relation": "other",
+   "difference": "S5-U1-C1은 절삭 중 피드백, S5-U3-C1은 양방향 클램핑으로 물리적 상쇄"
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S2-U5-C1",
+   "shared": "상변화식 물질 적용으로 변형 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U4-C1",
+   "closest": "S4-U1-C1",
+   "shared": "CAD 시뮬레이션 기반 자동 분석 + 기준값 저장",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U4-C1",
+   "closest": "S5-U1-C1",
+   "shared": "절삭 중 부품 특성 모니터링 + 파라미터 동적 조절",
+   "relation": "other",
+   "difference": "S5-U1-C1은 변형 센서, S5-U4-C1은 부품 강성 변화 감지"
+  },
+  {
+   "child_id": "S4-U4-C1",
+   "closest": "S4-U1-C1",
+   "shared": "부품 특성 분석 → 고정 방식 선택",
+   "relation": "other",
+   "difference": "S4-U1-C1은 완전 자동 계산, S4-U4-C1은 간단 범주 분류로 초기 구축 빠름"
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S5-U1-C1",
+   "shared": "부품 변형 제어",
+   "relation": "other",
+   "difference": "S5-U1-C1은 센서 피드백 제어, S1-U4-C1은 환경(냉동)으로 탄성계수 일시 증가"
+  },
+  {
+   "child_id": "S2-U6-C1",
+   "closest": "S2-U5-C1",
+   "shared": "고정 기술 선택 + 절삭 단계에 맞춘 운영",
+   "relation": "other",
+   "difference": "S2-U6-C1은 절삭 프로파일에 따른 동적 기술 전환으로 유연성 향상"
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구에 기술/부품 추가",
+   "relation": "other",
+   "difference": "S1-U5-C1은 3D 프린팅 어댑터로 비용 절감"
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S2-U5-C1",
+   "shared": "유동성 물질(왁스/자성 유체) 적용",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S4-U5-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구에 기술 추가 → 접촉면적 확대 + 응력 분산",
+   "relation": "other",
+   "difference": "S4-U5-C1은 유압/에어 스프링으로 동적 제어"
+  },
+  {
+   "child_id": "S4-U6-C1",
+   "closest": "S4-U1-C1",
+   "shared": "CAD 자동 추출 + 고정 방식 자동 선택",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U2-C2",
+   "closest": "S6-U1-C1",
+   "shared": "카메라 기반 자동 기준점 인식",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U2-C3",
+   "closest": "S6-U1-C1",
+   "shared": "자동 로딩 지그로 부품 정위 + 좌표 자동 설정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U4-C1",
+   "closest": "S2-U5-C1",
+   "shared": "다양한 불규칙 부품 수용 → 변형 제어",
+   "relation": "other",
+   "difference": "S6-U4-C1은 모듈식 고정구로 교체 제거, S2-U5-C1은 접착 기술로 강화"
+  },
+  {
+   "child_id": "S6-U5-C1",
+   "closest": "S6-U1-C1",
+   "shared": "단계적 설정 시간 단축(프리셋→카메라→자동 교환)",
+   "relation": "other",
+   "difference": "S6-U5-C1은 단계적 투자 모델로 ROI 확인"
+  },
+  {
+   "child_id": "S6-U7-C1",
+   "closest": "S6-U6-C1",
+   "shared": "고정구 교체 횟수 최소화 → 설정 시간 단축",
+   "relation": "other",
+   "difference": "S6-U7-C1은 5축 회전으로 교체 완전 제거 가능"
+  },
+  {
+   "child_id": "S6-U8-C1",
+   "closest": "S6-U1-C1",
+   "shared": "공구 자동 정렬로 수동 설정 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U4-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 교체 완료 확인",
+   "relation": "other",
+   "difference": "S11-U4-C1은 시각적 수동 확인, S6-U3-C1은 완전 자동화"
+  },
+  {
+   "child_id": "S11-U5-C1",
+   "closest": "S6-U3-C1",
+   "shared": "테이블 인터페이스 설계 → 교체 용이성 + 정밀도",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U9-C1",
+   "closest": "S6-U3-C1",
+   "shared": "에어 커플러 기반 자동 교환 개선",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U10-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 교체 후 정위성 유지 → 누적 오차 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U6-C1",
+   "closest": "S6-U3-C1",
+   "shared": "고정구 교체 후 자동 정렬 확인 + CNC 피드백",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U11-C1",
+   "closest": "S6-U3-C1",
+   "shared": "자동 고정구 교체 시스템",
+   "relation": "other",
+   "difference": "S6-U11-C1은 공압 실린더 + 로케이팅 핀으로 완전 자동화(1분 이내)"
+  },
+  {
+   "child_id": "S6-U12-C1",
+   "closest": "S6-U1-C1",
+   "shared": "자동화 시스템 비용 모델 최적화",
+   "relation": "other",
+   "difference": "S6-U12-C1은 공용 자동화로 여러 기계 공유로 ROI 향상"
+  },
+  {
+   "child_id": "S6-U13-C1",
+   "closest": "S5-U1-C1",
+   "shared": "절삭력 센서 + 단계별 동적 제어",
+   "relation": "other",
+   "difference": "S6-U13-C1은 고정구 교체 단계까지 고려한 절삭 단계별 제어"
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "closest": "S2-U5-C1",
+   "shared": "기존 고정구 개선 → 응력 분산",
+   "relation": "other",
+   "difference": "S1-U7-C1은 선형/면 접촉 기하 설계로 구현"
+  }
+ ],
+ "versions": []
+}

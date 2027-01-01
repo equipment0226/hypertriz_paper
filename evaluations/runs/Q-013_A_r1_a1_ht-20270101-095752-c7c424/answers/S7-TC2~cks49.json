@@ -1,0 +1,11 @@
+{
+ "tc_id": "S7-TC2",
+ "improve_parameter": {
+  "parameter_number": 27,
+  "parameter_name": "Reliability"
+ },
+ "worsen_parameter": {
+  "parameter_number": 30,
+  "parameter_name": "External harm affects the object"
+ }
+}

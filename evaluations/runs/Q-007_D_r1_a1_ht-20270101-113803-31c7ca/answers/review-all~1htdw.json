@@ -1,0 +1,335 @@
+{
+ "families": [
+  {
+   "principle": "절삭력 모니터링으로 클램핑 응력 동적 조절",
+   "lead": "E1",
+   "same": [
+    "E21",
+    "E75"
+   ],
+   "options": []
+  },
+  {
+   "principle": "탄성 쿠션·패드를 고정구와 부품 사이에 삽입하여 응력 분산",
+   "lead": "E2",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "고정구 접촉 표면을 여러 미소 점으로 분산하여 응력 저감",
+   "lead": "E3",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "온도·자기장·응력으로 물질 상태를 동적 제어",
+   "lead": "E4",
+   "same": [
+    "E5"
+   ],
+   "options": []
+  },
+  {
+   "principle": "자성 기술을 기존 고정구에 병렬 옵션으로 추가",
+   "lead": "E6",
+   "same": [
+    "E7"
+   ],
+   "options": []
+  },
+  {
+   "principle": "비접촉식 센서로 부품 기준점을 자동 감지",
+   "lead": "E10",
+   "same": [
+    "E11"
+   ],
+   "options": []
+  },
+  {
+   "principle": "기준점 좌표를 프리셋에 저장하고 자동 로드",
+   "lead": "E8",
+   "same": [
+    "E9",
+    "E67"
+   ],
+   "options": [
+    "E60",
+    "E64"
+   ]
+  },
+  {
+   "principle": "자동 정렬 커플러로 고정구 자동 교환",
+   "lead": "E12",
+   "same": [
+    "E13",
+    "E81"
+   ],
+   "options": []
+  },
+  {
+   "principle": "테이블-고정구 인터페이스를 정밀 로케이팅 구조로 설계",
+   "lead": "E14",
+   "same": [
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부품 변형을 모니터링하여 절삭 파라미터 자동 조절",
+   "lead": "E20",
+   "same": [
+    "E22"
+   ],
+   "options": [
+    "E74"
+   ]
+  },
+  {
+   "principle": "기계 진동을 인가하여 응력 주기적 해제",
+   "lead": "E23",
+   "same": [
+    "E24"
+   ],
+   "options": []
+  },
+  {
+   "principle": "CAD 데이터에서 부품 특성 자동 인식 후 최적 고정 방식 선택",
+   "lead": "E25",
+   "same": [
+    "E26",
+    "E27",
+    "E28"
+   ],
+   "options": []
+  },
+  {
+   "principle": "형상 분석 알고리즘에 학습 모듈을 포함하여 운영 중 자동 개선",
+   "lead": "E29",
+   "same": [
+    "E30"
+   ],
+   "options": []
+  },
+  {
+   "principle": "초기 안전 수준 클램핑 설정 후 센서 피드백으로 단계적 감소",
+   "lead": "E31",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "절삭을 단계(황/정/finish)로 분할하여 단계별 조건 최적화",
+   "lead": "E32",
+   "same": [
+    "E33"
+   ],
+   "options": []
+  },
+  {
+   "principle": "고정구 교체 후 프로브로 위치 편차 계산 후 좌표 자동 보정",
+   "lead": "E34",
+   "same": [
+    "E35"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부품 불규칙도를 범주로 분류하여 기준 매핑",
+   "lead": "E36",
+   "same": [
+    "E37",
+    "E38"
+   ],
+   "options": []
+  },
+  {
+   "principle": "자성 어댑터 또는 페로플루이드로 자동 정위 및 완충",
+   "lead": "E39",
+   "same": [
+    "E40"
+   ],
+   "options": []
+  },
+  {
+   "principle": "절삭 방향 반대편에 지지력을 제공하여 변형 상쇄",
+   "lead": "E41",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부품 또는 절삭 영역의 온도 관리로 강도 일시 강화",
+   "lead": "E42",
+   "same": [
+    "E43",
+    "E44"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부품 CAD 기반 접촉 시뮬레이션으로 최적 파라미터 사전 결정",
+   "lead": "E45",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기존 범용 고정구에 상변화식/자성/접착식 기술 병렬 옵션 추가 또는 조합",
+   "lead": "E46",
+   "same": [
+    "E47",
+    "E48",
+    "E49",
+    "E50",
+    "E51"
+   ],
+   "options": [
+    "E52"
+   ]
+  },
+  {
+   "principle": "절삭 진행도에 따른 부품 강성 변화 감지 후 절삭력 동적 감소",
+   "lead": "E53",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "절삭 프로파일에 맞춰 고정 기술을 동적으로 선택·전환",
+   "lead": "E54",
+   "same": [
+    "E55",
+    "E56"
+   ],
+   "options": []
+  },
+  {
+   "principle": "고정구 인터페이스에 시각 마킹을 추가하여 정렬 확인",
+   "lead": "E57",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "모듈식 블록으로 부품 형상별 조합·교체 가능한 고정구",
+   "lead": "E58",
+   "same": [
+    "E59"
+   ],
+   "options": []
+  },
+  {
+   "principle": "비전 카메라 + AI 형상 인식으로 부품 자동 정위",
+   "lead": "E60",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "3D 프린팅이나 저비용 가공으로 부품 형상별 어댑터 빠르게 제작",
+   "lead": "E61",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "소프트웨어를 단계별로 업그레이드하여 점진적 자동화",
+   "lead": "E62",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "절삭 단계 순서를 최적화하여 고정구 교체 횟수 최소화",
+   "lead": "E63",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "자동 로딩 지그에서 부품 좌표를 선결정",
+   "lead": "E64",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "5축 스핀들 회전으로 고정구 교체 없이 모든 면 가공",
+   "lead": "E65",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "공구 길이 자동 측정과 소프트웨어 자동 오프셋 계산",
+   "lead": "E66",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "테이블-고정구 인터페이스 로케이팅면에 저마찰 코팅 도포",
+   "lead": "E68",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "고정구 교환 메커니즘에 에어 펄스 제어로 3단계 제어",
+   "lead": "E69",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "테이블과 고정구 인터페이스를 열팽창 계수 일치 재료로 제작",
+   "lead": "E70",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기존 고정구의 조 접촉면에 유압·에어 스프링 패드 추가",
+   "lead": "E71",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "테이블 인터페이스에 접촉 센서를 배치하여 정렬 상태 자동 감지",
+   "lead": "E72",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "특수 왁스·자성유체를 고정구와 부품 사이에 도포",
+   "lead": "E73",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "산업표준 3개 참조면과 체크리스트로 설정 절차 단순화",
+   "lead": "E74",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "고정구 하단 공압 실린더 + 방사형 로케이팅 핀으로 완전 자동화",
+   "lead": "E76",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "여러 5축 머시닝센터가 공용 자동화 시스템 공유",
+   "lead": "E77",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "절삭 단계별로 절삭력 모니터링해 클램핑력 동적 조절",
+   "lead": "E78",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "박벽 영역에 선형·면 접촉 방식으로 클램핑력 분산",
+   "lead": "E79",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "CAD 기하 정보로 최적 고정 방식을 자동 선택·결정",
+   "lead": "E80",
+   "same": [],
+   "options": []
+  }
+ ]
+}

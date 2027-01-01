@@ -1,0 +1,168 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "트랙터 엔진",
+   "type": "TOOL",
+   "role": "일정한 출력 토크를 동력전달계에 공급",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "부하 변동에 따라 기어 비율을 자동으로 변환하여 동력 전달",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "변속 전에 부하 변동을 감지하고 체질 속도를 선제적으로 조절하여 슬립 에너지 최소화",
+   "resource_basis": [
+    "ENV-S1-R3"
+   ]
+  },
+  {
+   "name": "동력 전달축",
+   "type": "TOOL",
+   "role": "엔진에서 변속기, 로터리, 쟁기로 동력을 전달하는 경로",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  },
+  {
+   "name": "클러치 제어 로직",
+   "type": "TOOL",
+   "role": "부하 감지 신호를 받아 습식 클러치 체질 속도를 선제적으로 조절",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "제어 및 모니터링 시스템",
+   "type": "TOOL",
+   "role": "부하 변동을 실시간 감지하고 클러치 제어 로직에 피드백 제공 (강화된 버전)",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "동력전달계로부터 회전 토크를 받아 토양을 경작",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "동력전달계로부터 회전 토크를 받아 토양을 경작",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "제어 및 모니터링 시스템",
+   "object": "클러치 제어 로직",
+   "effect": "USEFUL",
+   "note": "부하 변동을 미리 감지하여 클러치 체질 속도 선제적 조절 신호 제공"
+  },
+  {
+   "subject": "클러치 제어 로직",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "부하 변동 주기에 맞춰 체질 속도를 점진적으로 조절"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "필요한 토크 제어와 함께 선제적 체질로 슬립 에너지 감소"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "변속 명령이 도착할 때 클러치가 이미 부분 체질되어 있어 변속 충격 완화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "제어 및 모니터링 시스템",
+   "object": "클러치 제어 로직",
+   "action": "부하 변동을 미리 감지하여 클러치 선제적 제어 신호 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 제어 반응 시간",
+   "problem_link": "부하 변동 감지를 통한 슬립 에너지 최소화",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "ENV-S1-R2/R3/R14: 부하 변동 감지에서 체질 완료까지의 시간 단축으로 슬립 에너지 감소"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "클러치 제어 로직",
+   "object": "습식 클러치",
+   "action": "부하 변동 주기에 맞춰 체질 속도를 점진적으로 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 슬립 에너지",
+   "problem_link": "변속 명령 전에 미리 체질하여 슬립 에너지 최소화",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "ENV-S1-R3/R12: 체질 속도 조절로 토크 변화율(dT/dt) 제어"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "변속 중 점진적으로 체질하여 토크 변화율 완화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "변속 충격 크기",
+   "problem_link": "기어·축 피로 저감을 위한 토크 변화율 제어",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "ENV-S1-R3/R12: 선제적 체질로 변속 완료 시 토크 변화율 최소화"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "선제 제어로 인한 에너지 손실 감소",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "변속 중 에너지 손실률",
+   "problem_link": "슬립 에너지 최소화에도 불구하고 여전히 존재하는 손실",
+   "resource_basis": [
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "ENV-S1-R3/R29: 부분 슬립으로 인한 열 발생 (완전히 제거 불가능)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

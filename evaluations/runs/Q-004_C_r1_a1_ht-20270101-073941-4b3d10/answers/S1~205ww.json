@@ -1,0 +1,165 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "트랙터 엔진",
+   "type": "TOOL",
+   "role": "일정한 출력 토크를 동력전달계에 공급",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "부하 변동에 따라 기어 비율을 자동으로 변환하여 동력 전달",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "변속 과정에서 동력을 제어하며 토크 변화율을 완화",
+   "resource_basis": [
+    "ENV-S1-R3"
+   ]
+  },
+  {
+   "name": "동력 전달축",
+   "type": "TOOL",
+   "role": "엔진에서 변속기, 로터리, 쟁기로 동력을 전달하는 경로",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  },
+  {
+   "name": "클러치 제어 로직",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 습식 클러치 체질 속도를 제어",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "제어 및 모니터링 시스템",
+   "type": "TOOL",
+   "role": "부하 변동을 감지하고 변속기에 피드백 제공 (현재 제한적/부재)",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "동력전달계로부터 회전 토크를 받아 토양을 경작",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "동력전달계로부터 회전 토크를 받아 토양을 경작",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "제어 및 모니터링 시스템",
+   "object": "파워시프트 변속기",
+   "effect": "NEUTRAL",
+   "note": "부하 변동 감지를 기반으로 변속 명령을 제공해야 하나 현재 부재 또는 제한적"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "필요한 기어 변환 명령 제공과 함께 응답 지연으로 인한 클러치 슬립 누적"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "필요한 토크 제어와 함께 변속 중 슬립으로 인한 에너지 손실"
+  },
+  {
+   "subject": "트랙터 엔진",
+   "object": "동력 전달축",
+   "effect": "USEFUL",
+   "note": "일정한 출력 토크를 안정적으로 공급"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "action": "기어 비율을 부하 변동에 따라 자동으로 변환하여 동력 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "출력 토크와 속도의 안정성",
+   "problem_link": "밭의 부하 변동에 자동으로 대응하지 못함",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ],
+   "physics_basis": [
+    "ENV-S1-R2/R14: 부하 변동에 대한 변속기 응답 지연(τ초)이 있으면, 지연 동안 클러치 슬립 누적"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "제어 및 모니터링 시스템",
+   "object": "파워시프트 변속기",
+   "action": "부하 변동을 감지하고 변속 신호 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "변속기 응답 속도",
+   "problem_link": "부하 변동 감지 능력 부족으로 인한 변속 지연",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "변속 중 점진적으로 체질하여 토크 변화율 완화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "변속 충격 크기",
+   "problem_link": "기어·축 피로 저감을 위한 토크 변화율 제어",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "ENV-S1-R3/R12: 습식 클러치 체질 속도가 토크 변화율(dT/dt)을 결정"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "습식 클러치",
+   "object": "로터리",
+   "action": "변속 중 동력 손실 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "변속 중 에너지 손실률",
+   "problem_link": "습식 클러치 빈번한 결합·분리로 인한 동력 손실 및 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "ENV-S1-R3/R29: 습식 클러치 슬립 에너지의 약 90%가 윤활유 온도 상승으로 변환"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

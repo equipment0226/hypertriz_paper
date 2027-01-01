@@ -1,0 +1,159 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면의 오염물(금속 입자, 미세 부스러기)을 기계적 절삭으로 제거하고 표면층을 깎음",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "PRODUCT",
+   "role": "알루미늄 스트립과 접촉하여 소성 변형(교정)을 유도하고 표면 특성을 제공하는 주요 부품",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "앵글 그라인더",
+   "type": "TOOL",
+   "role": "연마 휠을 구동하는 동력원",
+   "resource_basis": []
+  },
+  {
+   "name": "작업자",
+   "type": "SUPERSYSTEM",
+   "role": "휠의 가압력을 수작업으로 제어하고 연마 진행 상황을 모니터링",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "effect": "MIXED",
+   "note": "연마 휠이 롤과 접촉하면서 오염물을 제거(유용)하지만 동시에 표면을 깎아 거칠기를 변화시키고 과도한 재료 제거가 발생할 수 있음(유해)"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "작업자의 피로 누적이 휠 가압력 제어 편차를 증가시켜(±10%→±25%) 롤 표면의 거칠기 불균일을 야기함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "표면에 달라붙은 오염물(금속 입자, 미세 부스러기)을 기계적 절삭으로 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거량, 표면 청결도",
+   "problem_link": "수작업 연마로 인한 오염물 제거 불완전",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R10",
+    "ENV-S1-R23",
+    "ENV-S1-R24",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": [
+    "[연마기술][필연] 접촉 깊이 d 일정 기간 유지 시 제거 깊이 = 절삭 면적 × 깊이 계수 × 시간. d↑ → 제거량↑·거칠기 Ra↑; d↓ → 제거량↓·거칠기 Ra↓"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "절삭 과정에서 롤 표면의 거칠기(Ra 값)를 변화시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기 (Ra 값)",
+   "problem_link": "표면 거칠기가 기준을 초과하거나 불균일해질 위험",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R10",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[연마기술][필연] d↑ → 제거량↑·거칠기 Ra↑; d↓ → 제거량↓·거칠기 Ra↓"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "휠의 가압력을 수작업으로 제어하지만 피로 누적으로 편차 증가됨",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "가압력 편차 (±10%→±25%)",
+   "problem_link": "휠-롤 접촉 깊이 불균일로 인한 거칠기 편차 및 불균일",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R54",
+    "ENV-S1-R56",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[연마기술][추론] 연마 시간 길수록(120분) 작업자 피로 누적 → 제어 편차 증가 ±10%→±25% → 절삭 깊이 불균일 → 표면 거칠기 편차 ↑"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "작업자",
+   "object": "교정 롤",
+   "action": "롤 표면의 거칠기를 육안으로 판정하여 품질 기준 충족 여부 확인",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "거칠기 판정 정확도",
+   "problem_link": "육안 판정의 불확실성으로 인한 부정확한 품질 평가",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R55"
+   ],
+   "physics_basis": [
+    "[측정][명시] 육안 판정은 작업자 시각 피로, 조명 편차(±20%), 강 표면의 반사 특성 변화에 영향받음. 최적 판정 편차 ±0.05μm(객관적 계측) 수준이나 주관적 판정에서는 ±0.15μm"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-TR1",
+   "target_component": "작업자",
+   "function_id": "S1-F3",
+   "rule": "D",
+   "reason": "작업자 피로로 인한 가압력 편차(±10%→±25%)를 제어 편차(±2-5%) 수준의 자동 피드백 제어 시스템으로 대체하면 휠-롤 접촉 깊이 불균일을 줄여 거칠기 편차를 최소화할 수 있다. 자동 제어는 연마 휠의 마모 상태, 롤의 편심 또는 기하 편차를 실시간 감지하여 가압력을 동적으로 보정한다.",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R13",
+    "ENV-S1-R10",
+    "ENV-S1-R54",
+    "신규 자원 제안: 접촉 깊이/거칠기 센서, 자동 가압력 조정 메커니즘"
+   ]
+  },
+  {
+   "candidate_id": "S1-TR2",
+   "target_component": "작업자",
+   "function_id": "S1-F4",
+   "rule": "D",
+   "reason": "육안 판정의 편차(±0.15 μm)를 자동 측정 시스템의 편차(±0.02 μm) 수준으로 개선하면 품질 기준(Ra ≤ 0.6 μm) 충족 여부를 객관적으로 판정할 수 있다. 자동 측정은 5-10개 측정점을 0.1초/점으로 5초 내 완료하여 검사 속도도 향상시킨다.",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R10",
+    "ENV-S1-R46",
+    "신규 자원 제안: 자동 거칠기 측정 기기(Ra 값 센서)"
+   ]
+  }
+ ]
+}

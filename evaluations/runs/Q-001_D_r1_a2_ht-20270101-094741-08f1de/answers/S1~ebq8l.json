@@ -1,0 +1,105 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡관에서 방향이 변환되며 외측 고속 흐름을 형성하고 석탄 입자 이송",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 이송되며 외측 고속 흐름에서 외측으로 쏠려 외측 관벽에 충돌",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "외측 관벽",
+   "type": "TOOL",
+   "role": "입자 충돌을 받으면서 침식과 마모 발생",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 2상 유동으로 석탄 입자를 이송하는 필요한 기능"
+  },
+  {
+   "subject": "기류",
+   "object": "외측 관벽",
+   "effect": "MIXED",
+   "note": "기류의 외측 고속 흐름이 외측 관벽 근처 유동 환경을 형성하며, 이는 필요한 이송 기능의 부작용으로 침식 환경 조성"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "effect": "HARMFUL",
+   "note": "외측으로 쏠린 석탄 입자가 외측 관벽에 고속 충돌하여 침식 및 마모 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "2상 유동의 기체로서 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자의 위치, 속도",
+   "problem_link": "기-고 2상 유동의 이송 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관의 원심력으로 인한 외측 쏠림 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자의 횡방향 위치",
+   "problem_link": "곡관 급격한 방향 전환에 따른 외측으로의 입자 쏠림",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R11",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R10]/[ENV-S1-R24]: 곡률 반지름 1D=200mm에서 원심 가속도 a_c = V²/R ≈ 4500 m/s²"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "action": "고속 충돌로 인한 침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "외측 관벽의 침식 깊이, 마모량",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R11]/[ENV-S1-R13]: 침식 깊이 = k × (충돌 속도)^n, n=2~3 범위"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

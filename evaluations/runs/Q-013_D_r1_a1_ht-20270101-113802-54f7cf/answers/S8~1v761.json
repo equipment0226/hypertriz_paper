@@ -1,0 +1,220 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "GPS 신호 수신 및 위치 정보 획득, 배터리 에너지 소비",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][GPS 기술][조건부] GPS 칩의 저전력 모드 (u-blox MAX-8M 등): 30mW (활성) vs 0.05mW (대기)이지만 정확도 저하 가능성"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "GPS 수신, 펌웨어, 전자 제어부에 에너지 공급",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][배터리][추론] 2000-3000mAh 리튬 이온 배터리: 30일 운영에 필요한 총 에너지 용량 최적점"
+   ]
+  },
+  {
+   "name": "펌웨어",
+   "type": "TOOL",
+   "role": "GPS 주기 동적 조절로 배터리 에너지와 GPS 정확도 균형 관리",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][펌웨어][필연] GPS 주기 동적 조절 알고리즘: 주차중 저주기 (6시간) 및 도난 감지후 고주기 (1분) 전환"
+   ]
+  },
+  {
+   "name": "기계 잠금 기구",
+   "type": "TOOL",
+   "role": "500N 이상의 차단력 제공으로 자전거 물리적 보호",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "[ENV-S1-R35][기계 부품][필연] 500N 강도 설계: 최소 3mm 강철 또는 비강도 높은 알루미늄 합금; 100-150g 무게 필요"
+   ]
+  },
+  {
+   "name": "케이싱",
+   "type": "TOOL",
+   "role": "전자 부품 보호 및 방수, 기계-전자 부품 통합 구조 유지",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "전자 제어부",
+   "type": "TOOL",
+   "role": "시스템 제어, 탐퍼 신호 처리, GPS 및 통신 신호 관리",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "물리적 차단과 GPS 추적 대상",
+   "resource_basis": [
+    "자전거"
+   ]
+  },
+  {
+   "name": "말레이시아 자전거 이용자",
+   "type": "SUPERSYSTEM",
+   "role": "시스템 사용자, 위치 정보 수신자",
+   "resource_basis": [
+    "말레이시아 자전거 이용자"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "effect": "HARMFUL",
+   "note": "GPS 신호 수신이 배터리의 에너지를 소비하며, 주기가 짧을수록 또는 신호 약한 지역에서 소비 증가로 30일 수명 제약 악화"
+  },
+  {
+   "subject": "기계 잠금 기구",
+   "object": "배터리",
+   "effect": "HARMFUL",
+   "note": "500N 강도 달성을 위한 기계 부품의 무게가 총 500g 제약 내에서 배터리 공간 제한"
+  },
+  {
+   "subject": "펌웨어",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "GPS 주기를 주차 상태와 도난 감지 후로 동적 조절하여 에너지 소비와 정확도의 트레이드오프 관리"
+  },
+  {
+   "subject": "기계 잠금 기구",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "500N 차단력으로 절단 도난 시도 저항"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "action": "위치 신호 수신 및 추적 정보 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "위치 추적 정확도 및 응답 속도",
+   "problem_link": "도난 후 GPS 추적 기능 부재; 저주기 기록 시 정확도 20-30m 저하 가능으로 IFR의 '10m 이내' 목표 미달 위험",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[GPS 정확도][조건부] 저가 GPS 칩 항시 수신시 10m 유지; 1시간 주기 기록시 정확도 20-30m으로 저하 가능"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "기계 잠금 기구",
+   "object": "자전거",
+   "action": "절단 저항 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "절단 강도",
+   "problem_link": "자전거 물리적 보호 필수 기능; 500N 이상 요구 충족",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "배터리",
+   "object": "GPS 수신 모듈",
+   "action": "에너지 공급",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 수명",
+   "problem_link": "30일 배터리 수명 요구 충족; GPS 수신 모듈의 에너지 소비가 총 배터리 용량 내에서 30일 유지 필수",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[배터리 용량][필연] Li-ion 3.7V × 2000mAh = 7.4Wh; 30일 (720시간) 평균 10mW 이하 필요 → 총 7.2Wh 최소 요구",
+    "[전력 제약][필연] 30일 에너지 = GPS (43.2J/day) + 탐퍼 (72mAh) + 통신 (0.5J) ≈ 40-50J/day = 1.2-1.5A; 2000mAh에서 1시간마다 1분 GPS 기록 불가능"
+   ]
+  },
+  {
+   "function_id": "S8-F4",
+   "subject": "펌웨어",
+   "object": "GPS 수신 모듈",
+   "action": "GPS 주기 동적 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 수신 주기 및 에너지 소비",
+   "problem_link": "배터리 30일 수명과 GPS 10m 정확도 동시 달성의 트레이드오프 완화; 주차 중 저주기, 도난 감지 후 고주기 전환으로 부분 해결",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[펄스 에너지][조건부] GPS 단기 수신 200mA (100ms) vs 평균 2-5mW; 탐퍼 센서 100-500μA 항상 활성; 누적 에너지 계산 필수"
+   ]
+  },
+  {
+   "function_id": "S8-F5",
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "action": "에너지 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 방전 속도",
+   "problem_link": "GPS 신호 수신이 배터리 에너지를 소비하며 30일 수명 제약 악화; 저가 GPS 칩의 기본 소비(30mW 활성) × 주기 × 일수로 누적 소비 증가",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[전력 에너지][조건부] GPS 에너지 소비: u-blox MAX-8M 기준 30mW (활성) × 수신 시간 (분) = 에너지; 30일간 평균 10mW 이하 필요"
+   ]
+  },
+  {
+   "function_id": "S8-F6",
+   "subject": "기계 잠금 기구",
+   "object": "배터리",
+   "action": "무게 증가로 배터리 용량 제약",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 용량 확보 공간",
+   "problem_link": "500N 강도 달성을 위한 기계 부품 무게(100-150g)가 500g 총 무게 제약 내에서 배터리 할당 공간 제한(300g 이하) → 30일 배터리(통상 2000-3000mAh 필요) 용량 확보 불가능 가능성",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[무게 제약][필연] 기계부 100-150g + 케이싱 50-80g + 배터리 60-80g + 전자부 150-200g = 360-510g; 500g 제약에서 여유 거의 없음"
+   ]
+  },
+  {
+   "function_id": "S8-F7",
+   "subject": "케이싱",
+   "object": "GPS 수신 모듈",
+   "action": "방수 및 전자 부품 보호",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부품 내구성 및 방수 등급",
+   "problem_link": "기계-전자 부품 통합으로 인한 방수 및 보호 필요",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

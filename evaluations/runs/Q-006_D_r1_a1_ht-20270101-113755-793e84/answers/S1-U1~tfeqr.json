@@ -1,0 +1,179 @@
+{
+ "unique_id": "S1-U1",
+ "child_results": [
+  {
+   "child_id": "S1-U1-C1",
+   "simulation_review": {
+    "status": "keep",
+    "fatal_basis": "none",
+    "reason": "초기 강화 제어가 물리적으로 타당하고(난류 요동, 테일러 분산), 산업 사례(PMMA 중합, Fed-batch)에서 선행되었으나, 점도 변화, 외부 히터 협조, 기하학 검증이 첫 시험에서 필요. 하위안은 조건부로 실현 가능.",
+    "evidence_quote": "",
+    "reviews": [
+     {
+      "persona": "나노겔 합성 화학 엔지니어",
+      "score": 4,
+      "feedback": "초기 260 kJ 발열의 정확한 시간 분포(수초 vs 수십 초)와 단량체 투입 방식이 초기 강화 필요 시간을 좌우함.",
+      "response": "첫 시험에서 단량체 투입 속도 변화(급속 vs 천천히)에 따른 온도 프로파일 측정, 초기 강화 시간 1-5분에서 최적값 결정."
+     },
+     {
+      "persona": "중합 반응 열역학 전문가",
+      "score": 3,
+      "feedback": "외부 히터의 제어 편차(±5-10%)가 교반 강화(5분×2.37배 토크)와 맞지 않으면 온도 제어 효과 감소 가능.",
+      "response": "초기 강화 구간에는 외부 히터 출력을 80% 제한(과열 방지), 5분 후 히터 제어 자동 복원. 히터와 교반의 협조 일정 명시."
+     },
+     {
+      "persona": "반응기 스케일링 전문가",
+      "score": 4,
+      "feedback": "특성 길이 L=5 cm, 혼합 시간 12-15초 가정의 정확성이 기하학(내경, 액면 높이, 프로펠러 치수)과 프로펠러 설계에 따라 크게 변함.",
+      "response": "첫 시험에서 기하학 측정(내경 3.5 cm, 액면 높이 확인), 염료 추적 또는 RTD 수치로 혼합 시간 실측. 최종 설정값은 실측값 기반."
+     }
+    ]
+   },
+   "title": "나노겔 반응기 초기 교반 속도 1-5분 강화(300→400 rpm)",
+   "mechanism": "초기 1-5분 교반 300 rpm에서 400 rpm으로 강화→난류 요동 및 속도 구배 증가→국부 고온 영역 12-15초 내 확산(혼합 시간 20-30초→12-15초)→반응기 내 온도 불균일 감소(최대 온도차 6.5°C→2°C 이하). 5분 시점에 상태 정합으로 스무드 복원→과도 응답 완화.",
+   "contradiction": {
+    "conflict": "교반을 강할수록 혼합 빠르고 불균일 줄지만 에너지 증가(토크 ∝ N³), 약할수록 에너지 적으나 불균일 심화.",
+    "resolution": "초기 1-5분 강한 교반(N=400 rpm, 토크↑)으로 불균일 제거, 5분 후 300 rpm으로 복원→후기 115분 약한 교반(토크↓)으로 총 에너지는 일정 속도 운전 대비 절감."
+   },
+   "methods": [
+    {
+     "name": "표준해 2.2.4 물질–장의 동적화",
+     "does": "교반 프로펠러 회전 속도를 고정(300 rpm) 구조에서 시간 함수적 동적 제어(초기 1-5분 400 rpm, 5분 후 300 rpm)로 변화"
+    },
+    {
+     "name": "발명원리 15 동적성",
+     "does": "정적 설정(고정 속도)을 동적 설정(시간 변화 속도)으로 구성하여 각 운전 단계의 최적 조건 동시 달성"
+    }
+   ],
+   "ideal_gap": "이상적으로는 교반 속도가 반응 상태(초기 불균일 존재 여부, 현재 온도, 점도)를 자동 인식하여 필요 수준으로 조정할 때 온도 불균일을 스스로 없앤다. 현재는 PLC 고정 타이머(1-5분 강화) 일정에 의존하므로, 반응 특성 변화 시 수동 개입 필요하고, 외부 히터 협조 필요하며, 토크 제한으로만 점도 영향 관리.",
+   "goal_effect": "part",
+   "goal_change": "최대 온도차 6.5°C→2°C 이하(초기 강화 12-15초 혼합 구현 시, 외부 히터 80% 제한 협조 필수), 에너지 소비 3.6 kJ/g→2.8 kJ/g 이상(토크 시간 적분 계산, 점도 변화 η(t)에 의존), 입도 PDI 0.32→0.2 이하(온도 균일성 개선 필요조건, 단량체 전환 불균형 완화 시 기대, 선행 실험 검증 필요)",
+   "solution_text": "도입 요소: (1) 프로그래밍 가능 로직 컨트롤러(PLC, 1500 USD, 타이머 로직). (2) 변주파 드라이브(VFD, 2000-5000 USD). (3) 외부 히터 협조 제어: 초기 5분 80% 제한. 첫 시험: 기하학 측정(혼합 시간 실측), 단량체 투입 프로파일 확인(1주). 효과 시험: 300 rpm 일정 vs 400 rpm 1-5분 강화 비교, 최대 온도차·입도 측정(4주). 판정: ΔT_max ≤ 2.5°C 또는 σ_T ≤ 2.0°C 달성 시 채택. 운영: PLC 설정 변경(주 1-2시간 추가 일감), 연간 유지보수 500 USD, 에너지 절감 기대 연 200-500 USD(12-30년 내 원금 회수). 초기 투자 총 약 6000 USD(PLC + VFD + 설치).",
+   "options": [
+    {
+     "child_id": "S1-U1-C2",
+     "when": "단량체 투입이 천천히 이루어지거나 점도 변화가 완만하면, 점도 함수 동적 조절 고려. 초기 강화 시간 유연성↑, 하지만 복잡도 증가."
+    },
+    {
+     "child_id": "S1-U1-C3",
+     "when": "PLC 도입 불가능하면 고정 속도 증가(300→350 rpm 일정 유지) 고려. 구현 단순, 하지만 불균일 제거 효과 약함(온도차 4-5°C 기대, 2°C 목표 달성 불가)."
+    }
+   ],
+   "reliability_review": {
+    "checks": [
+     {
+      "area": "physics",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "국부 고온 영역 12-15초 내 확산(혼합 시간 20-30초→12-15초)",
+      "input_quote": "혼합 시간 τ_m = C·L²/(N·ν)에서 C≈25-50, 특성 길이 L=5 cm",
+      "review_index": 0
+     },
+     {
+      "area": "equipment",
+      "finding": "condition_required",
+      "critical": true,
+      "unresolved": true,
+      "claim_quote": "PLC(Siemens S7-1200) VFD 4-20 mA 신호 호환",
+      "input_quote": "기존 모터 제어기(VFD) 속도 제어 가능 여부 확인 필수",
+      "review_index": 1
+     },
+     {
+      "area": "provenance",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "PMMA 벌크 중합, Fed-batch 발효에서 초기 강화 제어 선례",
+      "input_quote": "강열 중합(후보 1의 PMMA)에서 초기 강한 교반 선례",
+      "review_index": 2
+     },
+     {
+      "area": "evidence",
+      "finding": "condition_required",
+      "critical": true,
+      "unresolved": true,
+      "claim_quote": "온도 불균일 목표 6.5°C→2°C 이하 달성 기대",
+      "input_quote": "12-15초 혼합이 정말 이 수준 균일화 가져오는지 확인 필요",
+      "review_index": 3
+     },
+     {
+      "area": "constraints",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "시스템 복잡도 증가 제한: PLC + VFD만 추가, 기타 센서 최소화",
+      "input_quote": "시스템 복잡도 및 교정·유지보수 부담의 유의미한 증가 금지",
+      "review_index": 4
+     }
+    ]
+   },
+   "explicit_checks": [
+    {
+     "check_id": "혼합 시간 단축",
+     "operation": "ratio",
+     "inputs": [
+      {
+       "value": 25,
+       "unit": "초, 300 rpm 기준"
+      },
+      {
+       "value": 1.8,
+       "unit": "배수, (400/300)^2.5"
+      }
+     ],
+     "claimed": {
+      "value": 14,
+      "unit": "초, 400 rpm 기준",
+      "decimal_places": 0
+     },
+     "constraint_id": "20-30초에서 12-15초 단축 필요"
+    },
+    {
+     "check_id": "토크 증가",
+     "operation": "product",
+     "inputs": [
+      {
+       "value": 2.37,
+       "unit": "배수, N³"
+      },
+      {
+       "value": 1.5,
+       "unit": "배수, 점도 비율"
+      }
+     ],
+     "claimed": {
+      "value": 3.5,
+      "unit": "배수, 5분 토크 증가",
+      "decimal_places": 1
+     },
+     "constraint_id": "모터 최대 토크 초과 여부 확인"
+    },
+    {
+     "check_id": "에너지 비교",
+     "operation": "sum",
+     "inputs": [
+      {
+       "value": 2.37,
+       "unit": "배수 토크"
+      },
+      {
+       "value": 1.0,
+       "unit": "배수 토크"
+      },
+      {
+       "value": 120,
+       "unit": "분, 운전 시간"
+      }
+     ],
+     "claimed": {
+      "value": 2.85,
+      "unit": "배수, 300 rpm 대비",
+      "decimal_places": 2
+     },
+     "constraint_id": "3.6→2.8 kJ/g 절감 검증"
+    }
+   ]
+  }
+ ]
+}

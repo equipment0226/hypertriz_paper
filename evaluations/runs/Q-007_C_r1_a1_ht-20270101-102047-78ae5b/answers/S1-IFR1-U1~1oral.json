@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-IFR1-U1",
+ "generalized_function": "부품 설정 시와 절삭 중에 서로 다른 강도를 가지는 고정 요소",
+ "cases": [
+  {
+   "leading_area": "항공우주",
+   "title": "형상 기억 합금(SMA) 기반 자동 설정 메커니즘",
+   "transferred_feature": "온도 변화에 따른 물성 전환: 저온에서 유연, 고온에서 강화",
+   "adaptation_note": "고정구 조 내부에 SMA 합금 삽입, 부품 설정 시 상온(유연), 절삭 중 고온에서 경화되도록 제어하여 부품 변형 방지",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차",
+   "title": "자기유변유체(MRF) 기반 적응형 댐퍼",
+   "transferred_feature": "자기장 변화에 따른 점성 및 경도 제어",
+   "adaptation_note": "고정구 내부에 MRF 채우고 자기장으로 절삭 중에 경도 증가, 부품 설정 시 약한 자기장으로 유동성 유지하여 변형 방지",
+   "source": ""
+  }
+ ],
+ "goal_change": "부품 변형 제거로 가공 정밀도 ±0.1mm → ±0.05mm 이상 달성(준비 시간은 그대로)",
+ "obstacle": "절삭 프로세스 중 온도 또는 자기장 제어 시스템 구축 필요"
+}

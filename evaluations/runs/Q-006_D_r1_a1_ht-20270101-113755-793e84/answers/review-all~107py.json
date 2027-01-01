@@ -1,0 +1,155 @@
+{
+ "families": [
+  {
+   "principle": "교반 속도를 시간 또는 운전 상태에 따라 변화",
+   "lead": "E1",
+   "same": [
+    "E43"
+   ],
+   "options": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "principle": "히터 출력을 시간 또는 운전 상태에 따라 변화",
+   "lead": "E5",
+   "same": [],
+   "options": [
+    "E4",
+    "E6",
+    "E7"
+   ]
+  },
+  {
+   "principle": "제어 알고리즘 또는 파라미터를 강화(PI/PID 제어)",
+   "lead": "E13",
+   "same": [
+    "E8"
+   ],
+   "options": [
+    "E9",
+    "E10",
+    "E11",
+    "E12"
+   ]
+  },
+  {
+   "principle": "온도 센서 추가 설치 및 피드백 제어 확장",
+   "lead": "E15",
+   "same": [],
+   "options": [
+    "E14"
+   ]
+  },
+  {
+   "principle": "센서 신호에 필터 적용",
+   "lead": "E16",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "혼합물에 특성 개선 물질 첨가",
+   "lead": "E17",
+   "same": [],
+   "options": [
+    "E18",
+    "E19"
+   ]
+  },
+  {
+   "principle": "프로펠러 형상 또는 블레이드 특성 변경",
+   "lead": "E21",
+   "same": [],
+   "options": [
+    "E20"
+   ]
+  },
+  {
+   "principle": "히터와 벽의 접촉 특성 또는 히터 구조 변경",
+   "lead": "E22",
+   "same": [
+    "E26"
+   ],
+   "options": [
+    "E23",
+    "E24",
+    "E25",
+    "E27",
+    "E28",
+    "E29"
+   ]
+  },
+  {
+   "principle": "반응 물질을 분할 투입",
+   "lead": "E30",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "반응 시작 전 초기 조건 변경",
+   "lead": "E31",
+   "same": [],
+   "options": [
+    "E32"
+   ]
+  },
+  {
+   "principle": "자연 대류 유도 또는 냉각액으로 열 전달 경로 추가",
+   "lead": "E34",
+   "same": [],
+   "options": [
+    "E33",
+    "E35"
+   ]
+  },
+  {
+   "principle": "초음파 트랜스듀서 부착 및 구동",
+   "lead": "E36",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "반응기 벽 하부에 유연한 열전도 판 부착",
+   "lead": "E37",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "핵심 부품 재료 변경",
+   "lead": "E38",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "교반 속도 감소 및 임펠러 형상 동시 변경",
+   "lead": "E39",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "히터 분산 배치",
+   "lead": "E40",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "상변화 물질(PCM) 배치",
+   "lead": "E41",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "히터 요소 분할 및 구간별 제어",
+   "lead": "E42",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "히터 출력과 교반 속도 동시 조정",
+   "lead": "E44",
+   "same": [],
+   "options": []
+  }
+ ]
+}

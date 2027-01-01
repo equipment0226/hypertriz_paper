@@ -1,0 +1,12 @@
+{
+ "pc_id": "S3-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "로터리 초기 기동이 필요한 시점(시작 직후)에는 초기 토크를 크게 공급하여 로터리를 기동하고, 초기 기동 완료 후 일반 운전 시점에는 초기 토크를 줄여 주행 동력 부족을 방지한다."
+  }
+ ]
+}

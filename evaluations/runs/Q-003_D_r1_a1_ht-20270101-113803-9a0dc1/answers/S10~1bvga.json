@@ -1,0 +1,96 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "육안으로 거칠기 판정 및 합격/불합격 결정",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "거칠기가 검사되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "조명",
+   "type": "SUPERSYSTEM",
+   "role": "작업자의 표면 특성 인지에 필요한 조명 환경 제공",
+   "resource_basis": [
+    "ENV-S1-R31"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "작업자",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "작업자가 필요한 거칠기 기준 판정을 수행하나 주관적 판정 기준으로 인한 판정 오류가 함께 발생"
+  },
+  {
+   "subject": "조명",
+   "object": "작업자",
+   "effect": "USEFUL",
+   "note": "조명이 작업자의 표면 특성 인지 정확도를 향상시켜 판정 오류 감소에 기여"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "작업자",
+   "object": "롤 표면",
+   "action": "육안으로 표면 거칠기 판정 및 기준 만족 여부 확인",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "판정 정확성 및 일관성",
+   "problem_link": "주관적 판정으로 인한 불합격 판정 오류",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "조명",
+   "object": "작업자",
+   "action": "표면 특성 인지에 필요한 조명 환경 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "조명 강도 및 균일성",
+   "problem_link": "주관적 판정 오류 감소를 위한 조명 조건 개선",
+   "resource_basis": [
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R31: 연마 공정이 이루어지는 물리적 공간; 작업자의 판정 정확도에 영향] [광학][필연] ENV-S1-R30/ENV-S1-R31: 표면 거칠기 Ra가 감소하면 정반사 특성이 증가하고 광택도가 높아진다; Ra < 0.6 μm과 Ra > 0.7 μm 사이의 광학적 차이는 육안으로 구분 가능한 범위이다."
+   ]
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "작업자",
+   "object": "롤 표면",
+   "action": "개인적 판정 기준에 따른 거칠기 판정 수행",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "판정의 객관성",
+   "problem_link": "주관적 판정 기준으로 인한 판정 오류",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

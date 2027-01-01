@@ -1,0 +1,108 @@
+{
+ "scope_id": "S9",
+ "components": [
+  {
+   "name": "자전거 단말 광고",
+   "type": "TOOL",
+   "role": "(조건부) 근거리 식별 신호를 보낸다",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "중계 전화",
+   "type": "SUPERSYSTEM",
+   "role": "(조건부) 신호를 받아 자기 위치와 함께 넘긴다",
+   "resource_basis": [
+    "ENV-S1-R51",
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "건물",
+   "type": "SUPERSYSTEM",
+   "role": "(조건부) 신호를 가리고 반사한다",
+   "resource_basis": [
+    "ENV-S1-R52",
+    "ENV-S1-R66"
+   ]
+  },
+  {
+   "name": "자전거 위치 소식",
+   "type": "PRODUCT",
+   "role": "주인에게 전달되는 대상",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "자전거 단말 광고",
+   "object": "중계 전화",
+   "effect": "USEFUL",
+   "note": "수신 창에 걸릴 때만"
+  },
+  {
+   "subject": "중계 전화",
+   "object": "자전거 위치 소식",
+   "effect": "MIXED",
+   "note": "위치를 주지만 식별자 노출 위험"
+  },
+  {
+   "subject": "건물",
+   "object": "자전거 단말 광고",
+   "effect": "HARMFUL",
+   "note": "가림과 반사"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S9-F1",
+   "subject": "중계 전화",
+   "object": "자전거 위치 소식",
+   "action": "주인에게 넘긴다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "수신 확률",
+   "problem_link": "건물 안 위치 공백",
+   "resource_basis": [
+    "ENV-S1-R51",
+    "ENV-S1-R65"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-F2",
+   "subject": "자전거 단말 광고",
+   "object": "중계 전화",
+   "action": "존재를 알린다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "광고 간격",
+   "problem_link": "전지 소비와 수신 확률",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-F3",
+   "subject": "건물",
+   "object": "자전거 단말 광고",
+   "action": "약화시킨다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "도달 범위",
+   "problem_link": "혼자서는 알리지 못함",
+   "resource_basis": [
+    "ENV-S1-R66"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

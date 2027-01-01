@@ -1,0 +1,138 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기-고 2상 유동의 물리적 경로 제공 및 내부에서 불균일 속도 분포 형성",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "석탄 입자를 운반하며 원심력과 횡압력 불균형으로 불균일한 속도 분포 형성",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R55",
+    "ENV-S1-R62"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되는 이송 대상",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "벽 근처 저속 영역",
+   "type": "TOOL",
+   "role": "곡률반경과 원심력 차이로 인해 형성되는 드래그 포스 부족 구간",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R62",
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "이차 순환 유동",
+   "type": "TOOL",
+   "role": "원심력 불균형으로 인해 형성되는 Dean 유동; 입자를 외벽으로 편중시키고 저속 영역 체류 연장",
+   "resource_basis": [
+    "ENV-S1-R62",
+    "ENV-S1-R37"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "MIXED",
+   "note": "곡관의 기하가 필요한 유동 경로를 제공하지만 동시에 원심력 불균형으로 인해 불균일 속도 분포 형성"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "필요한 운반력을 제공하지만 불균일 속도 분포(외측 고속, 내측 저속)로 인해 저속 영역에서 드래그 포스 부족 야기"
+  },
+  {
+   "subject": "벽 근처 저속 영역",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "저속 영역의 드래그 포스(F_d = 0.5ρv²C_d A)가 입자의 침강력을 지탱하지 못하여 내측 벽면으로 수렴 및 침착 시작"
+  },
+  {
+   "subject": "이차 순환 유동",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "이차 순환이 입자를 외벽으로 편중시키고 저속 영역 체류를 연장하여 침착 확률 증가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관을 통해 입자 운반 및 운반 속도 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자의 운반 속도 및 이송 효율",
+   "problem_link": "곡관 막힘 방지를 위해 유지해야 할 주기능",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[입자 동역학][필연] ENV-S1-R5/R55/R22: 입자의 드래그 방정식 m(dv/dt) = F_d - mg; 저속 영역에서 V < V_critical(입자크기, 밀도, 기류밀도)일 때 수렴 속도 < 0 → 침착"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "벽 근처 저속 영역",
+   "object": "석탄 입자",
+   "action": "불충분한 드래그 포스로 입자 침착 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 내 저속 영역 입자의 벽면 침착 및 막힘 누적",
+   "problem_link": "곡관 막힘",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R19",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[유동해석][필연] ENV-S1-R33/R55/R62: 곡관 내 속도 분포 = 주 유동(외측 고속) + 이차 순환(원심 구배 유도)의 합; 저속 영역 속도 V_min = V_avg - f(De, θ) 형태로 De·곡률각도에 의존"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "이차 순환 유동",
+   "object": "석탄 입자",
+   "action": "원심력 기울기로 입자를 외벽으로 편중시키고 저속 영역 체류 연장",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 외벽 근처 저속 영역 입자의 침착 확률",
+   "problem_link": "곡관 막힘",
+   "resource_basis": [
+    "ENV-S1-R62",
+    "ENV-S1-R36",
+    "ENV-S1-R55"
+   ],
+   "physics_basis": [
+    "[유동해석][필연] ENV-S1-R33/R37: 곡률 반지름 감소(R↓) → 주 유동의 원심 불균형 증가 → 속도 불균일성 지수 β = V_max/V_min 증가; β와 De는 양의 상관",
+    "[물질전달][조건부] ENV-S1-R36/R62/R55: 높은 입자 농도 조건에서 입자-입자 상호작용 및 국소 기류 교란으로 인한 추가 저속 영역 형성 가능"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

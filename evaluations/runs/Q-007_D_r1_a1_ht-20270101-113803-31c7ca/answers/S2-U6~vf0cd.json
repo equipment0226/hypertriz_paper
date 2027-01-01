@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U6",
+ "generalized_function": "절삭 프로파일 단계(초기/중간/후기)별로 고정 기술을 동적으로 전환",
+ "cases": [
+  {
+   "leading_area": "제조",
+   "title": "절삭 단계별 기술 전환(staged cutting technology switch)",
+   "transferred_feature": "황삭에서 자성 고정, 정삭에서 접촉점 분산 등 단계별로 최적 기술 선택·전환",
+   "adaptation_note": "절삭 프로파일에 맞춰 초기/중간/후기 3-5단계로 구분. 각 단계의 절삭력·공구·시간 프로파일 데이터 필요. 단계별 절삭 특성에 맞춰 고정 기술 동적 전환. 기술 전환 타이밍·실행시간 확인 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "항공우주",
+   "title": "제조 단계별 공정 변경(phased manufacturing process)",
+   "transferred_feature": "제조 초기에 거친 공정, 후기에 정밀 공정으로 단계별 공정 변경",
+   "adaptation_note": "절삭 단계별로 고정 기술을 동적으로 전환. 기술 전환 2-3분 소요. 운영 절차의 복잡도 증가로 인적 오류 위험 증가. 부품 형상별 고정 기술 선택 기준 명확화 및 운영자 교육 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm(단계별 기술 최적화), 부품당 25분 → 27분(기술 전환 2분 추가)",
+ "obstacle": "절삭 단계별 절삭력 프로파일 데이터 필수, 기술 전환 타이밍·실행시간, 운영 절차 복잡도 증가로 인적 오류 위험"
+}

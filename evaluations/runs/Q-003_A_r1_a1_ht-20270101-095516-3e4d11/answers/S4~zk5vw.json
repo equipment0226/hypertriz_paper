@@ -1,0 +1,135 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "스트립 표면",
+   "type": "PRODUCT",
+   "role": "교정 롤에 의해 소성 변형되어 교정되는 대상",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "TOOL",
+   "role": "스트립 표면을 교정하기 위해 접촉하며 소성 변형 유도",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "부스러기",
+   "type": "PRODUCT",
+   "role": "마찰 에너지로 발생하여 롤 표면에 부착되는 오염물",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "윤활층",
+   "type": "TOOL",
+   "role": "[조건부] 스트립-롤 사이에 유막 형성하여 부스러기 분산 및 부착 억제",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "롤 표면",
+   "object": "스트립 표면",
+   "effect": "USEFUL",
+   "note": "접촉으로 스트립 소성 변형 유도 및 교정 작용 수행"
+  },
+  {
+   "subject": "스트립 표면",
+   "object": "부스러기",
+   "effect": "HARMFUL",
+   "note": "높은 접촉 조건(압력·속도)에서 마찰 에너지로 인한 부스러기 발생"
+  },
+  {
+   "subject": "롤 표면",
+   "object": "부스러기",
+   "effect": "HARMFUL",
+   "note": "발생한 부스러기가 롤 표면의 거칠기(산)에 기계적으로 부착되고 축적됨"
+  },
+  {
+   "subject": "윤활층",
+   "object": "부스러기",
+   "effect": "USEFUL",
+   "note": "[조건부] 윤활유 유막이 부스러기를 분산시켜 롤 표면 접촉부에 부착되지 않게 함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "롤 표면",
+   "object": "스트립 표면",
+   "action": "접촉 압력 및 속도를 유지하며 스트립 소성 변형 유도",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "스트립 교정 정도",
+   "problem_link": "스트립 처리 기능 유지(강한 교정 작용)",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R28",
+    "ENV-S1-R94"
+   ],
+   "physics_basis": [
+    "마찰 에너지 = 접촉 압력 × 상대 속도 × 접촉 거리"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "롤 표면",
+   "object": "부스러기",
+   "action": "떨어진 부스러기를 기계적으로 부착하여 축적",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "롤 표면 오염도",
+   "problem_link": "스트립 처리 기능을 위해 접촉 조건을 높이면 필연적으로 부스러기 발생 및 부착 ↑",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R58"
+   ],
+   "physics_basis": [
+    "Ra 값과 부착된 입자 수의 양의 상관관계(거칠기 인자 증가)"
+   ]
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "윤활층",
+   "object": "부스러기",
+   "action": "유막을 통해 부스러기 분산 및 흐름으로 부착 억제",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부스러기 부착 억제",
+   "problem_link": "[조건부] 윤활층이 있을 때 부스러기 부착 방지",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "윤활유가 있으면 스트립-롤 사이에 유막(hydrodynamic film) 형성 → 직접 접촉 감소 → 부스러기가 유막을 통해 분산 또는 위아래로 흐름"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S4-TR1",
+   "target_component": "부스러기",
+   "function_id": "S4-F2",
+   "rule": "D",
+   "reason": "[조건부] 윤활층(유막)이 부스러기를 스트립과 롤 사이에서 분산시켜 롤 표면 접촉부 밖으로 흐르게 할 수 있으므로, 윤활층을 추가하면 롤 표면에 부착되는 기능을 제거할 수 있다.",
+   "replacement_component": "윤활층",
+   "uses_resources": [
+    "ENV-S1-R28",
+    "ENV-S1-R10"
+   ]
+  }
+ ]
+}

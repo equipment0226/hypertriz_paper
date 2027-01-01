@@ -1,0 +1,110 @@
+{
+ "scope_id": "S7-IFR1",
+ "components": [
+  {
+   "name": "주 유동",
+   "type": "SUPERSYSTEM",
+   "role": "입자를 운반하고 외벽 근처에 저속 영역 형성",
+   "resource_basis": [
+    "[주 유동 기능] 입자를 운반하는 유동"
+   ]
+  },
+  {
+   "name": "침식된 외벽",
+   "type": "TOOL",
+   "role": "침식 진행으로 표면 거칠기 형성, 입자 산란 유도",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R43",
+    "[ENV-S1-R30][명시] 침식된 표면 영역; 조건: 외벽 근처 저속 영역에 침식 집중",
+    "[ENV-S1-R43][표면 특성][추론] 침식된 외벽 표면의 거칠기 변화와 요철이 입자 흐름에 미치는 교란 특성; 거칠기 증가는 입자 포착 및 산란을 유도"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "유동에 운반되면서 벽과 충돌하는 대상",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "[ENV-S1-R5][입자 역학][필연] 석탄 입자의 질량과 관성으로 인한 속도 추종 지연(lag) 및 비틀림 특성; 곡관에서 저속 영역의 입자는 관성 부족으로 곡률을 완벽히 따라가지 못하고 외벽으로 편향"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "침식된 외벽",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "필요한 운반 기능과 동시에 표면의 요철로 인한 입자 산란이 함께 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-IFR1-F1",
+   "subject": "주 유동",
+   "object": "석탄 입자",
+   "action": "입자 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "운반 거리 유지",
+   "problem_link": "곡관 막힘 저감을 위해 유지되어야 할 주 유동의 운반 기능",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-IFR1-F2",
+   "subject": "침식된 외벽",
+   "object": "석탄 입자",
+   "action": "운동 방향 교란 및 산란 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 흐름 방향",
+   "problem_link": "곡관 외벽의 침식 진행 및 표면 거칠기 증가가 입자 흐름을 교란하여 2차 충돌과 누적 침식을 유도",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R43",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[표면 거칠기 악순환][추론] ENV-S1-R30/R43/R5: 외벽 침식 초기 → 표면 요철 형성 → 입자 흐름이 요철에 걸려 산란"
+   ]
+  },
+  {
+   "function_id": "S7-IFR1-F3",
+   "subject": "석탄 입자",
+   "object": "침식된 외벽",
+   "action": "비정상적 각도에서의 2차 충돌",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국부 침식 깊이 및 속도",
+   "problem_link": "산란된 입자가 외벽에 고각도로 재충돌하여 국부 침식을 악화시키는 양(+) 피드백 구조",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[표면 거칠기 악순환][추론] 산란 입자의 2차 충돌 → 국부 침식 심화 → 거칠기 ↑ → 산란 강도 ↑ (양(positive) 피드백)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S7-IFR1-TR1",
+   "target_component": "침식된 외벽",
+   "function_id": "S7-IFR1-F2",
+   "rule": "B",
+   "reason": "외벽의 침식 저항성을 강화하면 초기 침식 깊이를 줄여 표면 거칠기 증가를 완화하고 산란을 최소화하며, 동시에 2차 충돌에 의한 누적 침식 악순환을 차단할 수 있다.",
+   "replacement_component": "침식된 외벽",
+   "uses_resources": [
+    "ENV-S1-R30",
+    "ENV-S1-R43",
+    "[거칠기 악순환 제약][조건부] ENV-S1-R30/R43: 초기 침식 깊이가 커지면 표면 요철 크기 증가 → 입자 산란 강도 증가 → 2차 침식 심화 → 거칠기 증가 악순환"
+   ]
+  }
+ ]
+}

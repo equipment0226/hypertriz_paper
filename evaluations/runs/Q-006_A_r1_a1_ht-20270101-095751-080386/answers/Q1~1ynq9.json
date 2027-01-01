@@ -1,0 +1,54 @@
+{
+ "parts": [],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S5-U1-C2",
+   "closest": "S5-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C2",
+   "closest": "S1-U5-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C2",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "냉각 우회 채널이 과열 방지의 보조 수단으로 필요할 때"
+  },
+  {
+   "child_id": "S1-U2-C3",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "표면 단열과 열 흡수 처리로 채널별 열전달 특성을 세밀하게 제어해야 할 때"
+  },
+  {
+   "child_id": "S1-U2-C4",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "소채널 재설계로 배플 없이도 유동 균등화를 구현 가능할 때"
+  },
+  {
+   "child_id": "S1-U2-C5",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "외부 분기 단계에서 열매체 분배 불균형이 주된 원인일 때"
+  },
+  {
+   "child_id": "S1-U3-C2",
+   "closest": "S1-U3-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U2-C2",
+   "closest": "S5-IFR1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  }
+ ]
+}

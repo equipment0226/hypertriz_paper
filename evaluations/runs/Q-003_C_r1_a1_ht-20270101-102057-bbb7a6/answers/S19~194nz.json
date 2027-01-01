@@ -1,0 +1,119 @@
+{
+ "scope_id": "S19",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "선속도와 접촉 깊이에 따라 롤 표면의 금속을 제거하고 거칠기 및 제거율을 동시에 결정",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "PRODUCT",
+   "role": "연마되어 표면 거칠기 기준(Ra ≤ 0.6 μm)을 만족해야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "SUPERSYSTEM",
+   "role": "연마 휠의 속도, 접촉 압력, 접촉 각도를 수동으로 제어하는 인간 요소",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "effect": "MIXED",
+   "note": "필요한 금속 제거와 거칠기 악화/표면 손상이 동시에 발생; 접촉 깊이 및 선속도 증가는 제거율과 최종 거칠기에 상반된 영향"
+  },
+  {
+   "subject": "작업자",
+   "object": "교정 롤",
+   "effect": "HARMFUL",
+   "note": "수동 기술 제어의 일정성 부재로 롤 길이 방향 및 롤 간 거칠기 편차 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S19-F1",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "표면을 연마하여 거칠기를 기준 이내로 달성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "롤 표면 품질 기준(Ra ≤ 0.6 μm) 충족을 위한 주기능",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마학][조건부] 제거율(MRR) ∝ 휠 선속도 × 접촉 깊이",
+    "[표면학][필연] 롤 표면의 최종 거칠기(Ra)와 접촉 깊이 및 휠 입도의 함수 관계"
+   ]
+  },
+  {
+   "function_id": "S19-F2",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "선속도 증가로 인한 국소 열 발생 및 표면 손상",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 손상 정도, 거칠기(Ra)",
+   "problem_link": "휠 선속도 증가 시 표면 손상 또는 거칠기 불균일 증가로 기준 미충족(필수 기능 손실)",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마학][조건부] 선속도↑ → 국소 열 발생↑, 휠 입자 충돌 에너지↑ → 표면 손상 또는 거칠기 불균일↑"
+   ]
+  },
+  {
+   "function_id": "S19-F3",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "접촉 깊이 증가로 인한 스트라이 패턴 심화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기(Ra), 스트라이 패턴 깊이",
+   "problem_link": "접촉 깊이 증가 시 최종 거칠기 악화로 기준 미충족(필수 기능 손실)",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마학][조건부] 접촉 깊이↑ → 스트라이 패턴 깊이↑ → 최종 거칠기(Ra)↑"
+   ]
+  },
+  {
+   "function_id": "S19-F4",
+   "subject": "작업자",
+   "object": "교정 롤",
+   "action": "수동 기술 제어로 인한 파라미터 일정성 부재",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기 편차(롤 길이 방향/롤 간), 파라미터 일정성",
+   "problem_link": "비효율적인 수작업 연마 조건으로 인한 품질 편차 및 시간 낭비",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[공정학][필연] 수작업 연마의 수동 제어 구조는 롤 표면 거칠기 편차를 완전히 제거할 수 없는 구조적 한계"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

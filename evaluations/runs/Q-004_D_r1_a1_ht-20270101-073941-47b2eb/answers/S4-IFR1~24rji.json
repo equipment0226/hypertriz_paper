@@ -1,0 +1,99 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "SUPERSYSTEM",
+   "role": "약 20 Hz 주파수의 부하 토크를 동력 입력부에 전달",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "[ENV-S1-R6][명시] 로터리"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "SUPERSYSTEM",
+   "role": "약 0.5 Hz 주파수의 저주파 부하 토크를 동력 입력부에 전달",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "[ENV-S1-R7][명시] 쟁기"
+   ]
+  },
+  {
+   "name": "동력 입력부",
+   "type": "TOOL",
+   "role": "로터리/쟁기로부터 부하 신호를 받아 주파수 응답 특성에 따라 신호를 변환하여 변속기에 전달",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "[ENV-S1-R9][기계 특성][추론] 동력 입력부의 주파수 응답 특성(공진 주파수, 감쇠율)"
+   ]
+  },
+  {
+   "name": "변속기 입력",
+   "type": "TOOL",
+   "role": "동력 입력부로부터 변환된 부하 신호를 수신하여 제어 대상으로 삼음",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "동력 입력부",
+   "effect": "USEFUL",
+   "note": "로터리의 약 20 Hz 부하 신호를 동력 입력부가 수신하여 처리하는 필수 상호작용"
+  },
+  {
+   "subject": "쟁기",
+   "object": "동력 입력부",
+   "effect": "USEFUL",
+   "note": "쟁기의 약 0.5 Hz 부하 신호를 동력 입력부가 수신하여 처리하는 필수 상호작용"
+  },
+  {
+   "subject": "동력 입력부",
+   "object": "변속기 입력",
+   "effect": "MIXED",
+   "note": "동력 입력부의 주파수 응답 특성에 따라 부하 신호가 감쇠되거나 증폭되며, 공진 주파수와 부하 주파수 겹침 시 증폭으로 인한 유해 작용 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "동력 입력부",
+   "object": "변속기 입력",
+   "action": "부하 신호를 변속기로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "부하 신호 크기 및 연속성",
+   "problem_link": "부하 변동 중에도 변속기가 연속적으로 부하를 받아야 함",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R1"
+   ],
+   "physics_basis": [
+    "[동력학][필연] ENV-S1-R6/R7/ENV-S1-R8: 로터리/쟁기의 토크 변동 = 토양 저항 변화 × 기구 특성. 토양 저항이 급격하게 변하면 토크 변동이 급격하고 토크 변화율(dT/dt)이 커진다. 이 급격한 토크 변화가 변속기의 부하이다."
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F2",
+   "subject": "동력 입력부",
+   "object": "변속기 입력",
+   "action": "주파수 응답에 따라 부하 신호 증폭 또는 감쇠",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "토크 스파이크 크기, 부하 신호 주파수 응답",
+   "problem_link": "동력 입력부의 공진 주파수(공진점)가 로터리(~20 Hz) 또는 쟁기(~0.5 Hz)의 부하 주파수와 근접하면 공진 증폭 발생",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "[ENV-S1-R9][기계 특성][추론] 동력 입력부의 주파수 응답 특성(공진 주파수, 감쇠율): 로터리/쟁기의 부하 신호 증폭 또는 감쇠 여부를 결정하는 속성"
+   ],
+   "physics_basis": [
+    "[기계 진동][추론] ENV-S1-R6/ENV-S1-R7/ENV-S1-R9: 동력 입력부의 주파수 응답에서 로터리/쟁기의 부하 변동 주파수(로터리 ~20 Hz, 쟁기 ~0.5 Hz)가 동력 입력부의 공진 주파수와 근접하면 공진을 일으켜 토크 스파이크가 증폭된다(Q × 입력 진폭). 벗어나면 입력 진폭이 감쇠된다."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

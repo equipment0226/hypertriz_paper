@@ -1,0 +1,124 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "클램핑 응력으로 절삭 중 부품 위치 고정",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "5052 알루미늄 부품",
+   "type": "PRODUCT",
+   "role": "클램핑과 절삭력의 대상",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "절삭 공구",
+   "type": "SUPERSYSTEM",
+   "role": "부품에 절삭력 가함",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ]
+  },
+  {
+   "name": "자성 또는 상변화식 고정 기술",
+   "type": "TOOL",
+   "role": "대체 고정 방식으로서 불규칙 형상 부품에 균등한 응력 분배를 제공하며 기존 범용 고정구의 고정 기능을 수행할 수 있는 경우 부품을 고정",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구",
+   "object": "5052 알루미늄 부품",
+   "effect": "MIXED",
+   "note": "필요한 부품 위치 고정을 제공하지만 응력 부족 시 변형 초래, 과도한 응력 시 손상 가능"
+  },
+  {
+   "subject": "절삭 공구",
+   "object": "5052 알루미늄 부품",
+   "effect": "HARMFUL",
+   "note": "절삭력이 부품 국소 변형을 초래함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기존 범용 고정구",
+   "object": "5052 알루미늄 부품",
+   "action": "절삭 중 부품 위치 고정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부품의 고정 좌표와 변위",
+   "problem_link": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "[절삭역학][조건부] ENV-S1-R4/ENV-S1-R3/ENV-S1-R21: 절삭력은 동적으로 변하며(F_cut≠const), 부품과 고정구 인터페이스의 마찰 저항(F_f=μ·N, N=클램핑응력)이 절삭력을 완전히 차단하지 못할 때 슬립이 발생; 슬립은 변형을 가속화함"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기존 범용 고정구",
+   "object": "5052 알루미늄 부품",
+   "action": "과도한 클램핑 응력 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품의 항복 응력 초과",
+   "problem_link": "박벽 부품의 손상을 피하려면 클램핑 응력이 낮아야 하는 물리적 모순",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R3",
+    "[ENV-S1-R3][명시] 5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": [
+    "[금속변형학][조건부] ENV-S1-R3: 5052 알루미늄의 항복점(약 215 MPa)을 초과하는 응력은 불가역 항복 변형을 유발함"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "절삭 공구",
+   "object": "5052 알루미늄 부품",
+   "action": "절삭력 작용으로 부품 변형",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품의 기하학적 형태",
+   "problem_link": "높은 절삭력과 부족한 클램핑 저항력이 함께 작용하여 부품 변형 초래",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R3",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[절삭역학][추론] ENV-S1-R21: 절삭 중 절삭력의 변화 양상과 부품에 작용하는 응력 방향·크기의 변화; 절삭력이 부품 국소 변형을 초래할 수 있음",
+    "[금속변형학][조건부] ENV-S1-R3/ENV-S1-R21: 절삭력과 클램핑 응력이 동시에 부품 변형(δ)을 결정하며, 저강성 부품에서는 작은 하중 변화도 큰 변형 변화를 초래함"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-TR1",
+   "target_component": "기존 범용 고정구",
+   "function_id": "S1-F1",
+   "rule": "C",
+   "reason": "자성 또는 상변화식 고정 기술이 5052 알루미늄 부품의 불규칙 형상에 더 균등한 응력 분배를 제공하며 절삭 중 부품 위치 고정 기능을 동등하게 수행할 수 있다면, 기존 범용 고정구(바이스/조)를 제거하고 대체 기술로 교체해도 필요한 주기능을 유지하면서 변형을 줄일 수 있다. 범용성 유지 제약 하에서 부품별 설계 기간 없이 다양한 박벽 부품을 수용할 수 있다.",
+   "replacement_component": "자성 또는 상변화식 고정 기술",
+   "uses_resources": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ]
+}

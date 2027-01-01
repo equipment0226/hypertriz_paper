@@ -1,0 +1,173 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "모션 센서",
+   "type": "TOOL",
+   "role": "도난 시도 시 진동/충격 감지 및 MCU 웨이크업 신호 송출",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "마이크로컨트롤러",
+   "type": "TOOL",
+   "role": "센서 신호 수집·분석 및 GPS 촉발, 슬립/웨이크 제어",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "모든 기기에 전원 공급 및 30일 연속 운영",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "GPS 모듈",
+   "type": "TOOL",
+   "role": "도난 감지 후 위치 추적",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "도난 시도",
+   "type": "PRODUCT",
+   "role": "모션 센서가 감지하는 대상",
+   "resource_basis": [
+    "ENV-S1-R62"
+   ]
+  },
+  {
+   "name": "배터리 에너지",
+   "type": "SUPERSYSTEM",
+   "role": "제한된 용량 내 여러 기능 운영",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "모션 센서",
+   "object": "마이크로컨트롤러",
+   "effect": "USEFUL",
+   "note": "센서의 신호로 MCU를 슬립 상태에서 깨워 에너지 효율적 모니터링 수행"
+  },
+  {
+   "subject": "마이크로컨트롤러",
+   "object": "GPS 모듈",
+   "effect": "USEFUL",
+   "note": "도난 감지 시 MCU에서 GPS를 촉발하여 2초 내 위치 기록"
+  },
+  {
+   "subject": "배터리 에너지",
+   "object": "모션 센서",
+   "effect": "MIXED",
+   "note": "센서 항상 활성(1-2mA)은 빠른 응답 가능하지만 배터리 소비 증가로 30일 수명 저해"
+  },
+  {
+   "subject": "배터리 에너지",
+   "object": "GPS 모듈",
+   "effect": "MIXED",
+   "note": "GPS 주기적 활성화는 위치 추적 필요하지만 전력 소비 급증으로 30일 수명 제약"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "모션 센서",
+   "object": "도난 시도",
+   "action": "도난 시도의 진동/충격 감지 및 신호 출력",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "도난 감지 응답 시간 및 확률",
+   "problem_link": "2초 이내 도난 감지 및 GPS 촉발",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": [
+    "[센서][조건부] 3축 가속도계는 X/Y/Z 축에서 각각 수백 mg 수준의 진동 감지 가능(센서 자체 노이즈 ~20mg). 주차 환경 백그라운드 신호 ≥50mg 가능하며, 알고리즘 임계값을 거짓 경보 5% 이하로 설정 시 도난 감지율 95% 이상 유지 가능한지 환경 테스트 필수"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "마이크로컨트롤러",
+   "object": "배터리",
+   "action": "센서 신호로 인한 주기적 웨이크업으로 전력 소비 최소화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리의 평균 전류 소비",
+   "problem_link": "30일 배터리 수명 달성",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R49"
+   ],
+   "physics_basis": [
+    "[저전력 설계][필연] 저전력 MCU 슬립 전류 1-10μA vs 활성 30-100mA (1000배 차이). 슬립 시간 99% 이상 유지 시 평균 전류가 활성 전류의 1% 이하로 감소"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "마이크로컨트롤러",
+   "object": "GPS 모듈",
+   "action": "센서 신호로 인한 GPS 모듈 촉발(필요시만 활성화)",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 모듈의 에너지 소비 및 촉발 시점",
+   "problem_link": "도난 감지 후 즉시 위치 추적 및 배터리 절약",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R65"
+   ],
+   "physics_basis": [
+    "[저전력 설계][필연] MCU 슬립과 주기적 웨이크업으로 주기(10-60초) 센서/GPS 샘플링 시, 실제 전류 = 웨이크 시간 × 활성 전류 + 슬립 시간 × 슬립 전류. 슬립 시간 99% 이상 시 평균 전류가 활성 전류의 1% 이하로 감소"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "배터리 에너지",
+   "object": "모션 센서",
+   "action": "제한된 배터리 용량 내에서 센서 항상 활성(1-2mA)으로 인한 수명 제약",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 30일 수명 달성 가능성",
+   "problem_link": "30일 배터리 수명과 2초 경보 응답의 양립 불가능성",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ],
+   "physics_basis": [
+    "[배터리 에너지][필연] 저전력 설계에서 30일 수명을 위한 용량 = (일일 평균 전류 mA × 24시간 × 30일) / 3.7V. 500mAh LiPo (1.85Wh)로는 GPS 주기 제한 필수; 1000mAh로 30일 달성 가능성 증대"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F5",
+   "subject": "배터리 에너지",
+   "object": "GPS 모듈",
+   "action": "제한된 배터리 용량 내에서 GPS 주기적 활성화(~100mA)로 인한 수명 제약",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 30일 수명 달성 가능성",
+   "problem_link": "도난 추적 기능과 30일 배터리 수명의 양립 제약",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R65"
+   ],
+   "physics_basis": [
+    "[배터리 에너지][필연] 저전력 설계에서 30일 수명을 위한 용량 = (일일 평균 전류 mA × 24시간 × 30일) / 3.7V. 500mAh LiPo (1.85Wh)로는 GPS 주기 제한 필수; 1000mAh로 30일 달성 가능성 증대"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

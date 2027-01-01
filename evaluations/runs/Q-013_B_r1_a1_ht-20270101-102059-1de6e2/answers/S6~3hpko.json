@@ -1,0 +1,122 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "잠금 핀",
+   "type": "TOOL",
+   "role": "손의 힘을 받아 홈에 맞물린다",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "홈",
+   "type": "TOOL",
+   "role": "핀을 받아 붙잡는다",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "고리",
+   "type": "TOOL",
+   "role": "자전거와 거치대를 감싼다",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "거치대에 고정되는 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "거치대",
+   "type": "SUPERSYSTEM",
+   "role": "(조건부) 고리가 감길 고정물",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "이용자의 손",
+   "type": "SUPERSYSTEM",
+   "role": "핀을 밀어 넣는다",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "이용자의 손",
+   "object": "잠금 핀",
+   "effect": "USEFUL",
+   "note": "잠금 에너지를 준다"
+  },
+  {
+   "subject": "잠금 핀",
+   "object": "홈",
+   "effect": "MIXED",
+   "note": "맞물림이 얕으면 반걸림이 남는다"
+  },
+  {
+   "subject": "고리",
+   "object": "거치대",
+   "effect": "MIXED",
+   "note": "감싸지 않고 닫힐 수 있다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "고리",
+   "object": "자전거",
+   "action": "거치대에 묶는다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "자전거 고정 여부",
+   "problem_link": "고정물에 묶지 않은 채 떠남",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "홈",
+   "object": "잠금 핀",
+   "action": "완전 맞물림으로 붙잡는다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "삽입 깊이",
+   "problem_link": "덜 잠긴 상태",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "이용자의 손",
+   "object": "잠금 핀",
+   "action": "밀어 넣는다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "삽입 힘",
+   "problem_link": "한 번에 잠그는 편의",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

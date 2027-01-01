@@ -1,0 +1,103 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "부하 변동에 응답하여 유압 제어 신호 발생",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "습식 클러치 두 세트",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 교대로 토크 전달 수행",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "클러치 접촉 디스크",
+   "type": "TOOL",
+   "role": "슬립을 통한 제어된 토크 전달",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "부하 소스",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 및 쟁기 작업으로 인한 부하 변동 발생",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "effect": "MIXED",
+   "note": "필요한 유압 제어 신호로 토크 변화 제어와 밸브 응답 속도가 부하 변동 속도를 따라가지 못하여 제어 지연이 함께 발생"
+  },
+  {
+   "subject": "부하 소스",
+   "object": "클러치 제어 밸브",
+   "effect": "HARMFUL",
+   "note": "부하 변동 속도가 제어 밸브의 최대 응답 속도를 초과하여 제어 추적 불가능 및 제어 지연 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "action": "부하 변동에 응답하여 유압 제어 신호 발생",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "제어 응답 지연 시간",
+   "problem_link": "클러치 결합·분리 속도가 부하 변동 속도를 따라가지 못함",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R44"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "클러치 접촉 디스크",
+   "object": "습식 클러치 두 세트",
+   "action": "슬립을 통해 제어된 토크 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "동력 전달 연속성",
+   "problem_link": "부하 변동 상황에서도 동력 전달 연속성 유지",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "action": "부하 변동 속도를 따라가지 못한 느린 응답",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "제어 지연 시간",
+   "problem_link": "클러치 결합·분리 속도가 부하 변동 속도를 따라가지 못함",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R44"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,119 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "잠금 줄",
+   "type": "TOOL",
+   "role": "자전거를 묶고 공구 힘을 받는다",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "줄에 묶이는 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "줄 안 도전 경로",
+   "type": "TOOL",
+   "role": "(조건부) 끊김을 전기 변화로 바꾼다",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "몸체 판정부",
+   "type": "TOOL",
+   "role": "(조건부) 줄 끝의 변화를 받아 절단을 판정한다",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "절단 공구",
+   "type": "SUPERSYSTEM",
+   "role": "날로 가닥을 끊는다",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절단 공구",
+   "object": "잠금 줄",
+   "effect": "HARMFUL",
+   "note": "가닥 파단"
+  },
+  {
+   "subject": "줄 안 도전 경로",
+   "object": "몸체 판정부",
+   "effect": "USEFUL",
+   "note": "연속성 변화 전달"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "잠금 줄",
+   "object": "자전거",
+   "action": "묶어 둔다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "인장 강도",
+   "problem_link": "감지 경로를 넣어도 유지해야 할 강도",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "줄 안 도전 경로",
+   "object": "몸체 판정부",
+   "action": "끊김을 알린다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "절단 검출",
+   "problem_link": "잘려도 신호가 없음",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R23"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "절단 공구",
+   "object": "잠금 줄",
+   "action": "가닥을 끊는다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "줄의 연속성",
+   "problem_link": "무신호 절단",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S3-TR1",
+   "target_component": "줄 안 도전 경로",
+   "function_id": "S3-F2",
+   "rule": "C",
+   "reason": "강선 자체가 도전성이고 절연 분리가 가능하다면 잠금 줄이 감지 경로를 겸해 별도 도선을 없앨 수 있다.",
+   "replacement_component": "잠금 줄",
+   "uses_resources": [
+    "ENV-S1-R34"
+   ]
+  }
+ ]
+}

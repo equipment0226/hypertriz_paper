@@ -1,0 +1,11 @@
+{
+ "tc_id": "S10-TC1",
+ "improve_parameter": {
+  "parameter_number": 9,
+  "parameter_name": "Speed"
+ },
+ "worsen_parameter": {
+  "parameter_number": 23,
+  "parameter_name": "Loss of substance"
+ }
+}

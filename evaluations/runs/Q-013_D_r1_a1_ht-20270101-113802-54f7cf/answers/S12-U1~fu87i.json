@@ -1,0 +1,22 @@
+{
+ "unique_id": "S12-U1",
+ "generalized_function": "모든 구성을 저전력 기술로 일관되게 설계하여 배터리 수명 최대화",
+ "cases": [
+  {
+   "leading_area": "IoT/원격 센서",
+   "title": "LoRaWAN 센서의 저전력 일관 설계",
+   "transferred_feature": "저전력 MCU(Cortex-M0+ 등), 저전력 프로토콜 채택으로 수개월~수년 배터리 수명 달성",
+   "adaptation_note": "GPS 송수신의 고전력 특성을 고려하여 저전력 프로토콜 또는 제한된 GPS 주기 설정 필요, 배터리 용량 계산 시 GPS와 통신 모듈의 전력 차이 고려",
+   "source": ""
+  },
+  {
+   "leading_area": "웨어러블",
+   "title": "스마트 워치의 저전력 설계",
+   "transferred_feature": "저전력 프로세서, 저전력 모드 활용으로 3-7일 배터리 수명 달성",
+   "adaptation_note": "GPS 수신 모듈의 고전력 특성은 동적 주기 조절과 함께 적용 필요, 배터리 용량 확대 또는 GPS 수신 주기 최소화 검토",
+   "source": ""
+  }
+ ],
+ "goal_change": "배터리 30일 이상 + 탐퍼 응답 2초 → 저전력 일관 설계로 동시 달성(부품 원가 RM215 내)",
+ "obstacle": "저전력 강조로 도난 감지 시 고전력 응답 성능 저하 우려, 설계 트레이드오프 필요"
+}

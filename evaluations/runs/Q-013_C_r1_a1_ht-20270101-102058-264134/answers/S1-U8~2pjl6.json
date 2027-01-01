@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U8",
+ "generalized_function": "GPS 약한 환경에서 마지막 주차 위치 저장 또는 셀룰러 기지국 ID(CID) 기반 위치 추정",
+ "cases": [
+  {
+   "leading_area": "모바일 위치 서비스",
+   "title": "Google Maps의 삼중 포지셔닝(GPS + WiFi + CID) 및 위치 히스토리 기반 보조",
+   "transferred_feature": "GPS 신호 약한 도시 협곡이나 실내에서 WiFi 강도(RSSI) + 셀 기지국 ID(CID)로 위치 추정(정확도 ~100-500m); 과거 위치 히스토리로 이동 경로 추정 보조",
+   "adaptation_note": "구글 맵은 수백만 개의 WiFi/CID 데이터베이스를 보유하지만 스마트락은 초기 단계에서 CID 기반 정확도 떨어질 수 있음; 도난 자전거 실시간 추적(10m 목표)에는 부족 가능성",
+   "source": ""
+  },
+  {
+   "leading_area": "IoT 추적 기기",
+   "title": "Tile 또는 Chipolo의 Bluetooth + 크라우드소싱 기반 위치 복구 시스템",
+   "transferred_feature": "GPS 신호 부족 시 Bluetooth 신호를 이용한 근처 기기 감지 + 커뮤니티 사용자 기반 위치 정보 수집으로 도난 기기 위치 추정",
+   "adaptation_note": "Tile/Chipolo는 GPS 비의존 저전력 설계이고 비용이 낮지만 블루투스 신호 범위(~50m) + 크라우드 기반 정보 신뢰도 제약",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(GPS 약한 구간에서 과거 위치 또는 CID 추정 정확도 제한: 100-500m이므로 보조 수단 역할, 주요 정확도는 GPS 칼만 필터에 의존)",
+ "obstacle": "과거 위치 기반 추정은 도난 자전거의 실시간 이동 경로 추적이 아닌 '마지막 알려진 위치' 제공에만 유용"
+}

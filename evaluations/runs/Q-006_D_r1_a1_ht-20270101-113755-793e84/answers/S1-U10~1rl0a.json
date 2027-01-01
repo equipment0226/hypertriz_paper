@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U10",
+ "generalized_function": "벽 재료의 열전도율 증대로 열 확산 속도 가속",
+ "cases": [
+  {
+   "leading_area": "화공 열 설계",
+   "title": "산업용 열교환기 구리 튜브",
+   "transferred_feature": "구리는 스테인리스의 약 25배 높은 열전도율(398 vs 16 W/m·K)",
+   "adaptation_note": "반응기 벽을 구리로 변경하면 외부 히터의 열 확산 속도 25배 증가; 최대 온도차 1-2°C 내 달성",
+   "source": ""
+  },
+  {
+   "leading_area": "냉동 시스템",
+   "title": "냉매 배관 구리 재료",
+   "transferred_feature": "구리 배관은 알루미늄보다 열전도 성능 우수",
+   "adaptation_note": "벽 교체 시 구리 재료로 열 흡수·방출 속도 증가; 초기 투자 비용 및 부식 방지 고려",
+   "source": ""
+  }
+ ],
+ "goal_change": "최대 온도차 6.5°C → 1.5°C 이하, 입도 PDI 0.32 → 0.18 이하, 에너지 3.6 → 2.8 kJ/g(재료 열전도 25배로 목표 근접)",
+ "obstacle": "반응기 완전 교체는 설비 투자 비용 증가로 복잡도 제약 위배 우려"
+}

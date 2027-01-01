@@ -1,0 +1,210 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "부하 센서/토크 추정기",
+   "type": "TOOL",
+   "role": "로터리·쟁기의 부하 신호를 측정하여 제어 알고리즘에 전달",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][조건부] 부하 센서 및 신호; 조건: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능",
+    "[ENV-S1-R22][부하감지][추론] 부하 센서 또는 토크 추정기의 신호 응답 시간과 측정 정확성"
+   ]
+  },
+  {
+   "name": "변속 제어 알고리즘",
+   "type": "TOOL",
+   "role": "부하 신호를 수신하여 부하 변동 주기를 인식하고 선제적 변속 명령 발생",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘",
+    "[ENV-S1-R23][제어알고리즘][추론] 선제적 변속 알고리즘의 부하 변동 예측 모델과 민감도 판단 기준"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "변속 제어 알고리즘의 명령에 따라 기어를 변경",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "변속 시 동력을 부드럽게 연결·차단",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ]
+  },
+  {
+   "name": "트랙터 엔진",
+   "type": "SUPERSYSTEM",
+   "role": "파워시프트 변속기를 통해 동력 제공",
+   "resource_basis": [
+    "300마력급 트랙터 엔진"
+   ]
+  },
+  {
+   "name": "로터리 및 쟁기",
+   "type": "PRODUCT",
+   "role": "부하를 발생시키는 작업 기구",
+   "resource_basis": [
+    "로터리; 쟁기",
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "부하 특성 정보",
+   "type": "SUPERSYSTEM",
+   "role": "[조건부] 부하 특성의 명확한 주기성을 제공하여 선제적 감지 가능성 결정",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "[ENV-S1-R24][조건부] 선제적 부하 감지 기능; 조건: 선진형 제어 시스템의 경우",
+    "[ENV-S1-R24][부하예측][조건부] 로터리 및 쟁기 부하 특성의 주기성과 예측 가능성 정보"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부하 센서/토크 추정기",
+   "object": "로터리 및 쟁기",
+   "effect": "USEFUL",
+   "note": "부하 신호 수신; 신호 응답 시간은 물리적 한계 존재"
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "부하 센서/토크 추정기",
+   "effect": "USEFUL",
+   "note": "부하 신호를 입력받아 선제적 변속 기능 수행; [조건부] 부하 신호 명확성 필요"
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "부하 특성 정보",
+   "effect": "USEFUL",
+   "note": "[조건부] 부하 특성의 주기성을 인식하여 선제적 감지; 불규칙한 부하는 효율성 급격히 ↓"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "로터리 및 쟁기",
+   "effect": "USEFUL",
+   "note": "기어 변경으로 동력전달 비율 조정; 선제적 변속 시 필요한 작업 속도 유지 가능"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "로터리 및 쟁기",
+   "effect": "MIXED",
+   "note": "필요한 부드러운 동력 연결과 함께 거짓 감지 시 불필요한 동력 변동 야기"
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "파워시프트 변속기",
+   "effect": "HARMFUL",
+   "note": "민감도 과다 설정 시 거짓 감지로 인한 불필요한 변속 명령 발생; 과다 변속으로 동력 손실↑"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "변속 제어 알고리즘",
+   "object": "파워시프트 변속기",
+   "action": "부하 변동을 미리 감지하고 선제적으로 변속 명령 발생",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 동작 빈도와 변속 타이밍",
+   "problem_link": "부하 변동을 미리 감지하고 선제적으로 변속하지 못해 클러치 동작 빈도 높음; 신호 응답 시간 물리적 한계 및 알고리즘 민감도 설정 상충에 따른 복잡도 증가로 신뢰성↓ 위험",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "로터리 및 쟁기 부하 특성이 명확한 주기성을 가질 때 선제적 감지 알고리즘이 주기 패턴을 인식하여 부하 변동 t_ahead 초 전에 변속 명령 발생; 예측 정확도가 높을수록 불필요한 변속↓",
+    "토크 신호의 응답 시간(Δt_sensor) 내에서 부하 특성을 감지하고 예측 모델을 적용하면 선제 시간(t_ahead) 결정; t_ahead가 길수록 선제적 변속의 효율성↑ 하지만 예측 오류 확률↑"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "파워시프트 변속기",
+   "object": "로터리 및 쟁기",
+   "action": "기어 변경으로 동력전달 비율 조정하여 부하에 대응",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "작업 속도의 연속성",
+   "problem_link": "부하 변동이 시작되는 동안 작업 속도를 유지",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "습식 클러치",
+   "object": "로터리 및 쟁기",
+   "action": "변속 시 동력을 부드럽게 연결하여 작업 연속성 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "동력전달의 부드러움",
+   "problem_link": "클러치는 부드럽게 결합되어야 함",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F4",
+   "subject": "부하 센서/토크 추정기",
+   "object": "변속 제어 알고리즘",
+   "action": "부하 신호를 측정하여 선제적 감지 알고리즘에 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호의 정확성과 응답 시간",
+   "problem_link": "신호 응답 시간 최소화로 선제적 감지 불완전성 극복 필요",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][부하감지][추론] 부하 센서 또는 토크 추정기의 신호 응답 시간과 측정 정확성"
+   ],
+   "physics_basis": [
+    "신호 응답 시간은 센서 기술과 신호 처리 알고리즘에 의해 결정되는 물리적 한계 존재"
+   ]
+  },
+  {
+   "function_id": "S8-F5",
+   "subject": "변속 제어 알고리즘",
+   "object": "파워시프트 변속기",
+   "action": "거짓 감지된 부하 변동에 대응하여 불필요한 변속 명령 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "클러치 동작 빈도 및 동력 손실",
+   "problem_link": "선제적 부하 감지 알고리즘의 민감도 과다 설정으로 인한 거짓 감지; 동력 손실 및 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][제어알고리즘][추론] 선제적 변속 알고리즘의 부하 변동 예측 모델과 민감도 판단 기준"
+   ],
+   "physics_basis": [
+    "민감도↑ → 거짓 감지↑ → 불필요한 선제적 변속↑"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-TR1",
+   "target_component": "부하 센서/토크 추정기",
+   "function_id": "S8-F4",
+   "rule": "D",
+   "reason": "로터리·쟁기의 부하 특성이 명확한 주기성을 가질 때, 변속 제어 알고리즘이 부하 특성 정보를 직접 활용하여 간접 토크 추정을 수행할 수 있어, 센서의 신호 응답 시간 물리적 한계를 우회하고 예측 기반 선제 시간(t_ahead)을 확보하며 거짓 감지 확률을 줄일 수 있다. 단 불규칙한 부하 변동이 주로 발생하면 간접 추정의 효율성이 급격히 저하되므로 조건부 적용이 필수이다.",
+   "replacement_component": "변속 제어 알고리즘",
+   "uses_resources": [
+    "ENV-S1-R23",
+    "ENV-S1-R24",
+    "[ENV-S1-R22][조건부] 부하 센서 및 신호; 조건: 부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능",
+    "[ENV-S1-R24][부하예측][조건부] 로터리 및 쟁기 부하 특성의 주기성과 예측 가능성 정보"
+   ]
+  }
+ ]
+}

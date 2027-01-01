@@ -1,0 +1,163 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "유압 제어 밸브",
+   "type": "TOOL",
+   "role": "변속 신호를 받아 클러치 액추에이터의 체질 속도를 제어",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ]
+  },
+  {
+   "name": "클러치 액추에이터",
+   "type": "TOOL",
+   "role": "유압 신호를 받아 클러치를 점진적으로 체질",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "클러치 제어 로직",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 유압 밸브 개구도를 설정",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "마찰판 및 강판",
+   "type": "PRODUCT",
+   "role": "슬립을 통해 토크를 전달받고 유지",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "윤활 및 냉각 시스템",
+   "type": "TOOL",
+   "role": "슬립 열을 흡수하고 윤활유 온도 및 점도 유지",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "유압 제어 밸브",
+   "object": "클러치 액추에이터",
+   "effect": "USEFUL",
+   "note": "제어 신호를 체질 속도로 변환하여 변속을 제어"
+  },
+  {
+   "subject": "클러치 제어 로직",
+   "object": "유압 제어 밸브",
+   "effect": "USEFUL",
+   "note": "변속 명령에 따라 밸브 개구도를 제어"
+  },
+  {
+   "subject": "클러치 액추에이터",
+   "object": "마찰판 및 강판",
+   "effect": "MIXED",
+   "note": "필요한 토크 전달과 슬립으로 인한 에너지 손실이 함께 발생"
+  },
+  {
+   "subject": "마찰판 및 강판",
+   "object": "윤활 및 냉각 시스템",
+   "effect": "HARMFUL",
+   "note": "슬립 에너지의 약 90%가 열로 변환되어 윤활유 온도 상승 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "유압 제어 밸브",
+   "object": "클러치 액추에이터",
+   "action": "변속 신호에 따라 밸브 개구도를 제어하여 체질 속도 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 체질 속도 (mm/s)",
+   "problem_link": "변속 제어 및 토크 전달 유지",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[유압제어][필연] ENV-S1-R9/R12/R14: 유압 밸브 개구도↑ → 클러치 액추에이터 체질 속도↑ → 기어 토크 전환 속도↑ → 토크 변화율(dT/dt)↑"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "클러치 액추에이터",
+   "object": "마찰판 및 강판",
+   "action": "부분 체질 상태에서 슬립 발생으로 에너지 손실 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "슬립 에너지 (J)",
+   "problem_link": "변속 중 동력 손실 및 습식 클러치 빈번한 결합·분리",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[유압제어][필연] ENV-S1-R9/R12/R14: 같은 체질 속도↑ → 부분 체질 상태의 슬립 시간↓ → 슬립 에너지↓"
+   ]
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "마찰판 및 강판",
+   "object": "윤활 및 냉각 시스템",
+   "action": "슬립 에너지의 약 90%를 열로 변환하여 윤활유 온도 상승 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "윤활유 온도 (°C)",
+   "problem_link": "습식 클러치 열 발생 및 마모 가속",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[열발생][필연] ENV-S1-R13/R29: 클러치 슬립 중 발생 에너지의 약 90%가 열로 변환(E_slip × 0.9 = Q)"
+   ]
+  },
+  {
+   "function_id": "S4-F4",
+   "subject": "윤활 및 냉각 시스템",
+   "object": "마찰판 및 강판",
+   "action": "온도 상승으로 인한 윤활유 점도 저하로 토크 특성 악화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "윤활유 점도 (cSt) 및 마찰 토크",
+   "problem_link": "마찰 토크 감소로 인한 클러치 슬립 악화 및 마모 진행",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[열발생][필연] ENV-S1-R13/R29: 열 발생↑ → 윤활유 온도↑ → 점도↓ → 마찰 토크 감소 → 클러치 슬립 악화(positive feedback)"
+   ]
+  },
+  {
+   "function_id": "S4-F5",
+   "subject": "유압 제어 밸브",
+   "object": "마찰판 및 강판",
+   "action": "빠른 개구 속도로 인한 급격한 토크 변화율 증가 및 피로 충격 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "피크 토크 변화율 (dT/dt)",
+   "problem_link": "변속 신뢰성 저하로 인한 기어 및 케이싱 피로 파손",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ],
+   "physics_basis": [
+    "[유압제어][필연] ENV-S1-R9/R12/R14: 유압 밸브 개구도↑ → 클러치 액추에이터 체질 속도↑ → 기어 토크 전환 속도↑ → 토크 변화율(dT/dt)↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

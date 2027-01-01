@@ -1,0 +1,128 @@
+{
+ "scope_id": "S13-IFR1",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "주차 위치의 GPS 신호를 저주기(6시간)로 수신하고 측정값 제공",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "위치 계산 알고리즘",
+   "type": "TOOL",
+   "role": "저주기 GPS 측정값의 누적 오차를 칼만 필터 또는 앙상블 평균으로 필터링하여 5-10m 정확도로 복구",
+   "resource_basis": [
+    "ENV-S1-R48",
+    "[ENV-S1-R48][알고리즘][조건부] 칼만 필터 또는 앙상블 평균: 저주기 GPS 측정값의 누적 오차 보정; 주차 상태에서 여러 측정값 통합으로 정확도 개선"
+   ]
+  },
+  {
+   "name": "전력 관리 회로",
+   "type": "TOOL",
+   "role": "배터리 에너지 절감을 위해 GPS 수신 주기와 저전력 모드를 제어",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "[ENV-S1-R50][전력 관리][필연] 저전력 모드 관리 회로: Acquisition (Cold/Warm/Hot start) 선택에 따른 초기 고정 시간 및 에너지 최적화"
+   ]
+  },
+  {
+   "name": "자전거 위치",
+   "type": "PRODUCT",
+   "role": "GPS 수신 및 위치 계산 알고리즘의 대상이 되는 주차 위치",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "위치 계산 알고리즘",
+   "effect": "USEFUL",
+   "note": "GPS 수신 모듈이 제공한 측정값이 위치 계산 알고리즘에 입력되어 필터링 처리 가능"
+  },
+  {
+   "subject": "위치 계산 알고리즘",
+   "object": "자전거 위치",
+   "effect": "USEFUL",
+   "note": "누적 오차를 필터링하여 5-30m 부정확에서 5-10m 정확도로 복구"
+  },
+  {
+   "subject": "전력 관리 회로",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "저전력 모드 선택으로 배터리 절감을 유지하면서 주기적 GPS 수신 구동"
+  },
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "자전거 위치",
+   "effect": "MIXED",
+   "note": "필요한 주차 위치 정보 제공과 저주기 수신으로 인한 누적 오차 발생을 함께 초래"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-IFR1-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거 위치",
+   "action": "저주기 GPS 신호 수신 및 위치 측정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "위치 정확도",
+   "problem_link": "저주기 GPS 수신의 누적 측정 오차로 인한 5-30m 부정확; 단일 측정만으로는 5-10m 정확도 요구 미달",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F2",
+   "subject": "위치 계산 알고리즘",
+   "object": "자전거 위치",
+   "action": "GPS 측정값의 누적 오차를 필터링해 정확도 개선",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "위치 정확도 (5-30m 부정확 → 5-10m 정확도)",
+   "problem_link": "저주기 GPS 수신 중 누적 오차 제거",
+   "resource_basis": [
+    "ENV-S1-R48"
+   ],
+   "physics_basis": [
+    "[필터링][조건부] 칼만 필터 원리: x_k+1 = A·x_k + w_k (상태 방정식); 주차 상태 속도=0으로 모델링시 여러 GPS 측정값의 가중 평균으로 오차 감소"
+   ]
+  },
+  {
+   "function_id": "S13-IFR1-F3",
+   "subject": "전력 관리 회로",
+   "object": "GPS 수신 모듈",
+   "action": "배터리 에너지 절감을 위해 저전력 모드와 GPS 수신 주기 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 에너지 소비",
+   "problem_link": "30일 배터리 수명 제약 하에서 주기적 GPS 수신 유지",
+   "resource_basis": [
+    "ENV-S1-R50"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-IFR1-F4",
+   "subject": "GPS 수신 모듈",
+   "object": "위치 계산 알고리즘",
+   "action": "저주기(6시간) 수신으로 인해 측정값에 누적 오차 포함",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "측정값 신뢰도",
+   "problem_link": "저주기 GPS 수신의 누적 측정 오차로 인한 위치 부정확",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U13",
+ "generalized_function": "엔진 RPM을 피드백 제어로 일정 범위 내 유지, 부하 변동에도 속도 안정화",
+ "cases": [
+  {
+   "leading_area": "발전기 속도 제어",
+   "title": "기계식 거버너(Constant-Speed Governor)",
+   "transferred_feature": "연료 분사 변화에 따른 RPM 변동을 피드백으로 자동 보정, RPM 변동 ±2% 유지",
+   "adaptation_note": "트랙터 엔진에 RPM 피드백 센서(홀 센서) 추가, ECU 제어 RPM 설정점 ±50rpm 범위 내 제어, 응답 시간 200-500ms",
+   "source": ""
+  },
+  {
+   "leading_area": "산업용 모터 제어",
+   "title": "속도 피드백 제어(AC 모터 VFD 제어)",
+   "transferred_feature": "인코더 피드백으로 모터 속도 실시간 모니터링, PI 제어기로 목표 속도 추종",
+   "adaptation_note": "엔진 RPM 목표값을 피드백 기준으로 설정, 제어 이득 조정으로 안정성·응답성 최적화, 연료 소비 증가(5-10%) 수용",
+   "source": ""
+  }
+ ],
+ "goal_change": "작업 속도 변동 ±10-15% → ±5% 이내(부하 급격한 변화 시 일시적 변동 < 15ms)",
+ "obstacle": "엔진 응답 시간(수백ms)이 부하 변동(수십ms)보다 느려 완전한 추종 불가, 연료 소비 증가 우려"
+}

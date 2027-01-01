@@ -1,0 +1,112 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "스트립 표면",
+   "type": "PRODUCT",
+   "role": "롤과 접촉하여 소성 변형(교정)을 받는 동시에 마찰에서 부스러기 발생 원인",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "교정 롤 표면",
+   "type": "TOOL",
+   "role": "스트립과 접촉하여 소성 변형을 유도하고 부스러기 부착 기질이 됨",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "부스러기",
+   "type": "TOOL",
+   "role": "스트립과 롤의 마찰에서 발생하며 롤 표면에 기계적으로 부착되는 오염물",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "스트립 표면",
+   "object": "교정 롤 표면",
+   "effect": "MIXED",
+   "note": "스트립이 롤과 접촉하면서 소성 변형(교정 기능, 유용)이 발생하지만 동시에 마찰 에너지 증가로 부스러기 발생(유해)도 동반됨"
+  },
+  {
+   "subject": "교정 롤 표면",
+   "object": "부스러기",
+   "effect": "HARMFUL",
+   "note": "롤 표면의 높은 거칠기(현재 Ra 0.73-1.23 μm)가 부스러기의 기계적 걸림을 증가시켜 부착력 상향"
+  },
+  {
+   "subject": "스트립 표면",
+   "object": "부스러기",
+   "effect": "HARMFUL",
+   "note": "마찰 에너지에 의해 스트립 표면에서 부스러기 발생이 증가됨"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "교정 롤 표면",
+   "object": "스트립 표면",
+   "action": "롤 표면의 거칠기와 접촉 압력을 통해 스트립에 소성 변형(교정)을 유도",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "스트립의 소성 변형량, 교정 효과",
+   "problem_link": "스트립 처리 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R10",
+    "ENV-S1-R94"
+   ],
+   "physics_basis": [
+    "[마찰 에너지 발생][필연] 마찰 에너지 = 접촉 압력 × 상대 속도 × 접촉 거리; 교정 작용을 위해 충분한 압력과 속도 필요"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "교정 롤 표면",
+   "object": "부스러기",
+   "action": "롤 표면의 거칠기(산)로 인해 부스러기가 기계적으로 걸려 부착됨",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부착된 부스러기량, 롤 오염도",
+   "problem_link": "롤에 부스러기가 축적되어 연마 필요 주기 단축",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R58",
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[부착 메커니즘][필연] 롤 표면의 거칠기(Ra 값)가 높을수록 부스러기의 기계적 걸림 접촉 면적↑ → 마찰력↑ → 부착력↑; Ra 값과 부착된 입자 수의 양의 상관관계"
+   ]
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "스트립 표면",
+   "object": "부스러기",
+   "action": "높은 접촉 압력과 상대 속도로 마찰 에너지 증가로 부스러기 발생이 촉진됨",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부스러기 발생량, 마찰 에너지",
+   "problem_link": "강한 교정 작용(압력·속도 증가)과 부스러기 발생 억제의 상충",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R10",
+    "ENV-S1-R94"
+   ],
+   "physics_basis": [
+    "[마찰 에너지 발생][필연] 마찰 에너지 = 접촉 압력 × 상대 속도 × 접촉 거리; 압력↑ 또는 속도↑ → 마찰 에너지↑ → 국소 온도↑ → 부스러기 발생량↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

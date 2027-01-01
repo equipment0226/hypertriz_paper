@@ -1,0 +1,97 @@
+{
+ "parts": [],
+ "pairs": [
+  {
+   "child_id": "S7-U1-C1",
+   "closest": "S11-U1-C1",
+   "shared": "MCU 저전력 모드와 주기적 웨이크업으로 배터리 소비 절감",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "서버 갱신 주기 최적화로 네트워크 부하 및 배터리 절감",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C1",
+   "closest": "S6-U2-C1",
+   "shared": "로컬 저장소와 백그라운드 서버 동기화로 네트워크 불안정성 대응",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U3-C1",
+   "closest": "S7-U2-C1",
+   "shared": "거짓 경보 제거를 위한 센서 신호 처리 방법",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U2-C1",
+   "closest": "S11-U1-C1",
+   "shared": "GPS 모듈의 에너지 소비 최소화로 배터리 수명 연장",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U3-C1",
+   "closest": "S11-U4-C1",
+   "shared": "부품 통합으로 원가·무게 절감",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S11-U1-C1",
+   "shared": "저전력 펌웨어 알고리즘과 배터리 SOC 기반 주기 동적 조정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S6-U1-C1",
+   "shared": "센서 저전력 모드와 하드웨어 인터럽트로 즉시 웨이크업 및 배터리 절감",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "앱의 정보 제공 방식 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "앱을 통한 위험도 정보 제공 및 동기화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C1",
+   "closest": "S11-U1-C1",
+   "shared": "시간대와 활동 상태 기반 MCU 동적 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S14-U1-C1",
+   "closest": "S11-U1-C1",
+   "shared": "GPS 백그라운드 갱신과 에피메리스 로컬 저장소로 웹 스타트 구현",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C1",
+   "closest": "S6-U1-C1",
+   "shared": "거짓 경보 제거 및 2초 이내 도난 감지·경보 달성",
+   "relation": "same",
+   "difference": "도난 감지 후 로컬 경보와 원격 서버 알림 우선순위를 명확히 하고 싶거나 인터럽트 레벨 제어가 필수일 때 S6-U1-C1 선택"
+  }
+ ],
+ "versions": []
+}

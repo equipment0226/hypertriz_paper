@@ -1,0 +1,14 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    32,
+    14
+   ],
+   "reason": "기류 속도와 두 요구(침착 방지 vs 침식 저감)는 외벽 vs 내벽 위치에 따라 다르게 작용한다. 외벽 근처에는 침식 저항성 강화(예: 경사면 또는 국소 저항 요소)를 배치하고, 내벽 및 저속 영역에는 기류 속도 증대 또는 동적 유동 제어(turbulence modulation)를 적용하여, 동일 기류 속도에서도 위치별로 침식 및 침착 위험을 차등 제어한다."
+  }
+ ]
+}

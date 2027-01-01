@@ -1,0 +1,22 @@
+{
+ "unique_id": "S13-U7",
+ "generalized_function": "자동 프로그래밍 절차로 수작업 편차 제거 및 일관성 확보",
+ "cases": [
+  {
+   "leading_area": "CNC 머신 센터",
+   "title": "CNC 머신의 ATC(자동 도구 교환)",
+   "transferred_feature": "프로그래밍된 절차에 따라 rough 휠에서 fine 휠로 자동 교체, 수작업 편차 완전 제거",
+   "adaptation_note": "프로그래밍된 자동 교체 시스템의 신뢰성 및 응답 속도. 교체 시 롤의 위치 정렬 정밀도 유지. 시스템 고장 시 수동 전환 가능성",
+   "source": ""
+  },
+  {
+   "leading_area": "산업 로봇 및 자동화",
+   "title": "산업 로봇의 도구 자동 교환 시스템",
+   "transferred_feature": "로봇 암의 자동 그리퍼로 거친 휠과 미세 휠을 자동 교체",
+   "adaptation_note": "휠 교체 절차의 프로그래밍 및 검증. 자동 로봇 시스템의 정위치(repeatability) 확보. 유지보수 및 비상 대응",
+   "source": ""
+  }
+ ],
+ "goal_change": "거칠기 편차 제거(휠 교체 편차 제거)",
+ "obstacle": "자동 교체 시스템 설계 및 제작의 복잡도, 초기 투자 비용(수천만 원), 유지보수 어려움"
+}

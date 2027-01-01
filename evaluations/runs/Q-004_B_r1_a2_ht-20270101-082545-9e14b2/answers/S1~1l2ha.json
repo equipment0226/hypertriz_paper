@@ -1,0 +1,147 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "입출력 축 간 토크 전달 제어",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "클러치 마찰판",
+   "type": "TOOL",
+   "role": "접촉을 통한 토크 전달 수행",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ]
+  },
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 유압을 조절해 클러치 토크 제어",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "윤활유",
+   "type": "TOOL",
+   "role": "마찰 특성 제공 및 유압 매체 역할",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "기어박스 입력축",
+   "type": "TOOL",
+   "role": "엔진에서 받은 동력을 클러치에 전달",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "기어박스 출력축",
+   "type": "PRODUCT",
+   "role": "제어된 동력을 로터리·쟁기에 출력",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클러치 마찰판",
+   "object": "윤활유",
+   "effect": "USEFUL",
+   "note": "윤활유가 마찰 특성을 제공해 일정한 토크 전달 가능"
+  },
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "effect": "MIXED",
+   "note": "제어 신호에 따라 토크를 조절하지만, 밸브 응답 지연으로 인한 제어 부족 또는 과응답 가능성"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "기어박스 출력축",
+   "effect": "USEFUL",
+   "note": "입축과 출축의 토크 전달 유지"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "윤활유",
+   "effect": "HARMFUL",
+   "note": "슬립 구간에서 마찰열 발생 및 에너지 손실"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "습식 클러치",
+   "object": "기어박스 출력축",
+   "action": "입축 동력을 출력축에 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "출력축 토크",
+   "problem_link": "동력 손실 최소화를 위해 필수적인 토크 전달 유지",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R17"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "action": "제어 신호에 따라 유압을 조절해 클러치 토크 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 신호 응답 시간",
+   "problem_link": "부하 변동에 즉시 반응하기 위해 필요하나 밸브 응답 지연으로 인해 불충분",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "윤활유",
+   "object": "클러치 마찰판",
+   "action": "마찰 특성 제공 및 윤활",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "마찰 계수 및 토크 전달력",
+   "problem_link": "일정한 토크 전달과 마찰 계수 유지를 위해 필요",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "습식 클러치",
+   "object": "윤활유",
+   "action": "슬립 구간에서 마찰열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "윤활유 온도 및 에너지",
+   "problem_link": "빈번한 결합·분리로 인한 동력 손실",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R17",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

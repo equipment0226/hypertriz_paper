@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U5",
+ "generalized_function": "표면 처리로 인터페이스 마찰을 저감하여 부품 교체 용이성 향상",
+ "cases": [
+  {
+   "leading_area": "정밀 광학 기기 제조",
+   "title": "광학 부품 고정 인터페이스의 PTFE 코팅 및 저마찰 처리",
+   "transferred_feature": "부품 고정 면에 5μm PTFE 드라이 윤활 코팅으로 마찰 계수 0.05 이하 유지",
+   "adaptation_note": "항공우주 청정도 Class 7 요구 및 냉각액 환경에서 코팅 박리 저항성 검증 필수. 정기 재도포 주기 확립",
+   "source": ""
+  },
+  {
+   "leading_area": "정밀 기계 베어링 제조",
+   "title": "주축 고정 인터페이스의 MoS₂ 건식 윤활 코팅",
+   "transferred_feature": "고정구와 테이블 접촉면에 10μm MoS₂ 코팅으로 슬라이딩 용이성 확대",
+   "adaptation_note": "코팅 두께 편차(±2μm) 내 마찰 특성 일정성 확인. 절삭유 침투로 인한 성능 저하 모니터링",
+   "source": ""
+  }
+ ],
+ "goal_change": "250분 → 200분/배치(고정구 교체 용이성만 약 10분 단축)",
+ "obstacle": "코팅 박리 및 재도포 비용·주기 관리 복잡성"
+}

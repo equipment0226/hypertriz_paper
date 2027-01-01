@@ -1,0 +1,112 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "수용매",
+   "type": "TOOL",
+   "role": "반응에서 발생하는 급증 열을 흡수하여 온도 변동 완충",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "[ENV-S1-R21][열전달][필연] 수용매 열용량 (물 4.18 J/g·K): 급증하는 발열을 흡수하여 온도 변동 완충"
+   ]
+  },
+  {
+   "name": "NIPAM 단량체",
+   "type": "PRODUCT",
+   "role": "초기 25°C 투입 후 35°C 승온 단계에서 개시제 분해 속도의 온도 의존성으로 반응 속도 편차가 발생하는 중합 반응의 기질",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "[ENV-S1-R3][반응][조건부] NIPAM 단량체: 초기 25°C 투입 후 35°C 승온 단계에서 개시제 분해 속도의 온도 의존성으로 반응 속도 편차 발생"
+   ]
+  },
+  {
+   "name": "APS 개시제",
+   "type": "TOOL",
+   "role": "자유 라디칼 생성으로 중합 반응 초기화하되, 25-35°C에서 약 3-5배 분해 속도 차이(활성화에너지 ~100 kJ/mol)로 반응 속도의 지역적 편차 유발",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "[ENV-S1-R5][반응][조건부] APS 개시제 분해 속도: 25-35°C에서 약 3-5배 차이 (활성화에너지 ~100 kJ/mol); 고온 영역에서 초기 반응 속도 높음 → 초기 발열 집중"
+   ]
+  },
+  {
+   "name": "SDS 안정제",
+   "type": "TOOL",
+   "role": "반응 초기 핵 생성 과정에서 콜로이드 안정성 제공하되 반응 속도 비균일성 제어에는 제한적 기여",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "[ENV-S1-R6][반응][조건부] SDS 안정제: 반응 초기 핵 생성 과정에서 콜로이드 안정성 제공; 반응 속도 비균일성 제어에 제한적 기여"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "APS 개시제",
+   "object": "NIPAM 단량체",
+   "effect": "MIXED",
+   "note": "APS 개시제가 자유 라디칼 생성으로 중합 반응을 초기화하지만, 25-35°C에서 약 3-5배 분해 속도 차이(활성화에너지 ~100 kJ/mol)로 인해 벽 근처와 중심부의 온도 구배 존재 시 반응 속도의 지역적 편차(3-5배)를 야기하여 초기 발열이 국부 집중된다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "APS 개시제",
+   "object": "NIPAM 단량체",
+   "action": "자유 라디칼 생성을 통해 중합 반응 초기화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "단량체 전환율",
+   "problem_link": "반응 초기 속도의 온도 의존성으로 인한 비균일 분포로 인한 국부 발열 및 과열",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "APS 개시제",
+   "object": "NIPAM 단량체",
+   "action": "온도 의존성으로 인한 반응 속도의 지역적 편차 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "반응 속도의 지역적 편차",
+   "problem_link": "반응 초기 속도의 비균일 분포로 인한 국부 발열 및 과열",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "수용매",
+   "object": "NIPAM 단량체",
+   "action": "반응 열 흡수를 통한 온도 변동 완충",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "온도 상승율",
+   "problem_link": "반응 초기 속도의 비균일 분포로 인한 국부 발열 및 과열",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "SDS 안정제",
+   "object": "NIPAM 단량체",
+   "action": "핵 생성 과정에서 콜로이드 안정성 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "콜로이드 안정성",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

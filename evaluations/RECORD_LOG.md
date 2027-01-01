@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | E-13 | 측정과 표까지 저장소에 있다 | 있음(`E-13/README.md`). 사람의 확인은 아직 없다 |
 | MA-01 ~ MA-06 | 계획, 표본 번호, 묶음의 해시, 지시문, 스크립트를 고정했다. 심사는 진행 중이다 | 아직 없음 |
-| AB-01, AB-02, AB-03, AB-07, AB-13 | 계획, 표본, 작업자 규칙, 심사 방법, 도구를 고정했다. 실행은 진행 중이고 실행 기록은 아직 저장소에 없다 | 아직 없음 |
+| AB-01, AB-02, AB-03, AB-07, AB-13 | 여섯 문항의 실행, 심사, 분석이 끝났다(27번 항목). 실행 기록 35건이 `runs/`에 있다(28번 항목). 이 줄만 28번 항목 시점에 고쳤다 | 있음(`AB/_judging/all/analysis/`). AI 심사의 예비 결과이고 사람의 확인은 아직 없다 |
 | JR-01 | 일치도를 내는 방법만 MA와 AB의 계획서에 있다. 폴더는 아직 없다 | 아직 없음 |
 | E-04 | AI 예비 판정 통합 문서가 있다(커밋 `20cf295`) | 예비 결과만 있음. 상태는 `계획` 그대로다 |
 
@@ -321,7 +321,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **다시 검증하는 방법**: `python -I evaluations/tools/summary_coverage.py . OUT` 뒤 `diff -r OUT evaluations/SUMMARY-COVERAGE`.
 - **알아 둘 점**: 계획에 없던 사후 분석이다. 쌍 판정은 AI의 것이고 사람의 판정과 견주지 않았다. 비교 상대는 전체 목록에서 고르게 뽑은 목록이다. 이 항목을 처음 올린 커밋에는 스크립트를 다시 돌릴 때 생긴 파이썬 캐시 파일 하나가 실수로 들어갔고, 그 파일에 작업 컴퓨터의 경로가 있었다. 올린 직후 그 커밋을 캐시 파일이 없는 커밋으로 바꿔 올렸고(이 브랜치에서 한 번뿐인 강제 push), 최상위 `.gitignore`에 캐시 폴더를 더했다. 나머지 내용은 같다.
 
-### 27. "Add the AB judging of the three released questions and the analysis over six questions" 2027-01-01 23:28 무렵
+### 27. `7751963` "Add the AB judging of the three released questions and the analysis over six questions" 2027-01-01 23:28 무렵
 
 - **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13의 심사와 분석(여섯 문항). 작성 도구: Claude Fable 5.2(진행, 검토, 분석, 기록). 심사자는 `ab-judge-s56`(Claude Sonnet 5.6), 유용성 심사의 진행 세션은 Claude Sonnet 5.6이다.
 - **더한 것**: `AB/_judging/add1/work/`(Q-007, Q-006, Q-013의 묶음, 답, 합친 표, 입력 사본), `add1/audit/`(표 넷), `add1/.gitattributes`, `AB/_judging/all/`(`manifest.json`, `analysis/`, `not_offered/`, `offered/`), `tools/judge/not_offered.py`. 고친 것: `add1/batch_manifest.csv`(원리 묶기 9행을 더함), `AB/README.md`, `AB/_judging/README.md`(상태 문장, 12절), `AB/STATUS.md`(8절), `DEVIATIONS.md`(세 행), `evaluations/README.md`, 최상위 `README.md`(AB 다섯 행), `tools/judge/README.md`(한 행), 이 일지(26번 항목의 커밋 번호).
@@ -345,6 +345,15 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **알아 둘 점**: 사람의 확인 전의 예비 결과다. 판정과 출처 대응표(`work/<문항>/v1/private/key_map.csv`)가 저장소에 있으므로, 사람 평가자 대조(E-10)에 쓸 표본은 키를 새로 매겨야 한다. 심사자 모두의 문맥에 작업 폴더의 자동 메모 색인이 실려 있었다(10절의 한계). 내놓지 않는 해법을 뺀 집계는 판정을 본 뒤에 더한 분석이다. 감사 표의 심사자 번호는 앱 내부 번호를 바꾼 것이다. A 반복은 두 문항뿐이어서 실행 간 변동의 어림이 약하다.
 
 ---
+
+### 28. "Add the run records of the 35 AB workflow attempts" 2027-01-02 00:10 무렵
+
+- **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13 (실행 기록. 새 측정이나 새 심사는 없다)
+- **더한 것**: `runs/`(시도 35건의 폴더와 `runs/README.md`), `tools/eval_privacy_instr_check.py`. 고친 것은 `README.md`의 `runs/` 줄, `AB/README.md`의 실행 기록 줄, 이 문서의 상태표 AB 줄과 27번 항목의 커밋 번호다.
+- **만든 방법**: 새로 실행하거나 모델을 부른 것은 없다. 27번 항목까지의 심사와 분석이 읽은 수집 폴더(`tools/ab_update.sh`가 `tools/ab_attempts.tsv`의 35행을 `tools/eval_collect_all.sh`로 모은 것)를 그대로 옮겼다. 옮기기 전에 `python -I tools/eval_privacy_check.py OUT/collected OUT/sessions`와 `python -I tools/eval_privacy_instr_check.py OUT/collected OUT/sessions`를 돌렸고, 지시문과 같은 두 문장이 든 답 파일 하나(`Q-001_C_r1_a1_.../answers/S7-U1~28xrb.json`)에서 그 두 문장을 표시 글로 바꾸어 다시 저장했다. 2027-01-01 23:56 무렵부터 2027-01-02 00:10 무렵까지 했다.
+- **점검과 결과**: 전체 점검은 파일 4,571개에서 발견 1,382건(서버 문장 1,380건, 경로 모양 2건)이다. 서버 문장은 리포트와 "고칠 답" 구역이 그 실행의 답을 다시 실은 것이어서 지시문이 아니며, 지시문 구역만 대조하면 파일 1개의 2문장이었다. 가린 뒤 `REPO/evaluations/runs`에 지시문 구역 점검을 다시 돌려 `4571 files checked, 3401 instruction sentences compared, 0 files found`를 확인했다. 경로 모양 2건은 답의 글에서 글자 C 뒤에 쌍점과 줄바꿈이 온 자리다. 리포트 주소, 서버의 파일 경로, 계정 이름, 앱 내부 번호를 따로 찾아 0건을 확인했다. 이미 공개한 `AB/` 폴더에도 지시문 구역 점검을 돌려 `630 files checked, 3401 instruction sentences compared, 0 files found`를 확인했다. 분석을 다시 돌리지는 않았다(가린 파일은 검토 단계의 답이고, 심사 입력은 27번 항목에서 고정한 것을 그대로 쓴다).
+- **방법이 적힌 곳**: `runs/README.md`, `tools/README.md`(파일의 열과 값), `AB/eligibility/eligibility.md`(시도의 선택과 제외).
+- **다시 검증하는 방법**: `eligibility.csv`에서 `condition`이 `BASE`가 아닌 35행의 `run_id`가 `runs/`의 폴더 이름 끝과 하나씩 맞는지 본다. `find evaluations/runs -path "*/answers/*" -type f | wc -l`은 4,396이다. 점검의 재실행에는 공개하지 않는 세션 기록이 필요하다.
 
 ## 다음 항목의 틀
 

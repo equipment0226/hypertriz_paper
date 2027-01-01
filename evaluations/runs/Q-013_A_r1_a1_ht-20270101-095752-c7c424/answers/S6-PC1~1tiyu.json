@@ -1,0 +1,30 @@
+{
+ "pc_id": "S6-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "로컬 경보(스피커/진동)는 MCU GPIO로 ~50ms 내 즉시 구동(2초 내 완료), 서버 전송은 타임스탐프 기반으로 즉시 시작하되 GPS 좌표는 백그라운드에서 비동기 수집하여 두 경로가 서로 2초 제약을 간섭 없이 만족한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    32
+   ],
+   "reason": "로컬 경보는 최신 GPS 좌표 수집 완료를 기다리지 않고 타임스탐프만으로 기록 시작, 서버는 수신 후 GPS 좌표로 보정 또는 부분 정확도로 기록하여 완전성과 즉시성을 구분한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5,
+    23
+   ],
+   "reason": "MCU 내부 신호 처리(로컬)와 무선 모듈 통신(원격)을 우선순위 기반 스케줄링으로 비동기 병렬 처리하여 두 경로가 리소스를 방해 없이 공유한다."
+  }
+ ]
+}

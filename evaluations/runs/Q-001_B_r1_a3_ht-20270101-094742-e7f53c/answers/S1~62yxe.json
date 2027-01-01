@@ -1,0 +1,109 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기-고 2상 유동",
+   "type": "SUPERSYSTEM",
+   "role": "곡관을 흐르면서 원심력으로 인한 속도 불균일성을 만드는 유동",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "유동과 입자의 경로를 지시하고 기하를 제공",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기-고 유동에 부유되어 운반되는 물질",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "입자 충돌의 대상이 되며 침식되는 구조",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "필요한 부유·운반과 원심력으로 인한 불필요한 외측 편향이 함께 발생하며, 외측 편향이 침식의 원인이 된다"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고속 유동의 입자가 높은 운동 에너지로 외벽에 충돌하여 침식을 발생시킨다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "action": "부유·운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송 속도",
+   "problem_link": "곡관을 통과하는 기-고 2상 유동 동안 이송 기능을 유지",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "action": "원심력으로 외측 편향 및 운동 에너지 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "외측 입자의 운동 에너지",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R6",
+    "ENV-S1-R19",
+    "ENV-S1-R50"
+   ],
+   "physics_basis": [
+    "[기-고 2상 유동][필연] 곡관 내 기류 원심력: 기류가 곡관의 곡률을 따라가면서 외측으로 밀려나 외측 기류 속도 > 내측 기류 속도 형성"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "action": "충돌하여 침식 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국부적 침식 정도",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R5",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": [
+    "[침식][필연] 입자-벽 충돌 에너지와 침식: 외벽 충돌 입자 에너지 E_k ∝ v²_외측"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

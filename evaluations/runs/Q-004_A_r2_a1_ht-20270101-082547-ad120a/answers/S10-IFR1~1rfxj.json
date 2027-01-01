@@ -1,0 +1,131 @@
+{
+ "scope_id": "S10-IFR1",
+ "components": [
+  {
+   "name": "변속 제어 알고리즘",
+   "type": "TOOL",
+   "role": "부하 신호를 수신하고 필터링 처리하여 변속 명령 결정",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  },
+  {
+   "name": "클러치",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 결합/분리하여 토크를 전달하고 슬립 발생",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ]
+  },
+  {
+   "name": "로터리/쟁기",
+   "type": "SUPERSYSTEM",
+   "role": "부하를 발생시켜 부하 신호 생성, 부하 변동 특성 결정",
+   "resource_basis": [
+    "로터리; 쟁기"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "동력을 공급하여 변속기 입력 토크 제공",
+   "resource_basis": [
+    "300마력급 트랙터 엔진"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리/쟁기",
+   "object": "변속 제어 알고리즘",
+   "effect": "MIXED",
+   "note": "로터리/쟁기의 부하 변동이 부하 신호로 변환되어 변속 제어 알고리즘에 전달되며, 부하 신호에는 필요한 저주파 성분과 고주파 노이즈가 함께 포함된다."
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "클러치",
+   "effect": "MIXED",
+   "note": "변속 제어 알고리즘의 필터링 결과에 따라 변속 명령이 결정되며, 필터링이 부족하면 과도한 변속 명령, 과도하면 필요한 변속까지 억제할 위험이 있다."
+  },
+  {
+   "subject": "엔진",
+   "object": "클러치",
+   "effect": "USEFUL",
+   "note": "엔진이 제공하는 동력이 클러치를 통해 로터리/쟁기로 전달된다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-IFR1-F1",
+   "subject": "변속 제어 알고리즘",
+   "object": "클러치",
+   "action": "부하 신호를 필터링하여 필요한 변속 명령만 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "변속 명령의 정확도",
+   "problem_link": "부하 변동 상황에서 필요한 변속만 판정하여 작업 속도 일정성 유지",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R23: 부하 신호가 고주파 성분을 포함하면 변속 제어 알고리즘이 과도하게 자주 변속 명령을 발생시킨다; 저주파 필터링(이동평균, 저통과필터)으로 고주파 노이즈를 제거하면 불필요한 변속 억제 가능"
+   ]
+  },
+  {
+   "function_id": "S10-IFR1-F2",
+   "subject": "변속 제어 알고리즘",
+   "object": "클러치",
+   "action": "부하 신호의 고주파 노이즈를 필터링하지 못하여 과도한 변속 명령 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "변속 명령 빈도",
+   "problem_link": "부하 변동 신호의 고주파 과도성으로 인한 과도한 변속 명령 빈도 증가 가능성",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R23: 부하 신호가 고주파 성분을 포함하면(변화가 급격하고 주기가 짧으면) 변속 제어 알고리즘이 과도하게 자주 변속 명령을 발생시킨다"
+   ]
+  },
+  {
+   "function_id": "S10-IFR1-F3",
+   "subject": "클러치",
+   "object": "로터리/쟁기",
+   "action": "변속 명령에 따라 결합/분리하여 동력을 선택적으로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "전달 토크",
+   "problem_link": "F1의 변속 명령을 실행하여 부하 변동에 대응하는 기능",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-IFR1-F4",
+   "subject": "클러치",
+   "object": "엔진",
+   "action": "결합/분리 구간에서 슬립으로 인한 토크 손실 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "슬립 에너지와 동력 손실",
+   "problem_link": "F2의 과도한 변속 명령으로 악화되는 클러치 슬립 누적 및 토크 손실 증가",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "ENV-S1-R64",
+    "ENV-S1-R65",
+    "ENV-S1-R50"
+   ],
+   "physics_basis": [
+    "[동력손실][필연] ENV-S1-R63/R64/R65/R50: 클러치 결합/분리 구간에서 드라이브축과 드리븐축의 속도 차이로 슬립 발생하면, 슬립 에너지 = (토크 차이) × (속도 차이) × (슬립 시간); 변속 빈도 증가 → 클러치 슬립 누적 → 총 슬립 에너지와 마찰열 증가 → 동력 손실 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

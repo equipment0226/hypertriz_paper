@@ -1,0 +1,126 @@
+{
+ "parts": [],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "휠 마모를 자동으로 감지·보정함으로써 장기 운영에서 거칠기 편차 방지"
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S8-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": "연마 단계를 동적으로 변경하여 초기 거칠기 편차에 유연하게 대응"
+  },
+  {
+   "child_id": "S1-U1-C4",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "거칠기 피드백으로 휠 마모를 간접 감지하여 보정함으로써 추가 센서 불필요"
+  },
+  {
+   "child_id": "S1-U1-C5",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-IFR1-U1-C2",
+   "closest": "S8-IFR1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-IFR1-U1-C3",
+   "closest": "S8-IFR1-U2-C1",
+   "verdict": "move",
+   "difference": "투자를 최소화하면서 자동화 기본 기능 확보할 때 권장"
+  },
+  {
+   "child_id": "S14-U2-C2",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "냉각액 공급 구조 간소화(펌프+노즐 → 휠 함침 자동 공급)로 유지보수 부담 경감"
+  },
+  {
+   "child_id": "S14-U2-C3",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "냉각 노즐 설계 최적화로 냉각 효율 극대화"
+  },
+  {
+   "child_id": "S14-U2-C4",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "상변화 냉각액으로 냉각 효율 향상"
+  },
+  {
+   "child_id": "S14-U2-C5",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "극저온 냉각으로 절삭열 흡수 극대화"
+  },
+  {
+   "child_id": "S14-U2-C6",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "극저온 냉각으로 절삭 부위의 경도 향상 기대"
+  },
+  {
+   "child_id": "S14-U2-C7",
+   "closest": "S14-U2-C1",
+   "verdict": "stay",
+   "difference": "냉각과 윤활의 시너지로 거칠기 기준 달성과 부산물 부착 억제 동시 달성"
+  },
+  {
+   "child_id": "S4-U1-C2",
+   "closest": "S4-U1-C1",
+   "verdict": "stay",
+   "difference": "윤활층 도포 타이밍 변경으로 초기 부스러기 부착 억제 강화"
+  },
+  {
+   "child_id": "S4-U1-C3",
+   "closest": "S4-U1-C1",
+   "verdict": "stay",
+   "difference": "상전이 윤활유로 온도 변화에 따른 자동 유막 제어"
+  },
+  {
+   "child_id": "S4-U1-C4",
+   "closest": "S4-U1-C1",
+   "verdict": "stay",
+   "difference": "온도 민감 윤활유로 점도 자동 최적화하여 조건에 따른 최적 유막 형성"
+  },
+  {
+   "child_id": "S4-U1-C5",
+   "closest": "S4-U1-C1",
+   "verdict": "stay",
+   "difference": "비뉴턴 유체로 조건부 유막 활성화"
+  },
+  {
+   "child_id": "S4-U1-C6",
+   "closest": "S4-U1-C1",
+   "verdict": "move",
+   "difference": "윤활유 유막 대신 초소수성 코팅으로 부스러기 부착 억제, 유지보수 간소화"
+  },
+  {
+   "child_id": "S4-U1-C7",
+   "closest": "S4-U1-C1",
+   "verdict": "move",
+   "difference": "초소수성 코팅으로 물리적 부착 방지, 윤활유 연속 공급 불필요"
+  },
+  {
+   "child_id": "S4-U1-C8",
+   "closest": "S4-U1-C1",
+   "verdict": "move",
+   "difference": "윤활성 코팅으로 윤활유 연속 공급 불필요"
+  },
+  {
+   "child_id": "S4-U1-C9",
+   "closest": "S4-U1-C1",
+   "verdict": "stay",
+   "difference": "초소수성+윤활성 복합 코팅으로 기능 극대화"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "석탄 입자를 흘려보내며 불균일한 속도 분포(외측 고속·내측 저속) 형성, 입자 충돌을 받음",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "기-고 2상 유동",
+   "type": "PRODUCT",
+   "role": "석탄 입자를 운반하면서 곡관을 통해 흐르고, 불균일한 속도 분포로 인해 입자의 충돌 각도와 법선 속도 성분 결정",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기-고 2상 유동",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "유동의 불균일한 속도 분포로 인해 입자가 횡방향 속도 성분을 얻어 곡관 외벽에 고각도로 충돌하며 침식 에너지 증가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "기-고 2상 유동",
+   "object": "곡관",
+   "action": "불균일한 속도 분포로 인해 입자에 횡방향 속도 성분 부여, 입자가 외벽에 고각도로 충돌하게 함",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 충돌 각도 및 법선 속도 성분",
+   "problem_link": "곡관 외벽의 불균일 속도 영역에서 입자가 비틀어져 벽에 고각도로 충돌해 침식 에너지 증가",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R5",
+    "ENV-S1-R4"
+   ],
+   "physics_basis": [
+    "[입자 충돌 에너지][필연] ENV-S1-R33/R5/R4: 곡관의 불균일 속도 분포(외측 속도 v_out, 내측 v_in, v_out > v_in)에서 입자는 저속 영역에서 출발하여 외벽에 접근하면서 횡향 속도 차이를 유지 → 벽과의 충돌 각도 α 증가 → 법선 속도 성분 v_n = v_particle·sin(α) 증가 → 침식 에너지 E ∝ v_n^(2.5~3) 급격히 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

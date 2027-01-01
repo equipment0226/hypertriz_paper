@@ -1,0 +1,170 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "절삭력",
+   "type": "TOOL",
+   "role": "절삭 환경에서 발생하여 고정구-부품 접촉면에서 부품에 작용하는 외부 하중",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "절삭 진동",
+   "type": "TOOL",
+   "role": "절삭 중 발생하여 고정구-부품 시스템에 영향을 주는 진동",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ]
+  },
+  {
+   "name": "박벽 부품",
+   "type": "PRODUCT",
+   "role": "절삭 환경에서 변형 위험에 노출된 저강성 대상",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R31",
+    "ENV-S1-R32",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "고정구 마운트",
+   "type": "TOOL",
+   "role": "박벽 부품을 절삭 조건에서 고정하고 강성을 제공하여 변형 제한",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "기계 구조",
+   "type": "SUPERSYSTEM",
+   "role": "고정구 마운트의 기초가 되는 머시닝센터의 구조 강성",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "대체 고정 기술",
+   "type": "TOOL",
+   "role": "[조건부] 자성 또는 접착 원리로 박벽 부품을 절삭 조건에서 고정 가능",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "effect": "HARMFUL",
+   "note": "절삭력이 박벽 부품(낮은 강성)에 작용하면 탄성 변형을 유발한다."
+  },
+  {
+   "subject": "절삭 진동",
+   "object": "박벽 부품",
+   "effect": "HARMFUL",
+   "note": "절삭 진동 주파수가 고정구-부품 시스템의 공진 주파수와 일치하면 변형이 급속도로 악화된다."
+  },
+  {
+   "subject": "고정구 마운트",
+   "object": "박벽 부품",
+   "effect": "USEFUL",
+   "note": "고정구 마운트의 강성과 클램핑이 부품을 고정하여 변형을 제한한다."
+  },
+  {
+   "subject": "기계 구조",
+   "object": "고정구 마운트",
+   "effect": "USEFUL",
+   "note": "기계 구조의 강성이 고정구 마운트의 강성을 결정하여 공진 주파수에 영향을 준다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "고정구 마운트",
+   "object": "박벽 부품",
+   "action": "절삭 중에 부품 고정 및 변형 제한",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "부품 변형량/고유 진동수",
+   "problem_link": "절삭 환경의 절삭력과 진동이 박벽 부품 변형을 가중시킬 가능성",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[진동 공진][조건부] ENV-S1-R21/ENV-S1-R27/ENV-S1-R28: 절삭 진동 주파수가 고정구-부품 시스템의 자연 진동 주파수와 일치하면 공진 발생. 공진 시 변위 진폭이 급격히 증가하여 박벽 부품 변형이 급속도로 악화됨. 강성↑ → 자연 주파수↑ → 절삭 주파수와의 일치 확률↓"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "action": "탄성 변형 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 탄성 변형량",
+   "problem_link": "절삭 중 부품의 탄성 변형",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[탄성 변형][필연] ENV-S1-R31/ENV-S1-R32/ENV-S1-R20: 부품의 탄성 변형 량 = 절삭력 / (탄성계수 × 단면적). 박벽 부품의 단면적이 작으면, 같은 절삭력에서 변형량이 크게 발생함."
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "절삭 진동",
+   "object": "박벽 부품",
+   "action": "공진으로 인한 변형 악화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 진동 진폭/변형",
+   "problem_link": "공진 발생으로 인한 부품 변형의 급속도 악화",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R12",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[진동 공진][조건부] ENV-S1-R21/ENV-S1-R27/ENV-S1-R28: 절삭 진동 주파수가 고정구-부품 시스템의 자연 진동 주파수와 일치하면 공진 발생."
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "기계 구조",
+   "object": "고정구 마운트",
+   "action": "강성 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정구 마운트 강성/시스템 고유 진동수",
+   "problem_link": "공진 주파수 제어를 통한 변형 제한",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[진동 공진][조건부]...강성↑ → 자연 주파수↑ → 절삭 주파수와의 일치 확률↓"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-IFR1-TR1",
+   "target_component": "고정구 마운트",
+   "function_id": "S1-IFR1-F1",
+   "rule": "C",
+   "reason": "자성 또는 접착식 고정 기술이 동일한 부품 고정 기능(S1-IFR1-F1)을 수행할 수 있다면, 기존 기계식 고정구 마운트를 제거해도 필요한 부품 고정 기능을 유지한다.",
+   "replacement_component": "대체 고정 기술",
+   "uses_resources": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ]
+}

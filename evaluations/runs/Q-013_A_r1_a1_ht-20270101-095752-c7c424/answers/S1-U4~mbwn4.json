@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U4",
+ "generalized_function": "법규 준수(무선 주파수·개인정보·안전 인증) 인증 확보로 판매 허가 및 소비자 신뢰도를 확보함",
+ "cases": [
+  {
+   "leading_area": "GPS 기반 차량 추적 서비스·차량 관리",
+   "title": "Verizon Connect, Fleet Management Systems의 법규 준수 및 인증",
+   "transferred_feature": "GDPR(EU), CCPA(미국), PDPA(말레이시아) 등 지역 개인정보 보호법 준수; ISO 27001(정보보안), IEC 60950-1(IT 기기 안전) 인증; 각 지역 통신 기관(MCMC 말레이시아) 무선 기기 승인",
+   "adaptation_note": "말레이시아 MCMC는 모든 무선 기기에 Type Approval 요구(비용 RM2000-5000, 기간 2-4주); PDPA는 GPS 위치 데이터 수집 시 명시적 사용자 동의 필수; IEC 60950-1은 저전압 IT 기기 전기·화재 안전 기준",
+   "source": ""
+  },
+  {
+   "leading_area": "스마트폰 위치 추적 서비스",
+   "title": "Google Location History, Apple Find My 서비스의 개인정보 및 보안 인증",
+   "transferred_feature": "GDPR, CCPA, PIPEDA 준수; ISO 27018(클라우드 PII 보호), ISO 27001(정보보안) 인증; 초기 설정 시 명시적 사용자 동의 수집 및 투명성 공시",
+   "adaptation_note": "말레이시아에서 GPS 기반 서비스 제공 시 PDPA 제5조(동의 원칙) 준수 필수; 서버 위치(로컬 또는 해외)에 따라 법적 요구 사항 변동; 초기 법규 검토 비용(법인 컨설팅 RM5000-10000) 및 기간(3-4주) 소요",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(판매 허가 및 법적 신뢰도만 확보; 제품 기능·성능 스펙 자체는 변화 없음)",
+ "obstacle": "MCMC Type Approval 승인 2-4주 소요 및 RM2000-5000 비용; 제품 출시 일정 지연 가능성"
+}

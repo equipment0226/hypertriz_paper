@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U11",
+ "generalized_function": "저전력 GPS 칩셋 선택 + 칼만 필터 알고리즘 최적화로 에너지-정확도 트레이드오프 개선",
+ "cases": [
+  {
+   "leading_area": "모바일 기기",
+   "title": "스마트폰의 저전력 GPS 칩셋(Qualcomm Snapdragon X12, u-blox M8) + 칼만 필터 알고리즘 적용",
+   "transferred_feature": "GPS 칩셋 저전력 모드(대기 시간 연장, 신호 적분 시간 단축 또는 연장) + 칼만 필터로 노이즈 제거 및 정확도 향상(15-20m → 10m 수준)",
+   "adaptation_note": "스마트폰은 고가의 저전력 GPS 칩셋과 복잡한 필터 알고리즘을 사용하지만 스마트락은 저가 칩셋(RM15-30) + 단순화된 칼만 필터 필요; MCU 메모리 및 연산 속도 제약 확인 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "IoT",
+   "title": "Sigfox 또는 LoRaWAN 네트워크의 저전력 위치 추정(GPS 기반 또는 삼각측량) + 서버 기반 칼만 필터",
+   "transferred_feature": "저전력 모듈(GPS 또는 삼각측량)에서 수집한 위치 데이터를 서버 전송 → 서버 칼만 필터로 노이즈 제거 및 정확도 개선",
+   "adaptation_note": "Sigfox/LoRaWAN은 저전력 네트워크이지만 위치 정확도가 떨어지고(100-1000m), 스마트락의 GPS 기반 10m 목표와는 맞지 않음; 로컬 MCU 기반 칼만 필터 구현 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "30일 배터리 수명 달성(저전력 GPS 칩셋+칼만 필터로 GPS 주기 단축 또는 에너지 30-40% 절감, 에너지-정확도 트레이드오프 최적화)",
+ "obstacle": "저전력 GPS 칩셋의 제한된 기능(신호 품질 정보 부족, 저정밀 연산)에 따른 칼만 필터 수렴 불안정성 + MCU 메모리/연산 속도 제약"
+}

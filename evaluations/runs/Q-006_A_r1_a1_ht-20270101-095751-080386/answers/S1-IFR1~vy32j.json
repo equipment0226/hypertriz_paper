@@ -1,0 +1,183 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "반응 용액",
+   "type": "PRODUCT",
+   "role": "외부 히터와 반응 발열로부터 가열되며, 물의 열용량으로 인해 온도 변화 속도를 완화하고 제어 추적을 용이하게 함",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "NIPAM 단량체; MBAA 가교제; APS 개시제; SDS 안정제; 수용매"
+   ]
+  },
+  {
+   "name": "외부 열입력(히터)",
+   "type": "TOOL",
+   "role": "반응 용액에 열 에너지를 공급하여 목표 온도까지 승온",
+   "resource_basis": [
+    "외부 전기 히터",
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "반응 발열",
+   "type": "TOOL",
+   "role": "반응 진행에 따라 에너지를 반응 용액에 방출하며 비선형적 발열 프로필 제시",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "교반기",
+   "type": "TOOL",
+   "role": "반응 용액 내 열 혼합을 촉진하여 온도 편차 감소 및 균일화",
+   "resource_basis": [
+    "교반기(임펠러)"
+   ]
+  },
+  {
+   "name": "온도 제어기",
+   "type": "TOOL",
+   "role": "외부 히터의 출력을 제어하여 반응 발열 변화에 동적으로 대응",
+   "resource_basis": [
+    "온도 제어기"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "반응 용액",
+   "object": "외부 열입력(히터)",
+   "effect": "USEFUL",
+   "note": "히터에서 공급되는 열이 반응 용액의 목표 온도까지의 승온을 주도"
+  },
+  {
+   "subject": "반응 용액",
+   "object": "반응 발열",
+   "effect": "MIXED",
+   "note": "필요한 반응 에너지 방출과 동시에 비선형 발열로 인한 급격한 온도 상승 유발"
+  },
+  {
+   "subject": "반응 용액",
+   "object": "교반기",
+   "effect": "USEFUL",
+   "note": "교반으로 인한 액체 순환이 반응 용액 내 고온역과 저온역 사이의 열 혼합을 촉진"
+  },
+  {
+   "subject": "외부 열입력(히터)",
+   "object": "온도 제어기",
+   "effect": "USEFUL",
+   "note": "제어기가 히터 출력을 조절하여 반응 발열 변화에 추적"
+  },
+  {
+   "subject": "반응 발열",
+   "object": "온도 제어기",
+   "effect": "MIXED",
+   "note": "발열 속도 변화를 감지하고 히터 출력 조절하지만 응답 지연으로 인한 온도 편차 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "반응 용액",
+   "object": "반응 용액",
+   "action": "물의 열용량(Cp~4.18 J/g·K)으로 인해 온도 상승 속도를 완화하고 반응 발열의 비선형 변화를 수용하여 제어 추적을 용이하게 함",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "온도 상승 속도(dT/dt), 온도 편차, 반응율 변화",
+   "problem_link": "현재 80 mL 액체의 열용량이 반응 발열 변화(비선형 프로필, 초기 유도기 → 중기 자가촉진 → 후기 감속)를 충분히 수용하지 못해 ±3-4°C 편차 발생, 반응율 변화 10% 이상 → 목표 ±2°C 미달성",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R21",
+    "ENV-S1-R12",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": [
+    "[열용량][필연] ENV-S1-R7/R12/R25/R5: 온도 불균일 ΔT = 3-4°C일 때 NIPAM 반응율 변화는 10% 이상이 되므로 반응 안정성 위해 ±2°C 범위 필수; 액체의 온도 상승 속도는 열용량에 반비례",
+    "[열용량][필연] ENV-S1-R7/R21: 물의 열용량 Cp ~ 4.18 J/g·K는 물질 상수이고, 반응기 부피 80 mL 고정되어 있으므로 m·Cp 증대의 근본적 제약 존재"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "외부 열입력(히터)",
+   "object": "반응 용액",
+   "action": "반응 용액을 초기 온도 25°C에서 목표 온도 35°C까지 가열하여 반응 초기 조건 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응 용액의 절대 온도, 반응 개시 및 진행",
+   "problem_link": "히터의 절대 열량은 충분하나, 반응 발열의 비선형 변화를 추적하지 못해 온도 편차 발생",
+   "resource_basis": [
+    "외부 전기 히터"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "외부 열입력(히터)",
+   "object": "반응 용액",
+   "action": "제어 응답 지연으로 인해 과도한 열을 공급하여 목표 온도를 초과하고 오버슈트 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "반응 용액의 국부 온도, 반응 속도 과다",
+   "problem_link": "온도 제어기의 응답 속도가 느려 반응 발열 변화를 제때 추적하지 못하고 히터가 과도하게 열을 공급 → 오버슈트 발생",
+   "resource_basis": [
+    "외부 전기 히터",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F4",
+   "subject": "반응 발열",
+   "object": "반응 용액",
+   "action": "반응 진행에 따라 에너지를 방출하며 특히 중기 자가촉진 단계에서 급격한 온도 상승 유발",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응 용액의 절대 온도, 발열 속도(비선형)",
+   "problem_link": "반응 발열은 필요하나 비선형 프로필로 인해 제어 추적 곤란 및 온도 편차 확대",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": [
+    "[반응동역학][조건부] ENV-S1-R25: 반응 발열 속도가 시간에 따라 비선형적으로 변할 때, 목표 온도 ±2°C를 유지하려면 외부 열입력(히터 출력)을 동적으로 조절 필요; 단순 on-off 제어로는 불가능하고 PID 제어 필요"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F5",
+   "subject": "온도 제어기",
+   "object": "외부 열입력(히터)",
+   "action": "반응 발열의 변화를 감지하고 히터 출력을 동적으로 조절하여 목표 온도 유지 및 오버슈트 방지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "히터 출력 전력, 열 공급 속도",
+   "problem_link": "제어기의 응답 속도가 비선형 발열 프로필의 변화를 완벽히 추적하지 못해 ±3~4°C 편차 발생",
+   "resource_basis": [
+    "온도 제어기"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-IFR1-F6",
+   "subject": "교반기",
+   "object": "반응 용액",
+   "action": "반응 용액 내 고온역과 저온역 사이의 열 혼합을 촉진하여 온도 균일화 및 편차 감소",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응 용액의 온도 분포 균일성",
+   "problem_link": "현재 교반 유동이 국소적이어서 특정 부위의 액체는 고온 또는 저온 유지 → 온도 편차 3~4°C → 목표 ±2°C 미달성",
+   "resource_basis": [
+    "교반기(임펠러)"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

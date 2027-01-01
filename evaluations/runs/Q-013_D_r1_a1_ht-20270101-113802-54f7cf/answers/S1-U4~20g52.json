@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U4",
+ "generalized_function": "운영 상태 감지에 따른 동적 주기 조절로 성능과 효율 최적화",
+ "cases": [
+  {
+   "leading_area": "모바일 기기",
+   "title": "스마트폰의 동적 GPS 모드 전환",
+   "transferred_feature": "일반 사용 시 GPS 수신 주기 길게, 네비게이션 사용 시 자동으로 단축하는 2단계 전환으로 배터리 수명 연장",
+   "adaptation_note": "도난 감지 알고리즘으로 모드 전환 판별, 첫 GPS 수신은 warm start/hot start 모드 활용(초기 수신 단축), 오경보 필터링 알고리즘 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "차량/원격 추적",
+   "title": "차량 GPS 추적기의 동적 주기 조절",
+   "transferred_feature": "정상 주행 중 저주기 수신, 급가속/급정지 감지 시 고주기로 자동 전환",
+   "adaptation_note": "가속도계로 도난 감지, 거짓 양성 필터링(차량 경적, 외부 진동 구분), 모드 전환 지연 최소화(< 50ms 목표)",
+   "source": ""
+  }
+ ],
+ "goal_change": "배터리 30일 이상 + GPS 정확도 10m 이내 + 탐퍼 응답 2초 → 동적 주기 조절로 3개 요구 동시 달성",
+ "obstacle": "도난 감지 신호와 GPS 주기 전환의 시점 연동, 거짓 양성 필터링과 초기 수신 지연 최소화"
+}

@@ -1,0 +1,15 @@
+{
+ "unique_id": "S11-U6",
+ "generalized_function": "센서 피드백으로 고정구 정렬 상태를 자동 감지하고 검증",
+ "cases": [
+  {
+   "leading_area": "로봇 자동 조립 시스템",
+   "title": "부품 정렬 센서 및 CNC 제어 피드백(FANUC, ABB)",
+   "transferred_feature": "고정구 테이블 하단에 근접 센서 또는 접촉 센서 배치하여 정렬 상태 확인 및 CNC에 신호 전송",
+   "adaptation_note": "항공우주 청정도 유지를 위해 비접촉 센서(와전류, 유도식) 우선. 신뢰도 99.5% 이상 확보 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "250분 → 200분/배치(센서 검증으로 2~3분 자동화)",
+ "obstacle": "센서 신뢰도 부족 시 수동 재확인 필요"
+}

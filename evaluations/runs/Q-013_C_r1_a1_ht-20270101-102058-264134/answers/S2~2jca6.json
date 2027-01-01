@@ -1,0 +1,167 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "전자 제어부",
+   "type": "TOOL",
+   "role": "도난 감지 신호를 생성하여 무선 통신 모듈로 전송",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "도난 감지 신호를 받아 모바일 네트워크로 송신하는 인터페이스",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "모바일 네트워크",
+   "type": "SUPERSYSTEM",
+   "role": "무선 통신 모듈로부터 신호를 수신하여 클라우드 서버로 라우팅하는 통신 경로",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "클라우드 서버",
+   "type": "SUPERSYSTEM",
+   "role": "모바일 네트워크로부터 신호를 수신하여 처리 후 알림 서비스로 라우팅",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "스마트 자전거 잠금장치",
+   "type": "PRODUCT",
+   "role": "도난 감지 및 모니터링 기능을 제공하는 통합 시스템으로서 2초 이내 알림 전달 유지",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "전자 제어부",
+   "object": "무선 통신 모듈",
+   "effect": "USEFUL",
+   "note": "제어부가 신호를 생성하여 모듈이 네트워크 전송 수행 가능"
+  },
+  {
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "effect": "MIXED",
+   "note": "신호 강도 높을수록 포착 시간 단축되어 알림 속도↑, 동시에 네트워크 모듈 동작 시간↑ → 배터리 소비↑"
+  },
+  {
+   "subject": "모바일 네트워크",
+   "object": "클라우드 서버",
+   "effect": "USEFUL",
+   "note": "네트워크가 신호를 서버로 라우팅하여 처리 가능"
+  },
+  {
+   "subject": "클라우드 서버",
+   "object": "스마트 자전거 잠금장치",
+   "effect": "USEFUL",
+   "note": "서버 처리 완료 후 알림으로 사용자에게 즉시 전달"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "action": "도난 감지 신호를 네트워크로 송신",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "신호 전송 시간 및 네트워크 지연",
+   "problem_link": "도난 발생 직후 2초 이내 사용자 알림 전달 필수",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[통신][필연] 네트워크 라운드 트립 시간(RTT) = 신호 전파 시간 + 서버 처리 시간; 말레이시아 4G LTE는 일반적으로 95%+ 커버리지 제공하나 특정 지역 제외"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "클라우드 서버",
+   "object": "스마트 자전거 잠금장치",
+   "action": "수신한 신호를 처리하여 알림으로 사용자에게 라우팅",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "서버 처리 및 라우팅 지연",
+   "problem_link": "2초 이내 알림 전달의 일부 구간(약 50-150ms 누적)",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[시스템][필연] 알림 서버 처리: 요청 수신(~1ms) → DB 조회(~10ms) → 푸시 서비스 호출(~50ms) 직렬 연결"
+   ]
+  },
+  {
+   "function_id": "S2-FH1",
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "action": "신호 강도 저하 또는 기지국 로드에 따른 라우팅 지연으로 2초 이내 알림 전달 불가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "누적 네트워크 지연시간(RTT)",
+   "problem_link": "도시 협곡 구조에서의 신호 감쇠 및 다중경로 간섭으로 알림 지연 2초 초과 가능성",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[통신][조건부] 모바일 신호는 거리와 장애물에 따라 지수적으로 감쇠하며(path loss model), 도시 협곡 구조에서 신호 반사·산란으로 다중경로 간섭(multipath) 발생"
+   ]
+  },
+  {
+   "function_id": "S2-FH2",
+   "subject": "무선 통신 모듈",
+   "object": "무선 통신 모듈",
+   "action": "항상-켜기 상태 유지로 배터리 과소비(~100mA)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 방전 속도",
+   "problem_link": "2초 이내 알림 전달을 위한 항상-활성 상태와 30일 배터리 수명의 양극단 모순",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[통신][필연] 네트워크 신호 강도와 저전력 모드는 역관계: 신호 감도 높이려면 수신 회로 동작 시간 필요하며 이는 전력 소비 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S2-TR1",
+   "target_component": "클라우드 서버",
+   "function_id": "S2-F2",
+   "rule": "D",
+   "reason": "IoT 디바이스의 지역 저장소(edge computing)가 알림 기본 로직을 대신 수행할 수 있다면 중앙 서버 의존성 감소 및 지연시간 단축; 단, 복수 단말 동기화와 알림 정합성 검증 필요",
+   "replacement_component": "전자 제어부",
+   "uses_resources": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "candidate_id": "S2-TR2",
+   "target_component": "무선 통신 모듈",
+   "function_id": "S2-FH2",
+   "rule": "D",
+   "reason": "저전력 특화 네트워크 기술(LoRaWAN, NB-IoT의 절전 모드)이 네트워크 신호 수신 대기 전력(~1-10mA)과 알림 지연(2-5초)을 동시에 완화할 수 있다면 기존 4G LTE 항상-활성 모듈 제거 가능; 알림 속도와 배터리 수명 간 선택 강요 완화",
+   "replacement_component": "저전력 네트워크 모듈",
+   "uses_resources": [
+    "ENV-S1-R8"
+   ]
+  }
+ ]
+}

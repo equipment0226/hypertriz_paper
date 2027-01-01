@@ -1,0 +1,152 @@
+{
+ "scope_id": "S5",
+ "components": [
+  {
+   "name": "온도 제어기",
+   "type": "TOOL",
+   "role": "피드백 신호를 받아 PID 계산을 수행해 히터 제어 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "히터",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 열 출력을 조절해 반응기를 가열",
+   "resource_basis": [
+    "외부 전기 히터"
+   ]
+  },
+  {
+   "name": "반응기",
+   "type": "PRODUCT",
+   "role": "히터의 열을 받아 가열되며 온도 제어 대상",
+   "resource_basis": [
+    "교반식 회분 반응기"
+   ]
+  },
+  {
+   "name": "온도 센서",
+   "type": "TOOL",
+   "role": "반응기의 온도를 측정해 제어기에 피드백 신호 제공",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "온도 센서",
+   "object": "반응기",
+   "effect": "USEFUL",
+   "note": "센서가 반응기의 현재 온도를 측정하여 피드백 신호 제공"
+  },
+  {
+   "subject": "온도 제어기",
+   "object": "히터",
+   "effect": "USEFUL",
+   "note": "제어기가 PID 계산 결과를 히터 제어 신호로 전달"
+  },
+  {
+   "subject": "히터",
+   "object": "반응기",
+   "effect": "USEFUL",
+   "note": "히터가 제어 신호에 따라 열을 출력하여 반응기 온도 조절"
+  },
+  {
+   "subject": "온도 센서",
+   "object": "온도 제어기",
+   "effect": "USEFUL",
+   "note": "센서의 피드백 신호가 제어기의 피드백 루프 입력"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-F1",
+   "subject": "온도 제어기",
+   "object": "반응기",
+   "action": "피드백 신호에 기반해 PID 제어 신호를 생성하여 히터를 제어해 반응기 온도를 목표값 근처에서 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "온도",
+   "problem_link": "PID 파라미터 튜닝 부족 또는 제어 주기가 느려서 온도 변화에 대한 히터의 응답이 지연되고 오버슈트·언더슈트 발생으로 목표 ±1°C 범위 내 안정 불가능",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R38"
+   ],
+   "physics_basis": [
+    "[PID 제어][필연] ENV-S1-R38/ENV-S1-R20: 선형 PID 응답 = Kp·e + Ki·∫e·dt + Kd·de/dt; Kp↑→빠른 응답 동시에 오버슈트↑, Ki↑→정상상태 오차↓ 동시에 불안정성↑, Kd는 진동 감쇠 증가"
+   ]
+  },
+  {
+   "function_id": "S5-F2",
+   "subject": "온도 센서",
+   "object": "반응기",
+   "action": "반응기의 온도를 측정하여 피드백 신호로 제어기에 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "피드백 신호 정확도",
+   "problem_link": "센서 응답 시간이 길면 피드백 지연이 누적되어 제어 불안정 악화",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[센서 지연][추론] ENV-S1-R37: 일반적인 열전대/RTD 응답 시간 0.1~1초; 제어 주기 Ts보다 크면 누적 지연(Θ_total = Θ_sensor + Θ_heater + Θ_computation) 악화"
+   ]
+  },
+  {
+   "function_id": "S5-F3",
+   "subject": "히터",
+   "object": "반응기",
+   "action": "제어 신호에 따라 열 출력을 조절하여 반응기를 가열",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "열 출력",
+   "problem_link": "제어 신호 응답 속도 지연으로 인한 온도 제어 부정확",
+   "resource_basis": [
+    "외부 전기 히터"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-F4",
+   "subject": "온도 제어기",
+   "object": "반응기",
+   "action": "제어 주기가 길어서 피드백 신호를 과거 정보만으로 처리",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "제어 정확도",
+   "problem_link": "제어 주기 Ts가 시스템 열시상수 τ에 비해 길면 피드백이 과거 정보만 활용하게 되어 제어 불안정 초래",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[샘플링 정리][필연] ENV-S1-R39/ENV-S1-R24: 디지털 제어에서 제어 주기 Ts가 시스템 최고 주파수(f_max ≈ 1/(2π·τ))보다 충분히 작아야 안정(Nyquist 기준); Ts > τ이면 피드백이 계절(aliasing) 왜곡"
+   ]
+  },
+  {
+   "function_id": "S5-F5",
+   "subject": "온도 제어기",
+   "object": "반응기",
+   "action": "비최적화된 PID 파라미터(Kp, Ki, Kd)로 제어 신호 생성하여 오버슈트·언더슈트 및 불안정성 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "온도 안정성",
+   "problem_link": "PID 파라미터 튜닝 부족으로 주어진 시스템 특성(열시상수, 센서 응답 시간)에 맞지 않는 제어 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[PID 튜닝][필연] ENV-S1-R38: 주어진 τ와 Θ에 대해 안정한 PID 파라미터 영역이 제한됨(Nyquist 안정성 판정법); 튜닝 여유(gain margin, phase margin) 부족 시 작은 외란에도 오버슈트 회피 불가능"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

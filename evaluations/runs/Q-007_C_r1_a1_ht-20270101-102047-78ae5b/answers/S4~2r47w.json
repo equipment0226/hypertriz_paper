@@ -1,0 +1,177 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "불규칙 부품",
+   "type": "PRODUCT",
+   "role": "기하학적 특성별로 최적의 고정 방식이 필요한 대상",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R32",
+    "[ENV-S1-R14][형상분석][필연] 불규칙 부품의 3D 기하 정보: CAD 데이터, 돌출부·오목부·경사면 등 주요 기하 특성"
+   ]
+  },
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "제한된 옵션으로 부품을 고정하되 기하학적 부정합 위험 노출",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "[ENV-S1-R4][고정기술][필연] 기존 범용 고정구의 클램핑 특성: 바이스 최대 클램핑력, 조의 형상 적응 범위, 접촉면적 및 응력 분포"
+   ]
+  },
+  {
+   "name": "형상 분석 자동화",
+   "type": "TOOL",
+   "role": "부품 형상의 기하학적 특성을 자동 분석하여 최적 고정 방식 결정에 필요한 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R32",
+    "[ENV-S1-R32][기하학][필연] 불규칙 3D 형상과 기존 범용 고정구(바이스/조) 간의 기하학적 부정합 수준 및 접촉 부위 제약"
+   ]
+  },
+  {
+   "name": "부품 강성",
+   "type": "PRODUCT",
+   "role": "낮은 강성으로 인한 국소 응력 집중 위험을 야기하는 부품 속성",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][재료물성][필연] 박벽(낮은 강성) 부품에서 국소 응력 집중으로 인한 변형 위험과 필요한 최대 허용 클램핑력 범위"
+   ]
+  },
+  {
+   "name": "가공 준비 시간",
+   "type": "SUPERSYSTEM",
+   "role": "형상 분석 자동화의 시간 제약 정의",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "설계·제작 제약",
+   "type": "SUPERSYSTEM",
+   "role": "부품별 전용 고정구 제작 금지 및 초기 자동화 시스템 구축 기간·비용 제약",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "형상 분석 자동화",
+   "object": "불규칙 부품",
+   "effect": "USEFUL",
+   "note": "부품 형상의 기하학적 특성을 분석하여 최적 고정 방식 선택에 필요한 정보를 제공한다"
+  },
+  {
+   "subject": "기존 범용 고정구",
+   "object": "불규칙 부품",
+   "effect": "MIXED",
+   "note": "제한된 고정 옵션으로 모든 부품을 동등하게 안정적으로 고정할 수 없어 부품 형상별 기하학적 부정합과 국소 응력 집중 위험이 발생한다"
+  },
+  {
+   "subject": "부품 강성",
+   "object": "불규칙 부품",
+   "effect": "HARMFUL",
+   "note": "낮은 강성으로 인해 국소 응력 집중에 민감하여 절삭 중 변형 위험을 증가시킨다"
+  },
+  {
+   "subject": "가공 준비 시간",
+   "object": "형상 분석 자동화",
+   "effect": "HARMFUL",
+   "note": "형상 분석에 할당된 시간이 제약되어 자동화 알고리즘의 정확도와 분석 깊이를 제한한다"
+  },
+  {
+   "subject": "설계·제작 제약",
+   "object": "형상 분석 자동화",
+   "effect": "HARMFUL",
+   "note": "부품별 전용 고정구 제작 금지와 초기 자동화 시스템 구축 기간 제약이 자동화 시스템 개발의 자유도를 제한한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "형상 분석 자동화",
+   "object": "불규칙 부품",
+   "action": "부품 형상의 기하학적 특성 자동 분석",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "형상 분석 자동화도 및 시간",
+   "problem_link": "형상 분석 자동화도와 시간 제약 간의 물리적 모순으로 인해 최적 고정 방식 선택이 정확도와 속도를 동시에 만족하지 못함",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R32"
+   ],
+   "physics_basis": [
+    "[최적화][추론] ENV-S1-R14/ENV-S1-R32/ENV-S1-R4: 부품 형상을 자세히 분석할수록 최적 고정 방식 결정 가능성 ↑; 형상 분석 자동화도 ↑ → 분석 시간 ↓/정확도 개선 가능하나, 초기 자동화 시스템 구축 기간 증가"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "기존 범용 고정구",
+   "object": "불규칙 부품",
+   "action": "제한된 옵션으로 부품 고정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정 옵션 수 및 적용 가능 부품 범위",
+   "problem_link": "기존 범용 고정구의 제한된 옵션 수가 불규칙 부품 형상의 다양성을 수용하지 못해 모든 부품을 동등하게 안정적으로 고정할 수 없음",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[기하학][필연] ENV-S1-R14/ENV-S1-R32/ENV-S1-R4: 불규칙 부품 형상의 복잡도 ↑ → 기존 고정구 조(jaw)와의 접촉 부위 ↓ → 접촉면적 감소 → 국소 응력 집중 증가; 고정 방식의 다양성 필요 ↑ 하지만 기존 범용 고정구 옵션은 고정됨"
+   ]
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "부품 강성",
+   "object": "불규칙 부품",
+   "action": "국소 응력 집중 위험 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "변형 위험도",
+   "problem_link": "[기하학][필연]/[재료역학][필연] 박벽이면서 불규칙한 부품을 기존 범용 고정구로 고정할 때 국소 응력 집중 위험 증가",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[재료역학][필연] ENV-S1-R33: 박벽 부품의 강성 낮음 + 접촉면 제한 → 국소 응력 집중 → 부품 변형 위험 ↑; 변형 방지 = 국소 응력을 분산시킬 접촉면적 확대 필요"
+   ]
+  },
+  {
+   "function_id": "S4-F4",
+   "subject": "가공 준비 시간",
+   "object": "형상 분석 자동화",
+   "action": "형상 분석 시간 제약 강제",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "형상 분석 소요 시간",
+   "problem_link": "[의사결정][조건부] ENV-S1-R14/ENV-S1-R4/ENV-S1-R25: 부품 형상을 더 자세히 분석할수록 최적 고정 방식 선택 정확도 ↑ 하지만 분석 소요 시간이 목표(부품당 설정 시간 약 25분) 내에 포함되어야 함 → 분석 깊이와 시간 간 trade-off",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-F5",
+   "subject": "설계·제작 제약",
+   "object": "형상 분석 자동화",
+   "action": "자동화 시스템 구축 기간·비용 제약 강제",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "초기 자동화 시스템 구축 기간",
+   "problem_link": "[의사결정][조건부] ENV-S1-R23/ENV-S1-R4/ENV-S1-R14: 형상 분석의 자동화 수준은 계획 수립 시간을 단축하기 위해 높아야 하고, 동시에 설계·제작 기간 제약(부품별 전용 고정구 제작 금지) 내에서 자동화 시스템이 구축되어야 한다. 즉, 자동화 수준은 높아야 하면서(정확도·속도) 구축 기간은 짧아야 함",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

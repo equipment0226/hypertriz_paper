@@ -1,0 +1,28 @@
+{
+ "pc_id": "S7-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "신호 수집(스펙트럼 분석, 0.5-1초) → 신호 처리(필터링+임계값, ~100ms) → 경보 구동(~50ms)을 단계별로 실행하여 알고리즘 복잡도와 응답 시간 제약을 단계 구간별로 배분한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    31
+   ],
+   "reason": "고신호 환경(실외 주파수 우수)에서는 간단한 스펙트럼 판별, 저신호 환경(도시 협곡 주파수 왜곡)에서는 동적 임계값 및 다중 필터링으로 환경별 알고리즘을 최적화하여 복잡도 증가와 응답 시간을 양립한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "기기 전체는 저전력 모니터링(평상시 ~1-2mA), 신호 처리 모듈은 도난 신호 판정 시에만 복잡 연산(~50-100ms)을 수행하여 두 요구를 부분별로 만족한다."
+  }
+ ]
+}

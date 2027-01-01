@@ -1,0 +1,21 @@
+{
+ "pc_id": "S1-PC2",
+ "selections": [
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    33
+   ],
+   "reason": "탐퍼 센서는 항상 물리적 변화를 감시하되, MCU와 무선 모듈은 하드웨어 인터럽트 방식의 저전력 대기 모드에서 운영하면 정상 주차 중 저전력 유지와 침입 감지 시 2초 내 응답을 동시에 달성한다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    10
+   ],
+   "reason": "정상 주차 모니터링 시간에는 MCU를 저전력 슬립 모드로, 침입 감지 순간에는 인터럽트로 즉시 깨어나는 사전 조치 구조로 2초 응답과 30일 배터리 수명을 구분하여 충족한다."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "parts": [],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S7-U2-C2",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "계단식 돌기가 설치와 청소가 간단할 때"
+  },
+  {
+   "child_id": "S7-U2-C3",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "부채꼴 래들이 4~6개 경로 분할로 더 균일한 분산을 제공할 때"
+  },
+  {
+   "child_id": "S7-U2-C4",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": "복합 유로 설계가 기하학 변경과 구조 설치를 함께 적용하여 더 효과적일 때"
+  },
+  {
+   "child_id": "S7-U2-C5",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "확산기가 더 부드러운 유로 제어를 제공할 때"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C2",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "출구 확대만으로 충분한 속도 저감을 달성할 때"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C3",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "입구-출구 모두 확대-축소가 필요할 때"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C4",
+   "closest": "S1-IFR1-U1-C1",
+   "verdict": "stay",
+   "difference": "입구 전 확대로 초기 속도 변화를 완화할 때"
+  },
+  {
+   "child_id": "S7-U1-C2",
+   "closest": "S7-U1-C1",
+   "verdict": "stay",
+   "difference": "정압 펄스로 침전층을 더 효과적으로 제거할 때"
+  },
+  {
+   "child_id": "S7-U1-C3",
+   "closest": "S7-U1-C1",
+   "verdict": "stay",
+   "difference": "침전 센싱 기반 적응형 제어로 에너지를 더 효율적으로 사용할 때"
+  },
+  {
+   "child_id": "S7-U5-C2",
+   "closest": "S7-U5-C1",
+   "verdict": "stay",
+   "difference": "센서 기반 선택적 제어로 조건별 수분을 동적으로 최적화할 때"
+  },
+  {
+   "child_id": "S7-U5-C3",
+   "closest": "S7-U5-C1",
+   "verdict": "stay",
+   "difference": "강화된 건조로 5% 이하의 더 낮은 수분을 유지할 때"
+  },
+  {
+   "child_id": "S7-U5-C4",
+   "closest": "S7-U5-C1",
+   "verdict": "stay",
+   "difference": "동적 습도 제어로 최적 범위를 실시간 유지할 때"
+  }
+ ]
+}

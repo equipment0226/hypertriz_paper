@@ -1,0 +1,219 @@
+{
+ "scope_id": "S12",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "절삭 입자로 롤 표면의 달라붙은 오염물을 제거",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "[ENV-S1-R27][명시] 연마 휠 (100메시); 조건: 주어진 사양에서 명시됨"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "오염물이 제거되고 거칠기가 유지되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][명시] 롤 표면(100Cr6 강)"
+   ]
+  },
+  {
+   "name": "달라붙은 오염물",
+   "type": "TOOL",
+   "role": "연마 휠로 제거되어야 할 대상",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "[ENV-S1-R40][명시] 달라붙은 오염물(금속 입자, 미세 부스러기)"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "수작업으로 연마 휠의 접촉 압력과 속도를 제어하여 오염물 제거 시간 조절",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "[ENV-S1-R5][명시] 작업자; 조건: 5년 이상 경력"
+   ]
+  },
+  {
+   "name": "모터",
+   "type": "TOOL",
+   "role": "연마 휠을 회전시켜 제거 효율 결정",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][추론] 모터; 조건: 그라인더 구동의 필수 요소"
+   ]
+  },
+  {
+   "name": "환기 및 분진 제거",
+   "type": "TOOL",
+   "role": "연마 과정에서 발생한 부스러기를 제거하여 거칠기 편차 억제",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][조건부] 환기 및 분진 제어; 조건: 연마 부스러기 제거 필요"
+   ]
+  },
+  {
+   "name": "자동 압력 제어 시스템",
+   "type": "TOOL",
+   "role": "센서로 접촉 압력을 감지하고 유압을 자동 조정하여 설정 압력 유지",
+   "resource_basis": [
+    "신규 자원 제안: 센서·유압 제어 자동화 시스템"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "effect": "USEFUL",
+   "note": "연마 휠의 절삭 입자가 물리적으로 오염물을 제거한다"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 거칠기 유지(USEFUL)와 과도 절삭으로 인한 기준 초과 위험(HARMFUL)이 함께 발생"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "압력·속도 제어를 통한 제거 효율 조절(USEFUL) 동시에 수작업 편차로 불균일한 제거 초래(HARMFUL)"
+  },
+  {
+   "subject": "모터",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "회전 속도 구동으로 절삭 효율 결정"
+  },
+  {
+   "subject": "환기 및 분진 제거",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "연마 중 발생 부스러기를 제거하여 거칠기 편차와 추가 연마 시간 필요성 억제"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-F1",
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "action": "절삭으로 오염물 완전 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거량 및 제거 완전성",
+   "problem_link": "현재 연마 방식으로 오염물 완전 제거에 롤당 120분 필요로 월 처리량 부족 (55개/월)",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[연마 공정][추론] 접촉 압력-제거 효율: 같은 휠 상태에서 접촉 압력 P↑ → 연마량 ∝ P·v·t ↑ → 오염물 제거 속도↑·필요 시간↓; 동시에 P↑ → 접촉면 발열↑ → 표면 경화층 손상·거칠기 악화 위험↑"
+   ]
+  },
+  {
+   "function_id": "S12-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "거칠기를 기준 이내로 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "거칠기 (Ra ≤ 0.6 μm)",
+   "problem_link": "표면 거칠기 불합격",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마 공정][필연] 오염물 제거와 거칠기 기준의 동시 만족: 초기 거칠기(Ra 0.73–1.23 μm)에서 목표(Ra ≤ 0.6 μm)에 도달하려면 제거량은 정확히 제어되어야 하며, 접촉 압력·시간·휠 선택의 최적 조합으로만 가능"
+   ]
+  },
+  {
+   "function_id": "S12-F3",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "표면 과도하게 절삭",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기 (Ra 값), 표면 손상",
+   "problem_link": "표면 손상 및 과도한 재료 제거 금지 제약, 기준 초과 위험",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F4",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "접촉 압력과 속도 제어로 제거 효율 조절",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "연마 시간 (제거 속도)",
+   "problem_link": "수작업 편차로 인한 제거 시간 편차, 월 처리량 불균일",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[연마 공정][필연] 수작업 연마의 압력 불균일성: 롤 크기(직경 40–80 mm, 길이 2500–4000 mm, 무게 25–157 kg) 대비 휴대용 그라인더의 수작업 제어는 부분별 접촉 압력 변동 필연; 이는 거칠기 편차(현재 범위 0.5 μm 이상)의 근본 원인"
+   ]
+  },
+  {
+   "function_id": "S12-F5",
+   "subject": "모터",
+   "object": "연마 휠",
+   "action": "회전 속도 구동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "휠의 선속도 (v)",
+   "problem_link": "제거 효율 결정 변수",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[연마 공정][추론] 연마 휠 속도-제거 효율: 모터 회전 속도 n↑ → 휠 선속도 v ∝ n ↑ → 제거 효율↑; 동시에 v↑ → 접촉면 발열↑ → 표면 변형·경화층 손상 가능"
+   ]
+  },
+  {
+   "function_id": "S12-F6",
+   "subject": "환기 및 분진 제거",
+   "object": "롤 표면",
+   "action": "발생 부스러기 제거 및 누적 억제",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "연마 중 부스러기 누적 억제",
+   "problem_link": "거칠기 편차 억제, 추가 연마 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[연마 공정][조건부] 부스러기 누적과 연마 시간: 환기/분진 제거 능력 부족 → 연마 중 발생 부스러기 롤 표면 남음 → 거칠기 편차·추가 연마 시간 필요"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S12-TR1",
+   "target_component": "작업자",
+   "function_id": "S12-F4",
+   "rule": "C",
+   "reason": "자동 압력 제어 시스템이 일정한 접촉 압력과 속도를 유지하므로 수작업의 편차를 제거하고 제거 시간을 단축하면서도 거칠기 기준을 일관되게 유지할 수 있다.",
+   "replacement_component": "자동 압력 제어 시스템",
+   "uses_resources": [
+    "신규 자원 제안: 센서·유압 제어 자동화 시스템"
+   ]
+  }
+ ]
+}

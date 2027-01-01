@@ -1,0 +1,21 @@
+{
+ "pc_id": "S2-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "절삭 과정의 서로 다른 단계에서 절삭 속도를 동적으로 변경하고 공진 주파수 회피 범위를 체계적으로 피하면서, 시간 단축, 절삭력 제어, 공진 회피의 상반된 요구를 시점별로 충족한다."
+  },
+  {
+   "separation_key": "DIRECTION",
+   "inventive_principles": [
+    4,
+    14
+   ],
+   "reason": "절삭 방향에 따라 절삭 속도를 차등적으로 적용하여, 수직/축방향에는 높은 속도를 유지하고 횡방향에는 낮은 속도를 적용하여 변형과 공진을 동시에 제어한다."
+  }
+ ]
+}

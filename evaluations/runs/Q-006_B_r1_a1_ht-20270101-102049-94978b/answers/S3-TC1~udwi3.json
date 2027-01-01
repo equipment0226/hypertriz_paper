@@ -1,0 +1,11 @@
+{
+ "tc_id": "S3-TC1",
+ "improve_parameter": {
+  "parameter_number": 25,
+  "parameter_name": "Loss of time"
+ },
+ "worsen_parameter": {
+  "parameter_number": 19,
+  "parameter_name": "Use of energy by moving object"
+ }
+}

@@ -1,0 +1,535 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5축 머시닝센터의 고정구 및 부품 설정 시스템",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5축 머시닝센터",
+   "resource_type": "장비",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5052 알루미늄 합금 부품",
+   "resource_type": "소재",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 범용 고정구(바이스, 조)",
+   "resource_type": "장비",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "상변화식·자성·접착식 고정 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "주축(spindle)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "테이블 및 회전축",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.3",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "고정구 마운트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.4",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "냉각액 공급계통",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.5",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "기계 구조(frame/bed)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1.1",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "회전 정밀도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1.2",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "회전 속도 제어",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.3.1",
+   "parent_id": "R2.3",
+   "depth": 2,
+   "name": "마운트 강성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.5.1",
+   "parent_id": "R2.5",
+   "depth": 2,
+   "name": "기계 구조 강성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.5.2",
+   "parent_id": "R2.5",
+   "depth": 2,
+   "name": "진동 감쇠",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "부품 기하학적 형상",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "불규칙한 형상"
+  },
+  {
+   "resource_id": "R3.2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "부품 박벽 구조(두께)",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "1-2mm 범위로 추정"
+  },
+  {
+   "resource_id": "R3.3",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "기계적 특성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1.1",
+   "parent_id": "R3.1",
+   "depth": 2,
+   "name": "불규칙 형상(참조면 불명확)",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.2.1",
+   "parent_id": "R3.2",
+   "depth": 2,
+   "name": "낮은 강성",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "얇은 두께로 인함"
+  },
+  {
+   "resource_id": "R3.3.1",
+   "parent_id": "R3.3",
+   "depth": 2,
+   "name": "탄성계수(약 70GPa)",
+   "resource_type": "값",
+   "basis": "inferred",
+   "condition": "5052 Al 합금 특성"
+  },
+  {
+   "resource_id": "R3.3.2",
+   "parent_id": "R3.3",
+   "depth": 2,
+   "name": "인장강도(약 230MPa)",
+   "resource_type": "값",
+   "basis": "inferred",
+   "condition": "5052 Al 합금 특성"
+  },
+  {
+   "resource_id": "R4.1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "바이스(vise)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "조(jaw)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.3",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클램핑 메커니즘",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.1.1",
+   "parent_id": "R4.1",
+   "depth": 2,
+   "name": "바이스 강성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.1.2",
+   "parent_id": "R4.1",
+   "depth": 2,
+   "name": "최대 클램핑력",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "범용 설계로 제한됨"
+  },
+  {
+   "resource_id": "R4.2.1",
+   "parent_id": "R4.2",
+   "depth": 2,
+   "name": "조의 접촉면 형상",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "불규칙 형상 부품에 부적합"
+  },
+  {
+   "resource_id": "R4.2.2",
+   "parent_id": "R4.2",
+   "depth": 2,
+   "name": "조의 표면 거칠기",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.3.1",
+   "parent_id": "R4.3",
+   "depth": 2,
+   "name": "클램핑 응력 제어",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "수동 또는 유압식으로 제한됨"
+  },
+  {
+   "resource_id": "R4.3.2",
+   "parent_id": "R4.3",
+   "depth": 2,
+   "name": "클램핑 응력 분포",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "불균등하게 분포할 가능성"
+  },
+  {
+   "resource_id": "R5.1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "상변화식 고정",
+   "resource_type": "방법",
+   "basis": "explicit",
+   "condition": "느린 응답 속도의 한계"
+  },
+  {
+   "resource_id": "R5.2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "자성 고정",
+   "resource_type": "방법",
+   "basis": "explicit",
+   "condition": "비자성 소재(Al)에 부적합"
+  },
+  {
+   "resource_id": "R5.3",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "접착식 고정",
+   "resource_type": "방법",
+   "basis": "explicit",
+   "condition": "부품 표면 손상 및 제거 어려움"
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 1,
+   "name": "절삭력",
+   "resource_type": "작용",
+   "basis": "inferred",
+   "condition": "부품과 고정구에 영향"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 1,
+   "name": "절삭 진동",
+   "resource_type": "작용",
+   "basis": "inferred",
+   "condition": "부품 변형을 야기하는 주요 인자"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 1,
+   "name": "열(절삭열)",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "부품과 고정구의 열팽창 야기"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "",
+   "depth": 1,
+   "name": "시간",
+   "resource_type": "자원",
+   "basis": "explicit",
+   "condition": "설정 시간 25분/부품, 절삭 시간 등"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "",
+   "depth": 1,
+   "name": "공기",
+   "resource_type": "환경",
+   "basis": "conditional",
+   "condition": "냉각 및 칩 제거에 사용"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "기존 범용 고정구와 박벽 부품 간의 클램핑 관계",
+   "key_problem": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "ifr": "기존 범용 고정구가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 절삭 중에 고정구와 부품 접촉면에서, 박벽 부품을 안정적으로 고정하는 일을 유지하면서 부품 변형을 스스로 제거한다. 그때 고정구는 부품을 강하게 누르면서도 부품을 손상시키지 않는다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "5축 머시닝센터와 절삭 환경",
+     "key_problem": "절삭력과 절삭 진동이 박벽 부품 변형을 가중시킬 가능성",
+     "ifr": "절삭 조건이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭 중에 머시닝센터에서, 소재 제거를 유지하면서 절삭력과 진동으로 인한 부품 변형을 스스로 제한한다. 그때 절삭 속도는 효율적이면서 부품 변형을 야기하지 않는 범위에서 조정된다",
+     "resource_ids": [
+      "R2",
+      "R2.1",
+      "R2.1.1",
+      "R2.1.2",
+      "R2.5",
+      "R2.5.1",
+      "R2.5.2",
+      "R6",
+      "R7",
+      "R8"
+     ],
+     "operative_zone": "절삭 공구와 부품이 만나는 점에서 고정구까지",
+     "operative_time": {
+      "before": "절삭 프로그램 실행 전",
+      "during": "절삭이 진행되는 동안",
+      "after": "절삭 완료 후"
+     },
+     "co_workers": [
+      "5축 머시닝센터 공정 최적화 엔지니어",
+      "절삭력 및 진동 해석 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "기존 범용 고정구와 박벽 부품 간의 클램핑 관계",
+     "key_problem": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+     "ifr": "기존 범용 고정구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭 중에 고정구와 부품 접촉면에서, 박벽 부품을 안정적으로 고정하는 일을 유지하면서 부품 변형을 스스로 제거한다. 그때 고정구는 필요한 클램핑 응력을 충분히 제공한다",
+     "resource_ids": [
+      "R2.3",
+      "R2.3.1",
+      "R3",
+      "R3.1",
+      "R3.2",
+      "R3.2.1",
+      "R3.3",
+      "R3.3.1",
+      "R4",
+      "R4.1",
+      "R4.1.1",
+      "R4.1.2",
+      "R4.2",
+      "R4.2.1",
+      "R4.2.2",
+      "R4.3",
+      "R4.3.1",
+      "R4.3.2"
+     ],
+     "operative_zone": "고정구와 부품이 접촉하는 면",
+     "operative_time": {
+      "before": "부품 로딩 전",
+      "during": "절삭 진행 중",
+      "after": "절삭 완료 후"
+     },
+     "co_workers": [
+      "항공우주 부품 고정구 설계 전문가",
+      "5052 알루미늄 기계가공 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "클램핑 응력 분포와 부품 표면",
+     "key_problem": "클램핑 응력이 부품 표면에 불균등하게 분포하여 국부적 변형 발생",
+     "ifr": "부품 접촉면이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭 중에 고정구와 부품 사이에서, 부품을 고정하는 일을 유지하면서 응력 집중으로 인한 국부 변형을 스스로 없앤다. 그때 접촉면은 부품 형상에 적응하면서 응력을 균등하게 분산시킨다",
+     "resource_ids": [
+      "R3.1.1",
+      "R4.2.1",
+      "R4.2.2",
+      "R4.3.2"
+     ],
+     "operative_zone": "고정구 조(jaw)와 부품이 접하는 면",
+     "operative_time": {
+      "before": "부품 로딩 시",
+      "during": "절삭 진행 중",
+      "after": ""
+     },
+     "co_workers": [
+      "접촉 응력 해석 전문가",
+      "박벽 부품 기하공차 설계자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "불규칙 형상 박벽 부품의 설정 기준점",
+   "key_problem": "참조면(datum)이 불명확하여 부품 재설정과 설정 오류로 인한 변형 발생",
+   "ifr": "부품 참조면 설정 절차가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭 전에 5축 머시닝센터에서, 부품을 정확히 정위(orient)하는 일을 유지하면서 참조면 불명확로 인한 설정 오류를 스스로 없앤다. 그때 불규칙 형상도 일관되게 기준면을 갖추고 설정된다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "부품 설정 절차와 기준점 체계",
+     "key_problem": "불규칙 형상으로 인해 단계별 고정구 교체 필요 및 부품 좌표 재설정에 소요되는 시간",
+     "ifr": "부품 설정 절차가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부품 로딩부터 절삭까지의 모든 단계에서, 부품 위치 정확도를 유지하면서 단계별 고정구 교체와 재설정 시간을 스스로 줄인다. 그때 설정 절차는 간단해지고 준비 시간이 단축된다",
+     "resource_ids": [
+      "R1",
+      "R3.1",
+      "R3.1.1",
+      "R9",
+      "R11"
+     ],
+     "operative_zone": "부품 로딩 포인트에서 절삭 완료까지",
+     "operative_time": {
+      "before": "부품 설정 시작 전",
+      "during": "부품 로딩과 설정 절차 수행 중",
+      "after": "절삭 완료 후"
+     },
+     "co_workers": [
+      "5축 머시닝센터 부품 설정 절차 최적화 전문가",
+      "항공우주 기하공차 및 참조면 설계자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "불규칙 형상 박벽 부품의 설정 기준점",
+     "key_problem": "참조면(datum)이 불명확하여 부품 재설정과 설정 오류로 인한 변형 발생",
+     "ifr": "부품 참조면 설정 절차가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭 전에 5축 머시닝센터에서, 부품을 정확히 정위(orient)하는 일을 유지하면서 참조면 불명확로 인한 설정 오류를 스스로 없앤다. 그때 불규칙 형상도 일관되게 기준면을 갖추고 설정된다",
+     "resource_ids": [
+      "R3.1",
+      "R3.1.1"
+     ],
+     "operative_zone": "부품 로딩 포인트",
+     "operative_time": {
+      "before": "부품 로딩 전",
+      "during": "부품 설정 중",
+      "after": ""
+     },
+     "co_workers": [
+      "불규칙 형상 부품 기준점 설정 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "고정구 설정 절차의 효율화",
+   "key_problem": "단계별 고정구 교체(평균 2회)와 부품마다 좌표 설정·공구 정렬 25분으로 인한 긴 준비 시간",
+   "ifr": "부품 설정 절차가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부품 로딩부터 절삭 시작까지의 기간에, 부품 위치 정확도를 유지하면서 고정구 교체 단계와 설정 시간을 스스로 줄인다. 그때 하나의 다용도 고정구만으로 다양한 불규칙 형상 부품을 모두 수용하며 준비 시간이 25분에서 10분 이내로 단축된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "고정구 설정 절차의 효율화",
+     "key_problem": "단계별 고정구 교체(평균 2회)와 좌표 설정·공구 정렬 25분으로 인한 비효율",
+     "ifr": "부품 설정 절차가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부품 로딩부터 절삭 시작까지의 기간에, 부품 위치 정확도를 유지하면서 고정구 교체 단계와 설정 시간을 스스로 줄인다. 그때 하나의 다용도 고정구만으로 다양한 불규칙 형상 부품을 모두 수용하며 준비 시간이 단축된다",
+     "resource_ids": [
+      "R4",
+      "R4.1",
+      "R4.2",
+      "R4.3",
+      "R9"
+     ],
+     "operative_zone": "5축 머시닝센터의 테이블과 고정구 마운트",
+     "operative_time": {
+      "before": "부품 설정 시작 전",
+      "during": "고정구 설정과 좌표 설정 중",
+      "after": ""
+     },
+     "co_workers": [
+      "다용도 고정구 설계 전문가",
+      "부품 설정 절차 자동화 엔지니어"
+     ]
+    }
+   ]
+  }
+ ]
+}

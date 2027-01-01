@@ -1,0 +1,165 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "교반 유동",
+   "type": "TOOL",
+   "role": "액체 내 고온역과 저온역을 혼합하여 온도 편차를 줄인다",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28",
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "액체",
+   "type": "PRODUCT",
+   "role": "반응 및 열 흡수 대상이 되면서 온도 편차가 감소되거나 증가되는 대상",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "외부 히터의 열을 액체에 전달하는 열 경계 면",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R26",
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "자켓 내 열매체 유동",
+   "type": "TOOL",
+   "role": "반응기 벽의 외부에서 열을 공급하며, 불균일하면 벽의 특정 부위를 국부 고온으로 만든다",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R30",
+    "[ENV-S1-R30][추론] 자켓 내 열매체 유동 경로; 조건: 외부 히터 사용 시"
+   ]
+  },
+  {
+   "name": "온도 제어기",
+   "type": "TOOL",
+   "role": "외부 히터의 출력을 제어하여 반응기 벽의 온도를 조절한다",
+   "resource_basis": [
+    "온도 제어기"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반 유동",
+   "object": "액체",
+   "effect": "USEFUL",
+   "note": "교반 유동이 액체의 고온역과 저온역을 혼합하여 온도 편차를 줄인다. 교반 속도에 비례하여 혼합 효율이 증가한다."
+  },
+  {
+   "subject": "반응기 벽",
+   "object": "액체",
+   "effect": "MIXED",
+   "note": "반응기 벽이 외부 열을 액체에 전달하여 목표 온도에 도달하도록 하지만(유용), 벽의 특정 부위가 국부 고온이 되면 인접한 액체를 급속 가열하여 국부 고온 및 오버슈트를 유발한다(유해)."
+  },
+  {
+   "subject": "자켓 내 열매체 유동",
+   "object": "반응기 벽",
+   "effect": "MIXED",
+   "note": "자켓 내 열매체 유동이 벽을 가열하지만, 유동이 불균일하면 벽의 특정 부위에서 고온이 되어 국부 액체 급속 가열을 초래한다."
+  },
+  {
+   "subject": "온도 제어기",
+   "object": "반응기 벽",
+   "effect": "USEFUL",
+   "note": "온도 제어기가 히터 출력을 제어하여 반응기 벽의 온도를 목표 수준으로 유지한다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "교반 유동",
+   "object": "액체",
+   "action": "고온역과 저온역을 혼합하여 온도 편차를 감소시킨다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "온도 편차(구역별 온도 차이)",
+   "problem_link": "반응기 내 온도 분포 불균일. 기존 교반만으로는 벽 근처의 국부 고온을 충분히 제거하지 못함.",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R40: 온도 균일성을 좌우함; 상위 구성 관계 확인 필요] [열유동][필연] ENV-S1-R14/R28/R29: 벽으로부터의 열전달 속도 q_wall = h·A·(T_wall - T_bulk)이고, 대류 열전달 계수 h는 교반 속도와 임펠러 설계에 따라 결정되며 h↑ → 벽과 액체의 온도 평형 빠르게 도달"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "반응기 벽",
+   "object": "액체",
+   "action": "외부 열을 액체에 전달하여 온도를 상승시킨다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "액체 온도(평균 온도)",
+   "problem_link": "목표 온도 35°C 도달 및 유지에 필요한 열 공급. 그러나 벽 온도가 높으면 국부 고온 유발.",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R26",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "온도 제어기",
+   "object": "반응기 벽",
+   "action": "외부 히터 출력을 조절하여 반응기 벽의 온도를 제어한다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응기 벽의 온도(T_wall)",
+   "problem_link": "제어 주기가 열시상수에 의해 제약되어 제어 응답 지연이 발생하고, 이로 인해 온도 편차 확대 방지에 부족함.",
+   "resource_basis": [
+    "온도 제어기"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R40: 온도 균일성을 좌우함; 상위 구성 관계 확인 필요] [열유동][필연] ENV-S1-R24: 제어 이론에 따라 제어 주기는 열시상수의 최소 1/10 이상 필요; τ ~ 20-30초면 제어 주기는 2-3초 이상 필요"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "자켓 내 열매체 유동",
+   "object": "반응기 벽",
+   "action": "불균일한 유동으로 벽의 특정 부위를 국부 고온으로 만든다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "반응기 벽의 온도 분포 불균일",
+   "problem_link": "국부 고온 발생 및 인접 액체의 급속 가열로 인한 온도 불균일 및 오버슈트",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "교반 유동",
+   "object": "액체",
+   "action": "교반 속도 증가에 따라 모터 에너지 소비를 증가시킨다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "에너지 소비 및 모터 부하",
+   "problem_link": "제약: 에너지 소비 감소 요구. 교반 속도 증가는 온도 균일화에 유용하지만 에너지 소비 증가로 인해 제약 악화.",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

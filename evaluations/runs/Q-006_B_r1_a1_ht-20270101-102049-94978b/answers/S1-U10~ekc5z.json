@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U10",
+ "generalized_function": "PID 피드백 제어 파라미터(P, I, D 이득)를 체계적으로 최적화하여 온도 편차 감소",
+ "cases": [
+  {
+   "leading_area": "산업 제어/자동화",
+   "title": "산업용 온도 제어기 PID 자동 튜닝(Industrial Temperature Controller Auto-Tuning)",
+   "transferred_feature": "산업용 제어기는 PID 자동 튜닝 기능으로 최적 파라미터 자동 설정 → 온도 편차 30~40% 저감, 과응답 억제",
+   "adaptation_note": "현재 반응기의 열시상수 및 히터 응답 특성 파악 후 PID 파라미터 최적화(Ziegler-Nichols 또는 모델 기반 설계). P 이득 저감, I 이득 최적화, D 이득으로 응답 속도 제어 → 온도 표준편차 3.9°C → 1.5°C 이상 감소",
+   "source": ""
+  },
+  {
+   "leading_area": "화학 산업/프로세스 제어",
+   "title": "화학 반응기 온도 제어 최적화(Chemical Reactor Temperature Optimization)",
+   "transferred_feature": "화학 반응기의 PID 튜닝으로 온도 표준편차 저감 및 에너지 효율 개선 → 반응 수율 편차 <5%, 에너지 소비 10~15% 절감",
+   "adaptation_note": "반응기의 외부 가열 방식에서 PID 튜닝으로 목표 온도±2°C 범위 내 제어 달성. 제어 루프의 피드백 신호 처리 방식(이득 계수) 최적화로 목표값 추적 성능 개선(온도 표준편차 저감)",
+   "source": ""
+  }
+ ],
+ "goal_change": "온도 표준편차 3.9°C → 1.5°C 이상 저감 기대(PID 튜닝으로 제어 루프 성능 최적화)",
+ "obstacle": "PID 튜닝 효과가 히터 응답 속도와 열시상수에 의해 제한되며, 근본적 열전달 불균형이 크면 튜닝만으로는 목표 달성 어려움"
+}

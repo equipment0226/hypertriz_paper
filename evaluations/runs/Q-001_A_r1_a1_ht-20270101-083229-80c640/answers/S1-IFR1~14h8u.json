@@ -1,0 +1,121 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자에 흐름 경로 제공, 원심력으로 인한 속도 분포 형성",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "이송되는 대상",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "입자를 부유·운반하고 원심력으로 외측으로 편향",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R73"
+   ]
+  },
+  {
+   "name": "침착층",
+   "type": "TOOL",
+   "role": "내측 저속 구간에서 침강하여 유동 채널을 협소화",
+   "resource_basis": [
+    "ENV-S1-R61",
+    "[ENV-S1-R61][조건부] 내측 침착층의 성장: 부유 밀도 ↑ 또는 기류 유속 ↓ → 내측 침착층 성장 → 유동 채널 협소화"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 입자를 부유·운반하며, 원심력은 입자를 외측으로 편향한다"
+  },
+  {
+   "subject": "곡관",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "곡관의 기하와 점성 효과로 인한 속도 분포 불균일성(외측 > 내측)이 내측 저속 구간을 형성하고, 입자의 기-고 슬립으로 인해 내측 침강을 유도한다"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "입자의 운동에너지가 벽과의 충돌로 소산되며 침식·마모를 유발한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송량, 운반 속도",
+   "problem_link": "곡관 부위의 국부적 침식 및 마모를 일으키는 근본 기능이며, 유지되어야 함",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R6",
+    "ENV-S1-R73"
+   ],
+   "physics_basis": [
+    "[기-고 2상 유동][추론] 입자-기류 상호작용: 입자는 기류와 마찰하여 부유되지만 슬립 속도 존재"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "곡관",
+   "object": "석탄 입자",
+   "action": "내측 저속 유동 영역 형성으로 인한 침강 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "내측 침착층 성장, 입자 분포 불균형, 유동 채널 협소화",
+   "problem_link": "[조건부] 곡관 내측의 저속 유동 영역에서 입자의 침강 특성으로 인한 침착 및 막힘 가능성",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R21",
+    "ENV-S1-R63",
+    "ENV-S1-R52"
+   ],
+   "physics_basis": [
+    "[기-고 2상 유동][필연] 곡관 내 기류 원심력: 기류가 곡관의 곡률을 따라가면서 외측으로 밀려나 외측 기류 속도 > 내측 기류 속도 형성",
+    "[기-고 2상 유동][추론] 입자는 기류와의 슬립 속도에 의해 원심력을 덜 받아 기류의 외측 편향에 동조하지 못하고 상대적으로 내측 편향 경향 증가",
+    "[침착][조건부] 내측 저속 구간 입자 침강: 기류 유속이 임계값 이하 → 기류 운반력 < 입자 침강력(중력 + 밀도차) → 내측에 입자 침전"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "action": "벽 충돌 및 침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "벽 두께, 표면 거칠기, 침식 누적",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R4"
+   ],
+   "physics_basis": [
+    "[침식][추론] 침식 누적과 악화: 초기 침식으로 벽 표면 거칠기 증가 → 응력 집중 → 동일 충돌 에너지에서도 침식 가속"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

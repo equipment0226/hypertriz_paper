@@ -1,0 +1,138 @@
+{
+ "scope_id": "S8-IFR1",
+ "components": [
+  {
+   "name": "로터리 깊이 조절 기구",
+   "type": "TOOL",
+   "role": "지형 요철에 따른 로터리 프레임 변동을 억제해서 로터리 칼 깊이를 일정하게 유지",
+   "resource_basis": [
+    "ENV-S1-R58"
+   ]
+  },
+  {
+   "name": "로터리 프레임",
+   "type": "TOOL",
+   "role": "로터리 칼을 지지하며 지형의 요철에 따라 상하로 움직일 수 있음",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "로터리 칼",
+   "type": "TOOL",
+   "role": "토양과 접촉해 저항력을 받으면서 일정한 깊이로 삽입되어야 함",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R79"
+   ]
+  },
+  {
+   "name": "지형",
+   "type": "SUPERSYSTEM",
+   "role": "고르지 못해서 로터리 프레임의 상하 변동을 유발하는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R85"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 칼과 접촉해 저항력을 제공",
+   "resource_basis": [
+    "ENV-S1-R71"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리 깊이 조절 기구",
+   "object": "로터리 프레임",
+   "effect": "USEFUL",
+   "note": "지형 요철에 따른 로터리 프레임 변동을 억제해서 칼 깊이를 유지"
+  },
+  {
+   "subject": "로터리 칼",
+   "object": "토양",
+   "effect": "MIXED",
+   "note": "일정한 깊이로 삽입되면 저항력이 일정하게 유지되어 부하 변동 저감(유용), 깊이가 변동하면 저항력도 변동(유해)"
+  },
+  {
+   "subject": "지형",
+   "object": "로터리 프레임",
+   "effect": "HARMFUL",
+   "note": "지형의 요철이 로터리 프레임의 상하 변동을 유발해서 칼 깊이 변동의 원인"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-IFR1-F1",
+   "subject": "로터리 깊이 조절 기구",
+   "object": "로터리 칼",
+   "action": "지형 요철에 따른 로터리 프레임 변동을 억제해서 칼 깊이를 일정하게 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "로터리 칼 깊이",
+   "problem_link": "[조건부: 지형의 고르지 못함으로 인해 로터리 칼 깊이가 변동할 가능성, 이로 인한 토양 저항력 변동 악화]",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "ENV-S1-R85"
+   ],
+   "physics_basis": [
+    "[깊이변동 메커니즘][추론] ENV-S1-R58/ENV-S1-R85: 지형 고르지 못함(ENV-S1-R85)으로 로터리 프레임의 상하 움직임 발생; 깊이 조절 기구 강성이 낮으면 프레임 움직임이 로터리 칼 깊이 변동으로 전환, 강성 높으면 깊이 변동 억제"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F2",
+   "subject": "로터리 깊이 조절 기구",
+   "object": "로터리 프레임",
+   "action": "지형 충격을 흡수해서 로터리 프레임 진동 감소",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "로터리 프레임 진동",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R58"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-IFR1-F3",
+   "subject": "로터리 칼",
+   "object": "토양",
+   "action": "일정한 깊이에서 토양 저항력 제공 및 부하 변동 저감",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토양 저항력 변동 수준",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R79",
+    "ENV-S1-R71"
+   ],
+   "physics_basis": [
+    "[부하변동][명시] ENV-S1-R71/ENV-S1-R92: 로터리 칼과 토양 접촉 저항력은 접촉 면적 × 토양 강도(경도, 습도 함수)로 결정; 토양 특성이나 접촉 깊이 변동 -> 저항력 변동 -> 로터리 토크 요구 즉시 변함"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F4",
+   "subject": "로터리 깊이 조절 기구",
+   "object": "로터리 칼",
+   "action": "깊이 강성 증가로 인한 충격 흡수 능력 감소 → 로터리 프레임 진동 증가 가능",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 프레임 진동 및 작업 평활성",
+   "problem_link": "깊이 조절 기구 강성의 상충 요구: 강성↑→깊이 변동↓ 동시에 강성↑→진동↑",
+   "resource_basis": [
+    "ENV-S1-R58"
+   ],
+   "physics_basis": [
+    "[깊이조절강성의 상충][추론] ENV-S1-R58/ENV-S1-R85: 깊이 조절 기구의 강성을 높이면 지형 변동에 따른 깊이 변동 억제; 동시에 강성 증가 -> 충격 흡수 능력 감소 -> 로터리 프레임 진동 증가 -> 작업 평활성 저하 가능"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

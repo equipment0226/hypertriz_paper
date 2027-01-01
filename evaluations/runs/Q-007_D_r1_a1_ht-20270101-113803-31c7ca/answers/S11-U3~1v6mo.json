@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U3",
+ "generalized_function": "자기력 또는 자성유체로 자동 정위 및 완충 효과 제공",
+ "cases": [
+  {
+   "leading_area": "자동차",
+   "title": "자기유체 댐퍼(magnetorheological damper)",
+   "transferred_feature": "외부 자기장으로 유체 내 강자성 입자 응집 → 점도 변화 → 완충력 동적 조절",
+   "adaptation_note": "고정구 하단에 자성 어댑터 부착. 테이블에 로케이팅 자석 핀 3-4개 부착. 자기력으로 자동 정위 및 페로플루이드 완충. 자석 탈자 확인 200회 이상, 냉각액 침투 방지 O-ring 밀봉",
+   "source": ""
+  },
+  {
+   "leading_area": "로봇공학",
+   "title": "자성 부착 기구(magnetic coupling)",
+   "transferred_feature": "영구자석으로 자동 부착/분리, 위치 정위 기능",
+   "adaptation_note": "자성 어댑터 소재 코로전 저항 확보(냉각액 노출 환경). 페로플루이드 밀봉 설계로 침투/누설 방지. 자기장 코일 제어 회로와 타이머로 교체-고정 사이클 자동화. 교체 반복에 따른 성능 저하 모니터링",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm(정위 정밀도), 부품당 25분 → 22분(자동 정위로 2-3분 설정 단축)",
+ "obstacle": "자성 어댑터 코로전 저항, 페로플루이드 밀봉 설계 복잡성, 자석 탈자 확인, 냉각액 침투 방지 필수"
+}

@@ -1,0 +1,234 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기존 자물쇠",
+   "type": "TOOL",
+   "role": "물리적 자물쇠 기능으로 자전거 절단 강도 500N 이상 저항",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "도난으로부터 보호할 대상",
+   "resource_basis": [
+    "기존 자전거 잠금장치"
+   ]
+  },
+  {
+   "name": "GPS 모듈",
+   "type": "TOOL",
+   "role": "주차된 자전거의 위치를 주기적으로 기록하여 도난 추적 기능 제공",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "[ENV-S1-R10][추론] GPS 수신기 모듈; 조건: GPS 정확도 10m 목표 달성 필수"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "GPS, 센서, MCU, 무선 모듈의 에너지 공급 및 30일 수명 유지",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][추론] 배터리 셀; 조건: 30일 수명 목표 달성 필수"
+   ]
+  },
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "물리적 침입 또는 절단 시도를 감지하여 MCU에 즉시 신호 전달",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][추론] 탐퍼 센서; 조건: 침입/절단 감지, 2초 응답 목표"
+   ]
+  },
+  {
+   "name": "MCU",
+   "type": "TOOL",
+   "role": "탐퍼 센서 신호를 처리하고 침입 감지시 무선 모듈 활성화하여 알림 전송 제어",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "[ENV-S1-R12][추론] 마이크로컨트롤러; 조건: 저전력 모드 필수"
+   ]
+  },
+  {
+   "name": "무선 모듈",
+   "type": "TOOL",
+   "role": "MCU의 제어 신호를 받아 모바일 네트워크를 통해 사용자에게 침입 알림 전송",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][추론] 무선 통신 모듈; 조건: 블루투스 또는 셀룰러 기술"
+   ]
+  },
+  {
+   "name": "사용자",
+   "type": "SUPERSYSTEM",
+   "role": "침입 알림을 수신하여 자전거 도난 상황을 인지",
+   "resource_basis": [
+    "말레이시아 자전거 이용자"
+   ]
+  },
+  {
+   "name": "네트워크/서버",
+   "type": "SUPERSYSTEM",
+   "role": "GPS 위치 데이터를 수신·저장하고 무선 알림 서비스를 통해 사용자에게 전달",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R29][추론] 클라우드/서버 플랫폼; 조건: 모니터링 데이터 저장 및 알림 전송"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 자물쇠",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "기존 물리적 자물쇠 기능으로 절단 강도 500N 이상 저항하여 기본 보안 기능 제공"
+  },
+  {
+   "subject": "GPS 모듈",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "GPS 수신 주기는 배터리 에너지 소비를 결정하여, 저주기는 에너지 절감(배터리 30일 유지)하지만 정확도 저하; 고주기는 정확도 향상하지만 에너지 과다 소비"
+  },
+  {
+   "subject": "탐퍼 센서",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "항상 활성 모니터링은 2초 응답을 보장하지만 배터리 급속 소비; 저전력 대기는 배터리 수명 연장하지만 응답 지연"
+  },
+  {
+   "subject": "무선 모듈",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "항상 켜기는 2초 알림을 보장(~100mA)하지만 배터리 급속 소비; 저전력 대기는 배터리 수명 유지(~5mA)하지만 알림 지연 가능"
+  },
+  {
+   "subject": "MCU",
+   "object": "탐퍼 센서",
+   "effect": "USEFUL",
+   "note": "MCU의 하드웨어 인터럽트가 탐퍼 센서의 신호를 즉시 감지하여 침입 알림 프로세스 시작"
+  },
+  {
+   "subject": "MCU",
+   "object": "무선 모듈",
+   "effect": "USEFUL",
+   "note": "MCU가 제어 신호를 무선 모듈에 전송하여 침입 알림을 사용자에게 즉시 전달"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기존 자물쇠",
+   "object": "자전거",
+   "action": "절단 강도 500N 이상으로 저항하며 물리적 자물쇠 기능 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "절단 강도",
+   "problem_link": "기존 자전거 잠금장치의 도난 모니터링 기능 부재를 해결하기 위한 기본 기능",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "탐퍼 센서",
+   "object": "자전거",
+   "action": "물리적 침입 또는 절단 시도를 감지하여 침입 신호 발생",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "침입 감지 여부",
+   "problem_link": "도난 모니터링 기능 부재를 직접 해결하는 기본 기능",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "GPS 모듈",
+   "object": "자전거",
+   "action": "주차된 자전거의 위치를 정기적으로 기록하여 GPS 추적 정보 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "위치 정확도 및 기록 주기",
+   "problem_link": "도난 후 GPS 추적이 불가능한 상태를 해결하기 위한 보조 기능",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "무선 모듈",
+   "object": "사용자",
+   "action": "침입 감지 신호를 모바일 네트워크를 통해 즉시 전달하여 2초 이내 알림 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "알림 지연시간",
+   "problem_link": "도난 감지 후 즉시 사용자에게 알리는 기능",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "GPS 모듈",
+   "object": "배터리",
+   "action": "GPS 신호 수신으로 배터리 에너지 소비 (30일 수명 제약 내에서)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 소비 전류",
+   "problem_link": "GPS 수신 주기의 길이가 배터리 30일 수명을 제약",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[에너지][필연] ENV-S1-R11/ENV-S1-R18: 총 에너지 예산(배터리 용량×방전 깊이)은 GPS(수초~분 수신), 통신(알림 전송), 센서(모니터링), MCU(처리) 모듈의 전력 소비 합으로 제약됨"
+   ]
+  },
+  {
+   "function_id": "S1-F6",
+   "subject": "탐퍼 센서",
+   "object": "배터리",
+   "action": "센서 모니터링으로 배터리 에너지 소비 (항상 활성 vs 저전력 모드)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 소비 전류",
+   "problem_link": "2초 응답 목표와 30일 배터리 수명 간의 에너지 제약",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F7",
+   "subject": "무선 모듈",
+   "object": "배터리",
+   "action": "무선 신호 전송으로 배터리 에너지 소비 (항상 켜기 vs 대기 모드)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 소비 전류",
+   "problem_link": "2초 알림 목표와 30일 배터리 수명 간의 에너지 제약",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

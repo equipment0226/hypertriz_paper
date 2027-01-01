@@ -1,0 +1,277 @@
+{
+ "parts": [
+  {
+   "child_id": "S12-IFR1-U1-C1",
+   "has": [
+    "MCU 타이머 PWM 모듈이 비교값을 동적 변경하여 음량 제어",
+    "상태 기계가 탐퍼 신호 후 3초 최대음 + 주기 펄스로 전환",
+    "외부 인터럽트가 탐퍼 신호 포착 후 MCU 웨이크업",
+    "스피커 드라이버가 펄스 신호를 음향으로 변환"
+   ]
+  },
+  {
+   "child_id": "S2-IFR1-U2-C1",
+   "has": [
+    "FCM/APNs가 백그라운드 모드에서 푸시 수신 가능",
+    "저가 기기는 Foreground Service로 Doze Mode 우회",
+    "로컬 알람 음성 경보가 서버 신호 수신 즉시 또는 백업 작동",
+    "앱 알림 권한 명시적 승인으로 백그라운드 수신 확보"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "탐퍼 센서 인터럽트가 MCU 웨이크업 및 GPIO_INT 신호 전달",
+    "MCU가 300ms 필터링으로 거짓 양성 제거",
+    "GPS 타이머 주기 변경 커맨드가 UART로 GPS 모드 전환",
+    "정상 주차 저주기(6시간) + 침입 후 고주기(1분) 유지 2시간 후 복귀"
+   ]
+  },
+  {
+   "child_id": "S3-U4-C1",
+   "has": [
+    "절단 강도 부위는 저합금강 S45C로 항복강도 400-600 MPa 확보",
+    "강-알루 접합부는 PTFE 또는 에폭시로 갈바닉 부식 차단",
+    "연결부 알루 6061-T6는 1.5mm로 경량화",
+    "케이싱 PA-GF30/PPS는 스냅 피처로 모듈형 분할",
+    "표면처리 니켈도금/알로닥으로 방수·내구성 확보"
+   ]
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "has": [
+    "GPS 칩셋에서 원본 측정값 수신",
+    "칼만 필터 알고리즘으로 Q16 고정소수점 연산 MCU 부하 최소화",
+    "기지국 CID·TA·RSRP 쿼리로 보조 위치 정보 취득",
+    "OpenCellID API 또는 로컬 플래시로 기지국 좌표 데이터베이스 유지",
+    "적응형 칼만 필터로 신호 약할 때 기지국 가중치 증가"
+   ]
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "has": [
+    "외부 인터럽트 핀 3개에 자석·압력·MEMS 센서 연결",
+    "RC 로우패스 필터로 노이즈 제거",
+    "MCU Sleep 모드에서 하드웨어 인터럽트 포착",
+    "펌웨어 검증 및 다중 센서 조합으로 거짓 양성 필터링",
+    "피에조 버저 구동 + GPS 전원 ON + NB-IoT 알림 송신"
+   ]
+  },
+  {
+   "child_id": "S3-U6-C1",
+   "has": [
+    "저합금강 3mm 원형 핀으로 절단 강도 3300N 달성",
+    "GPS 모듈로 기본 정확도 15-20m 제공",
+    "LiFePO4 3Ah 또는 Li-ion 2000mAh 배터리 야간 저전력 모드",
+    "MCU STM32L0에서 칼만 필터 알고리즘 실행",
+    "탐퍼 센서 3축 가속도로 2g 이상 침입 감지"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "센서 모니터링 주파수를 저주파(정상) → 고주파(침입 후)로 동적 전환하여 에너지와 민감도 양립",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "무선 모듈을 저전력 대기 상태와 활성화 상태 간 동적 전환",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "MCU를 주기적으로 깨워 저전력 센서 스캔 후 즉시 수면하여 저전력과 감지 민감도 양립",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S1-U1-C1",
+   "shared": "센서 신호로 GPS 활성화 조건 판단하여 GPS 활성화 횟수 제한",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S3-U1-C1",
+   "shared": "기지국 또는 AGPS 보조 정보로 GPS 수렴 시간 단축",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U8-C1",
+   "closest": "S3-U1-C1",
+   "shared": "GPS 신호 부족 시 기지국(CID) 기반 보조 위치 정보 활용",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U9-C1",
+   "closest": "S1-U5-C1",
+   "shared": "센서가 주차 상태를 자동 판정하여 모니터링 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U10-C1",
+   "closest": "S3-U4-C1",
+   "shared": "부품 재사용과 모듈형 구조로 원가 절감과 무게 제어",
+   "relation": "other",
+   "difference": "기존 자전거 부품 재사용은 호환성 검증 필요, 설계형 모듈은 복잡도 증가"
+  },
+  {
+   "child_id": "S1-U11-C1",
+   "closest": "S1-U1-C1",
+   "shared": "배터리 에너지를 주요 제약으로 인식하고 저전력 최적화 우선",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "에너지 소비 제약을 외부 환경(태양광·진동)으로 보충",
+   "relation": "other",
+   "difference": "배터리 용량 최적화 vs 에너지 수확 병렬 - 수확량이 일부만 상쇄"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "저전력 프로토콜 내 절전 스케줄링으로 GPS·센서 자동 조절",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U3-C1",
+   "closest": "S3-U1-C1",
+   "shared": "GPS 칩 모듈 대신 저전력 네트워크 기반 기지국 삼각측량",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U5-C1",
+   "closest": "S1-U1-C1",
+   "shared": "GPS 주기를 자전거 움직임 감지 기반 적응형으로 조절",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-IFR1-U1-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "앱 백그라운드 저전력 모드로 배터리 소비 90% 감소",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-IFR1-U3-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "주요 알림(푸시) + 백업(SMS/이메일) 이중 채널로 신뢰성 향상",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-IFR1-U4-C1",
+   "closest": "S2-U2-C1",
+   "shared": "서버의 독립적 GPS 판별로 앱 비활성 상태도 커버",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "이중 알림 경로로 신뢰성 향상",
+   "relation": "other",
+   "difference": "BLE는 근처만(~100m), FCM은 원거리도 커버 가능"
+  },
+  {
+   "child_id": "S2-U3-C1",
+   "closest": "S2-U2-C1",
+   "shared": "서버의 우선순위 기반 큐 분리로 알림 지연 단축",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "소프트웨어 펌웨어 기반 동적 전력 제어로 하드웨어 복잡도 제거",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U3-C1",
+   "closest": "S3-U6-C1",
+   "shared": "GPS 부품 선택 최적화로 원가-정확도 균형",
+   "relation": "other",
+   "difference": "기본 GPS만(RM215 내) vs 저합금강+GPS 통합 설계"
+  },
+  {
+   "child_id": "S3-U5-C1",
+   "closest": "S3-U4-C1",
+   "shared": "기계부와 전자부를 재료로 차별화하여 강도·무게·방수성 동시 달성",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-U1-C1",
+   "closest": "S12-IFR1-U1-C1",
+   "shared": "다중 감각 로컬 경보로 인지율 향상",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-IFR1-U2-C1",
+   "closest": "S12-IFR1-U1-C1",
+   "shared": "배터리 상태 모니터링으로 알람 동작 동적 조절",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-IFR1-U3-C1",
+   "closest": "S12-IFR1-U1-C1",
+   "shared": "MCU 타이머가 펄스 신호 생성",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U1-C1",
+   "closest": "S12-IFR1-U1-C1",
+   "shared": "필터 차수를 신호 강도에 따라 동적 조절",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-IFR1-U1-C1",
+   "closest": "S3-U1-C1",
+   "shared": "GPS 위치 계산 알고리즘을 상태에 따라 동적 전환(이동평균 ↔ 칼만 필터)",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-IFR1-U2-C1",
+   "closest": "S3-U1-C1",
+   "shared": "GPS 신호 품질 정보(RSSI/CN0/GDOP)로 정확도 향상",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "GPS 동작 모드를 운영 조건 기반 동적 선택(Cold → Warm/Hot)",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "closest": "S3-U1-C1",
+   "shared": "서버의 우선순위 큐가 복잡 로직 수행, 디바이스는 단순 신호 송신",
+   "relation": "other",
+   "difference": ""
+  }
+ ],
+ "versions": []
+}

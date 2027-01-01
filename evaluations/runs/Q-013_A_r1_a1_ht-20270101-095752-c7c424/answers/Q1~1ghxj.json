@@ -1,0 +1,161 @@
+{
+ "parts": [
+  {
+   "child_id": "S11-IFR1-U1-C1",
+   "has": [
+    "GPS 칩의 GDOP 값에 기반하여 MCU의 저전력 펌웨어가 GPS 수신 주기를 환경에 맞게 동적으로 조정한다",
+    "MCU의 저전력 펌웨어가 RTC 타이머로 1시간 주기 웨이크업을 관리하고 슬립 모드를 유지한다",
+    "도난 감지 신호 발생 시 즉시 GPS 수신 주기를 5분으로 단축하여 추적 정확도를 극대화한다"
+   ]
+  },
+  {
+   "child_id": "S6-IFR1-U1-C1",
+   "has": [
+    "MCU 인터럽트 우선순위를 설정하여 센서(0) > 타이머(1) > GPS(2) > 통신(3) 순으로 실행한다",
+    "탐퍼 센서 신호가 들어오면 MCU가 즉시 GPIO로 부저를 500Hz PWM 1초 구동하여 로컬 경보를 생성한다",
+    "도난 감지 후 백그라운드에서 비동기로 GPS를 활성화하고, 서버 API로 전송하며, 실패 시 EEPROM에 저장하여 복구한다"
+   ]
+  },
+  {
+   "child_id": "S11-U3-C1",
+   "has": [
+    "기계식 자전거 자물쇠를 자전거 프레임에 부착하고, 자물쇠 상태를 근접 센서로 감지한다",
+    "IoT 모듈(GPS/배터리/센서)을 기계식 자물쇠와 물리적으로 분리하여 부착한다",
+    "자물쇠 상태 센서의 GPIO 신호를 MCU에 연결하여 기계식 자물쇠와 IoT 모듈을 동기화한다"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "3축 가속도계의 INT 출력을 MCU GPIO 인터럽트 라인으로 직결하여, 침입 임계값 초과 시 MCU를 즉시 웨이크업한다",
+    "MCU를 깊은 슬립 모드(STOP 또는 System OFF)로 99% 유지하고, 인터럽트에 의해서만 웨이크업한다",
+    "인터럽트 신호로 MCU가 웨이크업하면 즉시 부저 또는 진동 드라이버를 1-2초 구동하여 경보를 생성한다"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "저가 부품(MCU STM32L0, GPS NEO-6M, 센서 LSM6DS3/MPU-6050, 배터리 800mAh)을 선택하여 부품 원가를 RM215 미만으로 제한한다",
+    "MCU 펌웨어에서 10초 주기 웨이크업으로 센서를 샘플링하고 저전력 슬립을 99% 유지한다",
+    "기준 응답(baseline)을 저장하여 비정상 흔들림을 2-3배 초과로 판별하고, 거짓 경보를 최소화한다"
+   ]
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "has": [
+    "저온 강화 LiPo 배터리를 선택하여 -10°C 환경에서 용량 손실을 <10% 수준으로 제한한다",
+    "BMS 칩(TI BQ76920)과 NTC 온도 센서로 배터리 온도를 모니터링하고 MCU 펌웨어에서 제어한다",
+    "1시간마다 GPS 웜 스타트로 약 30초 신호 수신(~70mA)하고, 일일 전력 소비를 260-290mAh로 제어하여 30일 배터리 수명을 달성한다"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "has": [
+    "3축 가속도 센서 신호를 1-10Hz 디지털 필터(2차 IIR Butterworth)로 처리하여 저주파 및 고주파 노이즈를 제거한다",
+    "에너지 계산(E_5-50Hz, E_<5Hz)과 동적 임계값(T(t) = E_bg × gain(t))으로 거짓 경보를 <2% 수준으로 제어한다",
+    "1차 판별(에너지 비교)과 2차 판별(비율 > 2.0)을 순차적으로 수행하여 신뢰도를 높이고, 도난 신호 판정 시 즉시 경보를 생성한다"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S5-U1-C1",
+   "closest": "S6-IFR1-U1-C1",
+   "shared": "도난 기록 저장 및 구조화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U1-C1",
+   "closest": "S11-IFR1-U1-C1",
+   "shared": "GPS 약한 환경에서 위치 추적",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U4-C1",
+   "closest": "S6-IFR1-U1-C1",
+   "shared": "위험도 정보 제공",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U3-C1",
+   "closest": "S6-IFR1-U1-C1",
+   "shared": "위험도 정보 표시",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-IFR1-U1-C1",
+   "closest": "S1-IFR1-U2-C1",
+   "shared": "센서 신호 노이즈 제어",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "RM215 원가 제약 내 필수 기능(도난 감지·경보·기본 GPS 추적·30일 배터리·2초 응답) 완성",
+   "relation": "same",
+   "difference": "S11-U1-C1은 기능 우선화 전략(필수 vs 부가, 프리미엄 버전)을 제시하여 기능 수준의 선택 옵션을 제공한다"
+  },
+  {
+   "child_id": "S5-U2-C1",
+   "closest": "S6-IFR1-U1-C1",
+   "shared": "위험도 정보 제공",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "사용자 편의성 향상",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U4-C1",
+   "closest": "S1-U2-C1",
+   "shared": "배터리 무게 절감으로 500g 제약 만족",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S6-IFR1-U1-C1",
+   "shared": "도난 감지 후 즉시 로컬 음향 경보 + 네트워크/앱 알림 + GPS 위치 수집",
+   "relation": "same",
+   "difference": "S1-U3-C1은 3채널 동시 활성화를 명시적으로 강조하고 GPS 30초 주기를 제시한다"
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "제품 판매 및 운영의 법적 기반",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S14-U1-C1",
+   "closest": "S11-IFR1-U1-C1",
+   "shared": "GPS 수신 주기를 상황에 따라 조정(저전력 vs 고정밀)하여 배터리 수명 30일과 도난 추적 기능 동시 달성",
+   "relation": "same",
+   "difference": "S14-U1-C1은 단순 2계층(1시간 저전력 + 1분 고정밀)을 제시하고, S11-IFR1-U1-C1은 GDOP 환경 감지와 3가지 모드(2시간/30분-1시간/5분)의 더 섬세한 제어를 제시한다"
+  },
+  {
+   "child_id": "S11-IFR1-U2-C1",
+   "closest": "S1-U2-C1",
+   "shared": "배터리 저전력 운영으로 30일 배터리 수명 달성",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S1-U2-C1",
+   "shared": "추가 에너지로 배터리 수명 연장",
+   "relation": "other",
+   "difference": ""
+  }
+ ],
+ "versions": []
+}

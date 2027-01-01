@@ -62,7 +62,7 @@
 | 위치 | 내용 | 상태 |
 | --- | --- | --- |
 | `_judging/` | 심사 계획서, 지시문, 심사 에이전트 정의, 제외 목록 | 있음 |
-| `../runs/<문항>_<조건>[_r2]/` | 실행마다 `run.json`, `orders.csv`, `answers_history.csv`, `answers/`, `summary.json`, `compliance.json`, `status.txt`, `report.md`, `replay.json`. 열 이름은 `../tools/README.md`에 있다 | 예정 |
+| `../runs/<문항>_<조건>[_r2]/` | 시도마다 `run.json`, `orders.csv`, `answers_history.csv`, `answers/`, `summary.json`, `compliance.json`. 폴더 이름은 `<문항>_<조건>_r<반복>_a<시도>_<서버 실행 번호>`이다. 계획했던 `status.txt`, `report.md`, `replay.json`은 수집한 폴더에 없어 올리지 않았다. 열 이름은 `../tools/README.md`, 점검과 가린 곳은 `../runs/README.md`에 있다 | 있음(35건) |
 | `../runs_unshared/` | 설계를 바꾸기 전 Q-004의 B, C, D의 점검 결과 | 예정 |
 | 단일 호출 답 | 답과 `verification.csv`, `answers.csv` | 예정 |
 | 심사 답, 합친 판정, 분석 표 | 열 이름은 `_judging/README.md`에 있다 | 예정 |

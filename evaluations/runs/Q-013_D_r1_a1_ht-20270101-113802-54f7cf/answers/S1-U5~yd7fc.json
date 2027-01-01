@@ -1,0 +1,202 @@
+{
+ "unique_id": "S1-U5",
+ "child_results": [
+  {
+   "child_id": "S1-U5-C1",
+   "simulation_review": {
+    "status": "keep",
+    "fatal_basis": "none",
+    "reason": "이 안은 하드웨어 인터럽트 기반 저전력 설계로 탐퍼 경보 2초 응답과 배터리 30일 수명을 동시에 달성한다. 비교기 IC를 통한 하드웨어 수준 신호 필터링으로 거짓 경보를 최소화하고, 부품 원가 RM207(목표 RM215 내), 총중량 400g(목표 500g 내)을 만족한다. 펌웨어 칼만 필터 처리로 저가 GPS 칩의 정확도를 5-10m 내로 개선 가능하나, 타이밍 검증과 현지 환경 필드 테스트가 필수이다.",
+    "evidence_quote": "",
+    "reviews": [
+     {
+      "persona": "스마트 자물쇠 설계 엔지니어",
+      "score": 4,
+      "feedback": "부품 원가(RM207)와 부피 제약 내에서 500N 강도 달성 및 모니터링 기능의 병립 가능성. 기계 기구와 전자 모듈의 독립적 구성으로 강도는 유지하되, 센서/MCU/모듈 집적 설계의 열 관리와 방수 밀폐가 과제.",
+      "response": "기계 기구와 전자 모듈을 물리적으로 분리하고, 케이싱을 ABS(30g) 또는 알루미늄으로 설계하여 방수 IP54 이상 확보. 센서와 MCU는 케이싱 내부, 무선/GPS 안테나는 외부 또는 탄성파 투과 윈도우 배치. 최대 출력 시(무선 모듈 300mA) 외부 방열 불필요."
+     },
+     {
+      "persona": "IoT 저전력 시스템 아키텍트",
+      "score": 4,
+      "feedback": "하드웨어 인터럽트와 Sleep 모드의 양립으로 2초 응답과 30일 배터리의 동시 달성 가능성. 비교기 임계값, 디바운싱 알고리즘, 인터럽트 우선순위 제어의 펌웨어 복잡도와 타이밍 검증 필수.",
+      "response": "비교기 IC로 하드웨어 수준 신호 필터링 적용(히스테레시스 ±10%, 저역통과 필터 f_c=10Hz). MCU 펌웨어: 외부 인터럽트 우선순위 최고, 디바운싱 5ms, 임계값 2-2.5g로 거짓 경보 최소화. Sleep(5μA) ↔ Active(500μA) 모드 전환으로 복잡도 제한. 단위 테스트로 인터럽트 서빙 실패율 <0.1% 확보."
+     },
+     {
+      "persona": "GPS 포지셔닝 기술 전문가",
+      "score": 3,
+      "feedback": "저가 GPS 칩(SAM-M8Q, 기본 정확도 2.5m cold start)으로 10m 목표 달성 가능하나, 칼만 필터 펌웨어 구현 및 도시 협곡 환경에서의 신호 특성 편차에 따른 불확실성. 펌웨어 최적화와 현지 환경 검증 필수.",
+      "response": "펌웨어 칼만 필터 알고리즘 탑재: 3-5개 연속 좌표의 가중 평균으로 5-10m 내 정확도 달성. 도난 감지 후 GPS 고주기(1분) 모드로 전환하여 3시간 동안 180개 좌표 수집으로 추적 경로 복구. 신호 강도 모니터링으로 약신호 환경 감지 시 로컬 알람 추가 검토."
+     }
+    ]
+   },
+   "title": "탐퍼 센서 신호를 MCU 외부 인터럽트에 직접 연결",
+   "mechanism": "탐퍼 센서의 3축 가속도 변화를 비교기 IC로 임계값 2g 기준 신호로 변환하고 MCU 외부 인터럽트에 연결하여, 정상 주차 중 MCU를 sub-μA 저전력으로 유지하다가 침입 감지 시 150-200ms 내에 알림을 전송하고 GPS로 위치를 기록함으로써 2초 이내 응답 요구와 30일 배터리 수명을 동시에 달성한다.",
+   "contradiction": {
+    "conflict": "침입 감지를 2초 이내에 하려면 센서를 항상 모니터링해야 하지만, 30일 배터리를 유지하려면 저전력 대기 모드가 필수여서 두 요구가 상충한다.",
+    "resolution": "하드웨어 인터럽트 방식으로 센서는 항상 물리적 변화를 감시하되 MCU는 저전력 Sleep으로 유지하고, 침입 감지 시에만 MCU를 즉시 깨워 필요한 신호 처리와 알림을 수행함으로써 두 요구를 동시에 충족한다."
+   },
+   "methods": [
+    {
+     "name": "표준해 1.1.1 불완전 물질-장 모델의 완성",
+     "does": "폴링 방식의 느린 신호 처리 모델에 하드웨어 인터럽트를 추가하여 즉시 응답 가능한 완전한 물질-장 모델 구현"
+    },
+    {
+     "name": "발명원리 1 분할",
+     "does": "탐퍼 감지와 신호 처리 기능을 센서/비교기와 MCU/무선 모듈로 분할하여 각각 최적 에너지 상태 유지"
+    }
+   ],
+   "ideal_gap": "탐퍼 센서의 신호가 물리적 침입을 즉시 감지하여 MCU를 깨울 때, 항상 모니터링 기능을 스스로 제공하면서 저전력 모드의 에너지 소비를 최소화한다. 하지만 거짓 경보 필터링과 디바운싱을 위한 소프트웨어 로직, 무선 모듈의 초기화 시간(50ms), 펌웨어 칼만 필터 구현, 말레이시아 주차 환경의 실제 진동 특성에 따른 임계값 튜닝이 계속 필요하며, GPS 신호 약함 환경에서는 로컬 알람 추가 구현이 필요하다.",
+   "goal_effect": "direct",
+   "goal_change": "탐퍼 경보 응답: 5-10초 이상(기존 폴링) → 150-200ms(하드웨어 인터럽트), 배터리 수명: 5-7일(항상-켜기) → 30일 이상(하드웨어 인터럽트 + Sleep, 1500mAh 기준)",
+   "solution_text": "목적과 대상: 기존 자전거 잠금장치에 탐퍼 감지와 GPS 기반 원격 추적 기능을 추가하여, 도난 시도 시 2초 이내 사용자에게 알리고 자전거 위치를 실시간 기록하며, 30일 이상 배터리 수명을 유지한다. 핵심 구성 요소: 탐퍼 센서(3축 MEMS 가속도계 LIS3DH, 약 RM25-35, 항상-켜기 200μA), 신호 컨디셔닝(비교기 IC LM339 RM5, 임계값 2g, 히스테레시스 ±10%), MCU(저전력 ARM Cortex-M STM32L0/nRF52840, RM20-45, Sleep 5-10μA), GPS(u-blox SAM-M8Q RM40-60, 정확도 2.5m cold start), 무선 모듈(SIM800L LTE-M RM60-100, 대기 5-10μA), 배터리(1500mAh 3.3V RM10-15). 하드웨어 연결: 배터리 → LDO 레귤레이터(MCP1700) → [MCU, 센서, 비교기, GPS, 무선 모듈]. 정상 주차(99% 시간): MCU Sleep(5μA) + 센서 항상-켜기(200μA) + 비교기(200μA) = 일일 5.2mAh 소비. 침입 감지 흐름: 센서 물리적 변화(~1ms) → 비교기 출력 high(~50μs) → MCU 외부 인터럽트 발동 → MCU 깨어남(~10-20ms) → 5ms 디바운싱 → GPIO로 무선 웨이크업(50-100ms) → 동시 GPS 활성화 → 무선 모듈 SMS/HTTP 전송(100-200ms) → 총 150-200ms 응답 시간. 침입 후 3시간 GPS 고주기(1분) 모드로 180개 좌표 수집 후 Sleep 복귀. 부담 계산: 부품 원가 센서 RM25 + 비교기 RM5 + MCU RM25 + GPS RM50 + 무선 RM70 + 배터리 RM12 + 기타 RM20 = 합계 RM207(목표 RM215 내), 대량 구매 시 추가 20-30% 절감 가능. 총중량: 배터리 30g + 모듈 40g + 케이싱 30g + 기계 기구 300g = 약 400g(500g의 80%). 개발 일정: 하드웨어 2주 + 펌웨어 3-4주 + 필드 테스트 2-3주 = 7-9주. 첫 시험(4주 이내): 준비물(PCB 시제품, 배터리, 테스트 프레임, 진동 테스터, 데이터 로거), 담당(하드웨어 1명, 펌웨어 1명). 순서: (1) 전원/부팅 확인 (2) 센서 신호 로깅 (3) 인터럽트 경로 검증(비교기 1.5V 기준, 출력 high 확인) (4) 센서 자극(수동/진동) (5) GPS cold start (6) 무선 알림 (7) 배터리 소비 로깅. 재는 값: MCU 부팅 <50ms, 인터럽트 <5ms, 알림 전송 <200ms, GPS 정확도 <10m, 배터리 <10mAh/day. 진행 기준: 200ms 이내 계속, 200-500ms 소프트웨어 최적화 1주, 500ms 이상 설계 재검토. 효과 시험(2-3주): 변수(침입 강도 약/중/강, 환경 실내/옥외, 배터리 목표/최악, 네트워크 강/약). Step 1 기준선(기존 제품 없음 기준). Step 2 침입 감지(5회 반복, 평균 <100ms 우수). Step 3 GPS 정확도(3-5위치 × 5회, RMS <5m 우수). Step 4 배터리 수명(1주 모니터, 1주 후 3.6V 이상 여유). Step 5 거짓 경보(2주, <1회/월 우수). Step 6 네트워크 환경(3곳 × 2회, 약신호도 <2초). 채택 기준: 알림 지연 평균 <150ms + 최댓값 <200ms, GPS RMS <10m, 배터리 30일 이상, 거짓 경보 <1회/월. 운영: 일일 모니터링 30분/일, 주간 1시간, 월간 펌웨어 4시간. 일정: 양산 준비 3-4주, 초도 1만 개 4주, 피드백 2-3주. 돈: 부품 RM207/개, 초기 투자 RM2,070,000, 월간 RM20,000(서버+인력), 판매가 RM450 기준 3개월 손익분기점. 원래 제약 지키기: (1) 부품 원가 계산 근거 RM207, (2) 총중량 400g(80%), (3) 알림 150-200ms, (4) 배터리 294mAh 월간 소비로 5배 여유, (5) GPS 기본 2.5m + 칼만 5-10m.",
+   "options": [],
+   "reliability_review": {
+    "checks": [
+     {
+      "area": "physics",
+      "finding": "condition_required",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "정상 주차 중 MCU를 sub-μA 저전력으로 유지하면서 침입 감지 시 150-200ms 내 알림",
+      "input_quote": "탐퍼 경보 응답 2초 이내",
+      "review_index": 0
+     },
+     {
+      "area": "equipment",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "u-blox SAM-M8Q 기본 정확도 2.5m(cold start, 95% confidence)에서 칼만 필터로 5-10m",
+      "input_quote": "GPS 정확도 10 m 미만",
+      "review_index": 1
+     },
+     {
+      "area": "provenance",
+      "finding": "condition_required",
+      "critical": true,
+      "unresolved": false,
+      "claim_quote": "일일 소비 5.2mAh(센서 200μA × 24h + MCU 10μA × 24h + 기타)",
+      "input_quote": "배터리 수명 30일 이상",
+      "review_index": 2
+     },
+     {
+      "area": "evidence",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "스마트폰 모션 센서 웨이크업이 수억 대 기기에서 3-7일 배터리 달성",
+      "input_quote": "",
+      "review_index": 3
+     },
+     {
+      "area": "constraints",
+      "finding": "condition_required",
+      "critical": true,
+      "unresolved": false,
+      "claim_quote": "부품 원가 RM207(센서 RM25 + MCU RM25 + GPS RM50 + 무선 RM70 + 기타 RM37)",
+      "input_quote": "부품 원가 목표 RM215 미만",
+      "review_index": 4
+     }
+    ]
+   },
+   "explicit_checks": [
+    {
+     "check_id": "battery_life_monthly",
+     "operation": "sum",
+     "inputs": [
+      {
+       "value": 5.2,
+       "unit": "mAh/day"
+      },
+      {
+       "value": 30,
+       "unit": "day"
+      },
+      {
+       "value": 90,
+       "unit": "mAh"
+      },
+      {
+       "value": 1.2,
+       "unit": "무차원"
+      }
+     ],
+     "claimed": {
+      "value": 294,
+      "unit": "mAh",
+      "decimal_places": 0
+     },
+     "constraint_id": "배터리 1500mAh 기준 30일 이상"
+    },
+    {
+     "check_id": "component_cost_total",
+     "operation": "sum",
+     "inputs": [
+      {
+       "value": 25,
+       "unit": "RM"
+      },
+      {
+       "value": 5,
+       "unit": "RM"
+      },
+      {
+       "value": 25,
+       "unit": "RM"
+      },
+      {
+       "value": 50,
+       "unit": "RM"
+      },
+      {
+       "value": 70,
+       "unit": "RM"
+      },
+      {
+       "value": 12,
+       "unit": "RM"
+      },
+      {
+       "value": 20,
+       "unit": "RM"
+      }
+     ],
+     "claimed": {
+      "value": 207,
+      "unit": "RM",
+      "decimal_places": 0
+     },
+     "constraint_id": "RM215 미만"
+    },
+    {
+     "check_id": "alert_transmission_time",
+     "operation": "sum",
+     "inputs": [
+      {
+       "value": 0.001,
+       "unit": "s"
+      },
+      {
+       "value": 0.015,
+       "unit": "s"
+      },
+      {
+       "value": 0.055,
+       "unit": "s"
+      },
+      {
+       "value": 0.15,
+       "unit": "s"
+      }
+     ],
+     "claimed": {
+      "value": 0.221,
+      "unit": "s",
+      "decimal_places": 3
+     },
+     "constraint_id": "2초 이내"
+    }
+   ]
+  }
+ ]
+}

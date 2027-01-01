@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U11",
+ "generalized_function": "블레이드 형상 최적화로 낮은 회전 속도에서도 효율적 유체 혼합 달성",
+ "cases": [
+  {
+   "leading_area": "해양 공학",
+   "title": "선박 프로펠러 하이드로포일 블레이드(Wageningen)",
+   "transferred_feature": "최적화된 블레이드 형상으로 저속 고효율 수추력 생성",
+   "adaptation_note": "임펠러를 하이드로포일 설계로 재설계하면 250-270rpm에서도 300rpm 동등 혼합 효과 달성",
+   "source": ""
+  },
+  {
+   "leading_area": "산업 펌프",
+   "title": "임펠러 형상 최적화 저속 고효율 운전",
+   "transferred_feature": "CFD 기반 설계로 저속에서도 높은 양정 및 유량 확보",
+   "adaptation_note": "저속 혼합 효율을 유동 시뮬레이션으로 검증; 반응 완료 시간 연장 점검",
+   "source": ""
+  }
+ ],
+ "goal_change": "에너지 3.6 kJ/g → 2.5 kJ/g(저속 고효율 설계로 30% 절감 기대, 혼합 강도 저하 리스크)",
+ "obstacle": "속도 저감으로 초기 혼합 불균일 악화 및 반응 완료 시간 지연 우려"
+}

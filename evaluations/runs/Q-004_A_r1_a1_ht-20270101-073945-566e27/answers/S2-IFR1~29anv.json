@@ -1,0 +1,127 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "로터리·쟁기의 부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "토양 저항의 급변으로 인한 토크 부하 변동 발생",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "부하 변동에 따라 회전수(RPM)와 토크를 제공",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "엔진 제어부",
+   "type": "TOOL",
+   "role": "부하 변동 신호를 기반으로 스로틀 명령 조정",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "부하 감지 신호",
+   "type": "TOOL",
+   "role": "부하 변동을 감지하여 엔진 제어부에 선제적 제어 신호 제공",
+   "resource_basis": [
+    "ENV-S1-R45",
+    "[ENV-S1-R45][조건부] 부하 센서가 있는 경우"
+   ]
+  },
+  {
+   "name": "변속기 입력축",
+   "type": "PRODUCT",
+   "role": "엔진 출력을 받아 기어 변속을 수행하며 속도 동기화의 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리·쟁기의 부하 변동",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "부하가 급변하면 엔진이 스로틀 응답 지연으로 인해 즉각 반응하지 못하고 RPM이 급격히 저하된다"
+  },
+  {
+   "subject": "엔진 제어부",
+   "object": "엔진",
+   "effect": "USEFUL",
+   "note": "스로틀 명령을 조정하여 부하 변동에 대응하지만 물리적 응답 지연(200~500ms)이 필연적으로 존재한다"
+  },
+  {
+   "subject": "부하 감지 신호",
+   "object": "엔진 제어부",
+   "effect": "USEFUL",
+   "note": "부하 변동을 선제적으로 감지하여 스로틀 명령을 미리 조정함으로써 반응 시간을 보상(조건부: 부하 센서가 있고 신호 지연이 충분히 작아야 함)"
+  },
+  {
+   "subject": "엔진",
+   "object": "변속기 입력축",
+   "effect": "MIXED",
+   "note": "엔진 RPM의 변동이 변속기 입력축의 속도 불일치를 야기하여 동기화 여유 부족 및 클러치 슬립 가능성을 초래할 수 있다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "엔진 제어부",
+   "object": "엔진",
+   "action": "부하 변동에 대응하여 스로틀 명령 조정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "엔진 RPM 저하 속도, 저하 폭",
+   "problem_link": "부하 급변 시 엔진 RPM 급감으로 인한 변속기 입력축과의 속도 불일치",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R24",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "부하 감지 신호",
+   "object": "엔진 제어부",
+   "action": "부하 변동을 선제적으로 감지하여 제어부에 신호 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어부의 반응 시간, RPM 저하 최소화 정도",
+   "problem_link": "스로틀 응답 지연을 부하 센서의 선제적 신호로 보상하여 RPM 저하 최소화",
+   "resource_basis": [
+    "ENV-S1-R45",
+    "[ENV-S1-R45][조건부] 부하 센서가 있는 경우"
+   ],
+   "physics_basis": [
+    "[피드백 제어][조건부] ENV-S1-R45/R36/R24: 부하 감지 신호가 있을 경우 엔진 제어부가 부하 변동을 선제적으로 감지하여 스로틀 명령을 미리 조정할 수 있으나, 센서 신호 지연 t_delay와 신호 처리 시간이 존재함"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F3",
+   "subject": "엔진 제어부",
+   "object": "엔진",
+   "action": "응답 지연으로 인한 RPM 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "엔진 RPM 저하 속도, 저하 폭",
+   "problem_link": "스로틀 응답 지연으로 인한 엔진 출력과 변속기 입력의 불일치",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "ENV-S1-R36",
+    "[엔진 제어][필연] ENV-S1-R24: 엔진의 스로틀 응답 속도는 흡입 계통의 유도 시간, 연료 분사 계통의 제어 응답, 점화 타이밍의 변화 등 물리적 요소로 제한되며, 일반적으로 200~500ms의 응답 지연이 불가피하다"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

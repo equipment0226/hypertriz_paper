@@ -1,0 +1,119 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "위치 수단",
+   "type": "TOOL",
+   "role": "(조건부) 자전거의 위치를 주인에게 보낸다",
+   "resource_basis": [
+    "ENV-S1-R59"
+   ]
+  },
+  {
+   "name": "프레임 관 벽",
+   "type": "TOOL",
+   "role": "(조건부) 위치 수단을 가리고 전파도 막는다",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R60"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "위치가 알려져야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ]
+  },
+  {
+   "name": "도둑",
+   "type": "SUPERSYSTEM",
+   "role": "보이는 장치를 찾아 떼어 버린다",
+   "resource_basis": []
+  },
+  {
+   "name": "위성·통신망",
+   "type": "SUPERSYSTEM",
+   "role": "위치 수단과 전파를 주고받는다",
+   "resource_basis": [
+    "ENV-S1-R60"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "프레임 관 벽",
+   "object": "위치 수단",
+   "effect": "MIXED",
+   "note": "은닉에는 유익하고 송수신에는 유해"
+  },
+  {
+   "subject": "도둑",
+   "object": "위치 수단",
+   "effect": "HARMFUL",
+   "note": "발견하면 제거"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "위치 수단",
+   "object": "자전거",
+   "action": "위치를 알린다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "분리 후 위치 소식",
+   "problem_link": "장치가 자전거와 떨어짐",
+   "resource_basis": [
+    "ENV-S1-R59"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "프레임 관 벽",
+   "object": "위치 수단",
+   "action": "시야에서 가린다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "발견 가능성",
+   "problem_link": "도둑의 제거 방지",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R59"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "프레임 관 벽",
+   "object": "위치 수단",
+   "action": "전파를 차폐한다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "수신·송신 세기",
+   "problem_link": "숨기면 위치를 못 보냄",
+   "resource_basis": [
+    "ENV-S1-R60"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S10-TR1",
+   "target_component": "프레임 관 벽",
+   "function_id": "S10-F2",
+   "rule": "B",
+   "reason": "위치 수단이 평범한 자전거 부속 모양을 하여 스스로 눈에 띄지 않을 수 있다면 금속 관 속에 넣지 않아도 은닉 기능이 유지되고 차폐가 사라진다(프레임 자체는 그대로 두고 은닉 역할만 덜어 낸다).",
+   "replacement_component": "위치 수단",
+   "uses_resources": [
+    "ENV-S1-R15"
+   ]
+  }
+ ]
+}

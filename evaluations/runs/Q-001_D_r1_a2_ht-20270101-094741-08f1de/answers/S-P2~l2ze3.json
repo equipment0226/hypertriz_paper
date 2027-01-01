@@ -1,0 +1,416 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공압 이송 시스템의 곡관 부위",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 공압 이송 시스템",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "곡관",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "관벽",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "석탄 입자",
+   "resource_type": "물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기-고 2상 유동",
+   "resource_type": "과정",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "기류",
+   "resource_type": "유체",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-2",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "석탄 입자",
+   "resource_type": "물질",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-3",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "곡관",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-4",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "내측 관벽",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "곡관 내 저속 유동 영역에서 입자 침전"
+  },
+  {
+   "resource_id": "R1-5",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "입자 침전층",
+   "resource_type": "축적물",
+   "basis": "inferred",
+   "condition": "내측 벽에 쌓인 입자로 인한 막힘 형성"
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "송풍기",
+   "resource_type": "기계",
+   "basis": "inferred",
+   "condition": "기류 공급원"
+  },
+  {
+   "resource_id": "R2-2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "배압 제어",
+   "resource_type": "제어 시스템",
+   "basis": "inferred",
+   "condition": "기류 속도 및 압력 유지"
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "곡률 반지름",
+   "resource_type": "설계 파라미터",
+   "basis": "explicit",
+   "condition": "1D(직경의 1배)로 명시됨"
+  },
+  {
+   "resource_id": "R3-2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "단면 형상",
+   "resource_type": "설계 파라미터",
+   "basis": "explicit",
+   "condition": "직경 200mm로 명시됨"
+  },
+  {
+   "resource_id": "R4-1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "벽 두께",
+   "resource_type": "설계 파라미전",
+   "basis": "explicit",
+   "condition": "초기 두께 12mm로 명시됨"
+  },
+  {
+   "resource_id": "R4-2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "재질",
+   "resource_type": "성분",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 크기",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "0.1~10mm로 명시됨"
+  },
+  {
+   "resource_id": "R5-2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 수분 함량",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "석탄 입자의 수분 정도"
+  },
+  {
+   "resource_id": "R5-3",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 밀도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": "침전 및 충돌에 영향"
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "속도 분포",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "외측 고속, 내측 저속 불균형(가정)"
+  },
+  {
+   "resource_id": "R6-2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "기류 속도",
+   "resource_type": "파라미터",
+   "basis": "explicit",
+   "condition": "30m/s로 명시됨"
+  },
+  {
+   "resource_id": "R6-3",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "압력 강하",
+   "resource_type": "측정값",
+   "basis": "inferred",
+   "condition": "기류와 막힘의 결과"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "곡관 막힘 빈도",
+   "resource_type": "성능",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배압",
+   "resource_type": "측정값",
+   "basis": "explicit",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "곡관 부위",
+   "key_problem": "곡관 막힘",
+   "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 기류가 흐르는 동안 이송 기능을 유지하면서 입자 침전으로 인한 막힘을 스스로 방지한다. 그때 기류는 계속 흐르고 입자는 내측에 쌓이지 않는다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "기존 공압 이송 시스템과 곡관의 기류 속도 유지",
+     "key_problem": "기류 속도가 저속이거나 불안정하여 곡관 내 입자 침전이 촉진됨",
+     "ifr": "기류가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 송풍기에서 곡관까지 기류를 공급하는 동안 이송 처리량을 유지하면서 곡관 부위의 기류 속도 부족으로 인한 침전을 스스로 방지한다. 그때 기류는 일정 속도 이상으로 유지되고 입자 침전 가능성은 최소화된다",
+     "resource_ids": [
+      "R2",
+      "R2-1",
+      "R2-2",
+      "R1",
+      "R6-2"
+     ],
+     "operative_zone": "송풍기에서 곡관까지의 기류 공급 경로",
+     "operative_time": {
+      "before": "기류 공급이 시작되기 전",
+      "during": "기류가 곡관을 지나는 동안",
+      "after": "곡관을 빠져나가 수집기에 들어간 뒤"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "송풍 동력 최적화 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "곡관 부위",
+     "key_problem": "곡관 막힘",
+     "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 기류가 흐르는 동안 이송 기능을 유지하면서 입자 침전으로 인한 막힘을 스스로 방지한다. 그때 기류는 계속 흐르고 입자는 내측에 쌓이지 않는다",
+     "resource_ids": [
+      "R1",
+      "R1-1",
+      "R1-2",
+      "R1-3",
+      "R1-4",
+      "R1-5",
+      "R3",
+      "R3-1",
+      "R3-2",
+      "R5",
+      "R5-1",
+      "R5-2",
+      "R5-3",
+      "R6",
+      "R6-1",
+      "R6-2",
+      "R6-3"
+     ],
+     "operative_zone": "곡관 내부 전체, 특히 내측 벽과 저속 유동 영역",
+     "operative_time": {
+      "before": "입자가 곡관에 들어가기 전",
+      "during": "입자가 곡관 내에서 침전되면서 막힘이 누적되는 동안",
+      "after": "곡관이 부분적 또는 완전히 막혀 기류 흐름이 차단된 뒤"
+     },
+     "co_workers": [
+      "분체 유동 동역학 전문가",
+      "배관 막힘 및 청소 전문가",
+      "곡관 침전 특성 연구자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "내측 관벽의 입자 침전",
+     "key_problem": "저속 유동 구간에서 입자가 침전되어 누적, 막힘 형성",
+     "ifr": "내측 관벽이 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 입자가 흘러가는 동안 유동 기능을 유지하면서 저속 구간에서의 입자 침전을 스스로 방지한다. 그때 유동은 계속되고 입자는 벽에 붙거나 쌓이지 않는다",
+     "resource_ids": [
+      "R1-2",
+      "R1-4",
+      "R1-5",
+      "R5-1",
+      "R5-2",
+      "R6-1"
+     ],
+     "operative_zone": "곡관 내측 벽 근처의 저속 유동 영역",
+     "operative_time": {
+      "before": "입자가 저속 구간에 진입하기 전",
+      "during": "입자가 내측 벽 근처의 저속 구간을 지나면서 침전 가능성이 높은 동안",
+      "after": "입자가 저속 구간을 빠져나가 고속 구간으로 이동한 뒤"
+     },
+     "co_workers": [
+      "침전 및 응결 방지 전문가",
+      "저속 유동 역학 연구자",
+      "입자-벽 상호작용 분석 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "곡관 입구 단계",
+   "key_problem": "입자 크기 및 수분 불균형이 침전 및 막힘 유발",
+   "ifr": "곡관 입구가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 입자가 유입되는 동안 기류 수송 기능을 유지하면서 입자 특성의 불균형으로 인한 침전을 스스로 제어한다. 그때 입자는 균등하게 분포하고 침전 가능성은 감소한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "곡관 입구에서의 입자 특성 제어",
+     "key_problem": "입자 크기와 수분 불균형이 내측 침전을 유발할 가능성",
+     "ifr": "입구 설계가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 입자가 들어오는 동안 기류 통과 기능을 유지하면서 크기와 수분 불균형으로 인한 침전을 스스로 방지한다. 그때 입자는 균등하게 분산되고 막힘 위험이 감소한다",
+     "resource_ids": [
+      "R1-2",
+      "R1-3",
+      "R5-1",
+      "R5-2"
+     ],
+     "operative_zone": "곡관 입구",
+     "operative_time": {
+      "before": "입자가 곡관에 들어가기 직전",
+      "during": "입자가 곡관으로 유입되고 분산되는 동안",
+      "after": "입자가 곡관 내부에 완전히 진입한 뒤"
+     },
+     "co_workers": [
+      "분체 선별 및 분급 엔지니어",
+      "입자 흐름 제어 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "석탄 입자의 특성 제어",
+   "key_problem": "불균형한 입자 크기와 수분 함량이 침전 및 막힘 유발",
+   "ifr": "석탄 입자가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 곡관을 통과하는 동안 이송 기능을 유지하면서 크기와 수분 불균형으로 인한 침전을 스스로 방지한다. 그때 입자는 균질하게 분포하고 내측 침전 가능성이 최소화된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "입자 크기 및 수분 균일화",
+     "key_problem": "크기 분포(0.1~10mm)와 수분 변화가 침전 특성을 불균일하게 함",
+     "ifr": "입자 선별 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 곡관 유입 단계에서 처리 기능을 유지하면서 크기와 수분의 편차로 인한 침전을 스스로 제어한다. 그때 입자는 특성이 균일하고 침전 가능성은 감소한다",
+     "resource_ids": [
+      "R5-1",
+      "R5-2",
+      "R1-2"
+     ],
+     "operative_zone": "곡관 입구 직전의 입자 제어 영역",
+     "operative_time": {
+      "before": "입자가 제어 단계에 들어가기 전",
+      "during": "입자가 선별 및 조습되는 동안",
+      "after": "균질화된 입자가 곡관으로 유입된 뒤"
+     },
+     "co_workers": [
+      "분체 수분 제어 전문가",
+      "입자 크기 분급 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "기류 공급 제어",
+   "key_problem": "기류 속도 부족 또는 불안정으로 입자 침전 유발",
+   "ifr": "송풍 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 기류를 공급하는 동안 처리량을 유지하면서 속도 부족으로 인한 침전을 스스로 방지한다. 그때 기류는 일정 속도 이상으로 유지되고 입자는 흘러간다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "송풍 시스템의 기류 속도 제어",
+     "key_problem": "공급 기류가 최적 속도 이하로 내려가 입자 침전이 발생할 가능성",
+     "ifr": "송풍기가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 기류를 공급하는 동안 이송 처리량을 유지하면서 속도 저하로 인한 침전을 스스로 방지한다. 그때 기류는 일정 최소 속도 이상으로 유지되고 압력 강하가 증가해도 속도는 보상된다",
+     "resource_ids": [
+      "R2-1",
+      "R2-2",
+      "R1-1",
+      "R6-2"
+     ],
+     "operative_zone": "송풍기 출구에서 곡관 입구까지의 기류 경로",
+     "operative_time": {
+      "before": "송풍기가 기류를 공급하기 전",
+      "during": "송풍기에서 기류가 공급되고 곡관을 지나는 동안",
+      "after": "기류가 수집기에 도달한 뒤"
+     },
+     "co_workers": [
+      "송풍 시스템 최적화 엔지니어",
+      "압력 손실 및 속도 제어 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

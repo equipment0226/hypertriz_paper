@@ -1,0 +1,116 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "부품 형상",
+   "type": "PRODUCT",
+   "role": "최적 고정 기술 선택의 기초가 되는 분석 대상",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][형상분석][필연] 불규칙 부품의 3D 기하 정보: CAD 데이터, 돌출부·오목부·경사면 등 주요 기하 특성"
+   ]
+  },
+  {
+   "name": "형상 분석 과정",
+   "type": "TOOL",
+   "role": "부품 형상의 기하학적 특성을 파악하여 최적 고정 기술 선택에 필요한 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "고정 기술 선택",
+   "type": "TOOL",
+   "role": "분석 결과에 기반하여 부품 형상별로 최적의 고정 기술 결정",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "설계 리소스 제약",
+   "type": "SUPERSYSTEM",
+   "role": "부품별 최적 고정 기술 선택 과정의 설계 시간·비용 제약을 정의",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][설계/일정][필연] 설계 기간·비용 제약이 부품별 최적 고정 기술 선택을 위한 추가 분석·설계 시간을 제한"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "형상 분석 과정",
+   "object": "부품 형상",
+   "effect": "USEFUL",
+   "note": "부품 형상의 기하학적 특성을 파악하여 최적 고정 기술 선택에 필요한 정보를 제공한다"
+  },
+  {
+   "subject": "고정 기술 선택",
+   "object": "부품 형상",
+   "effect": "USEFUL",
+   "note": "형상별 최적의 고정 기술을 선택하여 동등한 고정 안정성 확보에 기여한다"
+  },
+  {
+   "subject": "설계 리소스 제약",
+   "object": "형상 분석 과정",
+   "effect": "HARMFUL",
+   "note": "형상 분석에 필요한 설계 시간을 제약하여 완전한 최적화 분석을 방해한다"
+  },
+  {
+   "subject": "형상 분석 과정",
+   "object": "설계 리소스 제약",
+   "effect": "MIXED",
+   "note": "상세한 형상 분석은 최적화 확률을 높이지만 설계 기간·비용을 증가시킨다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "형상 분석 과정",
+   "object": "부품 형상",
+   "action": "불규칙 부품 형상의 기하학적 특성 상세 분석",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "형상 분석 완성도",
+   "problem_link": "설계 기간·비용 제약으로 인해 부품별 최적 고정 기술 선택이 완료되지 못하는 현상",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "고정 기술 선택",
+   "object": "부품 형상",
+   "action": "형상 분석 결과에 기반한 부품별 최적 고정 기술 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정 방식 최적화도",
+   "problem_link": "형상 분석 결과에 기반하여 설계 제약 내에서 부품별 동등한 안정성 확보",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[공정공학][추론] ENV-S1-R5/ENV-S1-R14: 상변화식 기술은 접촉 면적 확대, 자성 기술은 빠른 설정, 접착식 기술은 최대 면적 확보로, 부품 형상별 최적 기술 선택 시 기존 범용 고정구의 기하학적 한계를 부분 보완할 수 있다"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F3",
+   "subject": "설계 리소스 제약",
+   "object": "형상 분석 과정",
+   "action": "설계 기간·비용 제약 강제",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "형상 분석 소요 시간",
+   "problem_link": "[설계][조건부] ENV-S1-R23/ENV-S1-R5: 설계 기간·비용 제약이 부품별 최적 고정 기술 선택을 위한 상세한 부품 형상 분석 및 CAE 시뮬레이션 시간을 제한한다; 제약 내에서는 일반적 고정 정책만 적용 가능할 가능성",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

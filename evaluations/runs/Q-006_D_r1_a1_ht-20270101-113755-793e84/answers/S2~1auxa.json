@@ -1,0 +1,117 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "온도 제어기",
+   "type": "TOOL",
+   "role": "히터 요소의 출력을 신호로 제어하여 설정 온도 달성",
+   "resource_basis": [
+    "온도 제어기"
+   ]
+  },
+  {
+   "name": "히터 요소",
+   "type": "TOOL",
+   "role": "외부 전기로 구동하여 열을 발생하고 마운팅 인터페이스를 통해 반응기 벽에 전달",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "[ENV-S1-R16][열전달][추론] 히터 요소의 접촉 부위와 히터 길이 방향 열 출력 분포"
+   ]
+  },
+  {
+   "name": "히터 마운팅/인터페이스",
+   "type": "TOOL",
+   "role": "히터와 반응기 벽 사이의 열 접촉을 제공하며 접촉 면적과 접촉 저항을 결정",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "[ENV-S1-R17][열전달][필연] 히터 마운팅/인터페이스의 접촉 면적, 접촉압, 열 인터페이스 저항"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "PRODUCT",
+   "role": "외부 히터로부터 열을 받아 내부 반응 물질에 열을 전달하고 온도를 유지",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "[ENV-S1-R12][열전달][필연] 반응기 벽의 외표면 기하학적 형태와 열전도 특성"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "온도 제어기",
+   "object": "히터 요소",
+   "effect": "USEFUL",
+   "note": "제어기의 신호에 따라 히터 출력을 조정하여 목표 온도 달성"
+  },
+  {
+   "subject": "히터 요소",
+   "object": "반응기 벽",
+   "effect": "MIXED",
+   "note": "마운팅 인터페이스를 통해 필요한 열 입력과 함께 비균등 접촉으로 인한 국부 과열 가능성을 함께 발생"
+  },
+  {
+   "subject": "히터 마운팅/인터페이스",
+   "object": "반응기 벽",
+   "effect": "HARMFUL",
+   "note": "비균등한 접촉 면적 또는 접촉 저항으로 인해 벽의 특정 부분에 열속 집중 및 과열 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "온도 제어기",
+   "object": "히터 요소",
+   "action": "신호를 통해 출력 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "히터 출력",
+   "problem_link": "온도 제어기의 신호에 따라 승온 과정과 2시간 유지 구간에서 반응기 벽에 전달하는 열의 균일성을 유지",
+   "resource_basis": [
+    "온도 제어기",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "히터 요소",
+   "object": "반응기 벽",
+   "action": "마운팅 인터페이스를 통해 열을 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "벽의 온도 및 온도 분포",
+   "problem_link": "반응기 벽에 전달하는 열의 균일성을 유지하며 국부 과열 방지",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R17",
+    "ENV-S1-R12",
+    "[ENV-S1-R17][열전달][필연] 히터 마운팅/인터페이스의 접촉 면적, 접촉압, 열 인터페이스 저항"
+   ],
+   "physics_basis": [
+    "[열전달][필연] 히터와 벽 접촉점에서 열속 = 히터 출력 / 접촉 면적; 히터 출력 일정 시 접촉 면적이 비균등하면 열속도 비균등하여 외표면 온도 비균등 발생"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "히터 마운팅/인터페이스",
+   "object": "반응기 벽",
+   "action": "비균등한 접촉 저항으로 특정 부분의 열속 증가 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국부 온도",
+   "problem_link": "외부 히터의 비균일한 열 입력이 반응기 벽의 특정 부분을 과열할 가능성",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "[ENV-S1-R17][열전달][필연] 히터 마운팅/인터페이스의 접촉 면적, 접촉압, 열 인터페이스 저항"
+   ],
+   "physics_basis": [
+    "[열전달][필연] 히터와 벽의 접촉 저항 R_contact = 1/(h·A)에서 접촉압 또는 계면 특성 변화 시 저항 변함; 접촉 저항 불균등 → 열속 불균등"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

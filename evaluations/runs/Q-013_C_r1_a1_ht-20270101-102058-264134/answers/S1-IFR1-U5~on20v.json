@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-IFR1-U5",
+ "generalized_function": "이동 감지 → GPS 수신 주기 동적 조절(정지: 30분, 이동: 비활성 또는 1분), 에너지 소비 30-50% 절감",
+ "cases": [
+  {
+   "leading_area": "모바일 기기",
+   "title": "Android의 'Adaptive Battery' 또는 iOS의 'Low Power Mode'에서의 동적 GPS 주기 조절",
+   "transferred_feature": "기기의 이동 여부(GPS 또는 가속도 센서 기반)를 감지하고 GPS 수신 주기를 자동 조절(정지 시 30분, 이동 시 1분 또는 비활성)하여 배터리 30-40% 절감",
+   "adaptation_note": "스마트폰은 백그라운드 앱과 사용자 이동 패턴을 분석하지만 스마트락은 정지/이동 두 가지 상태만 감별; 침입 감지 직후 GPS 주기를 1분 이내로 즉시 단축하는 조건 추가 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차 텔레매틱스",
+   "title": "차량 추적 서비스(Verizon Connect, Samsara)의 운전 중/정차 중 GPS 수신 주기 자동 조절",
+   "transferred_feature": "차량의 속도(GPS 기반) 또는 OBD 신호로 주행/정차 판별 → 주행 중 GPS 1분 주기, 정차 중 30분 주기 수신으로 에너지 절감",
+   "adaptation_note": "차량 서비스는 운전 속도 데이터를 활용하지만 자전거는 GPS 속도(신뢰도 낮음) 또는 가속도 센서 기반 판별; 도난 진행 중 GPS 주기 단축(1분 → 30초 또는 연속)의 조건 명확화 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "30일 배터리 수명 달성(정지 상태 GPS 주기 단축으로 에너지 30-50% 절감, 칼만 필터+저전력 GPS와 결합으로 목표 기초)",
+ "obstacle": "자전거의 미세한 진동(바람, 교통) 또는 거짓 이동 감지로 인한 불필요한 GPS 주기 단축 + 도난 진행 중 GPS 즉시 단축 알고리즘 복잡도"
+}

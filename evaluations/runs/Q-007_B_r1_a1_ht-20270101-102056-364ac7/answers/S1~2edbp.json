@@ -1,0 +1,115 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "절삭 중에 기계적 클램핑으로 박벽 부품을 고정",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)"
+   ]
+  },
+  {
+   "name": "박벽 부품",
+   "type": "PRODUCT",
+   "role": "절삭 가공 및 고정의 대상",
+   "resource_basis": [
+    "5052 알루미늄 합금 부품"
+   ]
+  },
+  {
+   "name": "5축 머시닝센터",
+   "type": "SUPERSYSTEM",
+   "role": "절삭 환경 및 가공 조건 제공",
+   "resource_basis": [
+    "5축 머시닝센터"
+   ]
+  },
+  {
+   "name": "보조 고정 요소",
+   "type": "TOOL",
+   "role": "기본 고정구의 부족한 클램핑 응력을 보충하여 절삭 중 부품을 추가적으로 고정",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구",
+   "object": "박벽 부품",
+   "effect": "MIXED",
+   "note": "필요한 절삭 중 부품 고정과 불충분한 클램핑 응력으로 인한 변형이 함께 발생"
+  },
+  {
+   "subject": "보조 고정 요소",
+   "object": "박벽 부품",
+   "effect": "USEFUL",
+   "note": "조건부: 기본 고정구의 부족한 응력을 보충하여 필요한 클램핑력을 확보"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기존 범용 고정구",
+   "object": "박벽 부품",
+   "action": "기계적 클램핑으로 부품 고정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "클램핑 응력/고정력",
+   "problem_link": "절삭 중 클램핑 응력 부족으로 인한 부품 변형",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기존 범용 고정구",
+   "object": "박벽 부품",
+   "action": "불충분한 클램핑 응력으로 부품 변형 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 변형량",
+   "problem_link": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "보조 고정 요소",
+   "object": "박벽 부품",
+   "action": "부족한 클램핑 응력 보충",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "추가 고정력",
+   "problem_link": "기본 고정구의 응력 부족으로 인한 변형 완화",
+   "resource_basis": [
+    "보조 고정 요소",
+    "5052 알루미늄 합금 부품"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-TR1",
+   "target_component": "기존 범용 고정구",
+   "function_id": "S1-F2",
+   "rule": "D",
+   "reason": "기존 범용 고정구의 불충분한 클램핑 응력으로 인한 변형 기능을 제거하고, 보조 고정 요소가 추가적인 고정력을 제공함으로써 절삭 중 필요한 클램핑 응력을 확보하며, 부품별 전용 고정구 제작 없이 범용 고정 시스템 내에서 부품 변형을 제한할 수 있다.",
+   "replacement_component": "보조 고정 요소",
+   "uses_resources": [
+    "기존 범용 고정구(바이스, 조)",
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ]
+}

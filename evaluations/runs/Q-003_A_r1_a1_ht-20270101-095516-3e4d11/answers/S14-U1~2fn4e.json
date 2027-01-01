@@ -1,0 +1,22 @@
+{
+ "unique_id": "S14-U1",
+ "generalized_function": "공정의 단계별 파라미터(시간, 가압력, 속도)를 명시적으로 문서화하여 작업자 간 편차 제거 및 일관성 확보",
+ "cases": [
+  {
+   "leading_area": "항공우주 정밀 가공(Aerospace Precision Manufacturing)",
+   "title": "CNC 밀링 표준 작업 지침 및 검증된 프로세스 파라미터(Validated Work Instructions)",
+   "transferred_feature": "각 가공 단계별 커팅 스피드, 피드, 깊이를 ISO 2768, AS9102 기준으로 명시 문서화; 작업자 간 편차 ±10% → ±3% 내 제어; 불합격율 5% → 0.5% 이내 달성",
+   "adaptation_note": "롤 연마의 단계별 파라미터 표 작성(예: 1단계 100 mesh, 20 min, 5 bar 압력; 2단계 200 mesh, 15 min, 3 bar 등); 롤 크기별(직경 40-80mm, 길이 2500-4000mm) 파라미터 테이블 구성; 주기적 샘플 검사(월 1-2회)로 파라미터 유효성 검증; 휠 마모도 모니터링과 연동 파라미터 자동 보정 알고리즘 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "의료기기 제조(Medical Device Manufacturing)",
+   "title": "정밀 부품 연마/폴리싱 표준 작업 절차(SOP: Standard Operating Procedure)",
+   "transferred_feature": "FDA 21 CFR Part 11 & ISO 13485 기준의 정밀 SOP 문서; 각 단계 소요 시간, 압력, 속도, 온도, 냉각액 유형 등을 구체적으로 기술; 작업자 서명과 검사 기록으로 추적성(Traceability) 확보",
+   "adaptation_note": "롤별(또는 로트별) 연마 스케줄 기록 양식 설계; 작업 완료 후 거칠기/기하 검사 결과 기입; 파라미터 편차 발생 시 즉시 기록 및 불합격 판정; 월별 SOP 유효성 재검증 및 파라미터 개선 사항 반영",
+   "source": ""
+  }
+ ],
+ "goal_change": "작업자 간 편차 ±15-25% → ±5-10% 제어, 롤당 120분 → 120-122분(표준화 스케줄 준수) → 월 55개 → 약 54-57개(편차 감소로 불합격율 3-5% → 1% 이내 달성, 재작업 30-40% 감소)",
+ "obstacle": "표준 파라미터 설정에 앞서 최소 50롤 이상의 테스트 및 검증 필요, 롤 크기 다양성에 대응 어려움"
+}

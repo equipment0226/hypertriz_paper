@@ -1,0 +1,109 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기존 범용 고정구(바이스, 조)",
+   "type": "TOOL",
+   "role": "절삭력에 마찰 저항으로 대항하며 박벽 부품을 절삭 좌표에 고정",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "박벽 부품",
+   "type": "PRODUCT",
+   "role": "절삭되고 절삭력과 클램핑 응력에 의해 변형될 수 있는 대상",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R13",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "절삭력",
+   "type": "SUPERSYSTEM",
+   "role": "부품에 작용하는 동적 외부 절삭 하중",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "[ENV-S1-R21][절삭역학][추론] 절삭 중 절삭력의 변화 양상과 부품에 작용하는 응력 방향·크기의 변화"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구(바이스, 조)",
+   "object": "박벽 부품",
+   "effect": "MIXED",
+   "note": "필요한 클램핑 고정력과 함께 국소 응력 집중 및 과도한 누름으로 인한 항복 변형 위험이 함께 발생"
+  },
+  {
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "effect": "HARMFUL",
+   "note": "동적 절삭 하중이 박벽 부품(낮은 강성)에 작용할 때 절삭 변형과 탄성 회복 불가능한 항복 변형을 유도"
+  },
+  {
+   "subject": "기존 범용 고정구(바이스, 조)",
+   "object": "절삭력",
+   "effect": "MIXED",
+   "note": "마찰 저항으로 절삭력을 부분 상쇄하지만, 동적 절삭력 변화와 슬립 발생으로 완전히 차단하지 못함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기존 범용 고정구(바이스, 조)",
+   "object": "박벽 부품",
+   "action": "클램핑 응력으로 부품을 절삭 좌표에 고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "부품의 위치 변위 및 절삭 기준면 일치도",
+   "problem_link": "절삭 중 부품이 고정된 좌표에 유지되어야 함",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "[절삭역학][필연] ENV-S1-R3/ENV-S1-R21/ENV-S1-R4: 절삭 중 변형은 절삭력과 고정구 저항력의 비에 의존하므로 둘을 제약 없이 증가시킬 수 없음"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기존 범용 고정구(바이스, 조)",
+   "object": "절삭력",
+   "action": "마찰 저항으로 절삭력에 대항",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "절삭력의 상쇄율 및 부품 변위 방지 정도",
+   "problem_link": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R21"
+   ],
+   "physics_basis": [
+    "[절삭역학][조건부] ENV-S1-R4/ENV-S1-R3/ENV-S1-R21: 절삭력은 동적으로 변하며(F_cut≠const), 부품과 고정구 인터페이스의 마찰 저항(F_f=μ·N, N=클램핑응력)이 절삭력을 완전히 차단하지 못할 때 슬립이 발생; 슬립은 변형을 가속화함"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "action": "절삭 변형 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품의 탄성 및 항복 변형, 기하 정밀도",
+   "problem_link": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R3"
+   ],
+   "physics_basis": [
+    "[금속변형학][조건부] ENV-S1-R3/ENV-S1-R33/ENV-S1-R21: 절삭력과 클램핑 응력이 동시에 부품 변형(δ)을 결정하며, 저강성 부품에서는 작은 하중 변화도 큰 변형 변화를 초래함"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

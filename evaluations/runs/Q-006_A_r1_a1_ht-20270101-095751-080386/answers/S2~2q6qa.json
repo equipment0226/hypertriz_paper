@@ -1,0 +1,163 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "히터 제어 신호",
+   "type": "TOOL",
+   "role": "제어 신호를 가열 소자에 전달하여 히터 출력을 제어",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "가열 소자",
+   "type": "TOOL",
+   "role": "전기 에너지를 열 에너지로 변환하여 자켓 열매체에 공급",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ]
+  },
+  {
+   "name": "자켓 열매체",
+   "type": "PRODUCT",
+   "role": "히터에서 공급되는 열을 흡수하여 반응기 자켓으로 전달하는 매개체",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "반응기 자켓",
+   "type": "TOOL",
+   "role": "열매체로부터 열을 받아 반응기 내 액체로 전달하는 열 전달 인터페이스",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "히터 제어 신호",
+   "object": "가열 소자",
+   "effect": "USEFUL",
+   "note": "제어 신호가 가열 소자의 출력 수준을 결정한다"
+  },
+  {
+   "subject": "가열 소자",
+   "object": "자켓 열매체",
+   "effect": "USEFUL",
+   "note": "가열 소자가 열매체를 가열하여 필요한 열을 공급한다"
+  },
+  {
+   "subject": "자켓 열매체",
+   "object": "반응기 자켓",
+   "effect": "USEFUL",
+   "note": "열매체가 자켓 벽을 통해 반응기 액체로 열을 전달한다"
+  },
+  {
+   "subject": "히터 제어 신호",
+   "object": "자켓 열매체",
+   "effect": "HARMFUL",
+   "note": "제어 신호의 응답 속도가 느리면 열매체 온도 제어 지연으로 인한 온도 오버슈트 유발"
+  },
+  {
+   "subject": "자켓 열매체",
+   "object": "반응기 자켓",
+   "effect": "HARMFUL",
+   "note": "자켓 내 유동 불균형으로 인한 '채널링' 현상이 특정 부위의 열전달을 강화하여 국부 고온 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "히터 제어 신호",
+   "object": "가열 소자",
+   "action": "신호 강도 변화를 가열 전력 변화로 변환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "가열 전력(W)",
+   "problem_link": "제어 신호 응답 속도가 느리면 히터 출력 변화 지연",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R17",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R35/ENV-S1-R33: 제어 신호의 PWM 주파수가 히터 열 시상수보다 훨씬 높으면 히터 표면 온도는 PWM 비율에 거의 비례하여 변한다. 반대로 주파수가 낮으면(예: 1초 주기의 on/off) 히터의 열 관성으로 인해 PWM 신호 변화에 약 수초 지연"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "가열 소자",
+   "object": "자켓 열매체",
+   "action": "열 소자 표면에서 열매체로 대류 열전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "열매체 온도(°C)",
+   "problem_link": "열 흐름 변화의 응답 지연으로 인한 온도 제어 불안정",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "자켓 열매체",
+   "object": "반응기 자켓",
+   "action": "자켓 벽과의 접촉을 통한 대류 열전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응기 벽 온도(°C)",
+   "problem_link": "불균일한 열유속 분포로 인한 벽 국부 고온 발생",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R15"
+   ],
+   "physics_basis": [
+    "[열전달][조건부] ENV-S1-R30/ENV-S1-R34: 자켓 채널이 단순 구조(입구에서 출구로의 일직선 또는 기본 나선형)일 때, 입구에서의 유동 불균형으로 인해 일부 채널의 유속이 높고 다른 채널의 유속이 낮은 '채널링(channeling)' 현상 발생. 높은 유속 채널에서는 대류계수 증가로 열전달 강화(Nusselt~Re^n, n=0.5~0.8), 저유속 채널에서는 열전달 약화"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "히터 제어 신호",
+   "object": "자켓 열매체",
+   "action": "제어 신호 응답 지연으로 인한 온도 제어 부정확",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "자켓 열매체 온도 제어 정밀도(°C)",
+   "problem_link": "제어 신호의 응답이 느리면 열매체 온도 변화에 뒤따라 온도 오버슈트 유발",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R30",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R35/ENV-S1-R33: 동일 제어 주기 내 히터 평균 출력은 PWM 비율×최대 전력으로 결정된다. 제어 신호 응답 속도가 느리면 출력 변화의 시간 단계가 커져, 목표 온도 근처에서 ±2~5°C 진동 가능"
+   ]
+  },
+  {
+   "function_id": "S2-F5",
+   "subject": "자켓 열매체",
+   "object": "반응기 자켓",
+   "action": "불균일한 유동으로 인한 비균등 열전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "반응기 자켓 국부 온도(°C)",
+   "problem_link": "자켓 내 유동 불균일로 인한 벽 국부 고온 발생으로 인접 액체 급속 가열",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R34",
+    "ENV-S1-R15"
+   ],
+   "physics_basis": [
+    "[열전달][조건부] ENV-S1-R30/ENV-S1-R34: 자켓 채널이 단순 구조일 때, 입구에서의 유동 불균형으로 인해 일부 채널의 유속이 높고 다른 채널의 유속이 낮은 '채널링(channeling)' 현상 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

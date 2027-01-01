@@ -1,0 +1,16 @@
+﻿order_id,stage,helper,submitted_at,outcome,answer_chars,parse,repair,confirmed_by
+Q1~oqj92,문제 재정의,sub-1,2027-01-01T10:21:20.573Z,accepted,1121,strict,,reply
+Q1~2ln0r,읽는 사람이 찾을 것,sub-1,2027-01-01T10:21:41.995Z,accepted,3706,strict,,reply
+S-P1~1rh3t,자원과 범위 분석,sub-1,2027-01-01T10:22:14.569Z,accepted,8341,strict,,reply
+S-P2~q27kb,자원과 범위 분석,sub-1,2027-01-01T10:22:50.132Z,accepted,9084,strict,,reply
+S-P3~1r3j6,자원과 범위 분석,sub-1,2027-01-01T10:23:30.799Z,accepted,9697,repaired,outside,reply
+scopes6~2kffr,분석할 범위 고르기,sub-1,2027-01-01T10:23:35.989Z,accepted,47,strict,,reply
+S1~1tt49,문제 확장 분석,sub-1,2027-01-01T10:23:58.405Z,accepted,4551,strict,,reply
+S8~1dbew,문제 확장 분석,sub-1,2027-01-01T10:24:14.970Z,accepted,3038,strict,,reply
+S14~5gcqt,문제 확장 분석,sub-1,2027-01-01T10:24:31.339Z,accepted,2957,strict,,reply
+S4~1b626,문제 확장 분석,sub-1,2027-01-01T10:24:55.108Z,accepted,4566,strict,,reply
+S6~hsknk,문제 확장 분석,sub-1,2027-01-01T10:25:15.219Z,accepted,3984,strict,,reply
+S7~2lqhn,문제 확장 분석,sub-1,2027-01-01T10:25:34.450Z,accepted,3714,strict,,reply
+S12~kpsab,문제 확장 분석,sub-1,2027-01-01T10:25:53.002Z,accepted,3591,strict,,reply
+S15~2h9ta,문제 확장 분석,sub-1,2027-01-01T10:26:08.678Z,accepted,2596,strict,,reply
+S19~10y9p,문제 확장 분석,sub-1,2027-01-01T10:26:23.111Z,accepted,2630,strict,,reply

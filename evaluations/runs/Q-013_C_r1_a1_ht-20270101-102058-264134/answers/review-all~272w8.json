@@ -1,0 +1,319 @@
+{
+ "families": [
+  {
+   "principle": "상태별 GPS 수신 주기 동적 조절",
+   "lead": "E1",
+   "same": [
+    "E2",
+    "E3",
+    "E42",
+    "E43",
+    "E47",
+    "E49"
+   ],
+   "options": [
+    "E77",
+    "E78",
+    "E79",
+    "E80",
+    "E81"
+   ]
+  },
+  {
+   "principle": "탐퍼 센서 모니터링 주파수 동적 조절",
+   "lead": "E4",
+   "same": [
+    "E5"
+   ],
+   "options": []
+  },
+  {
+   "principle": "무선 모듈 저전력 대기/활성 상태 동적 전환",
+   "lead": "E6",
+   "same": [
+    "E46"
+   ],
+   "options": []
+  },
+  {
+   "principle": "GPS 신호 처리 알고리즘 복잡도 동적 조절",
+   "lead": "E7",
+   "same": [
+    "E8"
+   ],
+   "options": []
+  },
+  {
+   "principle": "여러 GPS 측정값 필터링 및 융합",
+   "lead": "E9",
+   "same": [
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14"
+   ],
+   "options": []
+  },
+  {
+   "principle": "GPS 칩 저전력 모드(Warm/Hot start) 활용",
+   "lead": "E15",
+   "same": [
+    "E16",
+    "E17",
+    "E44"
+   ],
+   "options": []
+  },
+  {
+   "principle": "MCU 주기적 깨우기 후 센서 스캔",
+   "lead": "E18",
+   "same": [
+    "E19"
+   ],
+   "options": []
+  },
+  {
+   "principle": "저전력 센서로 비정상 운동 감지 후 GPS 활성화",
+   "lead": "E20",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "로컬 알람 연속 동작을 저전력 펄스 신호로 변경",
+   "lead": "E21",
+   "same": [
+    "E22",
+    "E23"
+   ],
+   "options": []
+  },
+  {
+   "principle": "배터리 용량 모니터링 기반 동작 모드 조절",
+   "lead": "E24",
+   "same": [
+    "E25",
+    "E26"
+   ],
+   "options": []
+  },
+  {
+   "principle": "도난 신호를 다중 채널(BLE+LTE)로 병렬 송신",
+   "lead": "E27",
+   "same": [],
+   "options": [
+    "E28"
+   ]
+  },
+  {
+   "principle": "복잡한 알고리즘을 모듈로 분할하여 순차 또는 배치 처리",
+   "lead": "E29",
+   "same": [
+    "E30"
+   ],
+   "options": []
+  },
+  {
+   "principle": "야간 저부하 시간에 AGPS 에피메리스 자동 갱신 캐싱",
+   "lead": "E32",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "프로토콜 수준 절전 스케줄링으로 주기 자동 조절",
+   "lead": "E33",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "GPS 연속 수신을 저전력 네트워크 기반 위치 추적으로 대체",
+   "lead": "E34",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "하드웨어 전력 관리 회로를 소프트웨어로 대체",
+   "lead": "E35",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기본 설정과 선택적 업그레이드 옵션 병행 설계",
+   "lead": "E36",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "모바일 앱을 주기적 깨우기 구조로 변경",
+   "lead": "E37",
+   "same": [
+    "E38"
+   ],
+   "options": []
+  },
+  {
+   "principle": "탐퍼 센서를 MCU 인터럽트 핀에 직접 연결",
+   "lead": "E39",
+   "same": [
+    "E41"
+   ],
+   "options": []
+  },
+  {
+   "principle": "침입 신호 수신 후 복잡 로직을 서버로 오프로드",
+   "lead": "E40",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기계 부품을 부위별 재료 차별화로 설계",
+   "lead": "E50",
+   "same": [
+    "E51",
+    "E52",
+    "E53",
+    "E54",
+    "E55",
+    "E56",
+    "E57",
+    "E58",
+    "E59",
+    "E60"
+   ],
+   "options": []
+  },
+  {
+   "principle": "기계부와 전자부를 물리적으로 분리하여 최적 재료 선택",
+   "lead": "E61",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "탐퍼 센서 신호를 초기 감지와 확인 신호의 이중 단계로 검증",
+   "lead": "E62",
+   "same": [
+    "E63",
+    "E64"
+   ],
+   "options": []
+  },
+  {
+   "principle": "도난 신호를 우선순위 큐에서 우선순위 높게 라우팅",
+   "lead": "E65",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "모바일 앱 폴링을 제거하고 저전력 백그라운드 모니터링 구조로 변경",
+   "lead": "E66",
+   "same": [
+    "E67",
+    "E68",
+    "E69"
+   ],
+   "options": []
+  },
+  {
+   "principle": "GPS 신호 품질 정보를 수신 및 필터링하여 칼만 필터 적용",
+   "lead": "E70",
+   "same": [
+    "E71",
+    "E72",
+    "E73",
+    "E74",
+    "E75",
+    "E76"
+   ],
+   "options": []
+  },
+  {
+   "principle": "탐퍼 신호 필터링 차수를 동적으로 제어",
+   "lead": "E82",
+   "same": [],
+   "options": [
+    "E83"
+   ]
+  },
+  {
+   "principle": "펄스 신호 생성을 독립 함수/타이머로 구현",
+   "lead": "E84",
+   "same": [
+    "E85",
+    "E86",
+    "E87"
+   ],
+   "options": []
+  },
+  {
+   "principle": "푸시 알림 기본 채널에 SMS/이메일 백업 채널 추가",
+   "lead": "E88",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "모바일 앱의 기본 알림에 서버 GPS 기반 백업 알림 추가",
+   "lead": "E89",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "태양전지 또는 압전 소자로 환경 에너지 수확",
+   "lead": "E90",
+   "same": [
+    "E91"
+   ],
+   "options": []
+  },
+  {
+   "principle": "강재 부분의 단면적 최소화를 위한 부품 선택 및 원가 최적화",
+   "lead": "E92",
+   "same": [
+    "E93",
+    "E94",
+    "E95",
+    "E96",
+    "E97",
+    "E45"
+   ],
+   "options": []
+  },
+  {
+   "principle": "GPS 신호 약한 환경에서 마지막 주차 위치 저장 또는 CID 기반 추정",
+   "lead": "E98",
+   "same": [],
+   "options": [
+    "E99"
+   ]
+  },
+  {
+   "principle": "주차 상태를 가속도/진동 센서로 자동 감지",
+   "lead": "E100",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "음향 알람에 진동 모터를 결합",
+   "lead": "E101",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "GPS와 배터리 사이에 에너지 저장 및 최적화 회로 도입",
+   "lead": "E102",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기계 잠금부를 단면적 계산으로 강도 달성",
+   "lead": "E103",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기계 케이싱을 모듈형 설계로 부품 선택 조정",
+   "lead": "E104",
+   "same": [],
+   "options": []
+  }
+ ]
+}

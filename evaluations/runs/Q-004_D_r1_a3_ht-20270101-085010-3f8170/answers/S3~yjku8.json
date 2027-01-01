@@ -1,0 +1,125 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "엔진 동력 300마력을 생산하여 파워시프트 변속기에 공급",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "엔진 동력을 로터리와 주행 시스템에 기계식 고정 비율(70-80% / 20-30%)로 분배",
+   "resource_basis": []
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "엔진 동력의 70-80%를 소비하여 경운 작업 수행, 부하 변동(±25%) 발생",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "주행 시스템",
+   "type": "PRODUCT",
+   "role": "파워시프트 변속기로부터 할당된 동력으로 트랙터 주행",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진",
+   "object": "파워시프트 변속기",
+   "effect": "USEFUL",
+   "note": "엔진이 300마력을 파워시프트 변속기에 공급하여 로터리와 주행에 동력 분배 가능"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "effect": "USEFUL",
+   "note": "파워시프트 변속기가 엔진 동력의 70-80%를 로터리에 할당하여 경운 작업 수행"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "주행 시스템",
+   "effect": "USEFUL",
+   "note": "파워시프트 변속기가 엔진 동력의 20-30%를 주행 시스템에 할당하여 주행 가능"
+  },
+  {
+   "subject": "로터리",
+   "object": "주행 시스템",
+   "effect": "HARMFUL",
+   "note": "로터리 부하 변동(±25%)이 필요 동력 변동을 초래하고, 파워시프트 변속기의 고정 분배 구조로 인해 주행 동력 부족 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "엔진",
+   "object": "파워시프트 변속기",
+   "action": "동력 300마력 공급",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "공급 동력량",
+   "problem_link": "동력 부족의 근원",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "action": "엔진 동력의 70-80%를 로터리에 할당",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "할당 비율 및 절대값",
+   "problem_link": "고정된 분배 비율이 부하 변동 대응을 제한",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "파워시프트 변속기",
+   "object": "주행 시스템",
+   "action": "엔진 동력의 20-30%를 주행 시스템에 할당",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "할당 비율 및 절대값",
+   "problem_link": "로터리 부하 변동 시 주행 동력 부족",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "로터리",
+   "object": "주행 시스템",
+   "action": "부하 변동(±25%)으로 필요 동력 변동 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "주행 속도 안정성",
+   "problem_link": "부하 변동으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,270 @@
+{
+ "condition": "B",
+ "depth_2_off": {
+  "required": false,
+  "depth_2_resources": 41,
+  "deeper_or_missing_depth": 0,
+  "resources_deeper_than_1": 41,
+  "scopes_citing_depth_2_resource": 12,
+  "problems": [],
+  "verdict": "not applicable"
+ },
+ "one_local_problem_per_scope": {
+  "required": true,
+  "scopes_analysed": 6,
+  "missing_scopes": [],
+  "scopes_with_more_than_one": 0,
+  "which": {},
+  "original_pairs": {
+   "S1": 1,
+   "S10": 1,
+   "S2": 1,
+   "S4": 1,
+   "S6": 1,
+   "S8": 1
+  },
+  "added_pairs": [],
+  "orders_spent_on_added_pairs": 0,
+  "orders_on_added_pairs": [],
+  "problems": [],
+  "verdict": "pass"
+ },
+ "helper_tools": {
+  "allowed": [
+   "mcp__hypertriz__triz_lookup",
+   "mcp__hypertriz__triz_next",
+   "mcp__hypertriz__triz_search_effects",
+   "mcp__hypertriz__triz_status",
+   "mcp__hypertriz__triz_submit"
+  ],
+  "outside_allowed": {},
+  "verdict": "pass"
+ },
+ "input": {
+  "input_code_matches_question": true,
+  "question_identical": true,
+  "constraints_expected": false,
+  "constraints_identical": true,
+  "verdict": "pass"
+ },
+ "settings": {
+  "problems": [],
+  "verdict": "pass"
+ },
+ "models": {
+  "lead_models": [
+   "claude-haiku-4-5-20251001"
+  ],
+  "registered_replay_agent": "triz-replay-q001-b2",
+  "helpers": [
+   {
+    "name": "sub-1",
+    "agent_type": "triz-replay-q001-b2",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "replay",
+    "accepted_inside_list": 11,
+    "identical_to_list": 8,
+    "accepted_outside_list": 0
+   }
+  ],
+  "problems": [],
+  "verdict": "pass"
+ },
+ "completion": {
+  "server_completion_response": false,
+  "closing_line": null,
+  "orders_not_settled": {
+   "S1-PC1~1964n": "not_answered",
+   "S1-TC1~1260b": "not_answered",
+   "S10-PC1~2qzlz": "not_answered",
+   "S10-TC1~1qhlk": "not_answered",
+   "S10~2qlit": "not_answered",
+   "S1~3hts3": "not_answered",
+   "S2-PC1~21p8j": "not_answered",
+   "S2-TC1~19why": "not_answered",
+   "S4-PC1~14fp0": "not_answered",
+   "S4-TC1~2dwwo": "not_answered",
+   "S8-PC1~rzm3l": "not_answered",
+   "S8-TC1~2poi0": "not_answered"
+  },
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": false,
+  "why_not": [
+   "no completion response from the server",
+   "12 orders not settled"
+  ],
+  "verdict": "violation"
+ },
+ "replay": {
+  "source_run": "ht-20270101-083229-80c640",
+  "source_condition": "A",
+  "kind": "analysis",
+  "question": "Q-001",
+  "stages": [
+   "문제 재정의",
+   "문제 확장 분석",
+   "분석할 범위 고르기",
+   "읽는 사람이 찾을 것",
+   "자원과 범위 분석"
+  ],
+  "entries": [
+   {
+    "stage": "문제 재정의",
+    "label": "Q1",
+    "order_ids": [
+     "Q1~266iw"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "읽는 사람이 찾을 것",
+    "label": "Q1",
+    "order_ids": [
+     "Q1~d6i9k"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "자원과 범위 분석",
+    "label": "S-P1",
+    "order_ids": [
+     "S-P1~e88l3"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "자원과 범위 분석",
+    "label": "S-P2",
+    "order_ids": [
+     "S-P2~l2ze3"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "분석할 범위 고르기",
+    "label": "scopes4",
+    "order_ids": [
+     "scopes4~1idhh"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S1",
+    "order_ids": [
+     "S1~2n86d"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S10",
+    "order_ids": [
+     "S10~4q0ek"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S2",
+    "order_ids": [
+     "S2~1ir2n"
+    ],
+    "identical": false,
+    "parse": [
+     "strict"
+    ],
+    "reason": "content differs",
+    "difference": {
+     "fields": [
+      "added_constraints",
+      "added_physics",
+      "added_resources",
+      "local_problems",
+      "resource_mappings"
+     ],
+     "listed_local_problems_kept": false,
+     "local_problems": "1 listed, 1 submitted"
+    }
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S4",
+    "order_ids": [
+     "S4~emibr"
+    ],
+    "identical": false,
+    "parse": [
+     "strict"
+    ],
+    "reason": "content differs",
+    "difference": {
+     "fields": [
+      "added_constraints",
+      "local_problems"
+     ],
+     "listed_local_problems_kept": false,
+     "local_problems": "1 listed, 1 submitted"
+    }
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S6",
+    "order_ids": [
+     "S6~1ct42"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "문제 확장 분석",
+    "label": "S8",
+    "order_ids": [
+     "S8~9lbxo"
+    ],
+    "identical": false,
+    "parse": [
+     "strict"
+    ],
+    "reason": "content differs",
+    "difference": {
+     "fields": [
+      "local_problems"
+     ],
+     "listed_local_problems_kept": false,
+     "local_problems": "1 listed, 1 submitted"
+    }
+   }
+  ],
+  "identical": 8,
+  "compared": 11,
+  "orders_of_replayed_stages_outside_list": [],
+  "verdict": "violation"
+ }
+}

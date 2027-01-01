@@ -1,0 +1,294 @@
+{
+ "families": [
+  {
+   "principle": "제어 부품 응답 속도 단축",
+   "lead": "E1",
+   "same": [
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8"
+   ],
+   "options": [
+    "E9"
+   ]
+  },
+  {
+   "principle": "냉각으로 온도·점도 안정화",
+   "lead": "E11",
+   "same": [
+    "E10",
+    "E12",
+    "E13",
+    "E14"
+   ],
+   "options": [
+    "E15",
+    "E16",
+    "E109"
+   ]
+  },
+  {
+   "principle": "특수 윤활유로 점도 특성 개선",
+   "lead": "E17",
+   "same": [
+    "E18",
+    "E19"
+   ],
+   "options": []
+  },
+  {
+   "principle": "제어 특성 단계별·속도별 차등화",
+   "lead": "E20",
+   "same": [
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33"
+   ],
+   "options": []
+  },
+  {
+   "principle": "전자식 신호 지연 우회·기계식 유압식 파일럿 피드백",
+   "lead": "E34",
+   "same": [
+    "E35",
+    "E36",
+    "E37"
+   ],
+   "options": []
+  },
+  {
+   "principle": "두 세트 클러치에 다른 역할 할당",
+   "lead": "E38",
+   "same": [
+    "E39"
+   ],
+   "options": [
+    "E40"
+   ]
+  },
+  {
+   "principle": "토양 저항 피드백 깊이 자동 조절",
+   "lead": "E41",
+   "same": [
+    "E42",
+    "E44",
+    "E45"
+   ],
+   "options": [
+    "E43",
+    "E113"
+   ]
+  },
+  {
+   "principle": "물리적 구조 형상 코팅 개선",
+   "lead": "E46",
+   "same": [
+    "E47",
+    "E48",
+    "E49",
+    "E50",
+    "E51"
+   ],
+   "options": []
+  },
+  {
+   "principle": "토크 제한 또는 완충 기구",
+   "lead": "E52",
+   "same": [
+    "E53",
+    "E54",
+    "E55"
+   ],
+   "options": []
+  },
+  {
+   "principle": "협력 제어 신호 교환·변속기 엔진 양방향",
+   "lead": "E56",
+   "same": [
+    "E57",
+    "E58",
+    "E59",
+    "E60",
+    "E61",
+    "E62",
+    "E63",
+    "E64"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 변동 예측·선제 신호 준비",
+   "lead": "E65",
+   "same": [
+    "E66",
+    "E67",
+    "E68",
+    "E69",
+    "E70",
+    "E71"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 감지 개선·신호 필터링",
+   "lead": "E72",
+   "same": [
+    "E73",
+    "E74",
+    "E75",
+    "E76"
+   ],
+   "options": []
+  },
+  {
+   "principle": "부하 급증 시 선택적 냉각으로 점도 즉시 증가",
+   "lead": "E77",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "고급 제어 구조·머신러닝 기반 알고리즘",
+   "lead": "E78",
+   "same": [
+    "E79",
+    "E80",
+    "E81",
+    "E82"
+   ],
+   "options": []
+  },
+  {
+   "principle": "성능 용량 물리적 강화",
+   "lead": "E83",
+   "same": [
+    "E84",
+    "E85"
+   ],
+   "options": [
+    "E86",
+    "E87"
+   ]
+  },
+  {
+   "principle": "부하 급증 시 즉시 동력 보조",
+   "lead": "E88",
+   "same": [
+    "E106"
+   ],
+   "options": [
+    "E89"
+   ]
+  },
+  {
+   "principle": "응답 속도 리듬 최적화",
+   "lead": "E90",
+   "same": [
+    "E91"
+   ],
+   "options": []
+  },
+  {
+   "principle": "온도 또는 부하에 자동 반응하는 구조",
+   "lead": "E92",
+   "same": [
+    "E93",
+    "E94"
+   ],
+   "options": []
+  },
+  {
+   "principle": "연료 제어 흡입 공기 특성 개선",
+   "lead": "E95",
+   "same": [
+    "E96"
+   ],
+   "options": []
+  },
+  {
+   "principle": "자동 기어 선택",
+   "lead": "E97",
+   "same": [],
+   "options": [
+    "E98"
+   ]
+  },
+  {
+   "principle": "선제적 부하 감지",
+   "lead": "E99",
+   "same": [
+    "E100"
+   ],
+   "options": []
+  },
+  {
+   "principle": "선제적 RPM 유압 조정",
+   "lead": "E101",
+   "same": [
+    "E102"
+   ],
+   "options": []
+  },
+  {
+   "principle": "2단 습식 클러치 또는 보조 클러치",
+   "lead": "E103",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "펌프 유량 분기로 부스터 에너지",
+   "lead": "E104",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "다단 완충 구조",
+   "lead": "E105",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "변속 단계별 RPM 제어",
+   "lead": "E107",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "진동 기술",
+   "lead": "E108",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "부하 기반 자동 저단 변속",
+   "lead": "E110",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "윤활유 점도 동적 조절",
+   "lead": "E111",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "엔진 RPM 피드백 제어",
+   "lead": "E112",
+   "same": [],
+   "options": []
+  }
+ ]
+}

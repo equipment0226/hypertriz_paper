@@ -1,0 +1,153 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "거칠기가 측정되고 제어되는 대상",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "거칠기 측정 센서",
+   "type": "TOOL",
+   "role": "롤 표면의 거칠기를 실시간으로 측정",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][센싱][추론] 거칠기 자동 측정 센서"
+   ]
+  },
+  {
+   "name": "신호 처리·필터링 시스템",
+   "type": "TOOL",
+   "role": "센서 신호의 노이즈를 제거하고 안정적인 판정 신호 생성",
+   "resource_basis": [
+    "[ENV-S1-R46][센싱][추론] 거칠기 자동 측정 센서의 신호 처리"
+   ]
+  },
+  {
+   "name": "제어 신호 생성 시스템",
+   "type": "TOOL",
+   "role": "목표 거칠기 도달 판정 시 중단 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "연마 모터",
+   "type": "TOOL",
+   "role": "제어 신호에 응답하여 연마 중단",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "거칠기 측정 센서",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "거칠기 목표값 도달을 정확하게 감지하여 연마 종료 기준 제공"
+  },
+  {
+   "subject": "신호 처리·필터링 시스템",
+   "object": "거칠기 측정 센서",
+   "effect": "MIXED",
+   "note": "노이즈 제거는 필요하지만 신호 지연으로 인한 과도 연마 위험 초래"
+  },
+  {
+   "subject": "제어 신호 생성 시스템",
+   "object": "연마 모터",
+   "effect": "USEFUL",
+   "note": "목표값 도달 시 중단 신호로 과도 연마 방지"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "거칠기 측정 센서",
+   "object": "롤 표면",
+   "action": "표면 거칠기를 실시간 측정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "거칠기 측정값(Ra)",
+   "problem_link": "작업자 육안 판단에 의존하여 종료 시점 판단의 일관성 부족 및 판단 오류 가능성",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[표면 측정][필연] Ra 값 = 프로필의 산술 평균 거칠기(기준 Ra ≤ 0.6 μm)"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "신호 처리·필터링 시스템",
+   "object": "거칠기 측정 센서",
+   "action": "센서 신호의 노이즈 제거 및 안정화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 안정성",
+   "problem_link": "연마 공정 중 진동·열·부스러기로 인한 신호 노이즈 필터링",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[신호 처리][조건부] 센서 신호 = 실제 거칠기 + 노이즈(ε); 필터링 차수 증가→노이즈 제거↑ 응답 시간↑"
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "신호 처리·필터링 시스템",
+   "object": "롤 표면",
+   "action": "신호 처리 지연으로 인한 과도 연마 위험",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "과도 제거 깊이",
+   "problem_link": "신호 지연으로 인한 목표값 도달 후 추가 연마 진행",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[신호 처리][조건부] 총 지연 시간(수 ms~수십 ms) 동안 연마 계속되어 추가 재료 제거"
+   ]
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "제어 신호 생성 시스템",
+   "object": "연마 모터",
+   "action": "목표 거칠기 도달 시 중단 신호 생성 및 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "종료 신호 타이밍",
+   "problem_link": "목표값(Ra ≤ 0.6 μm) 도달 시 연마 자동 중단 및 과도 연마 방지",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[피드백 제어][필연] 센서 신호 획득→신호 처리→제어 신호 생성→모터 응답 총 지연 존재"
+   ]
+  },
+  {
+   "function_id": "S7-F5",
+   "subject": "연마 모터",
+   "object": "롤 표면",
+   "action": "제어 신호에 응답하여 연마 중단",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "연마 중단 타이밍",
+   "problem_link": "목표 거칠기 도달 후 즉시 연마 중단으로 과도 제거 방지",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

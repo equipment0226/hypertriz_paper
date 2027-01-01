@@ -1,0 +1,15 @@
+{
+ "pc_id": "S8-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "reason": "곡관의 외벽(고속 입자가 충돌하는 high-impact zone)과 내벽(저속 구간인 low-impact zone)을 공간적으로 분리하여, 외벽에는 두꺼운 코팅을 적용하여 침식을 방지하고, 내벽에는 얇은 코팅만 적용하여 비용을 절감함으로써 침식 최소화와 경제성을 함께 달성한다."
+  }
+ ]
+}

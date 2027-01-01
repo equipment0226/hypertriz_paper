@@ -1,0 +1,109 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "제한된 설계 강성 내에서 부품에 기본 클램핑 강성 제공",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "불규칙 부품",
+   "type": "PRODUCT",
+   "role": "고정되어 절삭 중 변형을 방지해야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][재료역학][추론] 불규칙한 3D 부품 형상과 기존 고정구 계면의 접촉 특성(점 또는 선 접촉, 국소 응력 집중)"
+   ]
+  },
+  {
+   "name": "고정 기술 선택",
+   "type": "TOOL",
+   "role": "부품 형상별로 기존 범용 고정구의 기하학적 한계를 보완하여 접촉 면적 확대 및 응력 분산",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "[ENV-S1-R5][공정공학][추론] 상변화식 기술은 접촉 면적 확대, 자성 기술은 빠른 설정, 접착식 기술은 최대 면적 확보로, 부품 형상별 최적 기술 선택 시 기존 범용 고정구의 기하학적 한계를 부분 보완할 수 있다"
+   ]
+  },
+  {
+   "name": "5052 알루미늄",
+   "type": "PRODUCT",
+   "role": "낮은 강성으로 인해 국소 응력 집중에 민감한 부품 재료 특성",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][재료학][필연] 5052 알루미늄의 항복응력 한계(약 170-200 MPa, 인장) 및 절삭 중 누적 변형 위험"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구",
+   "object": "불규칙 부품",
+   "effect": "MIXED",
+   "note": "필요한 기본 클램핑 강성을 제공하지만 기하학적 부정합으로 인한 국소 응력 집중과 변형 위험을 동시에 발생시킨다"
+  },
+  {
+   "subject": "고정 기술 선택",
+   "object": "불규칙 부품",
+   "effect": "USEFUL",
+   "note": "기존 범용 고정구만으로는 부족한 클램핑 강성을 보완하여 국소 응력을 분산시킬 수 있다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "기존 범용 고정구",
+   "object": "불규칙 부품",
+   "action": "제약된 설계 강성 범위 내에서 기본 클램핑 강성 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "클램핑 강성 및 부품 변형 억제",
+   "problem_link": "기존 범용 고정구의 설계 한계로 인한 클램핑 응력 부족",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "고정 기술 선택",
+   "object": "불규칙 부품",
+   "action": "부품 형상별 최적 고정 기술 적용으로 클램핑 강성 확대",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "접촉 면적 및 응력 분산",
+   "problem_link": "기존 범용 고정구의 기하학적 한계 보완으로 모든 부품의 동등한 안정성 확보",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[공정공학][추론] ENV-S1-R5/ENV-S1-R14: 상변화식 기술은 접촉 면적 확대, 자성 기술은 빠른 설정, 접착식 기술은 최대 면적 확보로, 부품 형상별 최적 기술 선택 시 기존 범용 고정구의 기하학적 한계를 부분 보완할 수 있다"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "기존 범용 고정구",
+   "object": "불규칙 부품",
+   "action": "기하학적 부정합으로 인한 국소 응력 집중",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국소 응력 집중 및 부품 변형",
+   "problem_link": "불규칙한 부품 형상과 고정구 계면의 점·선 접촉으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[응력분포][필연] ENV-S1-R14: 부품 형상이 불규칙할수록 고정 계면의 접촉이 점/선으로 제한되고, 동일한 클램핑력에도 접촉 응력이 국소 집중된다; 부품 변형량이 형상마다 불규칙해진다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,95 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "불규칙 형상의 박벽 부품으로서 고정 및 기하 분석의 대상",
+   "resource_basis": [
+    "ENV-S1-R32",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "제한된 옵션(바이스, 조)으로 부품을 고정하는 도구",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "부품 설계 정보",
+   "type": "TOOL",
+   "role": "부품의 기하학적 특성을 기술하는 정보",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "필요한 고정 기능과 기하학적 부정합으로 인한 국소 응력 집중이 함께 발생"
+  },
+  {
+   "subject": "부품 설계 정보",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "부품의 기하학적 특성을 파악하기 위한 기초 정보 제공"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "action": "고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "고정 안정성",
+   "problem_link": "기존 고정구의 제한된 옵션으로 인한 부품별 고정 방식 요구 부족",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R32"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-IFR1-F2",
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "action": "국소 응력 집중 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국소 응력 수준",
+   "problem_link": "불규칙 부품 형상과 고정구의 기하학적 부정합으로 인한 국소 응력 집중",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R32",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-IFR1-F3",
+   "subject": "부품 설계 정보",
+   "object": "부품",
+   "action": "기하 특성 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기하 특성 인식도",
+   "problem_link": "부품별 최적 고정 방식 선택을 위한 기하 특성 파악 필요",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

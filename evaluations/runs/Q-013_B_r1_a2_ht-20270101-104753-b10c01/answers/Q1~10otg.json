@@ -1,0 +1,235 @@
+{
+ "parts": [
+  {
+   "child_id": "S11-U1-C1",
+   "has": [
+    "배터리 SOC 추정 및 동적 GPS 주기 조정",
+    "가속도계 활동 감지로 이동/정지 판정",
+    "RTC로 시간대 판정 및 야간 모드",
+    "3단계 GPS 주기 제어 (기본/외출/긴급)",
+    "칼만 필터로 주기 간 위치 추정",
+    "부품 원가 최적화 RM60-70"
+   ]
+  },
+  {
+   "child_id": "S7-U2-C1",
+   "has": [
+    "Butterworth 저/고주파 필터",
+    "기준 노이즈 기반 동적 임계값 설정",
+    "0.5초 윈도우 필터로 거짓 경보 방지",
+    "초기 교정 및 기준 노이즈 RMS 측정",
+    "주기적 백그라운드 갱신",
+    "계절별 교정값 저장 및 선택"
+   ]
+  },
+  {
+   "child_id": "S6-U1-C1",
+   "has": [
+    "탐퍼 센서 항상 활성 저전력 모니터링",
+    "Priority 0 로컬 경보 핸들러 즉시 실행",
+    "GPIO 신호로 스피커 200-400Hz 또는 진동 모터 2초 지속",
+    "Priority 3-4 GPS/서버 백그라운드 태스크 비동기",
+    "네트워크 두절 시 플래시 메모리 로컬 저장",
+    "도난 감지 시각 타임스탐프 기록"
+   ]
+  },
+  {
+   "child_id": "S11-U4-C1",
+   "has": [
+    "알루미늘 6061-T6 합금 주 재료",
+    "3D FEA 격자 구조 절단 저항 구간 최적화",
+    "CNC 밀링 또는 다이캐스팅 제조",
+    "알루마이트 코팅 25-50 마이크론",
+    "기술 부품 탈착식 부착 설계",
+    "부품 원가 RM130-200 내 수렴"
+   ]
+  },
+  {
+   "child_id": "S6-U2-C1",
+   "has": [
+    "MCU 로컬 저장소 순환 버퍼 17B/이벤트",
+    "네트워크 상태 30초 주기 ping 감시",
+    "REST API POST로 일괄 동기화",
+    "exponential backoff 5회 재시도",
+    "CRC32 unique_id 중복 제거",
+    "타임스탐프 NTP 동기화 ±60초 임계값"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "MCU 슬립 모드 1-5μA 저전력",
+    "모션 센서 항상 활성 거짓 경보 <1%",
+    "BLE 30초 주기 5-10초 연결",
+    "GPS 도난 감지 후 선택적 활성화",
+    "스마트폰 WiFi/셀룰러 삼각측량",
+    "클라우드 위치 저장소 타임스탐프별 기록"
+   ]
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S11-U1-C2",
+   "closest": "S11-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U1-C3",
+   "closest": "S11-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U1-C4",
+   "closest": "S11-U1-C1",
+   "verdict": "stay",
+   "difference": "GPS 신호 강도 기반 주기 최적화로 강도 악화 구간 주기 연장"
+  },
+  {
+   "child_id": "S11-U1-C5",
+   "closest": "S11-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C2",
+   "closest": "S7-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C3",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "신호 강도별 알고리즘 복잡도 단계적 조절로 계산량 최소화"
+  },
+  {
+   "child_id": "S7-U2-C4",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "신뢰도 점수 기반 판정으로 단계별 확신도 제공"
+  },
+  {
+   "child_id": "S7-U2-C5",
+   "closest": "S7-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C6",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "배치 처리로 버퍼 기반 일괄 분석 시 계산 효율 향상"
+  },
+  {
+   "child_id": "S7-U2-C7",
+   "closest": "S7-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C2",
+   "closest": "S6-U1-C1",
+   "verdict": "stay",
+   "difference": "공진 주파수 동적 변경으로 특정 도난 신도 증폭"
+  },
+  {
+   "child_id": "S6-U1-C3",
+   "closest": "S6-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C4",
+   "closest": "S6-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C5",
+   "closest": "S6-U1-C1",
+   "verdict": "stay",
+   "difference": "도난 강도 누적에 따른 경보 강화로 심각도 단계 구분"
+  },
+  {
+   "child_id": "S6-U1-C6",
+   "closest": "S6-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U4-C2",
+   "closest": "S11-U4-C1",
+   "verdict": "move",
+   "difference": "기계식 강도 부품과 IoT 모듈 분리로 제조 복잡도 감소"
+  },
+  {
+   "child_id": "S11-U4-C3",
+   "closest": "S11-U4-C1",
+   "verdict": "stay",
+   "difference": "프로토타입 단계에서 3D 프린팅 용 알루미늄/수지 하이브리드로 개발 속도 향상"
+  },
+  {
+   "child_id": "S11-U4-C4",
+   "closest": "S11-U4-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S11-U4-C5",
+   "closest": "S11-U4-C1",
+   "verdict": "stay",
+   "difference": "GFRP 동등 강도에 50% 무게 감소로 알루미늘 대비 강도/무게 절충 개선"
+  },
+  {
+   "child_id": "S6-U2-C2",
+   "closest": "S6-U2-C1",
+   "verdict": "stay",
+   "difference": "이중 전송 구조로 단일 채널 실패 시 신뢰도 향상"
+  },
+  {
+   "child_id": "S6-U2-C3",
+   "closest": "S6-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U2-C4",
+   "closest": "S6-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "LTE-M/NB-IoT 저전력 셀룰러로 GPS 부재 환경 삼각측량 강화"
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C4",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "외부 BLE 비콘 네트워크 인프라 활용으로 기기 배터리 부담 감소"
+  },
+  {
+   "child_id": "S1-U1-C5",
+   "closest": "S1-U1-C1",
+   "verdict": "move",
+   "difference": "GSM 삼각측량으로 저비용 옛날 기술 활용"
+  },
+  {
+   "child_id": "S1-U1-C6",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "AGPS와 블루투스 RSSI로 GPS 초기 수렴 시간 30초 이하 단축"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "입자 피더",
+   "type": "TOOL",
+   "role": "입자 출구에서 방출하여 기류와의 초기 만남점 제공",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 부유되어 곡관으로 운반되는 대상",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R62",
+    "ENV-S1-R63"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "입자를 부유하고 곡관으로 운반하며 초기 편중 완화를 유도",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "중력",
+   "type": "SUPERSYSTEM",
+   "role": "입자에 작용하여 침강 특성 결정",
+   "resource_basis": [
+    "ENV-S1-R69"
+   ]
+  },
+  {
+   "name": "피더-곡관 상호작용 구간",
+   "type": "TOOL",
+   "role": "기류와 입자의 초기 상호작용 거리와 시간 제공",
+   "resource_basis": [
+    "[기류-입자 상호작용 거리][필연] ENV-S1-R10/R2: 피더 출구에서 곡관 입구까지의 거리 L_feed[m]와 기류 평균 속도 V_air[m/s]로부터 상호작용 시간 t_interact = L_feed / V_air은 매우 짧다(L_feed < 1m, V_air ≈ 30 m/s인 경우 t_interact < 0.03 s)"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "입자 피더",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "입자 피더의 출구 위치에서 초기 입자가 방출되며, 피더의 출구 특성에 따라 초기 분포 편중이 발생한다."
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "기류가 입자를 부유하고 운반하는 필수 기능(전체 입자 운반 용량 유지)과 불균등한 부유로 인한 초기 편중 완화 불충분이 함께 발생한다."
+  },
+  {
+   "subject": "중력",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "중력에 의한 입자 침강으로 초기 피더 출구의 편중이 곡관 입구까지 악화되어 하단부 편중이 강화된다."
+  },
+  {
+   "subject": "피더-곡관 상호작용 구간",
+   "object": "석탄 입자",
+   "effect": "NEUTRAL",
+   "note": "상호작용 거리가 짧으면 기류-입자의 난류 확산 시간이 불충분하여 초기 편중이 곡관 입구까지 유지될 가능성이 높다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "입자 피더",
+   "object": "석탄 입자",
+   "action": "피더 출구에서 초기 입자 방출",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "전체 입자 운반 용량",
+   "problem_link": "기류 공급 동안 전체 입자 운반 용량 유지",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R6",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "입자를 기류 내에 부유",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부유 특성",
+   "problem_link": "기류 공급 동안 필요한 입자 부유 유지",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R6",
+    "ENV-S1-R62",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[부유 밀도 효과][추론] ENV-S1-R28/R6/R54: 부유 밀도가 증가할수록 입자 간 상호작용 거리가 감소한다"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F3",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "난류 확산으로 입자의 초기 편중 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "초기 분포 편중 정도",
+   "problem_link": "초기 분포 편중으로 인한 곡관 입구 하단부 편중 완화(시간 부족으로 불충분)",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "[기류-입자 상호작용 거리][필연] ENV-S1-R10/R2: 피더 출구에서 곡관 입구까지의 거리 L_feed[m]와 기류 평균 속도 V_air[m/s]로부터 상호작용 시간 t_interact = L_feed / V_air은 매우 짧다(L_feed < 1m, V_air ≈ 30 m/s인 경우 t_interact < 0.03 s)"
+   ],
+   "physics_basis": [
+    "[입자 피더 초기 분포][추론] ENV-S1-R10/R27/R28/R2: 입자 피더로부터의 입자 방출 위치가 기류 단면의 특정 부위에 집중되면, 초기 단계에서 입자 분포가 편중된다"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F4",
+   "subject": "중력",
+   "object": "석탄 입자",
+   "action": "입자를 수직 방향으로 침강",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 수직 위치",
+   "problem_link": "중력 침강으로 인한 입자 하단부 편중",
+   "resource_basis": [
+    "ENV-S1-R69",
+    "ENV-S1-R6",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[입자 침강학][필연] ENV-S1-R63/R18/R44: Stokes 영역에서 침강 속도는 입자 직경의 제곱에 비례한다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

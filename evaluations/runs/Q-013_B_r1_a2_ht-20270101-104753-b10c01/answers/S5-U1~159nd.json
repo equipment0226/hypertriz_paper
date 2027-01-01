@@ -1,0 +1,22 @@
+{
+ "unique_id": "S5-U1",
+ "generalized_function": "로컬 저장소에서 즉시 응답하고 백그라운드에서 원격 서버와 비동기 동기화하여 응답성과 최신성을 양립",
+ "cases": [
+  {
+   "leading_area": "모바일 메시지 앱",
+   "title": "WhatsApp, Slack 메시지 로컬 캐싱 및 백그라운드 동기화",
+   "transferred_feature": "수신 메시지를 로컬 DB에 먼저 저장, 백그라운드에서 서버 갱신, 네트워크 상태별 동기화 주기 조정",
+   "adaptation_note": "도난 알림은 메시지보다 우선순위 높음, Wi-Fi 연결 시만 동기화하거나 우선 동기화 큐 필요, 배터리 모니터링 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "클라우드 스토리지",
+   "title": "Google Drive, Dropbox 파일 동기화",
+   "transferred_feature": "로컬 변경 사항을 즉시 기록, 백그라운드에서 주기적 동기화, 네트워크 복구 시 자동 재동기화",
+   "adaptation_note": "도난 기록은 서버 원본 기록과 우선순위 충돌 없음, 하루 1회 또는 주 2회 동기화 주기 설정, 로컬 캐시 저장 용량 제한 고려",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(앱 즉시 응답성과 서버 기록 최신성을 동시 제공)",
+ "obstacle": "백그라운드 동기화 주기 설정과 네트워크 상태 감지의 복잡성, 배터리 소비 모니터링"
+}

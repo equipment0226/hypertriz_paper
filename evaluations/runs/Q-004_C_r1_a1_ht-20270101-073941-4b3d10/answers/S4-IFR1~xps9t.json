@@ -1,0 +1,135 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "클러치 제어 로직",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 토크 변화율을 제한하는 연속 체질 알고리즘으로 제어",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][제어로직][조건부] 클러치 제어 로직의 연속 체질 알고리즘 vs 온오프 제어 특성"
+   ]
+  },
+  {
+   "name": "클러치 액추에이터",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 단계적 또는 연속적으로 클러치를 체질",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "[ENV-S1-R12][액추에이터][필연] 클러치 액추에이터의 체질 속도(mm/s) 제어 특성 및 응답 지연"
+   ]
+  },
+  {
+   "name": "마찰판 및 강판",
+   "type": "PRODUCT",
+   "role": "연속 체질을 통해 토크를 점진적으로 전달받음",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][마찰판][필연] 마찰판 및 강판의 슬립 에너지에 따른 마모율 및 열 저항"
+   ]
+  },
+  {
+   "name": "윤활 및 냉각 시스템",
+   "type": "TOOL",
+   "role": "연속 체질로 인한 슬립 열을 흡수하고 열 누적 방지",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R29][냉각][필연] 윤활유의 열 흡수 및 냉각 용량, 연속 변속으로 인한 열 누적"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "클러치 제어 로직",
+   "object": "클러치 액추에이터",
+   "effect": "USEFUL",
+   "note": "연속 체질 알고리즘으로 제어하여 토크 변화율을 제한"
+  },
+  {
+   "subject": "클러치 액추에이터",
+   "object": "마찰판 및 강판",
+   "effect": "MIXED",
+   "note": "연속 체질로 슬립 시간이 길어져 에너지 손실 증가하지만 피크 충격 완화"
+  },
+  {
+   "subject": "마찰판 및 강판",
+   "object": "윤활 및 냉각 시스템",
+   "effect": "HARMFUL",
+   "note": "연속 체질로 인한 열 발생 누적 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "클러치 제어 로직",
+   "object": "클러치 액추에이터",
+   "action": "연속 체질 알고리즘으로 토크 변화율을 일정 범위 이내로 제한 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토크 변화율 (dT/dt)",
+   "problem_link": "피크 토크 충격 완화 및 기어 피로 저감",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[변속제어][조건부] ENV-S1-R14/R9/R12: 연속 체질 제어(gradual engagement)는 온오프 제어(sudden engagement)보다 토크 변화율이 낮고 슬립 시간이 길어 에너지 손실 프로파일이 다름"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F2",
+   "subject": "클러치 제어 로직",
+   "object": "마찰판 및 강판",
+   "action": "토크 변화율 제한으로 슬립 에너지와 기어 피로 간 양립점 확보",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "슬립 에너지 및 토크 변화율의 균형",
+   "problem_link": "변속 신뢰성 향상 및 동력 손실 저감",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[변속제어][조건부] ENV-S1-R14/R9/R12: 연속 제어 시간 ∝ 슬립 에너지 & ∝ 피크 토크 차 역수"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F3",
+   "subject": "클러치 액추에이터",
+   "object": "마찰판 및 강판",
+   "action": "연속 체질로 인한 슬립 시간 연장 및 열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "슬립 에너지 및 윤활유 열 누적",
+   "problem_link": "변속 시간 제약에 따른 냉각 용량 한계",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[냉각한계][필연] ENV-S1-R29: 윤활유의 냉각 용량에는 라디에이터 용량과 냉각 펌프 성능 한계가 있음"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F4",
+   "subject": "윤활 및 냉각 시스템",
+   "object": "마찰판 및 강판",
+   "action": "열 흡수로 윤활유 온도 제어 및 마모 속도 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "윤활유 온도 및 마찰판 마모율",
+   "problem_link": "연속 체질로 인한 열 누적 방지",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[열발생][필연] ENV-S1-R13/R29: 열 발생↑ → 윤활유 온도↑ → 점도↓ → 마찰 토크 감소 → 클러치 슬립 악화"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

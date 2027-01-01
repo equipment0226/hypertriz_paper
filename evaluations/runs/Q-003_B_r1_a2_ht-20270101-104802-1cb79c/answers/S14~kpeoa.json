@@ -1,0 +1,94 @@
+{
+ "scope_id": "S14",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "교정 롤 표면을 마찰·절삭하여 거칠기를 감소시키는 요소",
+   "resource_basis": [
+    "ENV-S1-R69"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "PRODUCT",
+   "role": "스트립을 교정하며 연마 대상이 되는 롤",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ]
+  },
+  {
+   "name": "작업자 제어",
+   "type": "SUPERSYSTEM",
+   "role": "연마 휠의 가압력과 속도를 수동으로 조절하는 요소",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R85"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "effect": "MIXED",
+   "note": "마찰과 절삭에 의해 표면 거칠기를 감소시키는 유용한 작용(단위시간 제거율 증가)과 동시에 연마열을 발생시켜 강재 표면 온도를 상승시키는 유해한 작용이 함께 발생한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-F1",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "마찰·절삭으로 롤 표면 거칠기를 감소시킴",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "목표 거칠기 기준(Ra ≤ 0.6 μm) 도달 필요; 현재 속도로는 목표 달성까지 연마 시간 초과(월 처리량 부족 원인)",
+   "resource_basis": [
+    "ENV-S1-R69",
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "ENV-S1-R54/R69/R85: 가압력 p↑ → 단위 시간당 제거율 Q ∝ p↑ → 연마 시간 t↓"
+   ]
+  },
+  {
+   "function_id": "S14-F2",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "마찰에 의해 과도한 연마열을 발생시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "롤 표면 온도 및 강재 연화·변형 위험",
+   "problem_link": "강재 표면 손상·과연마 방지 제약 위반; 가압력 증가로 인한 필연적 열 발생",
+   "resource_basis": [
+    "ENV-S1-R69",
+    "ENV-S1-R82",
+    "ENV-S1-R59"
+   ],
+   "physics_basis": [
+    "[열전달][필연] ENV-S1-R54/R59: 가압력 p↑ & 휠 속도 ω↑ → 마찰 일률 ∝ p·ω↑ → 연마열 H↑ → 표면 온도↑ → 강재 표면 연화·과변형 위험↑"
+   ]
+  },
+  {
+   "function_id": "S14-F3",
+   "subject": "작업자 제어",
+   "object": "연마 휠",
+   "action": "가압력과 속도를 수동으로 조절함",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "연마 조건의 일관성 및 정확성",
+   "problem_link": "수작업 편차로 인한 일관성 부족 및 목표 조건 달성 불안정성; [조건부: ENV-S1-R54][금속가공][필연] 휠의 가압력 조절(작업자 손 제어)에서 수작업이므로 편차 가능성 높음",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R85"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

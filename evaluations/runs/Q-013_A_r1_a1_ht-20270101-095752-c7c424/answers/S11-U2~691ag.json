@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U2",
+ "generalized_function": "복잡한 초기 설정 프로세스를 시각적 코드(QR) 스캔으로 단순화하여 사용자 채택률과 만족도를 높임",
+ "cases": [
+  {
+   "leading_area": "스마트 홈·IoT 제품",
+   "title": "WiFi 라우터 WPS(WiFi Protected Setup) 및 Google Home/Amazon Alexa 초기 설정",
+   "transferred_feature": "복잡한 비밀번호 입력 또는 긴 설정 절차 대신, 물리 버튼 누르기 또는 스마트폰 앱 카메라로 QR/시각 코드 인식으로 자동 연결",
+   "adaptation_note": "스마트 잠금 앱에서 QR 코드로 기기 인식 후, Bluetooth/WiFi 페어링 및 3개 필수 설정(이름·위치·소유자)을 자동 완료; 설정 완료 시간 1분 이내 보증",
+   "source": ""
+  },
+  {
+   "leading_area": "모바일 기기·액세서리",
+   "title": "Apple AirTag 초기 설정 및 NFC 페어링",
+   "transferred_feature": "아이폰 카메라로 NFC 칩 인식 또는 QR 코드 스캔으로 즉시 페어링, 추가 입력 없음",
+   "adaptation_note": "말레이시아 말레이/영어 다국어 지원; 오프라인 환경(WiFi 없음)에서도 Bluetooth만으로 기본 설정 완료 가능하게 설계; 설정 간소화로 채택 장벽 제거하되, 고급 기능(알림 설정·모드 변경)은 앱 내 별도 메뉴로 제공",
+   "source": ""
+  }
+ ],
+ "goal_change": "초기 설정 5분 이상, 복잡도 높음 → 1분 이내 3개 항목 QR 설정 완료",
+ "obstacle": "QR 코드 스캔 실패 또는 저사양 스마트폰(카메라 품질)에서의 인식 불안정성"
+}

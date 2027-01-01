@@ -1,0 +1,11 @@
+{
+ "tc_id": "S6-TC1",
+ "improve_parameter": {
+  "parameter_number": 22,
+  "parameter_name": "Loss of energy"
+ },
+ "worsen_parameter": {
+  "parameter_number": 10,
+  "parameter_name": "Force"
+ }
+}

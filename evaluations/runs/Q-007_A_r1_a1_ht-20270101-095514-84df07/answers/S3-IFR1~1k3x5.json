@@ -1,0 +1,145 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "조의 접촉면",
+   "type": "TOOL",
+   "role": "부품과 접촉하여 기하학적 밀착을 제공하고 접촉 응력을 전달",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "탄성 패드",
+   "type": "TOOL",
+   "role": "부품의 불규칙 형상에 탄성적으로 적응하여 접촉 밀착을 개선하고 응력을 분산",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "고정되고 절삭되는 대상",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "절삭 시스템",
+   "type": "SUPERSYSTEM",
+   "role": "부품에 절삭력을 제공하고 동적 하중 변화를 야기",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "탄성 패드",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "탄성 변형하여 부품의 불규칙 형상(수 μm 단위)에 자동으로 기하학적 적응"
+  },
+  {
+   "subject": "탄성 패드",
+   "object": "조의 접촉면",
+   "effect": "MIXED",
+   "note": "응력 분산은 유용하나 탄성계수 저하로 인한 총 클램핑 강성 감소로 부품 미끄러짐 위험 증가"
+  },
+  {
+   "subject": "절삭 시스템",
+   "object": "부품",
+   "effect": "HARMFUL",
+   "note": "절삭 중 절삭력 동적 변화로 인한 응력 재분포"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "탄성 패드",
+   "object": "부품",
+   "action": "부품 고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "고정점 수 및 고정력",
+   "problem_link": "부품을 2개 이상의 고정점에서 밀착 유지",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[탄성 변형을 통한 접촉 면적 증가][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "탄성 패드",
+   "object": "부품",
+   "action": "부품 형상에 탄성 적응",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기하학적 밀착도 및 접촉 면적",
+   "problem_link": "부품의 불규칙 형상(수 μm 단위 기하학적 불일치)에 자동 기하학적/탄성적 적응",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[탄성 변형을 통한 접촉 면적 증가][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F3",
+   "subject": "탄성 패드",
+   "object": "응력 분포",
+   "action": "응력 분산",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응력 분포의 균등도",
+   "problem_link": "접촉 면적 증가로 인한 단위 면적당 응력 감소 및 응력 분산",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[헤르츠 응력][필연]",
+    "[탄성 변형을 통한 접촉 면적 증가][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F4",
+   "subject": "탄성 패드의 저 탄성계수",
+   "object": "클램핑 강성",
+   "action": "강성 감소",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "총 클램핑 강성 및 부품 미끄러짐 저항",
+   "problem_link": "탄성계수 저하로 1/K_total = 1/K_jaw + 1/K_pad에서 K_pad 감소 → K_total 급격한 감소 → 절삭 중 횡 방향 절삭력에 대한 저항 감소 및 부품 미끄러짐 위험 증가",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[탄성 강성과 클램핑 강성의 연쇄][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F5",
+   "subject": "절삭력 동적 변화",
+   "object": "클램핑 응력 분포",
+   "action": "응력 재분포",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응력 분포 시간 변화",
+   "problem_link": "절삭력이 일정 방향에서만 작용할 때 초기 설정된 응력 분포가 동적으로 왜곡되고 특정 부위에서 응력 재집중 가능성",
+   "resource_basis": [],
+   "physics_basis": [
+    "[절삭 중 응력 동적 변화][조건부]"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,595 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "트랙터 동력전달계(엔진-파워시프트 변속기-최종감속기-작업기)",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력 엔진",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "습식 클러치 두 세트",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기계-유압식 CVT(평가 대상)",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "밭의 토양과 환경",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "크랭크축",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "냉각 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "습식 클러치 A",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "습식 클러치 B",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "기어 세트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "유압 제어 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 판(마찰재)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 드럼",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "클러치 유성분(오일)",
+   "resource_type": "유체",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "로터리 칼",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "회전축",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "로터리 프레임",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "쟁기 날",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "깊이 조절 기구",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "최종감속기",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "토양의 물리적 특성",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R25",
+   "parent_id": "R9",
+   "depth": 2,
+   "name": "엔진 토크",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R26",
+   "parent_id": "R9",
+   "depth": 2,
+   "name": "회전 각속도",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R27",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "유압 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R28",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "제어 센서",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R29",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "제어 신호",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R30",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "마찰계수",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R31",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "동력 손실(마찰 열)",
+   "resource_type": "부산물",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R32",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "점도",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R33",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "냉각성",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R34",
+   "parent_id": "R18",
+   "depth": 2,
+   "name": "토양과의 저항력",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R35",
+   "parent_id": "R19",
+   "depth": 2,
+   "name": "회전 각속도",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R36",
+   "parent_id": "R21",
+   "depth": 2,
+   "name": "토양과의 저항력",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R37",
+   "parent_id": "R22",
+   "depth": 2,
+   "name": "깊이 설정값",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R38",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "토양 경도",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R39",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "토양 습도",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R40",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "토양 종류",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "트랙터 동력전달계",
+   "key_problem": "밭의 부하 변화로 파워시프트 변속기의 습식 클러치 작동이 빈번해 동력 손실 증가 및 신뢰성 저하",
+   "ifr": "파워시프트 변속기는, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 밭의 부하가 변하는 동안 엔진의 출력을 작업기에 전달하면서 습식 클러치의 빈번한 작동으로 인한 동력손실을 스스로 줄인다. 그때 부하가 변해도 동력손실은 줄어들고 변속기 신뢰성은 높다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "엔진 출력과 파워시프트 변속기 입력의 경계",
+     "key_problem": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요",
+     "ifr": "엔진은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 쟁기의 변동하는 부하를 받는 동안 변속기에 안정적인 토크를 스스로 공급한다. 그때 부하가 급격히 변해도 엔진 토크 요동폭은 최소화된다",
+     "resource_ids": [
+      "R2",
+      "R3",
+      "R9",
+      "R14",
+      "R25",
+      "R26",
+      "R29"
+     ],
+     "operative_zone": "엔진 크랭크축과 변속기 입력축의 연결부",
+     "operative_time": {
+      "before": "밭에서의 작업 시작 전 엔진 시동",
+      "during": "작업 중 엔진이 작동하고 부하가 변하는 동안",
+      "after": "작업을 중단한 뒤"
+     },
+     "co_workers": [
+      "트랙터 엔진 제어 시스템 전문가",
+      "파워시프트 변속기 설계 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "파워시프트 변속기",
+     "key_problem": "밭의 부하 변화로 습식 클러치 작동이 빈번해 동력 손실 증가 및 신뢰성 저하",
+     "ifr": "파워시프트 변속기는, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 밭의 부하가 변하는 동안 엔진의 출력을 작업기에 전달하면서 습식 클러치의 빈번한 작동으로 인한 동력손실을 스스로 줄인다. 그때 부하가 변해도 동력손실은 줄어들고 변속기 신뢰성은 높다",
+     "resource_ids": [
+      "R3",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R23",
+      "R27",
+      "R28",
+      "R29",
+      "R30",
+      "R31",
+      "R32",
+      "R33"
+     ],
+     "operative_zone": "파워시프트 변속기의 습식 클러치와 동력전달 경로",
+     "operative_time": {
+      "before": "밭에서의 작업 시작 전",
+      "during": "작업 중 부하 변화가 발생하는 순간들",
+      "after": "클러치 과도한 작동으로 인한 손상 또는 마모 후"
+     },
+     "co_workers": [
+      "파워시프트 변속기 설계 엔지니어",
+      "습식 클러치 동작 특성 분석 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "습식 클러치와 로터리·쟁기의 부하 변화",
+     "key_problem": "로터리·쟁기의 부하 급격한 변동이 습식 클러치의 결합·분리 빈도 증가",
+     "ifr": "로터리와 쟁기는, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양 저항을 받으면서도 변속기에 요구하는 부하 변동폭을 스스로 줄인다. 그때 토양 저항이 급격히 변해도 변속기가 받는 토크 요구는 완만하다",
+     "resource_ids": [
+      "R4",
+      "R5",
+      "R6",
+      "R11",
+      "R12",
+      "R15",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R24",
+      "R34",
+      "R36",
+      "R37",
+      "R38",
+      "R39",
+      "R40"
+     ],
+     "operative_zone": "로터리 칼과 쟁기 날이 토양과 만나는 지점에서 파워시프트 변속기 습식 클러치까지의 동력전달 경로",
+     "operative_time": {
+      "before": "작업 시작 전 부하 예측 및 설정 단계",
+      "during": "작업 중 부하 변화가 발생하는 순간",
+      "after": "부하 변화로 인한 에너지 손실 발생 후"
+     },
+     "co_workers": [
+      "농업 기계 부하 특성 연구자",
+      "로터리·쟁기 설계 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리와 토양의 경계",
+   "key_problem": "로터리가 불균등한 토양 저항으로 부하 변동이 심해 변속기에 빈번한 작동 요구",
+   "ifr": "로터리 칼은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양을 깎으면서 변속기에 미치는 부하 변동을 스스로 완화한다. 그때 토양 저항이 급격히 변해도 로터리에서 나오는 토크 변동은 최소화된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리 칼과 토양의 깎는 경계",
+     "key_problem": "로터리가 불균등한 토양 저항으로 부하 변동이 심함",
+     "ifr": "로터리 칼은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양을 깎으면서 변속기에 미치는 부하 변동을 스스로 완화한다. 그때 토양 저항이 급격히 변해도 로터리에서 나오는 토크 변동은 최소화된다",
+     "resource_ids": [
+      "R5",
+      "R18",
+      "R19",
+      "R20",
+      "R24",
+      "R34",
+      "R35",
+      "R38",
+      "R39",
+      "R40"
+     ],
+     "operative_zone": "로터리 칼이 토양과 만나는 지점",
+     "operative_time": {
+      "before": "로터리 회전 시작 전",
+      "during": "로터리가 토양을 깎는 동안",
+      "after": "로터리 회전 종료 후"
+     },
+     "co_workers": [
+      "토양 물리 특성 연구자",
+      "로터리 설계 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "로터리 칼의 깊이 조절과 토양 저항의 불균등성",
+     "key_problem": "로터리 칼의 삽입 깊이가 불균등해 토양 저항이 급격히 변할 가능성",
+     "ifr": "로터리 칼은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양 깊이에서 작업하면서 토양 저항의 변동폭을 스스로 줄인다. 그때 깊이가 불균등해도 저항 변화는 부드럽다",
+     "resource_ids": [
+      "R18",
+      "R20",
+      "R22",
+      "R24",
+      "R34",
+      "R37",
+      "R38",
+      "R39",
+      "R40"
+     ],
+     "operative_zone": "로터리 칼의 삽입 깊이 조절 지점과 토양의 경도 변화 지점",
+     "operative_time": {
+      "before": "작업 시작 전 깊이 설정 시",
+      "during": "작업 중 깊이 변화가 일어나는 순간",
+      "after": "작업 완료 후"
+     },
+     "co_workers": [
+      "경운 기술 및 토양 저항 특성 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "쟁기와 토양의 경계",
+   "key_problem": "쟁기가 불균등한 토양 저항으로 부하 변동이 심해 변속기에 빈번한 작동 요구",
+   "ifr": "쟁기 날은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양을 뒤지면서 변속기에 미치는 부하 변동을 스스로 완화한다. 그때 토양 저항이 급격히 변해도 쟁기에서 나오는 토크 변동은 최소화된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "쟁기 날과 토양의 뒤지는 경계",
+     "key_problem": "쟁기가 불균등한 토양 저항으로 부하 변동이 심함",
+     "ifr": "쟁기 날은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양을 뒤지면서 변속기에 미치는 부하 변동을 스스로 완화한다. 그때 토양 저항이 급격히 변해도 쟁기에서 나오는 토크 변동은 최소화된다",
+     "resource_ids": [
+      "R6",
+      "R21",
+      "R22",
+      "R24",
+      "R36",
+      "R37",
+      "R38",
+      "R39",
+      "R40"
+     ],
+     "operative_zone": "쟁기 날이 토양과 만나는 지점",
+     "operative_time": {
+      "before": "쟁기가 진행하기 전",
+      "during": "쟁기가 토양을 뒤지는 동안",
+      "after": "쟁기 작동 완료 후"
+     },
+     "co_workers": [
+      "토양 물리 특성 연구자",
+      "쟁기 설계 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "쟁기 날의 깊이 조절과 토양 저항의 불균등성",
+     "key_problem": "쟁기 날의 삽입 깊이가 불균등해 토양 저항이 급격히 변할 가능성",
+     "ifr": "쟁기 날은, 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 불균등한 토양 깊이에서 작업하면서 토양 저항의 변동폭을 스스로 줄인다. 그때 깊이가 불균등해도 저항 변화는 부드럽다",
+     "resource_ids": [
+      "R21",
+      "R22",
+      "R24",
+      "R36",
+      "R37",
+      "R38",
+      "R39",
+      "R40"
+     ],
+     "operative_zone": "쟁기 날의 삽입 깊이 조절 지점과 토양의 경도 변화 지점",
+     "operative_time": {
+      "before": "작업 시작 전 깊이 설정 시",
+      "during": "작업 중 깊이 변화가 일어나는 순간",
+      "after": "작업 완료 후"
+     },
+     "co_workers": [
+      "경운 기술 및 토양 저항 특성 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "쟁기 부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "변속 제어를 유발하는 외부 자극 변수",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "동력 공급 및 부하 변동에 따른 회전수 변화를 신호로 제공",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 변동(엔진 회전수 변화)을 감지하고 제어 응답 지연을 거쳐 변속 제어 명령 생성",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][제어][추론] 변속 제어 시스템의 응답 지연 시간(dead time): 센서 입력 tL + 신호 처리 tP + 제어 알고리즘 tA + 액추에이터 응답 tH"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "제어 신호에 따라 유압 제어로 클러치 결합·분리 수행",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "[ENV-S1-R2][유압제어][조건부] 파워시프트 변속기의 습식 클러치 슬립 마모 메커니즘—유압 제어 강도와 횟수에 따른 과열 위험"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "습식 클러치의 변속 제어로 변속비를 조정하여 쟁기 출력 속도 제어",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 속도가 제어되는 최종 대상",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "쟁기 부하 변동",
+   "object": "엔진",
+   "effect": "MIXED",
+   "note": "부하 변동으로 엔진 회전수가 급변하여 제어 신호 발생; 동시에 출력 속도 불안정 초래"
+  },
+  {
+   "subject": "엔진",
+   "object": "변속 제어 시스템",
+   "effect": "USEFUL",
+   "note": "엔진 회전수 변화를 신호로 제공하여 쟁기 부하 변동 감지 기반 제공"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "부하 변동에 대응하여 유압 제어 명령 전달"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "파워시프트 변속기",
+   "effect": "USEFUL",
+   "note": "제어 신호에 따라 클러치 결합·분리로 변속비 조정 수행"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "쟁기",
+   "effect": "USEFUL",
+   "note": "변속기 출력 속도 조정으로 쟁기 작업 속도 안정화"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "파워시프트 변속기",
+   "effect": "HARMFUL",
+   "note": "제어 횟수와 강도 증가에 따른 슬립 마모 및 과열 위험"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "변속 제어 시스템",
+   "object": "엔진",
+   "action": "부하 변동으로 인한 엔진 회전수 변화를 센서로 감지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 신호 입력",
+   "problem_link": "부하 변동으로 인한 출력 속도 불안정 감지 필요",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R3",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[동역학][필연] ENV-S1-R14/ENV-S1-R11: 쟁기 부하 ΔF 급변 → 엔진 회전수 Δω 변화 → 변속기 입력 속도 즉시 변동; 토양 조건 변화 주기는 초 단위이므로 변속기 출력 속도 V_out = ω_in/i가 부하 변동과 함께 급변한다. 제어 응답이 부하 변동 속도를 따라가지 못하면 V_out이 ±5% 범위를 벗어난다."
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "변속 제어 시스템",
+   "object": "습식 클러치",
+   "action": "부하 변동 신호를 기반으로 변속 제어 명령 생성 및 유압 신호 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 명령 타이밍과 강도",
+   "problem_link": "응답 지연으로 인한 제어 명령 불일치—감지 시점과 명령 실행 시점의 시간 차이",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R8/ENV-S1-R11: 제어 응답 지연 τ = tL + tP + tA + tH(전형 0.05~0.5초)이 존재하면, 쟁기 부하 감지 시점과 제어 명령 실행 시점 사이에 ΔF 상태가 변한다. 지연 동안 부분적 출력 속도 변동 발생 가능."
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "습식 클러치",
+   "object": "파워시프트 변속기",
+   "action": "유압 제어 신호에 따라 클러치 결합·분리로 변속비 조정 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "변속기 변속비",
+   "problem_link": "부하 변동에 따른 변속비 조정 필요",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "파워시프트 변속기",
+   "object": "쟁기",
+   "action": "변속비 조정으로 쟁기 부하 변동(±20%)으로 인한 출력 속도 변동을 ±5% 이내로 제한",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "쟁기 출력 속도",
+   "problem_link": "로터리 및 쟁기 작업 중 부하 변동으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R5",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[동역학][필연] ENV-S1-R14/ENV-S1-R11: 쟁기 부하 ΔF 급변 → 엔진 회전수 Δω 변화 → 변속기 입력 속도 즉시 변동; 토양 조건 변화 주기는 초 단위이므로 변속기 출력 속도 V_out = ω_in/i가 부하 변동과 함께 급변한다. 제어 응답이 부하 변동 속도를 따라가지 못하면 V_out이 ±5% 범위를 벗어난다."
+   ]
+  },
+  {
+   "function_id": "S7-F5",
+   "subject": "습식 클러치",
+   "object": "파워시프트 변속기",
+   "action": "제어 횟수 및 강도 증가에 따른 슬립 마모 및 과열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "클러치 내구성, 변속기 신뢰성",
+   "problem_link": "변속 제어 응답 시간 단축으로 인한 변속 횟수 증가 → 습식 클러치 소모 위험 증가",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R2",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[마찰·열][조건부] ENV-S1-R2/ENV-S1-R8: 습식 클러치 슬립 열 Q = μ·N·|ω_in - ω_clutch|·t(μ: 마찰계수, N: 법선력, ω 차: 슬립 속도) 소비; 제어 응답 횟수 ↑ → 슬립 강도·누적 시간 ↑ → 클러치 과열·소모 위험 ↑. 변속 제어 빈도의 증가는 필연적으로 내구성 감소를 수반한다."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U4",
+ "generalized_function": "간접 추정 과정을 우회하여 피드백 루프의 지연 시간을 센서 응답만으로 단축",
+ "cases": [
+  {
+   "leading_area": "자동차 산업",
+   "title": "자동차 ECU의 RPM 센서 기반 연료 분사 제어",
+   "transferred_feature": "엔진 회전수를 센서로 직접 측정하여 즉시 연료 분사 및 점화 시기 제어",
+   "adaptation_note": "트랙터 변속 제어의 응답 속도에 맞도록 필터 설계 및 PID 매개변수 튜닝 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "항공산업",
+   "title": "항공 엔진 FADEC(Full Authority Digital Engine Control) 시스템",
+   "transferred_feature": "엔진 회전수 센서를 핵심 피드백으로 하여 실시간 엔진 제어, 응답 지연 최소화",
+   "adaptation_note": "항공 엔진의 초고속 변화(ms)와 달리 트랙터는 부하 변동이 느리므로(초 단위), 필터 강도 및 제어 주기 조정 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "작업 속도 변동 ±10-15% → ±8-10%(응답 지연 1회만으로 단축)",
+ "obstacle": "엔진 회전수 센서 정확도(±50rpm 이상), 노이즈 제거 필터 설계 및 알고리즘 튜닝"
+}

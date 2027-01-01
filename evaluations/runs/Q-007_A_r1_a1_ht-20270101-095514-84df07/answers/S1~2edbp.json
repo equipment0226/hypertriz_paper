@@ -1,0 +1,86 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "고정 대상이자 절삭 가공 대상",
+   "resource_basis": [
+    "5052 알루미늘 합금 부품"
+   ]
+  },
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "절삭 중에 박벽 부품을 안정적으로 고정",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)"
+   ]
+  },
+  {
+   "name": "대체 고정 기술",
+   "type": "TOOL",
+   "role": "기존 고정구 대신 필요한 클램핑 응력을 충분히 제공",
+   "resource_basis": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "고정구가 부품에 클램핑 응력을 제공하지만 응력이 부족하여 절삭 중 부품 변형 야기"
+  },
+  {
+   "subject": "대체 고정 기술",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "기존 고정구 대신 더 강한 또는 더 정밀한 클램핑 응력을 제공 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "action": "클램핑 응력 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "고정 강성",
+   "problem_link": "클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "부품",
+   "object": "부품",
+   "action": "응력 부족으로 인한 탄성 변형 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 치수 정확도",
+   "problem_link": "절삭 중 고정구의 응력 부족으로 박벽 부품 변형",
+   "resource_basis": [],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-TR1",
+   "target_component": "기존 범용 고정구",
+   "function_id": "S1-F1",
+   "rule": "C",
+   "reason": "상변화식·자성·접착식 고정 기술이 기존 범용 고정구보다 더 강한 클램핑 응력을 제공할 수 있고, 다양한 불규칙 박벽 부품을 변형 없이 고정할 수 있으므로, 기존 범용 고정구를 제거해도 절삭 중 박벽 부품을 안정적으로 고정하는 필요한 기능(S1-F1)을 유지한다. 이를 통해 부품 변형(S1-F2)을 제거할 수 있다. 단, 부품별 전용 고정구 제작은 금지하므로 일반화된 상변화식·자성·접착식 기술 적용.",
+   "replacement_component": "대체 고정 기술",
+   "uses_resources": [
+    "상변화식·자성·접착식 고정 기술"
+   ]
+  }
+ ]
+}

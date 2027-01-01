@@ -1,0 +1,11 @@
+{
+ "tc_id": "S8-TC1",
+ "improve_parameter": {
+  "parameter_number": 24,
+  "parameter_name": "Loss of information"
+ },
+ "worsen_parameter": {
+  "parameter_number": 15,
+  "parameter_name": "Duration of action of moving object"
+ }
+}

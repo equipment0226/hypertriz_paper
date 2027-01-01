@@ -1,0 +1,21 @@
+{
+ "pc_id": "S11-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    32
+   ],
+   "reason": "불규칙 형상 부품을 부품류별로 분류하고 각 부품류에 대해 Primary/Secondary/Tertiary 기준을 명시하는 참조면 유형 다중화로, 설정 기준 명확성을 확보하면서도 부품 기하학의 다양성을 수용한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "참조면 표준화를 부품 기본 설계 단계(도면 명시)와 운영 단계(설정 수행)로 분리하여, 초기 투자 시간은 소비하지만 운영 단계에서 부품당 설정 시간 5분 이상 절감으로 누적 효과를 달성함으로써 장기 효율성을 확보한다."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pc_id": "S1-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    19,
+    3
+   ],
+   "reason": "평온한 상태의 단말은 드물게, 움직임이나 전압 저하 같은 이상 징후가 있는 상태에서는 잦게 신호를 보내면 두 요구가 대상 상태별로 나뉜다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5
+   ],
+   "reason": "원거리 망의 생존 신호는 드물게 두고 주인 전화나 가까운 근거리 연결과 결합해 그 구간의 확인을 잦게 할 수 있다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    13,
+    23
+   ],
+   "reason": "단말이 자주 알리는 대신 서버가 약속한 시각의 신호 부재를 감시해 알리면 잦은 송신의 필요가 줄어든다."
+  }
+ ]
+}

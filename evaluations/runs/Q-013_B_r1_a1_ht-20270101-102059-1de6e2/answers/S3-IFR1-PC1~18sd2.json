@@ -1,0 +1,37 @@
+{
+ "pc_id": "S3-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    3,
+    7,
+    4
+   ],
+   "reason": "공구 날이 들어오기 쉬운 단면의 바깥층이나 구간에는 절단 저항이 큰 구조를, 감기는 이음부에는 가는 구조를 두면 두 요구가 위치로 나뉜다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "짧고 단단한 마디를 이어 전체로는 감아 묶고 마디 하나는 날을 버티게 할 수 있다."
+  },
+  {
+   "separation_key": "DIRECTION",
+   "inventive_principles": [
+    40,
+    17
+   ],
+   "reason": "굽힘 방향에는 유연하고 날의 전단 방향에는 저항이 큰 복합 배열이면 같은 단면이 방향별로 다르게 행동한다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    35
+   ],
+   "reason": "굵기 대신 표면 경도나 재질 상태를 바꾸면 질량을 늘리지 않고 절단 저항을 높일 수 있다."
+  }
+ ]
+}

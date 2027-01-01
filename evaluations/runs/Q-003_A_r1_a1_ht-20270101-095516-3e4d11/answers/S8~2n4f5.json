@@ -1,0 +1,112 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면의 오염물을 기계적 절삭으로 제거하고 거칠기 형성",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][명시] 연마 휠 (100메시)"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마의 대상이 되며 일정한 거칠기를 유지해야 하는 부분",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][명시] 롤 표면 (100Cr6 강, 직접 접촉 면)"
+   ]
+  },
+  {
+   "name": "연마 입자",
+   "type": "TOOL",
+   "role": "휠에 내재된 절삭 요소로 기계적 절삭 수행",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "[ENV-S1-R50][기계 가공][명시] 휠 입자의 크기 (100메시 ≈ 150 μm)와 절삭 기전의 역할"
+   ]
+  },
+  {
+   "name": "자동 가압력 제어",
+   "type": "TOOL",
+   "role": "휠과 롤 표면의 접촉 깊이를 정확하게 제어",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "[ENV-S1-R54][제어][명시] 휠의 가압력 조절 (작업자 손 제어)과 절삭량 결정의 직접 관계"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "연마 입자의 기계적 절삭으로 표면 오염물 제거 및 일관된 거칠기 형성 — 기준(Ra ≤ 0.6 μm) 충족의 필수 작용"
+  },
+  {
+   "subject": "자동 가압력 제어",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "절삭 깊이를 일정하게 제어하여 절삭량 일정화 — 거칠기 편차 제거"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "일정한 절삭 깊이로 표면 오염물을 제거하고 거칠기를 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기 및 오염물 제거량",
+   "problem_link": "수작업 연마로 인한 거칠기 불합격 — 자동화된 일관된 절삭으로 기준(Ra ≤ 0.6 μm) 충족 및 거칠기 편차 제거",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[기계 가공][명시] ENV-S1-R13/ENV-S1-R50: 휠의 기계적 절삭은 휠 입자(100메시 ≈ 150 μm)와 가압력 f에 따라 절삭량 q = k·f (k: 재료와 휠 특성 함수)로 정해지고, 이는 롤 표면의 거칠기 Ra를 직접 결정한다; 절삭량이 일정하면 거칠기가 일정하다"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "연마 입자",
+   "object": "롤 표면",
+   "action": "기계적 절삭으로 표면층 및 달라붙은 오염물(금속 입자, 미세 부스러기) 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "오염물 제거 완전성 및 표면 정결성",
+   "problem_link": "달라붙은 오염물의 확실한 제거 — 수작업 연마의 불완전성 극복",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[기계 가공][필연] ENV-S1-R25/R50: 100메시 휠 입자 크기(약 150μm)보다 작은 오염물(< 50μm)은 휠 입자 간격으로 말려 완전 제거 불가능성 ∝ 오염물 상대 크기"
+   ]
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "자동 가압력 제어",
+   "object": "연마 휠",
+   "action": "휠과 롤 표면의 접촉 깊이를 정확하고 일정한 값으로 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "절삭 깊이 일정성 및 편차",
+   "problem_link": "수작업 제어의 편차 제거 — 일정한 절삭 깊이로 거칠기 편차 최소화 및 길이 방향 균일성 확보",
+   "resource_basis": [
+    "ENV-S1-R54"
+   ],
+   "physics_basis": [
+    "[기계 가공][조건부] ENV-S1-R54/ENV-S1-R46: 절삭 깊이 d가 일정하게 제어되면, 동일한 거칠기 Ra ≤ 0.6 μm 달성 가능; 절삭 깊이 편차 Δd ↑ → 거칠기 편차 Δ(Ra) ↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S7-U2",
+ "generalized_function": "주기적 역방향 에너지 주입으로 침전층 박리 및 단면 유로 복구",
+ "cases": [
+  {
+   "leading_area": "에너지 인프라 및 파이프라인 산업",
+   "title": "파이프라인 역류 청소 (Pipeline reverse flushing with PIG and pulse jetting)",
+   "transferred_feature": "역류 펄스로 파이프 내부 침전물·스케일 박리·제거, TRIZ 효과 9.41 역류 다단 접촉 원리",
+   "adaptation_note": "역류 속도 설정(20~25m/s, 정방향 30m/s 대비 약 70%); 청소 주기 2~5초; 펄스 지속 시간 1~2초; 역류 강도·주기·지속 시간의 세밀한 조절로 외측 침식 최소화; 기류 방향 전환 충격 및 소음 모니터링",
+   "source": "effects.json#9.41"
+  },
+  {
+   "leading_area": "환경 기술 및 수처리",
+   "title": "필터 역세척 시스템 (Reverse backwash filtration)",
+   "transferred_feature": "역류 펄스로 필터층의 침전물 박리 및 유로 단면 복구",
+   "adaptation_note": "일반 필터 역세척(기액 2상)에서 기류 단상으로의 적응 필요; 역류 속도(15~20m/s)와 정방향 속도의 비(50~67%) 설정; 역세척 주기 설정(초기 침전층 형성 시상수 추정 필요); 정방향과 역방향의 에너지 수지 최적화 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "막힘 빈도 기존 대비 50% 이상 저감 (역류 펄스 2~5초 주기로 침전층 주기적 제거, 초기 침전층 용적 기준)",
+ "obstacle": "역류 펄스 강도·주기의 최적화 및 역방향 침식 증가(외측 벽의 역침식) 방지 필요"
+}

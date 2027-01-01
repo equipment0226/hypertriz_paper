@@ -1,0 +1,14 @@
+{
+ "pc_id": "S6-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    1,
+    7,
+    14
+   ],
+   "reason": "직관부 내에서 유동 발달 구간(전반부: 경계층 누적, 길이↑ 필요)과 완성 구간(후반부: 발달 완료, 길이 최소)을 분리하고, 특히 관 단면의 중심부(core flow zone)와 벽 근처(boundary layer zone)에서 길이 요구를 다르게 설정하여 전체 길이 증가를 최소화하면서 입구 균일성은 확보한다."
+  }
+ ]
+}

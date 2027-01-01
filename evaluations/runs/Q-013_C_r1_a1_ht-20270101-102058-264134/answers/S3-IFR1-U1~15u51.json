@@ -1,0 +1,22 @@
+{
+ "unique_id": "S3-IFR1-U1",
+ "generalized_function": "저가 센서 신호의 거짓 양성 제거를 위한 초기 감지 + 재확인 2단계 검증",
+ "cases": [
+  {
+   "leading_area": "의료기기",
+   "title": "심전도(ECG) 모니터의 2단계 신호 검증(노이즈 제거 + 피크 확인)",
+   "transferred_feature": "초기 감지 후 MCU 인터럽트로 신호 특성(진폭, 지속시간) 재확인하는 이중 검증 구조",
+   "adaptation_note": "ECG는 수백ms 지연 용인되지만 탐퍼 감지는 2초 이내 필요; 필터 차수 및 임계값 튜닝 기준 다름",
+   "source": ""
+  },
+  {
+   "leading_area": "산업 제어",
+   "title": "산업용 PLC의 디지털 입력 신호 필터링(연속 3회 확인 후 상태 변경)",
+   "transferred_feature": "센서 신호 거짓 토글(false toggle) 제거를 위해 여러 회 연속 확인 기법 적용",
+   "adaptation_note": "산업 PLC는 ms 단위 주기로 스캔하므로 연속 확인이 자연스럽지만, MCU 인터럽트 기반 동작 필요; 환경 노이즈 필터링 추가 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "2초 이내 응답 유지(거짓 양성 제거로 불필요한 알림 감소)",
+ "obstacle": "외부 환경 소음(차음, 시공음)으로 인한 거짓 양성 우려 + MCU 인터럽트 레이턴시 100ms 이내 확보"
+}

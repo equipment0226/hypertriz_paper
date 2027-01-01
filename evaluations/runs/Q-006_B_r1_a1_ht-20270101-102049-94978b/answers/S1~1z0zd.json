@@ -1,0 +1,153 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "액체",
+   "type": "PRODUCT",
+   "role": "반응기 내에서 가열 및 혼합되는 반응 매질이자 온도 제어와 균일화의 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "교반기",
+   "type": "TOOL",
+   "role": "액체를 강제 순환하고 혼합하여 벽의 열경계층 제거 및 온도 편차 감소",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28",
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "액체와 자켓 사이의 열 전달 경계면으로서 자켓의 열을 액체로 전도 및 대류로 전달",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R26",
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "반응기 자켓",
+   "type": "TOOL",
+   "role": "외부 열원으로부터 열을 받아 벽을 통해 액체를 간접 가열하는 열 공급 채널",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R30"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반기",
+   "object": "액체",
+   "effect": "USEFUL",
+   "note": "교반기의 강제 순환 혼합은 액체 내 고온역과 저온역을 연결하여 온도 편차 감소를 돕는 필요한 기능"
+  },
+  {
+   "subject": "반응기 벽",
+   "object": "액체",
+   "effect": "MIXED",
+   "note": "벽은 필요한 열 전달로 액체를 목표 온도로 가열하지만 벽의 국부 고온은 인접 액체의 급속 가열과 온도 불균일을 유발"
+  },
+  {
+   "subject": "반응기 자켓",
+   "object": "반응기 벽",
+   "effect": "MIXED",
+   "note": "자켓의 열매체는 벽에 필요한 열을 공급하지만 유동이 불균일하면 벽의 특정 부위에서 국부 고온을 야기하여 액체 급속 가열 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "교반기",
+   "object": "액체",
+   "action": "액체를 강제 순환시켜 혼합하고 벽의 열경계층을 제거하며 고온역과 저온역 사이의 열 혼합 촉진으로 온도 편차 감소",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "액체 내 온도 편차 및 유동 속도 분포",
+   "problem_link": "온도 분포 불균일 완화를 위한 필수 기능; IFR에서 '온도 편차를 스스로 줄인다'의 핵심 메커니즘",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[열유동][필연] ENV-S1-R14/R28/R29: 벽으로부터의 열전달 속도 q_wall = h·A·(T_wall - T_bulk)이고, 대류 열전달 계수 h는 교반 속도와 임펠러 설계에 따라 결정되며 h↑ → 벽과 액체의 온도 평형 빠르게 도달",
+    "[열유동][조건부] ENV-S1-R28: 액체의 레일리 수 Ra ~ 10³ 미만(자연 대류 조건에서) 이므로 자연 대류는 거의 기여하지 않고 강제 대류가 지배적"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "반응기 벽",
+   "object": "액체",
+   "action": "벽을 통해 자켓으로부터의 열을 액체로 전도 및 대류 전달하여 액체의 온도 상승",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "액체의 절대 온도",
+   "problem_link": "승온 구간에서 액체를 25°C에서 35°C 이상으로 가열하는 필요한 열 입력 제공",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[열유동][필연] ENV-S1-R14/R28/R29: 벽으로부터의 열전달 속도 q_wall = h·A·(T_wall - T_bulk)이고, 대류 열전달 계수 h는 교반 속도와 임펠러 설계에 따라 결정되며 h↑ → 벽과 액체의 온도 평형 빠르게 도달"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "반응기 벽",
+   "object": "액체",
+   "action": "벽의 국부 고온(T_wall이 국부적으로 높음)으로 인해 벽 인접 액체 구역을 급속으로 가열하여 국부 과열 및 온도 편차 심화 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "액체의 온도 분포(특히 벽 근처 국부 고온 영역)",
+   "problem_link": "국부 과열·오버슈트 문제의 직접 원인; 벽과 액체 온도차 ΔT가 클수록 심화",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[S1-M2][필연: 같은 벽 면적 150 cm², 액체 부피 80 mL, 물의 열용량 4.18 J/g·K] 벽 온도 T_wall은 액체 내 열 혼합을 빠르게 진행하고 목표 온도 ±2°C를 달성하기 위해 높아야 하지만, 벽 근처 액체의 급격한 가열과 국부 고온 및 오버슈트 발생을 피하기 위해 낮아야 한다"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "반응기 자켓",
+   "object": "반응기 벽",
+   "action": "자켓 내 열매체를 통해 벽으로 열을 공급하여 벽의 온도를 상승시킴",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응기 벽의 절대 온도",
+   "problem_link": "액체 가열의 최상위 열원 역할; 자켓이 없으면 액체 승온 불가능",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "반응기 자켓",
+   "object": "반응기 벽",
+   "action": "자켓 내 열매체 유동이 불균일하면 벽의 특정 부위에서 국부적으로 높은 벽 온도 T_wall을 야기하여 인접한 액체 급속 가열 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "반응기 벽의 온도 분포",
+   "problem_link": "벽의 국부 고온(S1-F3)을 야기하는 근본 원인; 최종적으로 액체 국부 과열로 귀결",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[S1-M2][조건부] ENV-S1-R26/R27/R30: 자켓 내 열매체 유동이 불균일하면 벽의 특정 부위에서 T_wall이 국부적으로 높아져 인접한 액체를 급속 가열; 벽의 열 분포 균일화 필요(다른 scope 문제와 연결)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

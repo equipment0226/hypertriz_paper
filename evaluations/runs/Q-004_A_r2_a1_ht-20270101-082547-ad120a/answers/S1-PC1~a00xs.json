@@ -1,0 +1,14 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    15,
+    19
+   ],
+   "reason": "부하 변동이 일어나는 동안(during)에는 변속 빈도를 높여 부하 변동에 즉시 대응하고, 부하 변동이 일어나지 않는 구간(before/after)에는 변속 빈도를 낮춰 동력 손실과 클러치 마모를 최소화함으로써 즉시성과 신뢰성을 시점별로 확보한다."
+  }
+ ]
+}

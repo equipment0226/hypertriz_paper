@@ -1,0 +1,22 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    10,
+    9
+   ],
+   "reason": "조용한 대기 구간에는 통신부를 재워 두고 센서가 진동을 잡은 순간부터 깨우며, 망 등록 같은 준비는 잠그는 때 미리 해 두면 전지와 알림을 함께 지킨다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "늘 깨어 있는 저전력 감지부와 현장 부저, 평소 잠드는 통신부로 나누면 전체는 깨어 있으면서 전력 큰 부분은 잠든다."
+  }
+ ]
+}

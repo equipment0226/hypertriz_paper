@@ -1,0 +1,212 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "기계 자물쇠 부품",
+   "type": "TOOL",
+   "role": "500N 절단 저항성을 제공",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ]
+  },
+  {
+   "name": "배터리 셀",
+   "type": "TOOL",
+   "role": "30일 전력 공급",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "GPS 수신기 모듈",
+   "type": "TOOL",
+   "role": "위치 추적(10m 정확도)",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "절단 감지(2초 이내 응답)",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "전력 관리 회로",
+   "type": "TOOL",
+   "role": "배터리 수명 연장",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "저전력 통신 프로토콜",
+   "type": "TOOL",
+   "role": "저전력 신호 전송",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "케이싱",
+   "type": "TOOL",
+   "role": "기계·전자 부품 보호(방수·내구성)",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "보호 및 모니터링 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기계 자물쇠 부품",
+   "object": "배터리 셀",
+   "effect": "MIXED",
+   "note": "500N 강도 달성을 위한 강재의 단면적 및 무게 증가(~200g)가 500g 총중량 제약에서 배터리 용량 확보 공간을 300g 이하로 제한하여 30일 배터리 구현을 방해함"
+  },
+  {
+   "subject": "GPS 수신기 모듈",
+   "object": "전력 관리 회로",
+   "effect": "MIXED",
+   "note": "저가 GPS 칩셋(RM15-25, 기본 정확도 15-20m)이 10m 요구를 충족하려면 칼만 필터·AGPS 등 알고리즘 필요 → 저가 MCU의 메모리(32-64 KB) 부족 → 고급 MCU 필요 또는 기능 포기"
+  },
+  {
+   "subject": "기계 자물쇠 부품",
+   "object": "케이싱",
+   "effect": "HARMFUL",
+   "note": "기계 강도와 전자 열 방산·차폐를 동시 충족하려면 케이싱 재료·두께·구조 복잡화 → 부피·무게·비용 증가로 제약 위반"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "기계 자물쇠 부품",
+   "object": "자전거",
+   "action": "절단에 저항하여 물리적 도난 방지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "절단 강도(500N)",
+   "problem_link": "저가 부품 선택으로 인한 강도 부족 또는 비용 초과의 두 가지 제약이 동시 충족 불가능",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ],
+   "physics_basis": [
+    "[기계][필연] 절단 강도 = 단면적 × 항복강도; 500N 달성 시 특수강(항복강도 1000 MPa)은 일반강(400 MPa)보다 20-30% 얇은 단면적으로 같은 강도 확보 가능하나 재료비 2-3배 증가"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "배터리 셀",
+   "object": "자전거",
+   "action": "30일 모니터링 기간 동안 연속 전력 공급",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 수명(30일)",
+   "problem_link": "기계 부품의 무게 증가로 인한 배터리 용량 확보 불가능이 30일 목표를 달성하지 못함",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[무게][필연] 기계 자물쇠 부품의 무게가 총 500g 중 30-40%를 차지하면 배터리 공간은 15-20%로 제한되어 30일 배터리(통상 2000-3000 mAh 필요) 용량 확보 불가능 가능성"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "GPS 수신기 모듈",
+   "object": "자전거",
+   "action": "GPS 신호로 도난 자전거의 위치를 기록 및 추적",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 정확도(10m 이내)",
+   "problem_link": "저가 칩셋 선택으로 인한 정확도 부족(15-20m) 또는 알고리즘 구현 불가능",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[비용][필연] 저가 GPS 칩셋(RM15-25)은 정확도 15-20m이 기본이고 10m 달성을 위해 칼만 필터, AGPS, 신호 평균화 등 알고리즘 필요 → 저가 MCU 메모리(32-64 KB) 부족 → 고급 MCU 필요 또는 기능 포기"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "탐퍼 센서",
+   "object": "자전거",
+   "action": "절단 또는 침입 시도를 감지하여 제어부에 즉시 신호 전송",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "탐퍼 응답 시간(2초 이내)",
+   "problem_link": "저가 MCU의 인터럽트 레이턴시로 인한 2초 응답 목표 미충족 가능성",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[센서][필연] 탐퍼 센서 민감도와 저가 MCU의 인터럽트 레이턴시 조합으로 2초 응답 달성"
+   ]
+  },
+  {
+   "function_id": "S3-F5",
+   "subject": "전력 관리 회로",
+   "object": "배터리 셀",
+   "action": "전원 공급 효율을 높여 배터리 수명 연장",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 수명 연장(30일 달성 지원)",
+   "problem_link": "저가 부품 구성으로 인한 비효율한 전력 관리와 신뢰성 저하 가능성",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[에너지][필연] 저가 구성요소의 비용 선택이 전력 관리 회로의 복잡도와 신뢰성에 미치는 영향"
+   ]
+  },
+  {
+   "function_id": "S3-F6",
+   "subject": "저전력 통신 프로토콜",
+   "object": "자전거",
+   "action": "신호 전송 시 전력 소비를 최소화하여 배터리 부하 경감",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 수명 연장(30일 달성 지원)",
+   "problem_link": "저가 통신 모듈의 효율성 부족으로 인한 배터리 소비 증가 가능성",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F7",
+   "subject": "기계 자물쇠 부품",
+   "object": "케이싱",
+   "action": "기계 강도 달성을 위한 강재의 선택과 가공이 케이싱의 설계 복잡도 증가를 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "설계 복잡도, 부피, 무게, 비용",
+   "problem_link": "기계-전자 통합으로 인한 제약 위반",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R16",
+    "ENV-S1-R10",
+    "ENV-S1-R11",
+    "ENV-S1-R18"
+   ],
+   "physics_basis": [
+    "[설계][필연] 기계와 전자의 통합은 열 발산, 방수, 내구성 확보를 위한 케이싱 재료와 구조 추가 필요 → 부피·무게·비용 모두 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

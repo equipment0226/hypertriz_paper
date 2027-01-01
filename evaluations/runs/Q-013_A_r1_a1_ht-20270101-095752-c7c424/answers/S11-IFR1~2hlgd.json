@@ -1,0 +1,165 @@
+{
+ "scope_id": "S11-IFR1",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "주기적으로 신호를 수신하여 자전거의 위치 정보 제공; GPS 정확도 10m 이내 요구",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "GPS 모듈, 탐퍼 센서, 펌웨어에 필요한 에너지 공급; 1500-2500mAh 용량 제한",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R42",
+    "[ENV-S1-R12][필연] ENV-S1-R12/R42/R48: 500g 무게 제약 내에서 기타 부품(MCU, 센서, 모듈, 케이싱) 약 200-250g을 고려하면 배터리 탑재 여유는 제한적; 1500-2500mAh 정도의 용량만 탑재 가능하며, 이 용량으로 30일 수명을 유지하려면 평균 전력 소비가 엄격히 2-3.5mA 이하여야 함"
+   ]
+  },
+  {
+   "name": "저전력 펌웨어",
+   "type": "TOOL",
+   "role": "GPS 신호 수신 주기와 탐퍼 센서 활성화를 제어하여 배터리 소비 최소화; 주기적 웨이크업 알고리즘 및 깊은 슬립 모드 구현",
+   "resource_basis": [
+    "ENV-S1-R61"
+   ]
+  },
+  {
+   "name": "탐퍼 감지 센서",
+   "type": "TOOL",
+   "role": "도난 시도 감지하여 2초 이내 알림 발생; 항상 활성 모드 또는 저전력 웨이크업 모드 선택",
+   "resource_basis": [
+    "ENV-S1-R67"
+   ]
+  },
+  {
+   "name": "케이싱",
+   "type": "TOOL",
+   "role": "부품 보호 및 500g 무게 제약 내 기기 구조 유지",
+   "resource_basis": [
+    "ENV-S1-R48"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "SUPERSYSTEM",
+   "role": "스마트 잠금장치로부터 보안을 받는 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "GPS 신호 수신 주기를 30분 이상으로 늘리면 평균 전력 소비 ≈ 3-4mA로 감소하여 배터리 수명 연장 가능하나, GPS 정확도 요구(10m) 달성을 위해서는 주기가 1시간 이하여야 할 수 있어 두 요구의 양립 불가능성 존재"
+  },
+  {
+   "subject": "탐퍼 감지 센서",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "탐퍼 감지 2초 응답을 완벽히 달성하려면 센서와 MCU가 항상 활성화되어야 하는데(평균 전력 10-30mA) 30일 배터리 수명과 양립 불가능; 저전력 센서 인터페이스 방식 사용 시 평균 전력을 2-3mA로 줄일 수 있으나 응답 지연 가능성 존재"
+  },
+  {
+   "subject": "저전력 펌웨어",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "GPS 신호 수신 주기를 제어하여 GPS 정확도 요구와 배터리 수명을 최대한 양립"
+  },
+  {
+   "subject": "저전력 펌웨어",
+   "object": "탐퍼 감지 센서",
+   "effect": "USEFUL",
+   "note": "저전력 센서 인터페이스 방식으로 구현 시 탐퍼 감지 2초 응답 요구와 30일 배터리 수명을 최대한 양립"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-IFR1-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "action": "위치 신호를 주기적으로 수신 및 송신; 수신 주기는 GPS 정확도와 배터리 수명 양립을 위해 제약",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치 좌표 정확도 및 갱신 주기",
+   "problem_link": "[GPS 신호 주기와 정확도 양립성][조건부] GPS 신호 수신 주기를 30분 이상으로 늘리면 배터리 수명 연장 가능하나, GPS 정확도 요구(10m) 달성을 위해서는 주기가 1시간 이하여야 할 수 있으므로 양립 불가능성 조건부 존재",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S11-IFR1-F2",
+   "subject": "저전력 펌웨어",
+   "object": "GPS 수신 모듈",
+   "action": "신호 수신 주기를 최적화하여 평균 전력 소비 2-3.5mA 이하로 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "평균 전력 소비(mA)",
+   "problem_link": "[전력 소비 설계 제약][필연] 부품 원가 RM215 미만이라는 제약으로 초저전력 GPS 칩(< 5mA 추가 소비)을 선택할 수 없으므로, 펌웨어 수준의 주기적 웨이크업과 저전력 알고리즘으로 전력 소비를 보상해야 함",
+   "resource_basis": [
+    "ENV-S1-R61",
+    "ENV-S1-R65"
+   ],
+   "physics_basis": [
+    "[GPS 신호 수신 전력][추론] ENV-S1-R65: GPS 칩 수신 모드 ≈ 30-100mA, 슬립 모드 ≈ 0.5-5mA; 주기적 수신(1시간마다 5분)의 평균 전력 ≈ (100mA × 5/60 + 2mA × 55/60) ≈ 9.3mA; 수신 주기를 30분으로 단축 시 약 15-18mA로 증가"
+   ]
+  },
+  {
+   "function_id": "S11-IFR1-F3",
+   "subject": "저전력 펌웨어",
+   "object": "탐퍼 감지 센서",
+   "action": "센서 활성화를 저전력 센서 인터페이스 방식으로 제어하여 평균 전력 소비 2-3mA 이하로 최소화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "평균 전력 소비(mA)",
+   "problem_link": "[탐퍼 감지 응답과 저전력 양립성][조건부] 탐퍼 감지 2초 응답을 완벽히 달성하려면 센서와 MCU가 항상 활성화되어야 하는데(평균 전력 10-30mA) 30일 배터리 수명과 양립 불가능; 저전력 센서 인터페이스 방식 사용 시 평균 전력을 2-3mA로 줄일 수 있으나 응답 지연 가능성 조건부",
+   "resource_basis": [
+    "ENV-S1-R61",
+    "ENV-S1-R67"
+   ],
+   "physics_basis": [
+    "[탐퍼 감지 전력][추론] ENV-S1-R67: 항상 활성 모드(가속도계 + MCU 깨어난 상태) ≈ 10-50mA; 저전력 센서만 활성(항상 ≈ 0.5-1mA) + MCU 웨이크업(필요 시 ≈ 30mA, 약 1초) 모드 시 도난 부재 시 평균 ≈ 1-2mA로 감소 가능"
+   ]
+  },
+  {
+   "function_id": "S11-IFR1-F4",
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "action": "신호 수신 시 에너지 소비 증가; 수신 주기 단축 시 평균 전력 소비 급증",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 에너지(mAh)",
+   "problem_link": "GPS 수신 주기와 배터리 수명 양립 불가능",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S11-IFR1-F5",
+   "subject": "탐퍼 감지 센서",
+   "object": "배터리",
+   "action": "항상 활성 모드 시 에너지 소비 증가; 저전력 센서 인터페이스 사용 시에도 기본 소비 1-2mA",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 에너지(mAh)",
+   "problem_link": "탐퍼 감지 응답과 배터리 수명 양립 불가능",
+   "resource_basis": [
+    "ENV-S1-R67",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

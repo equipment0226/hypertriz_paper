@@ -1,0 +1,51 @@
+{
+ "scope_id": "S7",
+ "added_resources": [
+  "[ENV-S1-R22][입자 크기][명시] 0.1~10mm 범위; 불균형한 분포",
+  "[ENV-S1-R30][입자 수분][추론] 석탄 입자의 수분 함량 변화; 침전 특성 영향"
+ ],
+ "added_physics": [
+  "[침전 확률][추론] ENV-S1-R22/ENV-S1-R30: 침전 가능성 P ∝ (d_p)^n × f(수분); 큰 입자+고수분 = 높은 침전 확률"
+ ],
+ "added_constraints": [
+  "[입자 선별 한계][필연] ENV-S1-R22: 0.1~10mm의 넓은 크기 범위에서 모든 입자를 동일하게 처리할 수 없으며, 선별 과정에서 일부 입자는 제외될 수 있음"
+ ],
+ "resource_mappings": [
+  {
+   "mapping_id": "S7-M1",
+   "resource_ids": [
+    "ENV-S1-R22",
+    "ENV-S1-R30"
+   ],
+   "relation": "입자 크기와 수분 불균형→침전 확률 불균형→국부적 막힘 유발",
+   "ifr_contribution": "S7-S7-S7-IFR0: 입자 특성이 균일하게 제어되어 저속 구간에서의 침전을 스스로 방지",
+   "reviewers": [
+    "분체 선별 및 분급 엔지니어",
+    "입자 흐름 제어 전문가"
+   ],
+   "physics_indices": [
+    1
+   ],
+   "constraint_indices": [
+    1
+   ]
+  }
+ ],
+ "local_problems": [
+  {
+   "local_problem_id": "S7-S7-S7-IFR0",
+   "is_original_ifr": true,
+   "key_problem": "입자 크기와 수분 불균형이 내측 침전을 유발할 가능성",
+   "ifr": "입구 설계가 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 입자가 들어오는 동안 기류 통과 기능을 유지하면서 크기와 수분 불균형으로 인한 침전을 스스로 방지한다. 그때 입자는 균등하게 분산되고 막힘 위험이 감소한다",
+   "mapping_ids": [
+    "S7-M1"
+   ],
+   "trade_offs": [
+    {
+     "trade_off_issue": "[S7-M1][추론] 입자 크기 범위 축소(0.1~10mm → 2~5mm)→침전 가능 입자↓→막힘↓, 같은 범위 축소→처리 가능 입자 종류 제한→다양성↓; 범위 확대는 모두 반전"
+    }
+   ],
+   "paradoxs": []
+  }
+ ]
+}

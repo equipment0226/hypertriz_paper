@@ -1,0 +1,22 @@
+{
+ "unique_id": "S4-IFR1-U1",
+ "generalized_function": "노이즈가 있는 센서 신호에서 실제 부하 신호를 추출하여 감지 정확도 향상",
+ "cases": [
+  {
+   "leading_area": "자동차 제동 제어",
+   "title": "ABS(Anti-lock Braking System)의 휠 속도 신호 필터링",
+   "transferred_feature": "휠 속도 센서 신호에 포함된 노이즈를 필터링으로 제거하여 실제 미끄러짐을 정확히 감지하고 제어",
+   "adaptation_note": "고정 또는 적응형 필터를 사용하여 부하 변동으로 인한 센서 신호 변동성을 제거하고 제어 명령 생성 지연을 최소화",
+   "source": ""
+  },
+  {
+   "leading_area": "항공기 자세 제어",
+   "title": "항공기 IMU(Inertial Measurement Unit)의 칼만 필터 신호 융합",
+   "transferred_feature": "가속도계와 자이로스코프 신호를 칼만 필터로 융합하여 자세 추정 정확도를 향상시키고 노이즈를 제거",
+   "adaptation_note": "다중 센서 신호를 칼만 필터로 실시간 처리하되 필터 지연을 최소화하고 계산 복잡도와 정확도의 균형을 유지",
+   "source": ""
+  }
+ ],
+ "goal_change": "동력 손실 5-10% → 2% 이하(신호 필터링으로 변속 횟수 30-50% 감소 가정)",
+ "obstacle": "칼만 필터 구현 시 프로세스 노이즈와 센서 노이즈 모델 정확도 확보 및 실시간 CPU 연산 능력 검증 필요"
+}

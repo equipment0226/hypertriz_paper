@@ -1,0 +1,27 @@
+{
+ "pc_id": "S8-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    15
+   ],
+   "reason": "평소에는 수신부를 끄고 이동이 확인된 뒤에만 켜며 보조 정보는 미리 받아 두면 대기 수명과 경로 확보가 시점으로 나뉜다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    19
+   ],
+   "reason": "움직이는 자전거에는 주기적으로 측위하고 멈춘 자전거에는 마지막 위치를 유지하면 상태별로 두 요구가 충족된다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5
+   ],
+   "reason": "늘 깨어 있는 가속도 감지부와 필요할 때만 켜지는 수신부를 결합하면 전체는 놓치지 않고 부분은 꺼져 있다."
+  }
+ ]
+}

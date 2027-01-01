@@ -1,0 +1,11 @@
+{
+ "tc_id": "S2-TC2",
+ "improve_parameter": {
+  "parameter_number": "39",
+  "parameter_name": "Productivity"
+ },
+ "worsen_parameter": {
+  "parameter_number": "27",
+  "parameter_name": "Reliability"
+ }
+}

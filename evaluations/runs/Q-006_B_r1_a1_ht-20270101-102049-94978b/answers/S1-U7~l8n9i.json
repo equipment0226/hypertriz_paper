@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U7",
+ "generalized_function": "반응기 주변 환경의 온도를 일정 수준으로 제어하여 열손실 속도를 안정화",
+ "cases": [
+  {
+   "leading_area": "제약/생명공학",
+   "title": "세포 배양실 항온 환경 제어(Controlled Incubator Environment)",
+   "transferred_feature": "세포 배양은 온도 변동 ±0.5°C 내 필요 → 항온실과 인큐베이터 이중 제어로 ±0.1°C 유지, 세포 생육 속도 편차 <5%",
+   "adaptation_note": "반응기 주변을 25°C 항온실(±0.5°C)로 유지하면 냉각 속도 일정화. 단, 승온 및 35°C 유지 단계의 주요 온도 불균일은 직접 해결 못하므로 냉각 단계 제어 안정화만 담당",
+   "source": ""
+  },
+  {
+   "leading_area": "정밀 계측/시험",
+   "title": "정밀 길이 측정 시설 항온실(Precision Measurement Environment)",
+   "transferred_feature": "정밀 기계는 온도 1°C 변동 시 ±50 ppm 치수 오차 → 항온실(25±0.5°C) 환경 제어로 기계적 오차 <±10 ppm",
+   "adaptation_note": "반응기 냉각 구간(40→35°C)의 외부 환경 온도를 일정하게 유지하면 냉각 곡선 예측 가능성 증가로 온도 제어 간접 개선. 환경 제어만으로는 자켓 내 온도 불균형 근본 해결 못함",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(환경 온도 제어는 냉각 속도 안정화만 담당, 승온 및 등온 유지 단계의 주요 불균일은 별도 해결 필요)",
+ "obstacle": "항온실 설비 투자 비용 수백만 원 대 및 연간 운영 에너지 비용 증가"
+}

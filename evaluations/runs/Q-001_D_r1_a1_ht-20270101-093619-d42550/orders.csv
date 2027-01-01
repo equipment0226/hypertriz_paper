@@ -1,0 +1,27 @@
+﻿order_id,stage,helper,submitted_at,outcome,answer_chars,times_returned,issued_at,confirmed_by
+Q1~266iw,문제 재정의,sub-1,2027-01-01T09:36:57.051Z,accepted,922,0,2027-01-01T09:36:40.126Z,reply
+Q1~d6i9k,읽는 사람이 찾을 것,sub-1,2027-01-01T09:37:49.042Z,accepted,2956,0,2027-01-01T09:36:57.618Z,reply
+S-P1~e88l3,자원과 범위 분석,sub-1,2027-01-01T09:37:49.042Z,accepted,7278,0,2027-01-01T09:36:57.618Z,reply
+S-P2~l2ze3,자원과 범위 분석,sub-1,2027-01-01T09:38:20.155Z,accepted,7283,0,2027-01-01T09:37:49.673Z,reply
+S1~247j7,문제 확장 분석,sub-1,2027-01-01T09:38:54.456Z,accepted,2776,0,2027-01-01T09:38:20.701Z,reply
+S7~1ym6g,문제 확장 분석,sub-1,2027-01-01T09:38:54.456Z,accepted,1098,0,2027-01-01T09:38:20.701Z,reply
+scopes4~lkuuu,분석할 범위 고르기,sub-1,2027-01-01T09:38:54.456Z,accepted,35,0,2027-01-01T09:38:20.701Z,reply
+S10~2u21c,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,3304,0,2027-01-01T09:38:54.989Z,reply
+S2~1rjiy,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,2100,0,2027-01-01T09:38:54.989Z,reply
+S3~2jpm3,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,1906,0,2027-01-01T09:38:54.989Z,reply
+S6~6ywc4,문제 확장 분석,sub-1,2027-01-01T09:39:53.989Z,accepted,991,0,2027-01-01T09:38:54.989Z,reply
+S1-PC1~18pva,물리적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S1-TC1~183cl,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S10-IFR1-TC1~24xkz,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S10-PC1~s2e6u,물리적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S10-TC1~ygceg,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S1~ebq8l,기능 분석,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S2-PC1~xf9tz,물리적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S2-TC1~1xrh5,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S2~1nyks,기능 분석,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S3-PC1~15ihs,물리적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S3-TC1~gjemf,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S3~sknnf,기능 분석,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S6~1wys9,기능 분석,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S7-TC1~ydwep,기술적 모순 분류,,,not_answered,0,0,2027-01-01T09:39:54.571Z,
+S7~1ru8i,기능 분석,,,not_answered,0,0,2027-01-01T09:39:54.571Z,

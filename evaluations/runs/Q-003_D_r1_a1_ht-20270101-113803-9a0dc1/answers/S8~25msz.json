@@ -1,0 +1,78 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면에 접촉하여 Hertzian 응력을 가하고 표면을 연마·제거함",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 휠에 의해 표면이 제거되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "작업자의 수작업 압력 제어",
+   "type": "TOOL",
+   "role": "앵글 그라인더를 제어하여 휠의 접촉 압력을 설정하려고 함",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 표면 제거 기능과 불균일한 접촉으로 인한 거칠기 편차가 함께 발생한다"
+  },
+  {
+   "subject": "작업자의 수작업 압력 제어",
+   "object": "연마 휠",
+   "effect": "HARMFUL",
+   "note": "수작업 제어의 근본적 한계로 인해 접촉 압력이 롤 길이 방향으로 불균일하게 변함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉 응력으로 표면 연마 및 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기 및 제거 깊이",
+   "problem_link": "거칠기 편차를 제거하면서도 필요한 표면 제거 기능을 유지해야 함",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "작업자의 수작업 압력 제어",
+   "object": "연마 휠",
+   "action": "부정확한 수작업으로 접촉 압력을 불균일하게 설정",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "접촉 압력의 일관성",
+   "problem_link": "수작업 제어의 근본적 한계로 인한 접촉 압력 편차",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,167 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "절단 입자로 롤 표면의 오염물을 제거하고 거칠기를 형성",
+   "resource_basis": [
+    "[ENV-S1-R8][명시] 100메시 연마 휠",
+    "[ENV-S1-R8][연마][추론] 연마 휠의 절단 기하학과 절단력이 접촉 압력과 회전 속도에 따라 변함"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "오염물이 제거되고 거칠기가 제어되는 주 작업 대상",
+   "resource_basis": [
+    "[ENV-S1-R6][추론] 롤 표면",
+    "[ENV-S1-R6][연마][추론] 롤 표면의 미세 거칠기는 휠의 절단 깊이와 기하학적 자국 크기에 의해 형성"
+   ]
+  },
+  {
+   "name": "달라붙은 오염물",
+   "type": "PRODUCT",
+   "role": "연마 휠의 절단 작용으로 제거되어야 하는 부가 물질",
+   "resource_basis": [
+    "[ENV-S1-R7][명시] 달라붙은 금속 입자와 미세 부스러기",
+    "[ENV-S1-R7][연마][추론] 제거된 오염물이 연마 휠에 부착되어 로딩을 일으키면 절단력 저하"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "연마 휠과 롤 표면의 접촉 압력 및 방향을 손 움직임으로 조절",
+   "resource_basis": [
+    "[ENV-S1-R5][명시] 작업자; 조건: 5년 이상 경력",
+    "[ENV-S1-R5][연마][추론] 작업자의 손 움직임과 주의력이 휠-롤 접촉 압력의 편차를 결정"
+   ]
+  },
+  {
+   "name": "모터",
+   "type": "TOOL",
+   "role": "연마 휠의 회전 에너지를 제공하여 절단 속도 결정",
+   "resource_basis": [
+    "[ENV-S1-R9][추론] 모터",
+    "[연마][조건부] ENV-S1-R8/ENV-S1-R9/ENV-S1-R6: 회전 속도↑ → 단위 시간당 마찰 에너지↑ → 열 발생↑"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "유용한 작용(오염물 제거, 거칠기 형성)과 유해한 작용(과도한 거칠기, 표면 손상 열)이 함께 발생하며, 접촉 압력에 따라 두 효과의 균형이 결정됨"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "effect": "USEFUL",
+   "note": "절단 입자가 오염물을 물리적으로 제거함"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "필요한 접촉 압력 조절 가능하지만 수작업 편차로 인한 불균일 거칠기 야기"
+  },
+  {
+   "subject": "모터",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "회전 에너지로 절단 속도 제공하지만, 속도 증가는 과도한 열 발생으로 표면 손상 위험"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "action": "절단 작용으로 롤 표면에서 오염물 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거율",
+   "problem_link": "수작업 연마로 인한 오염물 제거 불완전",
+   "resource_basis": [
+    "[ENV-S1-R8][명시] 100메시 연마 휠",
+    "[ENV-S1-R7][명시] 달라붙은 금속 입자와 미세 부스러기"
+   ],
+   "physics_basis": [
+    "[연마][필연] ENV-S1-R6/ENV-S1-R8/ENV-S1-R5: 동일 조건(같은 휠 마모, 롤 특성)에서 접촉 압력↑ → 절단 깊이↑ → 기하학적 거칠기 Ra↑; 동시에 압력↑ → 제거율↑"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "절단 깊이와 입자 크기로 표면 거칠기(Ra) 형성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "표면 거칠기 불합격 (Ra 0.73–1.23 μm > 0.6 μm)",
+   "resource_basis": [
+    "[ENV-S1-R8][명시] 100메시 연마 휠",
+    "[ENV-S1-R6][추론] 롤 표면",
+    "[ENV-S1-R6][연마][추론] 롤 표면의 미세 거칠기는 휠의 절단 깊이와 기하학적 자국 크기에 의해 형성"
+   ],
+   "physics_basis": [
+    "[연마][필연] ENV-S1-R6/ENV-S1-R8/ENV-S1-R5: 동일 조건(같은 휠 마모, 롤 특성)에서 접촉 압력↑ → 절단 깊이↑ → 기하학적 거칠기 Ra↑"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "마찰로 인한 과도한 열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 온도 및 변질 위험",
+   "problem_link": "연마 과정 중 과도한 열로 인한 표면 손상 또는 거칠기 편차 가능성",
+   "resource_basis": [
+    "[ENV-S1-R8][명시] 100메시 연마 휠",
+    "[ENV-S1-R6][추론] 롤 표면"
+   ],
+   "physics_basis": [
+    "[연마][조건부] ENV-S1-R8/ENV-S1-R9/ENV-S1-R6: 회전 속도↑ → 단위 시간당 마찰 에너지↑ → 열 발생↑; 과도한 열은 표면 변질 또는 거칠기 편차 야기 가능"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "손 움직임으로 휠-롤 접촉 압력과 방향 조절",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "접촉 압력 편차",
+   "problem_link": "수작업으로 인한 접촉 압력 편차로 길이 방향 거칠기 불균일",
+   "resource_basis": [
+    "[ENV-S1-R5][명시] 작업자; 조건: 5년 이상 경력",
+    "[ENV-S1-R5][연마][추론] 작업자의 손 움직임과 주의력이 휠-롤 접촉 압력의 편차를 결정"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F5",
+   "subject": "모터",
+   "object": "연마 휠",
+   "action": "회전 에너지 제공으로 휠의 회전 속도 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "회전 속도",
+   "problem_link": "제거 효율 및 절단 속도에 영향",
+   "resource_basis": [
+    "[ENV-S1-R9][추론] 모터"
+   ],
+   "physics_basis": [
+    "[연마][조건부] ENV-S1-R8/ENV-S1-R9/ENV-S1-R6: 회전 속도↑ → 단위 시간당 마찰 에너지↑ → 열 발생↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

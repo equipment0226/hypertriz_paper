@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U1",
+ "generalized_function": "도난 신호를 BLE(근거리 저지연) + LTE(원거리) 이중 채널로 병렬 송신하여 알림 전달 속도 향상",
+ "cases": [
+  {
+   "leading_area": "개인 위치 추적",
+   "title": "Apple AirTag의 이중 채널 알림 시스템",
+   "transferred_feature": "Bluetooth 근거리(50-100m)는 저지연 알림, iCloud 서버 원거리 추적으로 이중 알림 구성",
+   "adaptation_note": "AirTag는 소비자용 저가이나 GPS 미탑재로 부정확이고, 자전거는 GPS 기반 정확한 위치 추적 필수. BLE로 근거리 긴급 알림(수ms), LTE로 원거리 GPS 좌표 전송의 병렬 구조 채택. 부품 원가 제약(RM215 내)에서 LTE 모듈 추가 가능성 검증 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차 GPS 추적",
+   "title": "자동차 GPS 추적기의 다중 네트워크 병렬 전송",
+   "transferred_feature": "GPS+GPS-보조(AGPS) 병렬 수신, GSM/LTE 이중 네트워크로 위치 전송",
+   "adaptation_note": "자동차 추적기는 GPS 필수이고 비용 문제 적으나, 자전거는 저가 요구(RM215 미만) 강함. BLE만으로 근거리 알림, LTE는 GPS 좌표 전송만 담당하는 최소 구성. 스마트폰 BLE 기본 탑재로 구현 가능",
+   "source": ""
+  }
+ ],
+ "goal_change": "탐퍼 경보 2초 미만 + GPS 정확도 10m 내(원래 목표) → BLE 근거리 알림 <100ms + LTE GPS 전송 1-2초, 정확도 유지 가정",
+ "obstacle": "BLE 송신 거리 확보(실외 50-100m) 및 LTE 부품 원가(RM215 내 포함 가능성)"
+}

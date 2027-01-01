@@ -1,0 +1,190 @@
+{
+ "scope_id": "S11",
+ "components": [
+  {
+   "name": "테이블 인터페이스",
+   "type": "TOOL",
+   "role": "고정구의 기계적 연결점 제공 및 테이블 좌표계의 기준",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R29][명시] 테이블 인터페이스; 조건: 고정구 연결부",
+    "[ENV-S1-R29][기계설계][필연] 테이블 인터페이스의 반복 위치 정확도(repeatability)와 유격(clearance)/간섭(interference) fit 특성; 교체 후 부품 기준 위치 유지 정도를 결정"
+   ]
+  },
+  {
+   "name": "클램핑 인터페이스",
+   "type": "TOOL",
+   "role": "고정구와 테이블 인터페이스 간의 기하학적 위치 결정 및 호환성 제공",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "[ENV-S1-R34][명시] 클램핑 인터페이스; 조건: 고정구 교체 시점",
+    "[ENV-S1-R34][기계설계][필연] 클램핑 인터페이스의 기계적 위치 결정 특성(locating feature)과 기존 범용 고정구와의 호환 정밀도"
+   ]
+  },
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "부품을 테이블에 고정하며 테이블 인터페이스에 탈거·장착 가능",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "[ENV-S1-R4][명시] 기존 범용 고정구(바이스, 조)",
+    "[ENV-S1-R4][조건부] 기존 범용 고정구(바이스, 조)는 일반적 부품 고정 목적으로 설계되었으므로, 고속 교체나 정밀한 위치 결정을 1차 목표로 하지 않았을 수 있으며, 이를 테이블과 결합할 때 항공우주 산업의 정밀도 요구(±0.05mm 이상)를 완전히 만족하기 어려울 수 있다"
+   ]
+  },
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "고정구에 의해 테이블에 고정되고 가공 대상",
+   "resource_basis": [
+    "5052 알루미늄 합금 부품"
+   ]
+  },
+  {
+   "name": "5축 머시닝센터",
+   "type": "SUPERSYSTEM",
+   "role": "고정구를 장착하고 부품을 가공하는 상위 시스템",
+   "resource_basis": [
+    "5축 머시닝센터"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "테이블 인터페이스",
+   "object": "클램핑 인터페이스",
+   "effect": "USEFUL",
+   "note": "클램핑 인터페이스를 통해 기존 범용 고정구와의 기하학적 정렬을 제공하여 교체 후 부품 위치 유지에 기여"
+  },
+  {
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "MIXED",
+   "note": "유격이 작을수록 위치 정확도가 높아지지만 교체 용이성이 저하되고, 유격이 클수록 교체는 용이하지만 위치 정확도가 저하되는 모순 관계"
+  },
+  {
+   "subject": "클램핑 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "USEFUL",
+   "note": "호환성을 통해 신속한 탈거·장착을 가능하게 함"
+  },
+  {
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "부품을 테이블에 고정하여 가공 가능하게 함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-F1",
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "교체 후에도 부품의 테이블 좌표계 기준 위치를 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부품 위치의 반복 정확도(repeatability)",
+   "problem_link": "교체 후 부품 위치 변경",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34",
+    "ENV-S1-R4"
+   ],
+   "physics_basis": [
+    "[기하학][필연] ENV-S1-R29/R34: 테이블 좌표계의 원점이 테이블 인터페이스의 기하학적 기준(핸드셜 면, 로케이팅 핀 위치 등)으로 정의된다면, 고정구 교체 후에도 같은 좌표계 유지를 위해 고정구가 테이블의 동일한 기하학적 기준과 정렬되어야 한다"
+   ]
+  },
+  {
+   "function_id": "S11-F2",
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "테이블 좌표계의 기준을 제공하여 고정구의 위치를 정의",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "테이블 좌표계의 기준 설정",
+   "problem_link": "교체 후 부품 위치 유지",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R29][기계설계][필연] 테이블 인터페이스의 반복 위치 정확도(repeatability)와 유격(clearance)/간섭(interference) fit 특성; 교체 후 부품 기준 위치 유지 정도를 결정"
+   ],
+   "physics_basis": [
+    "[기하학][필연] ENV-S1-R29/R34: 테이블 좌표계의 원점이 테이블 인터페이스의 기하학적 기준(핸드셜 면, 로케이팅 핀 위치 등)으로 정의된다면"
+   ]
+  },
+  {
+   "function_id": "S11-F3",
+   "subject": "클램핑 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "기존 범용 고정구와의 기계적 호환성 제공으로 신속한 탈거·장착 가능",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정구 교체 시간",
+   "problem_link": "고정구 수동 교체에 소요되는 시간",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R4",
+    "[ENV-S1-R34][기계설계][필연] 클램핑 인터페이스의 기계적 위치 결정 특성(locating feature)과 기존 범용 고정구와의 호환 정밀도"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S11-F4",
+   "subject": "테이블 인터페이스",
+   "object": "부품",
+   "action": "유격/간섭의 기하학적 특성으로 인해 교체 후 부품 위치 변경",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 위치 편차",
+   "problem_link": "교체 후 부품 위치 변경",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34",
+    "[기계설계][필연] ENV-S1-R29/R34: 테이블 인터페이스와 클램핑 인터페이스의 유격 ↓ → 기계적 위치 정확도 ↑ → 교체 후 부품 위치 편차 ↓; 동일 유격 ↓ → 기존 고정구의 교체 용이성 ↓ → 교체 시간 ↑"
+   ],
+   "physics_basis": [
+    "[기계설계][필연] ENV-S1-R29/R34: 테이블 인터페이스와 클램핑 인터페이스의 유격 ↓ → 기계적 위치 정확도 ↑"
+   ]
+  },
+  {
+   "function_id": "S11-F5",
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "정밀한 유격/간섭 조건으로 교체 용이성 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "고정구 교체 시간",
+   "problem_link": "고정구 수동 교체에 소요되는 시간",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34",
+    "[기계설계][필연] 테이블 인터페이스의 반복 위치 정확도는 테이블 제조 정밀도와 클램핑 인터페이스 기하학적 정밀도의 합성함수이므로"
+   ],
+   "physics_basis": [
+    "[기계설계][필연] ENV-S1-R29/R34: 동일 유격 ↓ → 기존 고정구의 교체 용이성 ↓ → 교체 시간 ↑"
+   ]
+  },
+  {
+   "function_id": "S11-F6",
+   "subject": "기존 범용 고정구",
+   "object": "부품",
+   "action": "기존 범용 고정구의 제한된 정밀도(±0.5mm 이상)로 인해 항공우주 산업 요구 정밀도(±0.05mm 이상) 미충족",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 위치의 반복 정확도",
+   "problem_link": "교체 후 부품 위치 변경, 가공 정밀도 저하",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "[ENV-S1-R4][조건부] 기존 범용 고정구(바이스, 조)는 일반적 부품 고정 목적으로 설계되었으므로, 고속 교체나 정밀한 위치 결정을 1차 목표로 하지 않았을 수 있으며, 이를 테이블과 결합할 때 항공우주 산업의 정밀도 요구(±0.05mm 이상)를 완전히 만족하기 어려울 수 있다"
+   ],
+   "physics_basis": [
+    "[기계설계][필연] 기존 범용 고정구(바이스, 조)의 정밀도(일반적으로 ±0.5mm 이상)가 전체 반복 정확도를 상한으로 제한한다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

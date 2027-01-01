@@ -1,0 +1,12 @@
+{
+ "pc_id": "S3-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3
+   ],
+   "reason": "로터리와 주행이라는 서로 다른 기계 시스템에 대해, 부하 특성을 각각 감지하고 국부적으로 최적화된 동력 분배 비율을 적용하여 로터리 부하 변동 대응과 주행 속도 안정성을 각각 충족한다."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-IFR1-U3",
+ "generalized_function": "GPS 연속 수신 대신 셀 기지국 삼각측량 또는 Wi-Fi 기반 저전력 위치 추적으로 대체",
+ "cases": [
+  {
+   "leading_area": "클라우드 기반 위치 서비스",
+   "title": "Google Location Services의 셀 기지국/Wi-Fi 기반 위치 추적",
+   "transferred_feature": "GPS 연속 수신 대신 셀 기지국 신호 강도 삼각측량과 Wi-Fi SSID 기반 위치 파악으로 에너지 절감",
+   "adaptation_note": "Google Location Services는 정확도 20-50m 수준이나, 자전거 GPS 목표는 10m 이내이므로 직접 대체 불가능. GPS 저주기 기록과 보조 수단으로 기지국 삼각측량(5-30m 부정확) 병행, 도난 감지 후에만 GPS 고주기로 전환. 말레이시아 기지국/Wi-Fi 커버리지 불확실",
+   "source": ""
+  },
+  {
+   "leading_area": "애플 위치 추적",
+   "title": "Apple Location Services의 비콘/기지국 기반 저전력 위치 추적",
+   "transferred_feature": "GPS 연속 수신 대신 iBeacon 신호 및 기지국 삼각측량으로 저전력 위치 유지",
+   "adaptation_note": "Apple 서비스는 실내 위치(비콘 기반) 및 실외 저속 추적 목적이므로 정확도 20-50m. 자전거 도난 추적은 GPS 정확도 10m 목표이므로 직접 대체 불가능. GPS 저주기 + 기지국 보조(5-30m 부정확) 병행, 말레이시아 비콘 인프라 부재 가능성 높음",
+   "source": ""
+  }
+ ],
+ "goal_change": "GPS 정확도 10m 이내(원래 목표) → 저전력 네트워크 기반은 20-50m 수준이므로 목표 미달성, GPS 병행 필수",
+ "obstacle": "셀 기지국/Wi-Fi 삼각측량의 20-50m 부정확으로 GPS 10m 목표 미달성 및 말레이시아 인프라 커버리지"
+}

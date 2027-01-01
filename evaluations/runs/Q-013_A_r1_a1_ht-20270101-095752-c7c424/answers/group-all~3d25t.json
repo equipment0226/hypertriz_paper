@@ -1,0 +1,562 @@
+{
+ "groups": [
+  {
+   "actor": "저전력 펌웨어",
+   "intervention": "MCU를 슬립 상태(1-10μA)로 유지하고 센서의 GPIO 신호로만 웨이크업하는 인터럽트 기반 제어",
+   "target": "탐퍼 감지 시스템의 전력 소비 및 응답 속도",
+   "causal_path": "센서 항상 활성(1-2mA) - GPIO 인터럽트 신호 - MCU 즉시 웨이크업(<1ms) - 2초 내 경보 발생 - 평상시 기본 전력 2-3mA 유지로 30일 배터리 수명 + 2초 응답 동시 달성",
+   "variants": [
+    {
+     "name": "MCU 외부 인터럽트에 센서 출력 직결하고 슬립-웨이크 사이클로 운영",
+     "refs": [
+      "U1",
+      "U31",
+      "U36",
+      "U84"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U48",
+    "U95",
+    "U126",
+    "U131",
+    "U132",
+    "U155",
+    "U173"
+   ]
+  },
+  {
+   "actor": "저전력 펌웨어",
+   "intervention": "GPS 신호 환경의 품질 지표(GDOP)를 실시간으로 인식하여 수신 주기를 동적으로 조정",
+   "target": "GPS 수신 주기의 에너지 최적화",
+   "causal_path": "GPS 칩 내 GDOP 계산(신호 환경 인식) - 펌웨어의 동적 주기 판단 - 신호 우수(GDOP <4)는 1-2시간, 약함(GDOP >10)은 30분 주기 선택 - 정확도 10m 유지하며 평균 전력 2-3.5mA로 제한",
+   "variants": [
+    {
+     "name": "GDOP 기반 GPS 주기 환경 적응형 조정(1-2시간 또는 30분)",
+     "refs": [
+      "U34",
+      "U82",
+      "U88"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U124",
+    "U125"
+   ]
+  },
+  {
+   "actor": "저전력 펌웨어",
+   "intervention": "도난 감지 신호(센서의 고주파 진동)를 인식하여 GPS 수신 주기를 급격히 단축",
+   "target": "도난 발생 시 GPS 추적 정밀도",
+   "causal_path": "도난 감지 신호 인터럽트 - 펌웨어의 GPS 모드 급전환 - 평상시 2시간 주기에서 도난 후 5분 주기로 단축 - 2시간 동안 고정밀 추적(정확도 우선) - 필요시 서버 명령으로 추적 연장",
+   "variants": [
+    {
+     "name": "도난 감지 후 GPS 주기 동적 단축(2시간→5분, 2시간 유지)",
+     "refs": [
+      "U80",
+      "U152",
+      "U87"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U39",
+    "U172"
+   ]
+  },
+  {
+   "actor": "MCU 타이머 제어",
+   "intervention": "MCU의 저전력 웨이크업 타이머로 GPS 칩을 주기적으로 웨이크업-슬립 반복 실행",
+   "target": "GPS 칩의 에너지 소비",
+   "causal_path": "타이머 기반 웨이크업(1시간 주기) - GPS 신호 수신(5분, ~100mA) - GPS 슬립 복귀(~2mA) - 평균 전력 = (100mA × 5/60 + 2mA × 55/60) ≈ 9.3mA - 수신 주기 연장 시 4.5-6mA로 감소 → 2000-2500mAh 배터리로 30일 수명 달성",
+   "variants": [
+    {
+     "name": "MCU 타이머로 GPS 1시간마다 5분 수신, 나머지 슬립 상태 유지",
+     "refs": [
+      "U35",
+      "U123",
+      "U149"
+     ]
+    }
+   ]
+  },
+  {
+   "actor": "기기 펌웨어",
+   "intervention": "주기적으로 GPS 에피메리스(위성 궤도 정보) 데이터를 기기 내부에 캐시하여 GPS 초기 수렴 시간(TTFF) 단축",
+   "target": "GPS 초기 수렴 시간 및 에너지 오버헤드",
+   "causal_path": "주 1회 에피메리스 갱신(~300KB) - 기기 내 캐시 저장 - 콜드 스타트 3-5분 단축 → 웜 스타트 15-20초 - TTFF 단축으로 수렴 시간 에너지 오버헤드 1.8%에서 0.5%로 감소 - GPS 주기 연장 가능(1시간→2시간)",
+   "variants": [
+    {
+     "name": "A-GPS 또는 기기 내 에피메리스 캐시로 GPS 수렴 시간 단축",
+     "refs": [
+      "U32",
+      "U128"
+     ]
+    }
+   ]
+  },
+  {
+   "actor": "펌웨어 또는 서버 알고리즘",
+   "intervention": "칼만 필터로 과거 GPS 위치와 현재 신호 강도를 결합하여 위치 불확실도 감소",
+   "target": "GPS 위치 정확도 및 수신 주기 최적화",
+   "causal_path": "GPS 신호 수신 + 과거 위치 저장 - 칼만 필터 계산(신호 강도 + 운동 모델) - 불확실도 σ 계산 - σ ≤ 10m 이면 수신 주기 연장 가능(3-6시간) - 정확도 유지 + 배터리 절감",
+   "variants": [
+    {
+     "name": "칼만 필터의 불확실도 계산으로 GPS 주기 자동 최적화",
+     "refs": [
+      "U40",
+      "U42",
+      "U58",
+      "U83"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U89",
+    "U92",
+    "U153",
+    "U171",
+    "U178"
+   ]
+  },
+  {
+   "actor": "기기 펌웨어 또는 모바일 앱",
+   "intervention": "GPS 신호가 약한 환경(실내/지하)에서 WiFi, 기지국, BLE 등 대체 신호원을 활용하여 위치 추정",
+   "target": "GPS 신호 약한 환경의 위치 기록 완전성",
+   "causal_path": "GPS 신호 약함(GDOP >10 또는 불가능) - 대체 신호원 활용(WiFi RSSI ±50-100m, 기지국 ±100-500m, BLE 비콘 ±10-50m) - 하이브리드 위치 추정 - 도난 기록 데이터 부족 구역 커버 - 위험도 통계 완전성 향상",
+   "variants": [
+    {
+     "name": "WiFi/기지국/BLE 복합 신호로 GPS 약수 환경의 위치 근사 기록",
+     "refs": [
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U127",
+      "U137"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U56",
+    "U102",
+    "U162"
+   ]
+  },
+  {
+   "actor": "서버 백엔드",
+   "intervention": "도난 기록을 GPS 좌표 격자(~100m) × 시간 주기(일/주/월)로 사전 구조화하여 요약 통계로 저장",
+   "target": "서버 저장 용량 및 쿼리 응답 속도",
+   "causal_path": "원본 도난 기록(GPS 좌표 + 타임스탐프) - 격자 + 시간 단위로 버킷팅 - 요약 통계 계산(도난 사건 수, 밀도, 추세) - 저장 용량 1/100~1/1000 감소 + 쿼리 응답 <1초 - 앱 로딩 시간 3-5초 → <1초로 단축",
+   "variants": [
+    {
+     "name": "GPS 격자(100m) × 시간 주기(일/주/월) 단위로 도난 기록 사전 구조화",
+     "refs": [
+      "U9",
+      "U103",
+      "U104"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U4",
+    "U6",
+    "U8",
+    "U99",
+    "U100"
+   ]
+  },
+  {
+   "actor": "모바일 앱",
+   "intervention": "로컬 저장소에 최근 조회한 구역의 위험도 정보를 캐시하고 백그라운드에서 서버 동기화",
+   "target": "앱 초기 응답 속도",
+   "causal_path": "주차 위치 입력 - 로컬 캐시 즉시 조회 및 표시(수백ms) - 동시에 백그라운드 서버 비동기 요청 - 최신 데이터 로컬 갱신 - 초기 응답 속도 향상(3-5초→<1초) + 최신 정보 유지",
+   "variants": [
+    {
+     "name": "로컬 저장소 캐시 계층과 백그라운드 서버 동기화",
+     "refs": [
+      "U7"
+     ]
+    }
+   ]
+  },
+  {
+   "actor": "모바일 앱 UI",
+   "intervention": "위험도 데이터를 지도 좌표 기반 열지도(heatmap) 또는 구역 색상 코드(빨강/노랑/초록)로 시각화",
+   "target": "사용자의 위험도 인식 속도 및 판단 신뢰도",
+   "causal_path": "도난 통계 데이터 - 열지도 또는 색상 인코딩 변환 - 지도 인터페이스 위에 공간 구조화된 정보 표시 - 사용자가 한눈에 위험도 분포 파악 - 주차 위치 선택 신속성 및 신뢰도 향상",
+   "variants": [
+    {
+     "name": "위험도를 지도 열지도 또는 색상 코드로 공간 구조화 표현",
+     "refs": [
+      "U5",
+      "U47"
+     ]
+    }
+   ]
+  },
+  {
+   "actor": "서버 및 앱",
+   "intervention": "주차 단계(선택 전/중)별로 쿼리 주기, 갱신 단위, 데이터 정확도를 차등화하여 서버 부하 감소 및 초기 응답 속도 확보",
+   "target": "서버 쿼리 빈도 및 앱 응답 속도",
+   "causal_path": "주차 전 단계(온디맨드) - 최신 도난 기록 즉시 쿼리(3-5초) - 주차 중 단계(일 1회 갱신) - 백그라운드 동기화 - 쿼리 빈도 일 1-2회로 저감 + 앱 응답 속도 확보",
+   "variants": [
+    {
+     "name": "주차 전/중 단계별 서버 쿼리 주기 및 데이터 갱신 차등화",
+     "refs": [
+      "U52",
+      "U54",
+      "U55"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U53",
+    "U133",
+    "U136"
+   ]
+  },
+  {
+   "actor": "기기 설계팀",
+   "intervention": "저가형 부품(GPS RM15-20, MCU RM15-20, 센서 RM5-10, 배터리 RM15-20, 기타 RM70) 선택 및 부품 원가 최적화",
+   "target": "부품 원가 RM215 제약",
+   "causal_path": "저가형 칩셋 선택 - 부품 총 비용 RM80 + 기타 RM35 + 여유 RM100 = RM215 내 유지 - 저전력 펌웨어로 성능 보상 - 필수 기능(도난 감지·경보·기본 GPS) 완전성 확보",
+   "variants": [
+    {
+     "name": "저가 부품 선택으로 총 원가 RM215 내 유지(초기 200-500대 기준)",
+     "refs": [
+      "U166"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U39",
+    "U44",
+    "U45",
+    "U46",
+    "U129",
+    "U147",
+    "U154",
+    "U157",
+    "U158",
+    "U160",
+    "U165",
+    "U175",
+    "U176"
+   ]
+  },
+  {
+   "actor": "기기 및 앱",
+   "intervention": "필수 기능(도난 감지·경보·로컬 알림)만 기기에 탑재하고, 부가 기능(GPS 원거리 추적·실시간 모니터링·경찰 연동)을 프리미엄 버전/앱에서 선택적 제공",
+   "target": "필수 기능의 완전성과 부품 원가 제약",
+   "causal_path": "기본 모드(필수만) - 저가 부품 + 저전력 설계 - RM215 원가 유지 + 500g 무게 유지 - 부가 기능(GPS 추적) - 사용자 선택 활성화 또는 프리미엄 버전 - 모든 수준의 사용자 만족",
+   "variants": [
+    {
+     "name": "필수 기능 우선화(도난 감지·경보)와 부가 기능 프리미엄 분리",
+     "refs": [
+      "U46",
+      "U148",
+      "U182"
+     ]
+    }
+   ]
+  },
+  {
+   "actor": "저전력 펌웨어",
+   "intervention": "기기 동작을 3가지 모드(정상/저전력/긴급)로 나누어 에너지 소비를 상황별로 차등화",
+   "target": "배터리 수명과 긴급 대응성의 동시 달성",
+   "causal_path": "정상 모드(GPS 비활성, 센서 1시간 주기, ~2-3mA) - 저전력 모드(야간 자동 전환, GPS 12시간 주기, ~0.5-1mA) - 긴급 추적 모드(도난 후 GPS 15분 주기 3시간, ~5-10mA) - 평상시 30일 배터리 + 도난 시 3시간 고정밀 추적",
+   "variants": [
+    {
+     "name": "정상/저전력/긴급 3가지 모드로 상황별 에너지 소비 차등화",
+     "refs": [
+      "U39",
+      "U172"
+     ]
+    }
+   ],
+   "partial_refs": [
+    "U86",
+    "U172"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "ref": "U2",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "배터리 용량 증가(500mAh→1000-1500mAh)는 제약(500g)과 원가(RM215) 위반 가능성, 명시된 구성 부품의 동작 기전이 불명확"
+  },
+  {
+   "ref": "U18",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "MCU 타이머와 GPS 칩 리듬 정합이 구체적 동작 기전으로 제시되지 않음, 타이밍 제어의 구현 방식 명확하지 않음"
+  },
+  {
+   "ref": "U30",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "펌웨어 수준의 GPS 주기 조정이 GPS 환경 판별과 구분되지 않음, 주기 조정의 기전이 명확하지 않음"
+  },
+  {
+   "ref": "U41",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기존 인터럽트를 GPS 모드 전환 신호로 '겸용'한다는 것이 기술적으로 불명확, 도난 감지와 GPS 모드 전환의 연결 기전 부족"
+  },
+  {
+   "ref": "U50",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "센서 신호 수집과 MCU 판별을 분리 수행한다는 설명이 구체적이지 않음, 2초 응답의 근거 불명확"
+  },
+  {
+   "ref": "U51",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "센서 활성 상태의 '동적 변환'이 구체적으로 설명되지 않음, 저전력 모드 정의 불명확"
+  },
+  {
+   "ref": "U77",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "부품 수준 분할의 기전과 배터리 용량 선택 사이의 인과관계가 명확하지 않음"
+  },
+  {
+   "ref": "U78",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "각 부품의 '거의 유사한 무게'라는 설정이 구체적으로 정의되지 않음"
+  },
+  {
+   "ref": "U79",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "GPS와 센서의 '국부적 비균일' 설정이 구체적으로 설명되지 않음"
+  },
+  {
+   "ref": "U85",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "블루투스 모듈의 동등 전력 기여가 구체적으로 설명되지 않음, 부품 원가 제약 내 가능성 검증 부족"
+  },
+  {
+   "ref": "U91",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "GPS 백그라운드 모듈과 도난추적 모듈의 물리적/논리적 분할 기전이 불명확"
+  },
+  {
+   "ref": "U93",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "동작 모드 설정이 명시되지 않아 구체적인 기전 설명 부족"
+  },
+  {
+   "ref": "U101",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "동적 필터링 알고리즘의 구현 기전이 구체적이지 않음"
+  },
+  {
+   "ref": "U122",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "자전거 움직임 감지와 GPS 주기 조정의 연결 기전이 구체적으로 설명되지 않음"
+  },
+  {
+   "ref": "U125",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "초저전력 인터럽트 센서와 정밀 검증 센서의 2단계 구성이 부품 원가 제약 내 가능성이 검증되지 않음"
+  },
+  {
+   "ref": "U127",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "스마트폰 IMU를 활용한 GPS 주기 연장의 기전이 구체적으로 설명되지 않음"
+  },
+  {
+   "ref": "U130",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "원가 병목의 '기술적 제약 전환'이 구체적으로 설명되지 않음"
+  },
+  {
+   "ref": "U138",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술 진화 단계에 대한 구체적인 선택지나 의사결정 기전 부족"
+  },
+  {
+   "ref": "U139",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술 선택과 실제 구현 기전 간의 연결이 명확하지 않음"
+  },
+  {
+   "ref": "U140",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "발명 원리 적용의 구체적 기전 설명 부족"
+  },
+  {
+   "ref": "U141",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술 변화 방향의 구체적 기전 설명 부족"
+  },
+  {
+   "ref": "U142",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "진화 경향의 실제 구현 기전 부족"
+  },
+  {
+   "ref": "U143",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "진화 기전의 구체적 설명 부족"
+  },
+  {
+   "ref": "U144",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "진화 방향에 대한 구체적 기전 설명 부족"
+  },
+  {
+   "ref": "U145",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "진화 단계의 구체적 선택지 또는 기전 부족"
+  },
+  {
+   "ref": "U146",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "진화 방향 설명의 구체적 기전 부족"
+  },
+  {
+   "ref": "U150",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "배터리 탈진 및 부분 설명으로 완성도 부족"
+  },
+  {
+   "ref": "U154",
+   "kind": "constraint_violation",
+   "constraint_quote": "총중량 500 g 미만",
+   "action_quote": "배터리 용량을 500mAh에서 800mAh로 증가",
+   "reason": "배터리 용량 증가(300mAh)는 약 5-7g 무게 증가로, 500g 제약이 200g 여유(부품)에서 200mAh 제약으로 변환되어 제약 만족 가능성 저하"
+  },
+  {
+   "ref": "U159",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "구체적 구현 방식이 없이 결론만 제시"
+  },
+  {
+   "ref": "U161",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술적 타당성 검증 없음"
+  },
+  {
+   "ref": "U163",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술적 동작 기전의 구체성 부족"
+  },
+  {
+   "ref": "U164",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "구현 기전의 구체성 부족"
+  },
+  {
+   "ref": "U167",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술 진화 방향 설명의 구체성 부족"
+  },
+  {
+   "ref": "U168",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "기술 선택과 구현의 연결 기전 부족"
+  },
+  {
+   "ref": "U174",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "케이싱 설계 변경과 실제 강도(500N) 만족의 연결 기전 검증 부족"
+  },
+  {
+   "ref": "U177",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "단일 칩 MCU의 GPS+센서+통신 통합 구현 타당성이 원가 제약 내에서 검증되지 않음"
+  },
+  {
+   "ref": "U179",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "클라우드 연동의 구체적 기전과 자동 신고 기능의 타당성 검증 부족"
+  },
+  {
+   "ref": "U180",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "앱 수준의 기능만 설명, 기기 수준의 동작 기전 부족"
+  },
+  {
+   "ref": "U181",
+   "kind": "insufficient",
+   "constraint_quote": "",
+   "action_quote": "",
+   "reason": "구체적인 기술적 구현 기전 부족"
+  }
+ ],
+ "unassigned": []
+}

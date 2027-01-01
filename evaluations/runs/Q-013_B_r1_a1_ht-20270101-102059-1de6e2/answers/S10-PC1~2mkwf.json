@@ -1,0 +1,30 @@
+{
+ "pc_id": "S10-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    2,
+    3,
+    7
+   ],
+   "reason": "전자부와 전지는 관 속에 넣고 안테나만 비금속 마개나 개구부 쪽에 두면 가림과 송수신이 위치로 나뉜다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "눈에 보이는 부품은 겉모습이 평범한 자전거 부속으로 보이고 그 안에 위치 수단이 결합되면 전체는 숨고 일부는 드러난다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    19
+   ],
+   "reason": "평소에는 가려 두고 이동 중 열린 곳에서만 송신을 시도하는 주기를 두면 노출이 필요한 시점이 나뉜다."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U3",
+ "generalized_function": "단계별 파라미터 동적 변경으로 복합 목표 동시 달성",
+ "cases": [
+  {
+   "leading_area": "CNC 공작기계",
+   "title": "CNC 머신의 rough-finish 2단계 가공",
+   "transferred_feature": "초기 단계에서 높은 속도와 깊이로 빠른 제거, 최종 단계에서 낮은 속도와 깊이로 정밀 가공",
+   "adaptation_note": "rough 단계: 초기 거칠기 제거(초기 Ra 1.5-2.0 μm 목표, 약 80분). finish 단계: 최종 거칠기 조정(Ra ≤ 0.6 μm, 약 40분). 단계 전환 시점 판정 기준 명확화",
+   "source": ""
+  },
+  {
+   "leading_area": "광학 부품 제조",
+   "title": "광학 렌즈의 폴리싱 2단계 프로세스",
+   "transferred_feature": "거친 폴리싱(rough)과 미세 폴리싱(fine) 단계 구분으로 표면 거칠기와 편차 동시 달성",
+   "adaptation_note": "단계별 휠 교체 또는 연마 액(slurry) 변경. 각 단계의 시간 배분(rough 80분, fine 40분) 최적화를 통한 총 시간 단축",
+   "source": ""
+  }
+ ],
+ "goal_change": "거칠기 기준 달성(Ra ≤ 0.6 μm) 및 편차 제거, 롤당 시간 유지 또는 단축",
+ "obstacle": "단계 전환 시점의 거칠기 판정 오류, 초기 압력 과도로 인한 거칠기 악화(Ra > 1.5 μm) 위험"
+}

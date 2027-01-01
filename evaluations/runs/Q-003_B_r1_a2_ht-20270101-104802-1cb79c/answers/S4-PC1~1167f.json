@@ -1,0 +1,30 @@
+{
+ "pc_id": "S4-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    17,
+    19
+   ],
+   "reason": "스트립 교정에 필요한 롤 표면 접촉 부분과 부스러기가 부착되기 쉬운 롤의 다른 영역을 구분하여, 교정 부분은 거칠기를 높이고 부착 부분은 낮추면 두 기능을 동시에 충족한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5,
+    12,
+    33
+   ],
+   "reason": "전체 롤 표면 거칠기는 기준(Ra ≤ 0.6 μm) 내로 유지하되, 국소적으로 동질성 구조 또는 부분 코팅을 통해 교정 필요 구간에만 거칠기 피크를 남김으로써 교정 기능과 부스러기 부착 방지를 동시에 달성한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    30
+   ],
+   "reason": "윤활층을 롤 표면에 형성하여 부스러기와 거칠기 사이의 직접 기계적 부착을 물리적으로 차단하면, 거칠기를 낮추지 않으면서도 부스러기 부착을 방지한다."
+  }
+ ]
+}

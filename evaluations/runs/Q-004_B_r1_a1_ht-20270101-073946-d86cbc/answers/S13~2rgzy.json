@@ -1,0 +1,257 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "제어 신호",
+   "type": "TOOL",
+   "role": "부하 변동 감지 후 제어 밸브의 스풀 변위 명령 생성",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "제어 밸브",
+   "type": "TOOL",
+   "role": "제어 신호를 받아 포트를 개방하고 유압 오일의 흐름 제어",
+   "resource_basis": [
+    "ENV-S1-R91"
+   ]
+  },
+  {
+   "name": "유압 오일",
+   "type": "TOOL",
+   "role": "제어 밸브의 명령에 응하여 클러치 실린더로 압력 전달",
+   "resource_basis": [
+    "ENV-S1-R90"
+   ]
+  },
+  {
+   "name": "유압 펌프",
+   "type": "TOOL",
+   "role": "지속적으로 유압 오일을 토출하여 유량 공급",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "클러치 1 유압 실린더",
+   "type": "TOOL",
+   "role": "받은 유압 압력으로 피스톤을 밀어 클러치 1 결합·분리 작동",
+   "resource_basis": [
+    "ENV-S1-R87"
+   ]
+  },
+  {
+   "name": "클러치 2 유압 실린더",
+   "type": "TOOL",
+   "role": "받은 유압 압력으로 피스톤을 밀어 클러치 2 결합·분리 작동",
+   "resource_basis": [
+    "ENV-S1-R89"
+   ]
+  },
+  {
+   "name": "토양 저항력 변동",
+   "type": "SUPERSYSTEM",
+   "role": "로터리와 쟁기의 토크 요구를 급변시키는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R84"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "SUPERSYSTEM",
+   "role": "토양 저항에 따라 토크 요구 발생",
+   "resource_basis": [
+    "ENV-S1-R92"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "SUPERSYSTEM",
+   "role": "토양 저항에 따라 토크 요구 발생",
+   "resource_basis": [
+    "ENV-S1-R94"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "제어 신호",
+   "object": "제어 밸브",
+   "effect": "USEFUL",
+   "note": "부하 변동 감지 신호가 밸브 스풀 변위 명령으로 전환되는 필요한 상호작용"
+  },
+  {
+   "subject": "제어 밸브",
+   "object": "유압 오일",
+   "effect": "MIXED",
+   "note": "필요한 유량 제어와 밸브 응답 속도 한계로 인한 제어 지연이 함께 발생"
+  },
+  {
+   "subject": "유압 오일",
+   "object": "클러치 1 유압 실린더",
+   "effect": "MIXED",
+   "note": "필요한 압력 전달과 유압 오일의 압축성으로 인한 지연이 함께 발생"
+  },
+  {
+   "subject": "유압 오일",
+   "object": "클러치 2 유압 실린더",
+   "effect": "MIXED",
+   "note": "필요한 압력 전달과 유압 오일의 압축성으로 인한 지연이 함께 발생"
+  },
+  {
+   "subject": "유압 펌프",
+   "object": "유압 오일",
+   "effect": "MIXED",
+   "note": "필요한 유량 공급과 펌프 토출 용량 한계로 인한 압력 상승 속도 저하가 함께 발생"
+  },
+  {
+   "subject": "토양 저항력 변동",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "부하 변동으로 로터리 토크 요구가 급변하여 제어 신호 필요 대역폭 증가"
+  },
+  {
+   "subject": "토양 저항력 변동",
+   "object": "쟁기",
+   "effect": "HARMFUL",
+   "note": "부하 변동으로 쟁기 토크 요구가 급변하여 제어 신호 필요 대역폭 증가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "클러치 1 유압 실린더",
+   "object": "클러치 1",
+   "action": "유압 압력 수신으로 피스톤 변위 및 클러치 결합·분리 작동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 토크 제어",
+   "problem_link": "부하 변동 시 작업 속도 안정화를 위해 필요한 클러치 제어",
+   "resource_basis": [
+    "ENV-S1-R87"
+   ],
+   "physics_basis": [
+    "[유압 제어][조건부] ENV-S1-R87,ENV-S1-R89: 클러치 실린더의 유압력 F = P·A (P는 압력, A는 활주 면적)에서, 마찰력 f_friction 극복 후 가속도 a = (P·A - f_friction)/m. 정지 마찰(스태틱)이 동 마찰(동적)보다 크면 초기 응답 지연"
+   ]
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "클러치 2 유압 실린더",
+   "object": "클러치 2",
+   "action": "유압 압력 수신으로 피스톤 변위 및 클러치 결합·분리 작동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 토크 제어",
+   "problem_link": "부하 변동 시 작업 속도 안정화를 위해 필요한 클러치 제어",
+   "resource_basis": [
+    "ENV-S1-R89"
+   ],
+   "physics_basis": [
+    "[유압 제어][조건부] ENV-S1-R87,ENV-S1-R89: 클러치 실린더의 유압력 F = P·A (P는 압력, A는 활주 면적)에서, 마찰력 f_friction 극복 후 가속도 a = (P·A - f_friction)/m. 정지 마찰(스태틱)이 동 마찰(동적)보다 크면 초기 응답 지연"
+   ]
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "유압 오일",
+   "object": "클러치 1 유압 실린더",
+   "action": "제어 밸브 명령에 응하여 압력 변화를 전달하고 피스톤 변위 야기",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응답 시간(압력 상승 속도)",
+   "problem_link": "제어 밸브의 응답 속도 한계와 유압 오일의 압축성으로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R90",
+    "ENV-S1-R87",
+    "[ENV-S1-R90][유압 동력][필연] 유압 오일의 체적 탄성률(압축 모듈러스): 온도/압력에 따라 일반적으로 1.6~2.3 GPa",
+    "[ENV-S1-R87][추론] 클러치 1 유압 실린더; 조건: 습식 클러치 제어 필수요소"
+   ],
+   "physics_basis": [
+    "[유압 동력학][필연] ENV-S1-R90: 유압 오일의 체적 탄성률 K로부터 부피 변화 ΔV = V·ΔP/K. 같은 압력 변화에서 K가 작으면(압축성 크면) 체적 변화 크고, 필요한 유량도 많아짐. 펌프 유량 제한시 압력 상승 속도 ↓"
+   ]
+  },
+  {
+   "function_id": "S13-F4",
+   "subject": "유압 오일",
+   "object": "클러치 2 유압 실린더",
+   "action": "제어 밸브 명령에 응하여 압력 변화를 전달하고 피스톤 변위 야기",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응답 시간(압력 상승 속도)",
+   "problem_link": "제어 밸브의 응답 속도 한계와 유압 오일의 압축성으로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R90",
+    "ENV-S1-R89",
+    "[ENV-S1-R90][유압 동력][필연] 유압 오일의 체적 탄성률(압축 모듈러스): 온도/압력에 따라 일반적으로 1.6~2.3 GPa",
+    "[ENV-S1-R89][추론] 클러치 2 유압 실린더; 조건: 습식 클러치 제어 필수요소"
+   ],
+   "physics_basis": [
+    "[유압 동력학][필연] ENV-S1-R90: 유압 오일의 체적 탄성률 K로부터 부피 변화 ΔV = V·ΔP/K. 같은 압력 변화에서 K가 작으면(압축성 크면) 체적 변화 크고, 필요한 유량도 많아짐. 펌프 유량 제한시 압력 상승 속도 ↓"
+   ]
+  },
+  {
+   "function_id": "S13-F5",
+   "subject": "제어 밸브",
+   "object": "유압 오일",
+   "action": "제어 신호에 따라 포트를 개방하여 유압 오일의 흐름 방향과 유량 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응답 시간(포트 개방부터 유량 변화까지의 지연)",
+   "problem_link": "제어 밸브의 응답 속도 한계와 유압 오일의 압축성으로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R91",
+    "ENV-S1-R90",
+    "[ENV-S1-R91][유압 제어][추론] 제어 밸브의 주파수 대역폭: 일반적으로 50~200ms의 응답 시간(20~5Hz 범위)"
+   ],
+   "physics_basis": [
+    "[유압 동력학][필연] ENV-S1-R91/ENV-S1-R90: 제어 밸브의 포트 개방 명령 → 유압 오일 유량 증가 → 클러치 실린더 압력 상승. 유압 라인 길이 L, 음파 속도 c≈1500 m/s에서 압력파 전파 지연 ≈ L/c (수 ms). 점도가 높을수록 유압 저항 증가로 유량 속도 ↓",
+    "[유압 제어][필연] ENV-S1-R91: 제어 밸브의 히스테리시스: 명령 신호 증가(opening)와 감소(closing)에서 서로 다른 응답 곡선. 스풀 내 마찰과 쿨롱 저항으로 인함. 부하 변동의 빈도가 높을수록 히스테리시스 손실 ↑"
+   ]
+  },
+  {
+   "function_id": "S13-F6",
+   "subject": "유압 펌프",
+   "object": "유압 오일",
+   "action": "회전 구동을 받아 일정한 토출 유량으로 유압 오일 공급",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응답 시간(압력 상승 속도)",
+   "problem_link": "제어 밸브의 응답 속도 한계와 유압 오일의 압축성으로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R90",
+    "[ENV-S1-R27][유압 동력][추론] 유압 펌프의 토출 유량: 제어 밸브의 응답 속도를 제한하는 상한"
+   ],
+   "physics_basis": [
+    "[유압 동력학][필연] ENV-S1-R90: 유압 오일의 체적 탄성률 K로부터 부피 변화 ΔV = V·ΔP/K. 같은 압력 변화에서 K가 작으면(압축성 크면) 체적 변화 크고, 필요한 유량도 많아짐. 펌프 유량 제한시 압력 상승 속도 ↓"
+   ]
+  },
+  {
+   "function_id": "S13-F7",
+   "subject": "제어 신호",
+   "object": "제어 밸브",
+   "action": "부하 변동 감지 신호로 밸브 스풀 변위 명령 인가",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "밸브 명령 신호 강도 및 타이밍",
+   "problem_link": "부하 변동이 감지되는 시점에 제어 밸브가 즉각 유압 오일 흐름을 변화시켜야 함",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R91",
+    "[ENV-S1-R29][제어 신호][필연] 부하 센서에서 제어 신호 생성까지의 지연 시간: 신호 처리 알고리즘의 응답 시간",
+    "[ENV-S1-R29][추론] 제어 신호"
+   ],
+   "physics_basis": [
+    "[유압 제어][조건부] ENV-S1-R29: 제어 신호의 전기적 지연(전자 제어 시스템)은 수 ms이지만, 수압 신호 전환 시 밸브 응답 시간 추가 지연. 신호 방식(아날로그 vs. 디지털 펄스폭변조)에 따라 다름"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}
