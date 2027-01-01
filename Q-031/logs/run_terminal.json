@@ -1,0 +1,224 @@
+{
+  "log_timestamp_utc": "2026-12-30 16:48:08.478",
+  "attributes": {
+    "event": "run_terminal",
+    "run_id": "080c6a25-f2ca-4228-9067-33d7ca7a0c4a",
+    "status": "completed",
+    "started_at": "2026-12-30T15:17:06.704Z",
+    "finished_at": "2026-12-30T16:48:08.243Z",
+    "elapsed_ms": 5461539,
+    "execution_summary": {
+      "partial": true,
+      "failed_item_count": 36,
+      "skipped_item_count": 14,
+      "successful_research_count": 255,
+      "simulator_input_count": 255,
+      "successful_simulation_count": 250,
+      "unfinished": [
+        {
+          "label": "기능 분석",
+          "reason_code": "not_usable",
+          "count": 14
+        },
+        {
+          "label": "표준해 발상",
+          "reason_code": "worker_failed",
+          "count": 1,
+          "of": 168
+        },
+        {
+          "label": "다른 분야 해법 찾기",
+          "reason_code": "worker_failed",
+          "count": 20,
+          "of": 259
+        },
+        {
+          "label": "과학효과 적용",
+          "reason_code": "worker_failed",
+          "count": 6,
+          "of": 259
+        },
+        {
+          "label": "심층 연구",
+          "reason_code": "worker_failed",
+          "count": 3,
+          "of": 259
+        },
+        {
+          "label": "심층 연구",
+          "reason_code": "invalid_agent_output",
+          "count": 1,
+          "of": 259
+        },
+        {
+          "label": "실행안 검토",
+          "reason_code": "worker_failed",
+          "count": 4,
+          "of": 255
+        },
+        {
+          "label": "예상 질문과 답",
+          "reason_code": "worker_failed",
+          "count": 1,
+          "of": 4
+        }
+      ]
+    },
+    "agent_usage": {
+      "1. problem redefine": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 73,
+        "request_kb": 23
+      },
+      "Reader Needs": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 74,
+        "request_kb": 10
+      },
+      "2. Pre-research(Eng)": {
+        "calls": 3,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 542,
+        "request_kb": 76
+      },
+      "3. Research Analysis1": {
+        "calls": 53,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 6131,
+        "request_kb": 2788
+      },
+      "5. Known solution bot": {
+        "calls": 3,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 266,
+        "request_kb": 97
+      },
+      "2. PC bot1": {
+        "calls": 193,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 6552,
+        "request_kb": 3212
+      },
+      "3. Function bot": {
+        "calls": 184,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 10314,
+        "request_kb": 4582
+      },
+      "4. Trend bot": {
+        "calls": 184,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 8581,
+        "request_kb": 4153
+      },
+      "1. TC bot1": {
+        "calls": 216,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 4648,
+        "request_kb": 4048
+      },
+      "PC solver": {
+        "calls": 428,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 17532,
+        "request_kb": 9089
+      },
+      "Trimming solver": {
+        "calls": 65,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 1909,
+        "request_kb": 1925
+      },
+      "Standard solver": {
+        "calls": 168,
+        "reused": 0,
+        "failed": 1,
+        "seconds": 9661,
+        "request_kb": 12366
+      },
+      "TC solver1": {
+        "calls": 216,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 9926,
+        "request_kb": 5036
+      },
+      "merge1": {
+        "calls": 69,
+        "reused": 0,
+        "failed": 1,
+        "seconds": 8381,
+        "request_kb": 7911
+      },
+      "FOS Bot": {
+        "calls": 259,
+        "reused": 0,
+        "failed": 20,
+        "seconds": 35599,
+        "request_kb": 11827
+      },
+      "Effect Bot": {
+        "calls": 259,
+        "reused": 0,
+        "failed": 6,
+        "seconds": 27138,
+        "request_kb": 53299
+      },
+      "Deep research1": {
+        "calls": 259,
+        "reused": 0,
+        "failed": 4,
+        "seconds": 33793,
+        "request_kb": 20983
+      },
+      "Solution Simulator": {
+        "calls": 255,
+        "reused": 0,
+        "failed": 4,
+        "seconds": 40103,
+        "request_kb": 18956
+      },
+      "Patent Directions": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 254,
+        "request_kb": 220
+      },
+      "Key Summary": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 84,
+        "request_kb": 395
+      },
+      "Overlap Check": {
+        "calls": 2,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 137,
+        "request_kb": 747
+      },
+      "Reader Answers": {
+        "calls": 4,
+        "reused": 0,
+        "failed": 1,
+        "seconds": 451,
+        "request_kb": 1569
+      }
+    }
+  }
+}

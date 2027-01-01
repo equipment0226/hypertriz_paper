@@ -1,0 +1,26 @@
+{
+  "question_id": "Q-014",
+  "run_label": "R13",
+  "run_id": "d6001e5d-5d40-4d69-a771-35193bc73b9d",
+  "status": "completed",
+  "started_at_utc": "2026-12-30T12:09:44.778Z",
+  "finished_at_utc": "2026-12-30T14:26:22.723Z",
+  "elapsed_seconds": 8197.9,
+  "replay_source_run_id": null,
+  "mapping_evidence": {
+    "ideas_in_repo_sheet": 25,
+    "successful_simulation_count_in_run_log": 25,
+    "counts_match": true,
+    "method": "The run was matched to the question by the number of final reviewed ideas and confirmed by idea IDs: every ID in the result sheet has a completed review record in this run, and no other run logged in the same two days contains all of them.",
+    "idea_id_set_check": {
+      "ids_in_result_sheet": 25,
+      "ids_with_completed_review_in_log": 25,
+      "in_both": 25,
+      "all_sheet_ids_in_log": true,
+      "extra_completed_in_log": 0,
+      "runs_in_window_containing_all_sheet_ids": 1,
+      "unique_match": true
+    }
+  },
+  "source": "production workflow server, run-end log event \"run_terminal\", retrieved 2027-01-01"
+}

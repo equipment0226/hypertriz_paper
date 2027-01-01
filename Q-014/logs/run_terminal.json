@@ -1,0 +1,183 @@
+{
+  "log_timestamp_utc": "2026-12-30 14:26:22.945",
+  "attributes": {
+    "event": "run_terminal",
+    "run_id": "d6001e5d-5d40-4d69-a771-35193bc73b9d",
+    "status": "completed",
+    "started_at": "2026-12-30T12:09:44.778Z",
+    "finished_at": "2026-12-30T14:26:22.723Z",
+    "elapsed_ms": 8197945,
+    "execution_summary": {
+      "partial": true,
+      "failed_item_count": 1,
+      "skipped_item_count": 0,
+      "successful_research_count": 25,
+      "simulator_input_count": 25,
+      "successful_simulation_count": 25,
+      "unfinished": [
+        {
+          "label": "심층 연구",
+          "reason_code": "worker_failed",
+          "count": 1,
+          "of": 26
+        }
+      ]
+    },
+    "agent_usage": {
+      "1. problem redefine": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 51,
+        "request_kb": 23
+      },
+      "Reader Needs": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 83,
+        "request_kb": 10
+      },
+      "2. Pre-research(Eng)": {
+        "calls": 2,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 430,
+        "request_kb": 49
+      },
+      "3. Research Analysis1": {
+        "calls": 20,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 1968,
+        "request_kb": 845
+      },
+      "5. Known solution bot": {
+        "calls": 2,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 204,
+        "request_kb": 42
+      },
+      "2. PC bot1": {
+        "calls": 58,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 1965,
+        "request_kb": 1040
+      },
+      "3. Function bot": {
+        "calls": 65,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3291,
+        "request_kb": 1675
+      },
+      "1. TC bot1": {
+        "calls": 75,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 2147,
+        "request_kb": 1490
+      },
+      "4. Trend bot": {
+        "calls": 65,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3040,
+        "request_kb": 1523
+      },
+      "PC solver": {
+        "calls": 133,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 4975,
+        "request_kb": 2932
+      },
+      "Trimming solver": {
+        "calls": 20,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 520,
+        "request_kb": 592
+      },
+      "Standard solver": {
+        "calls": 65,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3636,
+        "request_kb": 4509
+      },
+      "TC solver1": {
+        "calls": 75,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3046,
+        "request_kb": 1638
+      },
+      "merge1": {
+        "calls": 24,
+        "reused": 0,
+        "failed": 1,
+        "seconds": 3337,
+        "request_kb": 2289
+      },
+      "FOS Bot": {
+        "calls": 26,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3453,
+        "request_kb": 2114
+      },
+      "Effect Bot": {
+        "calls": 26,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 2423,
+        "request_kb": 7646
+      },
+      "Deep research1": {
+        "calls": 26,
+        "reused": 0,
+        "failed": 1,
+        "seconds": 3176,
+        "request_kb": 3053
+      },
+      "Solution Simulator": {
+        "calls": 25,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 3587,
+        "request_kb": 2820
+      },
+      "Key Summary": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 133,
+        "request_kb": 256
+      },
+      "Patent Directions": {
+        "calls": 1,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 213,
+        "request_kb": 231
+      },
+      "Reader Answers": {
+        "calls": 4,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 424,
+        "request_kb": 1009
+      },
+      "Overlap Check": {
+        "calls": 2,
+        "reused": 0,
+        "failed": 0,
+        "seconds": 289,
+        "request_kb": 352
+      }
+    }
+  }
+}

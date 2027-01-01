@@ -1,0 +1,89 @@
+{
+  "question_id": "Q-005",
+  "run_id": "69fc4405-f239-4c27-b4e5-a52385c3985f",
+  "source": "production workflow server log events, retrieved 2027-01-01",
+  "events_used": {
+    "research_worker_terminal": 807,
+    "worker_terminal": 0
+  },
+  "api_provider_logged": [
+    "anthropic"
+  ],
+  "model_logged": [],
+  "web_search_enabled_logged": [],
+  "late_stage_agents": [
+    {
+      "agent": "FOS Bot",
+      "stage_label_ko": "다른 분야 해법 찾기",
+      "completed": 191,
+      "failed": 11,
+      "failure_reasons": {
+        "not_recorded": 11
+      },
+      "elapsed_seconds_total": 26563.0,
+      "elapsed_seconds_median": 124.3
+    },
+    {
+      "agent": "Effect Bot",
+      "stage_label_ko": "과학효과 적용",
+      "completed": 201,
+      "failed": 1,
+      "failure_reasons": {
+        "not_recorded": 1
+      },
+      "elapsed_seconds_total": 18625.3,
+      "elapsed_seconds_median": 84.2
+    },
+    {
+      "agent": "Deep research1",
+      "stage_label_ko": "심층 연구",
+      "completed": 201,
+      "failed": 1,
+      "failure_reasons": {
+        "not_recorded": 1
+      },
+      "elapsed_seconds_total": 24458.0,
+      "elapsed_seconds_median": 115.6
+    },
+    {
+      "agent": "Solution Simulator",
+      "stage_label_ko": "실행안 검토",
+      "completed": 198,
+      "failed": 3,
+      "failure_reasons": {
+        "not_recorded": 3
+      },
+      "elapsed_seconds_total": 28684.9,
+      "elapsed_seconds_median": 127.4
+    }
+  ],
+  "idea_id_check": {
+    "ids_in_result_sheet": 191,
+    "ids_with_completed_review_in_log": 198,
+    "in_both": 191,
+    "only_in_result_sheet": [],
+    "only_in_log": [
+      "S18-U2",
+      "S22-IFR1-U1",
+      "S26-IFR4-U1",
+      "S31-IFR1-U2",
+      "S5-IFR3-U5",
+      "S58-IFR2-U4",
+      "S8-IFR3-U2"
+    ],
+    "sets_equal": false,
+    "all_sheet_ids_in_log": true,
+    "extra_completed_in_log": 7,
+    "runs_in_window_containing_all_sheet_ids": 1,
+    "unique_match": true
+  },
+  "run_started": null,
+  "server_source_audit": null,
+  "presentation_kept": {
+    "logged_at_utc": "2026-12-30 12:27:26.342",
+    "kept": true,
+    "links": 0,
+    "complete": true
+  },
+  "early_stage_failures": []
+}

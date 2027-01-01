@@ -1,0 +1,92 @@
+{
+  "question_id": "Q-004",
+  "run_id": "843066f5-00f2-4fb0-8bec-739ebc100241",
+  "source": "production workflow server log events, retrieved 2027-01-01",
+  "events_used": {
+    "research_worker_terminal": 509,
+    "worker_terminal": 0
+  },
+  "api_provider_logged": [
+    "anthropic"
+  ],
+  "model_logged": [],
+  "web_search_enabled_logged": [],
+  "late_stage_agents": [
+    {
+      "agent": "FOS Bot",
+      "stage_label_ko": "다른 분야 해법 찾기",
+      "completed": 122,
+      "failed": 6,
+      "failure_reasons": {
+        "not_recorded": 6
+      },
+      "elapsed_seconds_total": 16592.0,
+      "elapsed_seconds_median": 124.0
+    },
+    {
+      "agent": "Effect Bot",
+      "stage_label_ko": "과학효과 적용",
+      "completed": 126,
+      "failed": 2,
+      "failure_reasons": {
+        "not_recorded": 2
+      },
+      "elapsed_seconds_total": 13273.2,
+      "elapsed_seconds_median": 94.0
+    },
+    {
+      "agent": "Deep research1",
+      "stage_label_ko": "심층 연구",
+      "completed": 125,
+      "failed": 3,
+      "failure_reasons": {
+        "not_recorded": 3
+      },
+      "elapsed_seconds_total": 16536.2,
+      "elapsed_seconds_median": 119.8
+    },
+    {
+      "agent": "Solution Simulator",
+      "stage_label_ko": "실행안 검토",
+      "completed": 122,
+      "failed": 3,
+      "failure_reasons": {
+        "not_recorded": 3
+      },
+      "elapsed_seconds_total": 17555.2,
+      "elapsed_seconds_median": 130.8
+    }
+  ],
+  "idea_id_check": {
+    "ids_in_result_sheet": 120,
+    "ids_with_completed_review_in_log": 122,
+    "in_both": 120,
+    "only_in_result_sheet": [],
+    "only_in_log": [
+      "B13-U1",
+      "B2-U3"
+    ],
+    "sets_equal": false,
+    "all_sheet_ids_in_log": true,
+    "extra_completed_in_log": 2,
+    "runs_in_window_containing_all_sheet_ids": 1,
+    "unique_match": true
+  },
+  "run_started": null,
+  "server_source_audit": {
+    "logged_at_utc": "2026-12-30 12:10:38.959",
+    "identifier_count": 209,
+    "stage_files_read": 7,
+    "job_files_read": 2133,
+    "skipped": 0,
+    "native_executions_inspected": 0,
+    "native_executions_unavailable": 0,
+    "web_search_calls": {},
+    "citation_records": 0,
+    "bytes_read": 29110214,
+    "ambiguous_identifiers": 57,
+    "native_audit_complete": true
+  },
+  "presentation_kept": null,
+  "early_stage_failures": []
+}

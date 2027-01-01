@@ -1,0 +1,88 @@
+{
+  "question_id": "Q-012",
+  "run_id": "a92c9f90-4c45-4df5-be8a-ba16a1f35330",
+  "source": "production workflow server log events, retrieved 2027-01-01",
+  "events_used": {
+    "research_worker_terminal": 80,
+    "worker_terminal": 0
+  },
+  "api_provider_logged": [
+    "anthropic"
+  ],
+  "model_logged": [],
+  "web_search_enabled_logged": [],
+  "late_stage_agents": [
+    {
+      "agent": "FOS Bot",
+      "stage_label_ko": "다른 분야 해법 찾기",
+      "completed": 18,
+      "failed": 2,
+      "failure_reasons": {
+        "not_recorded": 2
+      },
+      "elapsed_seconds_total": 2437.0,
+      "elapsed_seconds_median": 119.6
+    },
+    {
+      "agent": "Effect Bot",
+      "stage_label_ko": "과학효과 적용",
+      "completed": 20,
+      "failed": 0,
+      "failure_reasons": {},
+      "elapsed_seconds_total": 1942.4,
+      "elapsed_seconds_median": 92.7
+    },
+    {
+      "agent": "Deep research1",
+      "stage_label_ko": "심층 연구",
+      "completed": 20,
+      "failed": 0,
+      "failure_reasons": {},
+      "elapsed_seconds_total": 2130.5,
+      "elapsed_seconds_median": 106.3
+    },
+    {
+      "agent": "Solution Simulator",
+      "stage_label_ko": "실행안 검토",
+      "completed": 20,
+      "failed": 0,
+      "failure_reasons": {},
+      "elapsed_seconds_total": 3050.6,
+      "elapsed_seconds_median": 138.4
+    }
+  ],
+  "idea_id_check": {
+    "ids_in_result_sheet": 20,
+    "ids_with_completed_review_in_log": 20,
+    "in_both": 20,
+    "only_in_result_sheet": [],
+    "only_in_log": [],
+    "sets_equal": true,
+    "all_sheet_ids_in_log": true,
+    "extra_completed_in_log": 0,
+    "runs_in_window_containing_all_sheet_ids": 1,
+    "unique_match": true
+  },
+  "run_started": null,
+  "server_source_audit": {
+    "logged_at_utc": "2026-12-31 11:46:08.356",
+    "identifier_count": 131,
+    "stage_files_read": 7,
+    "job_files_read": 641,
+    "skipped": 0,
+    "native_executions_inspected": 0,
+    "native_executions_unavailable": 0,
+    "web_search_calls": {},
+    "citation_records": 0,
+    "bytes_read": 6422990,
+    "ambiguous_identifiers": 3,
+    "native_audit_complete": true
+  },
+  "presentation_kept": {
+    "logged_at_utc": "2026-12-30 17:17:39.267",
+    "kept": true,
+    "links": 0,
+    "complete": true
+  },
+  "early_stage_failures": []
+}
