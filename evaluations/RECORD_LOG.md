@@ -177,7 +177,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: 이 파일의 첫머리.
 - **다시 검증하는 방법**: 위 명령들을 그대로 돌린다.
 
-### 16. "Fix the cost-and-time protocol CT-01, record the new replay procedure and the run status" 2027-01-01 19:40 무렵
+### 16. `5f14715` "Fix the cost-and-time protocol CT-01, record the new replay procedure and the run status" 2027-01-01 19:40 무렵
 
 - **평가 번호**: CT-01(새로 고정), AB(재생 절차, 실행 현황), 저자 결정 둘(Q-018 제외, 비용과 시간의 출처). 작성 도구: Claude Fable 5.2, 측정 스크립트와 가격 확인은 Claude Opus 5.6.
 - **더한 것**: `CT-01/PROTOCOL.md`, `CT-01/README.md`, `CT-01/prices.json`, `tools/cost/measure_runs.py`, `tools/make_leader.py`, `tools/replay_diff.py`, `AB/STATUS.md`. 고친 것: `tools/make_replay.py`(옮겨 적기 전용 재생 작업자, `REPLAY_MODEL`, `REPLAY_KEEP_SOLE`), `tools/replay_gate.sh`(재생 목록 밖의 답 검사), `DEVIATIONS.md` 18~26행, 이 일지, README의 표.
@@ -186,7 +186,11 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **방법이 적힌 곳**: `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 18~26행, 각 스크립트의 첫머리.
 - **다시 검증하는 방법**: `CT-01/prices.json`의 주소를 열어 값을 대조한다. `AB/STATUS.md`의 수는 실행 기록이 `runs/`에 올라오면 `summary.json`에서 다시 센다.
 
-### 18. "Add the judged results of MA-01 to MA-06, the audit, and the masked batches of MA-04b" 2027-01-01
+### 17. (쓰지 않은 번호)
+
+번호를 미리 잡아 두었다가 올리는 순서가 바뀌어 쓰지 않았다. 빠진 항목은 없다.
+
+### 18. `c0db5fb` "Add the judged results of MA-01 to MA-06, the audit, and the masked batches of MA-04b" 2027-01-01
 
 - **평가 번호**: MA-01 ~ MA-06(심사, 감사, 병합, 분석), MA-04b(묶음만). 작성 도구: Claude Opus 5.6.
 - **더한 것**: `MA/METHOD.md`, `MA/verdicts/`(판정 파일 614개), `MA/key_map.jsonl`, `MA/verdict_tables/`, `MA/merged/`, `MA/results/`(정규 20문항 `regular20/`, Q-018을 나란히 둔 `with_q018/`, `sensitivity.csv`), `MA/audit/`, `MA/ma04b/`, `MA/scripts/`, `tools/ma/`의 `mask_pairs.py`, `check_masking.py`, `prompts/MA-04b.md`. 고친 것: `tools/ma/`의 스크립트 8개, `DEVIATIONS.md`의 MA 세 행(네 묶음의 판정, MA-04b, 스크립트), README의 상태 칸.
@@ -194,6 +198,22 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검과 결과**: 심사자 616명 가운데 5명의 기록에 `claude-sonnet-5-5`가 섞여 있다(판정 파일 셋을 뺌, 나머지 둘은 판정 없음). 비율 52개를 판정 파일에서 다른 스크립트로 다시 세어 모두 같았다. 저장소의 파일만으로 표를 처음부터 다시 만들어 `results/`, `merged/`, `ma04b/manifest.json`이 같은 것을 확인했다. `selftest.py`는 `22 of 22 checks passed`(난수 판정). MA-04의 형식 단서를 다시 확인했다(4,860/4,860). **MA-04의 값은 최종이 아니다.** `eval_privacy_check.py`에서 이 커밋이 더하거나 고친 파일에 걸린 것은 `MA/scripts/run_all.sh`의 `#!/usr/bin/env`과 이 일지에 전부터 있던 같은 첫 줄의 인용이다.
 - **방법이 적힌 곳**: `MA/METHOD.md`, `MA/PROTOCOL.md`, `DEVIATIONS.md`의 MA 세 행(네 묶음의 판정, MA-04b, 스크립트).
 - **다시 검증하는 방법**: `python -I evaluations/MA/scripts/verify_tables.py evaluations/MA`가 `outcomes compared 52, different 0, not covered (lane, level) 4`를 낸다. 판정에서 표까지 다시 만드는 명령은 `MA/METHOD.md` 8절에 있다. 감사는 세션 기록이 있어야 해서 저장소만으로 다시 돌릴 수 없다.
+
+### 19. "Correct E-13 per occurrence, add the independent verification, record deviations and the run status" 2027-01-01 21:20 무렵
+
+- **평가 번호**: E-13(정정), CT-01(집계 도구, 작업자 정의, 범위가 바뀐 기록), AB(실행 현황과 이탈 기록), 독립 검산. 작성 도구: E-13 정정, 비용 도구, 검산 정리는 Claude Opus 5.6. 이탈 37~41행, 실행 현황의 갱신, README와 이 항목은 Claude Fable 5.2.
+- **더한 것**: `E-13/occurrence_decisions.tsv`(발생마다의 판정 29건), `E-13/make_tables_published.py`, `E-13/published_5f14715/`(앞 커밋의 표 셋), `_verification/`(README, REPORT, `derived.json`, 부분 결과, 스크립트), `_protocol/worker_rules/triz-worker-h55-a.md`, `tools/cost/recompute_cost.py`, `tools/cost/test_measure.py`. 고친 것: `E-13/`의 README, METHOD, 표, 스크립트. `tools/cost/measure_runs.py`. `AB/STATUS.md`. `CT-01/README.md`. `DEVIATIONS.md` 30~41행. 두 README의 표. 이 일지(16번과 18번에 커밋 번호, 17번의 설명).
+- **만든 방법**:
+  - E-13: Q-018을 분류 전에 나누고, 같은 문헌인지를 DOI마다가 아니라 발생마다 정했다. 더한 판정 29건은 AI(`claude-opus-5-6`)가 등록처 기록과 리포트의 해당 대목을 읽고 내린 것이며 사람의 판정이 아니다. 정규 20문항의 고유 DOI 450개는 같은 문헌 38, 다른 문헌 227, 미등록 184, 잘림 1로 앞과 같다. 발생 469건은 51/231/186/1에서 47/235/186/1로 바뀌었다. 판정이 갈린 발생 둘(466, 609)을 어떻게 보느냐에 따라 같은 문헌은 37~39개다. Q-018은 따로 적는다(고유 133개: 20, 67, 46).
+  - CT-01의 집계 도구: 모델 점검을 중복 제거보다 먼저 하고, 문항마다 적격 실행 하나만 고르며, 시도 표와 역할·단가 구간·토큰 종류별 표를 낸다. 끝난 CT-01 실행이 하나도 없을 때 바꾸었다.
+  - CT-01의 범위: 20문항 가운데 9문항만 시작했고 이 커밋 시점에 실행 중이다(`DEVIATIONS.md` 41행). 수치는 이 커밋에 없다.
+  - 독립 검산: 다른 AI 에이전트(`claude-opus-5-6`)가 평가 도구를 쓰지 않고 자기 스크립트로 논문의 수치를 원본 기록에서 다시 구했다. 순서와 읽은 기록, 열린 항목은 `_verification/README.md`에 있다.
+  - `AB/STATUS.md`: 1절은 10:48Z~11:00Z에 수집한 값이다. 2절의 완료 응답 시각은 12:06Z에 이끄는 세션의 기록에서 읽었다(리포트 주소가 실린 첫 도구 응답의 시각). 앞서 읽어 둔 두 건(Q-006 B, Q-007 B)의 시각이 이 방법으로 같게 나오는 것을 확인했다.
+  - 이탈 37행의 멈춘 구간은 이끄는 세션의 기록에서 8분 넘게 기록이 없는 구간을 스크립트로 읽은 것이다. 스크립트와 세션 기록은 로컬에만 있다.
+- **점검과 결과**: `python -I evaluations/E-13/verify_tables.py evaluations/E-13`은 `comparisons 2959 | mismatches 0`을 냈다. `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`은 `44 of 44 checks passed`를 냈다. `python -I evaluations/tools/eval_privacy_check.py evaluations`는 파일 1,439개에서 31건을 냈다. 이 커밋이 더하거나 고친 파일에 걸린 것은 세 줄이다: 이 일지에 인용한 `#!/usr/bin/env` 둘, `E-13/doi_unique.csv`(3)와 `E-13/doi_occurrences.csv`(1)의 `account name` 규칙. 뒤의 둘은 인용 문헌의 서지 정보이고 앞 커밋에도 같은 줄이 있다. 경로, 세션 번호, 리포트 주소가 없는지는 문자열 검색으로 따로 확인했다(없음). 검산 폴더에 항목마다의 데이터베이스 대조 표시가 없는지도 확인했다(없음). E-13의 앞 커밋 표가 정정 전의 스크립트로 똑같이 다시 만들어진다는 것은 정정한 에이전트의 보고이며, 이 커밋을 만들면서 다시 돌리지는 않았다.
+- **16번 항목의 정정**: 16번은 `measure_runs.py`를 "조건 A의 끝난 실행 다섯 건"에 시험으로 돌렸다고 적었다. 실제로는 대조 실험의 실행 14건에 돌렸고, 그때 끝나 있던 것이 다섯 건(Q-004 A, B, D와 Q-001 A, C)이며 조건 A는 그중 둘이다. 출력 토큰 합은 14건 모두에서 수집 스크립트의 합과 같았다.
+- **방법이 적힌 곳**: `E-13/METHOD.md`, `E-13/README.md`, `_verification/README.md`, `CT-01/README.md`, `DEVIATIONS.md` 30~41행, 각 스크립트의 첫머리.
+- **다시 검증하는 방법**: `python -I evaluations/E-13/verify_tables.py evaluations/E-13`이 비교한 항목 2,959개가 모두 같다고 내고, 다르면 종료 코드 1을 낸다. `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`이 `44 of 44 checks passed`를 낸다. E-13의 표를 처음부터 다시 만드는 명령은 `E-13/README.md`에 있다. 완료 응답 시각과 멈춘 구간은 세션 기록이 있어야 해서 저장소만으로는 다시 읽을 수 없다.
 
 ---
 

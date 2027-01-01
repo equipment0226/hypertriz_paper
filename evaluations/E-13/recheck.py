@@ -3,6 +3,7 @@ All unregistered DOIs, plus ten random ones (seed 13) spread over the classes wh
 Usage: python -I recheck.py <out_dir>"""
 import sys, csv, json, os, random, time, re, urllib.request, urllib.parse, urllib.error, datetime
 D = sys.argv[1]; R = list(csv.DictReader(open(os.path.join(D, 'doi_unique.csv'), encoding='utf-8-sig')))
+R = [r for _, r in sorted({r['doi']: r for r in reversed(R)}.items())]   # doi_unique.csv has one row per scope; each DOI is asked once
 P = {}
 for o in csv.DictReader(open(os.path.join(D, 'doi_occurrences.csv'), encoding='utf-8-sig')):
     i = o['printed_as'].lower().find(o['doi']); P.setdefault(o['doi'], o['printed_as'][i:i + len(o['doi'])] if i >= 0 else o['doi'])

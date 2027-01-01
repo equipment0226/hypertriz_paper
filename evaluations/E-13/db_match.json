@@ -25,23 +25,5 @@
   "_not_in_db_total": 115,
   "_share_A_in_db": 0.9444,
   "_share_A_not_in_db": 0.0261
- },
- "all21": {
-  "in_db|A": 41,
-  "in_db|B": 1,
-  "in_db|C": 1,
-  "not_in_db|A": 11,
-  "not_in_db|B": 293,
-  "not_in_db|C": 229,
-  "not_in_db|D": 1,
-  "_in_db_total": 43,
-  "_not_in_db_total": 534,
-  "_share_A_in_db": 0.9535,
-  "_share_A_not_in_db": 0.0206
- },
- "class_A_by_year": {
-  "in_db|2025+": 17,
-  "in_db|before 2025": 24,
-  "not_in_db|before 2025": 11
  }
 }

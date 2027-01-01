@@ -1,0 +1,3146 @@
+{
+ "q004_a": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 59
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 429
+  },
+  "tools_main": {
+   "ToolSearch": 1,
+   "mcp:triz_solve": 1,
+   "Agent": 49,
+   "mcp:triz_next": 5
+  },
+  "tools_workers": {
+   "mcp:triz_next": 249,
+   "mcp:triz_submit": 118,
+   "mcp:triz_search_effects": 29
+  },
+  "tool_errors": {},
+  "files": [
+   [
+    "q004_a/main.jsonl",
+    "19:25:29"
+   ],
+   [
+    "q004_a/subagents/helper-001.jsonl",
+    "19:25:29"
+   ],
+   [
+    "q004_a/subagents/helper-002.jsonl",
+    "19:25:29"
+   ],
+   [
+    "q004_a/subagents/helper-003.jsonl",
+    "19:25:30"
+   ],
+   [
+    "q004_a/subagents/helper-004.jsonl",
+    "19:25:30"
+   ],
+   [
+    "q004_a/subagents/helper-005.jsonl",
+    "19:25:31"
+   ],
+   [
+    "q004_a/subagents/helper-006.jsonl",
+    "19:25:31"
+   ],
+   [
+    "q004_a/subagents/helper-007.jsonl",
+    "19:25:31"
+   ],
+   [
+    "q004_a/subagents/helper-008.jsonl",
+    "19:25:32"
+   ],
+   [
+    "q004_a/subagents/helper-009.jsonl",
+    "19:25:32"
+   ],
+   [
+    "q004_a/subagents/helper-010.jsonl",
+    "19:25:32"
+   ],
+   [
+    "q004_a/subagents/helper-011.jsonl",
+    "19:25:33"
+   ],
+   [
+    "q004_a/subagents/helper-012.jsonl",
+    "19:25:33"
+   ],
+   [
+    "q004_a/subagents/helper-013.jsonl",
+    "19:25:34"
+   ],
+   [
+    "q004_a/subagents/helper-014.jsonl",
+    "19:25:34"
+   ],
+   [
+    "q004_a/subagents/helper-015.jsonl",
+    "19:25:34"
+   ],
+   [
+    "q004_a/subagents/helper-016.jsonl",
+    "19:25:35"
+   ],
+   [
+    "q004_a/subagents/helper-017.jsonl",
+    "19:25:35"
+   ],
+   [
+    "q004_a/subagents/helper-018.jsonl",
+    "19:25:35"
+   ],
+   [
+    "q004_a/subagents/helper-019.jsonl",
+    "19:25:36"
+   ],
+   [
+    "q004_a/subagents/helper-020.jsonl",
+    "19:25:36"
+   ],
+   [
+    "q004_a/subagents/helper-021.jsonl",
+    "19:25:37"
+   ],
+   [
+    "q004_a/subagents/helper-022.jsonl",
+    "19:25:37"
+   ],
+   [
+    "q004_a/subagents/helper-023.jsonl",
+    "19:25:37"
+   ],
+   [
+    "q004_a/subagents/helper-024.jsonl",
+    "19:25:38"
+   ],
+   [
+    "q004_a/subagents/helper-025.jsonl",
+    "19:25:38"
+   ],
+   [
+    "q004_a/subagents/helper-026.jsonl",
+    "19:25:39"
+   ],
+   [
+    "q004_a/subagents/helper-027.jsonl",
+    "19:25:39"
+   ],
+   [
+    "q004_a/subagents/helper-028.jsonl",
+    "19:25:39"
+   ],
+   [
+    "q004_a/subagents/helper-029.jsonl",
+    "19:25:40"
+   ],
+   [
+    "q004_a/subagents/helper-030.jsonl",
+    "19:25:40"
+   ],
+   [
+    "q004_a/subagents/helper-031.jsonl",
+    "19:25:41"
+   ],
+   [
+    "q004_a/subagents/helper-032.jsonl",
+    "19:25:41"
+   ],
+   [
+    "q004_a/subagents/helper-033.jsonl",
+    "19:25:41"
+   ],
+   [
+    "q004_a/subagents/helper-034.jsonl",
+    "19:25:42"
+   ],
+   [
+    "q004_a/subagents/helper-035.jsonl",
+    "19:25:42"
+   ],
+   [
+    "q004_a/subagents/helper-036.jsonl",
+    "19:25:42"
+   ],
+   [
+    "q004_a/subagents/helper-037.jsonl",
+    "19:25:43"
+   ],
+   [
+    "q004_a/subagents/helper-038.jsonl",
+    "19:25:43"
+   ],
+   [
+    "q004_a/subagents/helper-039.jsonl",
+    "19:25:43"
+   ],
+   [
+    "q004_a/subagents/helper-040.jsonl",
+    "19:25:44"
+   ],
+   [
+    "q004_a/subagents/helper-041.jsonl",
+    "19:25:44"
+   ],
+   [
+    "q004_a/subagents/helper-042.jsonl",
+    "19:25:45"
+   ],
+   [
+    "q004_a/subagents/helper-043.jsonl",
+    "19:25:45"
+   ],
+   [
+    "q004_a/subagents/helper-044.jsonl",
+    "19:25:45"
+   ],
+   [
+    "q004_a/subagents/helper-045.jsonl",
+    "19:25:46"
+   ],
+   [
+    "q004_a/subagents/helper-046.jsonl",
+    "19:25:46"
+   ],
+   [
+    "q004_a/subagents/helper-047.jsonl",
+    "19:25:47"
+   ],
+   [
+    "q004_a/subagents/helper-048.jsonl",
+    "19:25:47"
+   ],
+   [
+    "q004_a/subagents/helper-049.jsonl",
+    "19:25:48"
+   ]
+  ],
+  "workers": 49,
+  "launched": 49,
+  "agent_types": {
+   "triz-worker-h45-a": 49
+  },
+  "rounds_by_time_gap": 5,
+  "orders": {
+   "issued": 166,
+   "issued_labels": 77,
+   "accepted_parsed": 162,
+   "accepted_server_sum": 162,
+   "returned_events": 25,
+   "returned_orders": 19,
+   "failed": 4,
+   "failed_ids": [
+    "S1-U1~2hkav",
+    "S5-U3~12l3y",
+    "S9-IFR1-U1~1zubs",
+    "S9-IFR1-U1~20aqm"
+   ],
+   "unused_events": 11,
+   "unparsed_submissions": 11,
+   "count_mismatch": [
+    [
+     "helper-004",
+     "07:49:14",
+     4,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-004",
+     "07:50:36",
+     4,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-005",
+     "07:56:22",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-009",
+     "07:48:46",
+     5,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-009",
+     "07:49:17",
+     5,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 5,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1581666,
+   "main_once_per_id": 37597,
+   "sum_over_lines": {
+    "main": 318502,
+    "workers": 4682580
+   }
+  },
+  "span": [
+   "2027-01-01T07:39:57.180Z"
+  ],
+  "stages": {
+   "counts": {
+    "review_answers": 5,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 12,
+    "paradoxes": 11,
+    "local_added": 5,
+    "group_answers": 2,
+    "groups": 20,
+    "group_variants": 70,
+    "problem_sets": 6,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "scopes_selected": 4,
+    "deep_answers": 6,
+    "problems": 1,
+    "picked_for_research": 8
+   },
+   "depth": {
+    "0": 11,
+    "1": 22,
+    "2": 19
+   },
+   "raw": {
+    "known": 30,
+    "standard": 55,
+    "trend": 21,
+    "tc": 36,
+    "pc": 21,
+    "trimming": 1
+   },
+   "raw_total": 164
+  },
+  "parse_mode": {
+   "strict": 74,
+   "bracket repair": 8,
+   "per order": 25,
+   "failed": 11
+  },
+  "repaired_ids": [
+   "S1-U2~1d5kq",
+   "S1-U2~2sgud",
+   "S1-U6~2kgc6",
+   "S1-U6~wo34g",
+   "S1-U7~164ai",
+   "S1-U7~1wg8e",
+   "S3-U2~1kuwr"
+  ],
+  "final_line": [
+   "164",
+   "22",
+   "4"
+  ],
+  "collected": {
+   "files": 162,
+   "same_as_session": 162,
+   "differ": [],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:25:52"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 2,
+    "groups": 20,
+    "group_variants": 70,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 6,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "deep_answers": 6,
+    "review_answers": 5,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 12,
+    "paradoxes": 11,
+    "local_added": 5,
+    "scopes_selected": 4
+   },
+   "depth": {
+    "0": 11,
+    "1": 22,
+    "2": 19
+   },
+   "raw": {
+    "pc": 21,
+    "tc": 36,
+    "known": 30,
+    "trend": 21,
+    "standard": 55,
+    "trimming": 1
+   },
+   "raw_total": 164
+  },
+  "orders_csv": {
+   "accepted": 162,
+   "failed": 4
+  }
+ },
+ "q004_b2": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 67
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 447
+  },
+  "tools_main": {
+   "ToolSearch": 1,
+   "mcp:triz_solve": 1,
+   "Agent": 60,
+   "mcp:triz_next": 7
+  },
+  "tools_workers": {
+   "mcp:triz_next": 267,
+   "mcp:triz_submit": 102,
+   "mcp:triz_search_effects": 36,
+   "mcp:triz_lookup": 1,
+   "mcp:triz_status": 1
+  },
+  "tool_errors": {
+   "workers:triz_next": 2
+  },
+  "files": [
+   [
+    "q004_b2/main.jsonl",
+    "19:26:15"
+   ],
+   [
+    "q004_b2/subagents/helper-050.jsonl",
+    "19:26:15"
+   ],
+   [
+    "q004_b2/subagents/helper-051.jsonl",
+    "19:26:16"
+   ],
+   [
+    "q004_b2/subagents/helper-052.jsonl",
+    "19:26:16"
+   ],
+   [
+    "q004_b2/subagents/helper-053.jsonl",
+    "19:26:16"
+   ],
+   [
+    "q004_b2/subagents/helper-054.jsonl",
+    "19:26:17"
+   ],
+   [
+    "q004_b2/subagents/helper-055.jsonl",
+    "19:26:17"
+   ],
+   [
+    "q004_b2/subagents/helper-056.jsonl",
+    "19:26:18"
+   ],
+   [
+    "q004_b2/subagents/helper-057.jsonl",
+    "19:26:18"
+   ],
+   [
+    "q004_b2/subagents/helper-058.jsonl",
+    "19:26:18"
+   ],
+   [
+    "q004_b2/subagents/helper-059.jsonl",
+    "19:26:19"
+   ],
+   [
+    "q004_b2/subagents/helper-060.jsonl",
+    "19:26:19"
+   ],
+   [
+    "q004_b2/subagents/helper-061.jsonl",
+    "19:26:20"
+   ],
+   [
+    "q004_b2/subagents/helper-062.jsonl",
+    "19:26:20"
+   ],
+   [
+    "q004_b2/subagents/helper-063.jsonl",
+    "19:26:20"
+   ],
+   [
+    "q004_b2/subagents/helper-064.jsonl",
+    "19:26:21"
+   ],
+   [
+    "q004_b2/subagents/helper-065.jsonl",
+    "19:26:21"
+   ],
+   [
+    "q004_b2/subagents/helper-066.jsonl",
+    "19:26:22"
+   ],
+   [
+    "q004_b2/subagents/helper-067.jsonl",
+    "19:26:22"
+   ],
+   [
+    "q004_b2/subagents/helper-068.jsonl",
+    "19:26:22"
+   ],
+   [
+    "q004_b2/subagents/helper-069.jsonl",
+    "19:26:23"
+   ],
+   [
+    "q004_b2/subagents/helper-070.jsonl",
+    "19:26:23"
+   ],
+   [
+    "q004_b2/subagents/helper-071.jsonl",
+    "19:26:23"
+   ],
+   [
+    "q004_b2/subagents/helper-072.jsonl",
+    "19:26:24"
+   ],
+   [
+    "q004_b2/subagents/helper-073.jsonl",
+    "19:26:24"
+   ],
+   [
+    "q004_b2/subagents/helper-074.jsonl",
+    "19:26:25"
+   ],
+   [
+    "q004_b2/subagents/helper-075.jsonl",
+    "19:26:25"
+   ],
+   [
+    "q004_b2/subagents/helper-076.jsonl",
+    "19:26:25"
+   ],
+   [
+    "q004_b2/subagents/helper-077.jsonl",
+    "19:26:26"
+   ],
+   [
+    "q004_b2/subagents/helper-078.jsonl",
+    "19:26:26"
+   ],
+   [
+    "q004_b2/subagents/helper-079.jsonl",
+    "19:26:27"
+   ],
+   [
+    "q004_b2/subagents/helper-080.jsonl",
+    "19:26:27"
+   ],
+   [
+    "q004_b2/subagents/helper-081.jsonl",
+    "19:26:28"
+   ],
+   [
+    "q004_b2/subagents/helper-082.jsonl",
+    "19:26:29"
+   ],
+   [
+    "q004_b2/subagents/helper-083.jsonl",
+    "19:26:29"
+   ],
+   [
+    "q004_b2/subagents/helper-084.jsonl",
+    "19:26:30"
+   ],
+   [
+    "q004_b2/subagents/helper-085.jsonl",
+    "19:26:30"
+   ],
+   [
+    "q004_b2/subagents/helper-086.jsonl",
+    "19:26:31"
+   ],
+   [
+    "q004_b2/subagents/helper-087.jsonl",
+    "19:26:31"
+   ],
+   [
+    "q004_b2/subagents/helper-088.jsonl",
+    "19:26:32"
+   ],
+   [
+    "q004_b2/subagents/helper-089.jsonl",
+    "19:26:32"
+   ],
+   [
+    "q004_b2/subagents/helper-090.jsonl",
+    "19:26:33"
+   ],
+   [
+    "q004_b2/subagents/helper-091.jsonl",
+    "19:26:33"
+   ],
+   [
+    "q004_b2/subagents/helper-092.jsonl",
+    "19:26:35"
+   ],
+   [
+    "q004_b2/subagents/helper-093.jsonl",
+    "19:26:35"
+   ],
+   [
+    "q004_b2/subagents/helper-094.jsonl",
+    "19:26:36"
+   ],
+   [
+    "q004_b2/subagents/helper-095.jsonl",
+    "19:26:36"
+   ],
+   [
+    "q004_b2/subagents/helper-096.jsonl",
+    "19:26:37"
+   ],
+   [
+    "q004_b2/subagents/helper-097.jsonl",
+    "19:26:38"
+   ],
+   [
+    "q004_b2/subagents/helper-098.jsonl",
+    "19:26:39"
+   ],
+   [
+    "q004_b2/subagents/helper-099.jsonl",
+    "19:26:40"
+   ],
+   [
+    "q004_b2/subagents/helper-100.jsonl",
+    "19:26:41"
+   ],
+   [
+    "q004_b2/subagents/helper-101.jsonl",
+    "19:26:42"
+   ],
+   [
+    "q004_b2/subagents/helper-102.jsonl",
+    "19:26:42"
+   ],
+   [
+    "q004_b2/subagents/helper-103.jsonl",
+    "19:26:43"
+   ],
+   [
+    "q004_b2/subagents/helper-104.jsonl",
+    "19:26:43"
+   ],
+   [
+    "q004_b2/subagents/helper-105.jsonl",
+    "19:26:44"
+   ],
+   [
+    "q004_b2/subagents/helper-106.jsonl",
+    "19:26:44"
+   ],
+   [
+    "q004_b2/subagents/helper-107.jsonl",
+    "19:26:45"
+   ],
+   [
+    "q004_b2/subagents/helper-108.jsonl",
+    "19:26:45"
+   ],
+   [
+    "q004_b2/subagents/helper-109.jsonl",
+    "19:26:46"
+   ]
+  ],
+  "workers": 60,
+  "launched": 60,
+  "agent_types": {
+   "triz-replay-q004-b": 1,
+   "triz-worker-h45-b": 59
+  },
+  "rounds_by_time_gap": 7,
+  "orders": {
+   "issued": 133,
+   "issued_labels": 63,
+   "accepted_parsed": 131,
+   "accepted_server_sum": 131,
+   "returned_events": 20,
+   "returned_orders": 17,
+   "failed": 2,
+   "failed_ids": [
+    "S1-U1~1pf3i",
+    "S7-U1~g7wr3"
+   ],
+   "unused_events": 3,
+   "unparsed_submissions": 10,
+   "count_mismatch": [
+    [
+     "helper-052",
+     "08:37:19",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-064",
+     "08:37:53",
+     1,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 2,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1472268,
+   "main_once_per_id": 42392,
+   "sum_over_lines": {
+    "main": 378281,
+    "workers": 4400684
+   }
+  },
+  "span": [
+   "2027-01-01T08:25:59.639Z"
+  ],
+  "stages": {
+   "counts": {
+    "problems": 1,
+    "problem_sets": 6,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "scopes_selected": 4,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 7,
+    "paradoxes": 7,
+    "review_answers": 6,
+    "deep_answers": 8,
+    "group_answers": 1,
+    "groups": 22,
+    "group_variants": 103,
+    "picked_for_research": 8
+   },
+   "depth": {
+    "0": 11,
+    "1": 22,
+    "2": 19
+   },
+   "raw": {
+    "tc": 21,
+    "known": 32,
+    "standard": 27,
+    "trend": 16,
+    "pc": 18
+   },
+   "raw_total": 114
+  },
+  "parse_mode": {
+   "strict": 61,
+   "per order": 19,
+   "bracket repair": 11,
+   "failed": 10,
+   "control characters": 1
+  },
+  "repaired_ids": [
+   "S1-U9~22pj2",
+   "S2-U1~1uurw",
+   "S5-U1~a3xn8",
+   "S5~1kl28",
+   "S7-U1~2ngc9",
+   "S7-U1~sw0w6",
+   "S7-U1~w1c5h",
+   "S7-U3~1v8a1",
+   "S7-U3~25q4c"
+  ],
+  "final_line": [
+   "114",
+   "16",
+   "6"
+  ],
+  "collected": {
+   "files": 131,
+   "same_as_session": 131,
+   "differ": [],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:26:51"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 1,
+    "groups": 22,
+    "group_variants": 103,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 6,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "deep_answers": 8,
+    "review_answers": 6,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 7,
+    "paradoxes": 7,
+    "scopes_selected": 4
+   },
+   "depth": {
+    "0": 11,
+    "1": 22,
+    "2": 19
+   },
+   "raw": {
+    "pc": 18,
+    "tc": 21,
+    "standard": 27,
+    "trend": 16,
+    "known": 32
+   },
+   "raw_total": 114
+  },
+  "orders_csv": {
+   "accepted": 131,
+   "failed": 2
+  },
+  "vs_source": {
+   "source": "q004_a",
+   "same": 7,
+   "different": 80,
+   "label_not_in_source": 44,
+   "same_workers": {
+    "helper-053": 5,
+    "helper-076": 2
+   },
+   "same_ids": [
+    "Q1~1ejn6",
+    "S-P1~hmpj4",
+    "S-P2~16zxr",
+    "S1-TC2~147kx",
+    "S1~148si",
+    "S2-TC1~5nblx",
+    "scopes4~274vd"
+   ],
+   "replay_worker": {
+    "worker": "helper-053",
+    "answers": [
+     [
+      "Q1~1ejn6",
+      "08:26:40",
+      "baseline+problems",
+      "identical",
+      "same order id"
+     ],
+     [
+      "Q1~cbo2d",
+      "08:28:40",
+      "needs+people",
+      "DIFFERENT in people,needs",
+      "same order id"
+     ],
+     [
+      "S-P1~hmpj4",
+      "08:28:40",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S-P2~16zxr",
+      "08:29:07",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S1~148si",
+      "08:30:47",
+      "added_constraints+added_physics+added_re",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S5~2177y",
+      "08:30:47",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "scopes4~274vd",
+      "08:30:47",
+      "selected",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S2~9c74q",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S3~1h54k",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S7~60nwo",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S9~2p4gg",
+      "08:33:34",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ]
+    ]
+   }
+  }
+ },
+ "g_q004-b": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 67
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 447
+  },
+  "tools_main": {
+   "ToolSearch": 1,
+   "mcp:triz_solve": 1,
+   "Agent": 60,
+   "mcp:triz_next": 7
+  },
+  "tools_workers": {
+   "mcp:triz_next": 267,
+   "mcp:triz_submit": 102,
+   "mcp:triz_search_effects": 36,
+   "mcp:triz_lookup": 1,
+   "mcp:triz_status": 1
+  },
+  "tool_errors": {
+   "workers:triz_next": 2
+  },
+  "files": [
+   [
+    "g_q004-b/main.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-050.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-051.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-052.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-053.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-054.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-055.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-056.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-057.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-058.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-059.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-060.jsonl",
+    "18:45:55"
+   ],
+   [
+    "g_q004-b/subagents/helper-061.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-062.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-063.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-064.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-065.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-066.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-067.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-068.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-069.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-070.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-071.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-072.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-073.jsonl",
+    "18:45:56"
+   ],
+   [
+    "g_q004-b/subagents/helper-074.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-075.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-076.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-077.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-078.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-079.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-080.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-081.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-082.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-083.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-084.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-085.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-086.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-087.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-088.jsonl",
+    "18:45:57"
+   ],
+   [
+    "g_q004-b/subagents/helper-089.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-090.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-091.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-092.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-093.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-094.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-095.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-096.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-097.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-098.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-099.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-100.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-101.jsonl",
+    "18:45:58"
+   ],
+   [
+    "g_q004-b/subagents/helper-102.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-103.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-104.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-105.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-106.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-107.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-108.jsonl",
+    "18:45:59"
+   ],
+   [
+    "g_q004-b/subagents/helper-109.jsonl",
+    "18:45:59"
+   ]
+  ],
+  "workers": 60,
+  "launched": 60,
+  "agent_types": {
+   "triz-replay-q004-b": 1,
+   "triz-worker-h45-b": 59
+  },
+  "rounds_by_time_gap": 7,
+  "orders": {
+   "issued": 133,
+   "issued_labels": 63,
+   "accepted_parsed": 131,
+   "accepted_server_sum": 131,
+   "returned_events": 20,
+   "returned_orders": 17,
+   "failed": 2,
+   "failed_ids": [
+    "S1-U1~1pf3i",
+    "S7-U1~g7wr3"
+   ],
+   "unused_events": 3,
+   "unparsed_submissions": 10,
+   "count_mismatch": [
+    [
+     "helper-052",
+     "08:37:19",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-064",
+     "08:37:53",
+     1,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 2,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1472268,
+   "main_once_per_id": 42392,
+   "sum_over_lines": {
+    "main": 378281,
+    "workers": 4400684
+   }
+  },
+  "span": [
+   "2027-01-01T08:25:59.639Z"
+  ],
+  "stages": {
+   "counts": {
+    "problems": 1,
+    "problem_sets": 6,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "scopes_selected": 4,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 7,
+    "paradoxes": 7,
+    "review_answers": 6,
+    "deep_answers": 8,
+    "group_answers": 1,
+    "groups": 22,
+    "group_variants": 103,
+    "picked_for_research": 8
+   },
+   "depth": {
+    "0": 11,
+    "1": 22,
+    "2": 19
+   },
+   "raw": {
+    "tc": 21,
+    "known": 32,
+    "standard": 27,
+    "trend": 16,
+    "pc": 18
+   },
+   "raw_total": 114
+  },
+  "parse_mode": {
+   "strict": 61,
+   "per order": 19,
+   "bracket repair": 11,
+   "failed": 10,
+   "control characters": 1
+  },
+  "repaired_ids": [
+   "S1-U9~22pj2",
+   "S2-U1~1uurw",
+   "S5-U1~a3xn8",
+   "S5~1kl28",
+   "S7-U1~2ngc9",
+   "S7-U1~sw0w6",
+   "S7-U1~w1c5h",
+   "S7-U3~1v8a1",
+   "S7-U3~25q4c"
+  ],
+  "final_line": [
+   "114",
+   "16",
+   "6"
+  ],
+  "vs_source": {
+   "source": "q004_a",
+   "same": 7,
+   "different": 80,
+   "label_not_in_source": 44,
+   "same_workers": {
+    "helper-053": 5,
+    "helper-076": 2
+   },
+   "same_ids": [
+    "Q1~1ejn6",
+    "S-P1~hmpj4",
+    "S-P2~16zxr",
+    "S1-TC2~147kx",
+    "S1~148si",
+    "S2-TC1~5nblx",
+    "scopes4~274vd"
+   ],
+   "replay_worker": {
+    "worker": "helper-053",
+    "answers": [
+     [
+      "Q1~1ejn6",
+      "08:26:40",
+      "baseline+problems",
+      "identical",
+      "same order id"
+     ],
+     [
+      "Q1~cbo2d",
+      "08:28:40",
+      "needs+people",
+      "DIFFERENT in people,needs",
+      "same order id"
+     ],
+     [
+      "S-P1~hmpj4",
+      "08:28:40",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S-P2~16zxr",
+      "08:29:07",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S1~148si",
+      "08:30:47",
+      "added_constraints+added_physics+added_re",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S5~2177y",
+      "08:30:47",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "scopes4~274vd",
+      "08:30:47",
+      "selected",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S2~9c74q",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S3~1h54k",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S7~60nwo",
+      "08:33:00",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S9~2p4gg",
+      "08:33:34",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ]
+    ]
+   }
+  }
+ },
+ "q004_c2": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 74
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 505
+  },
+  "tools_main": {
+   "ToolSearch": 1,
+   "mcp:triz_solve": 1,
+   "Agent": 64,
+   "mcp:triz_next": 8
+  },
+  "tools_workers": {
+   "mcp:triz_next": 316,
+   "mcp:triz_submit": 118,
+   "mcp:triz_search_effects": 31
+  },
+  "tool_errors": {},
+  "files": [
+   [
+    "q004_c2/main.jsonl",
+    "19:26:53"
+   ],
+   [
+    "q004_c2/subagents/helper-110.jsonl",
+    "19:26:53"
+   ],
+   [
+    "q004_c2/subagents/helper-111.jsonl",
+    "19:26:54"
+   ],
+   [
+    "q004_c2/subagents/helper-112.jsonl",
+    "19:26:55"
+   ],
+   [
+    "q004_c2/subagents/helper-113.jsonl",
+    "19:26:55"
+   ],
+   [
+    "q004_c2/subagents/helper-114.jsonl",
+    "19:26:56"
+   ],
+   [
+    "q004_c2/subagents/helper-115.jsonl",
+    "19:26:56"
+   ],
+   [
+    "q004_c2/subagents/helper-116.jsonl",
+    "19:26:56"
+   ],
+   [
+    "q004_c2/subagents/helper-117.jsonl",
+    "19:26:57"
+   ],
+   [
+    "q004_c2/subagents/helper-118.jsonl",
+    "19:26:58"
+   ],
+   [
+    "q004_c2/subagents/helper-119.jsonl",
+    "19:26:58"
+   ],
+   [
+    "q004_c2/subagents/helper-120.jsonl",
+    "19:26:59"
+   ],
+   [
+    "q004_c2/subagents/helper-121.jsonl",
+    "19:26:59"
+   ],
+   [
+    "q004_c2/subagents/helper-122.jsonl",
+    "19:26:59"
+   ],
+   [
+    "q004_c2/subagents/helper-123.jsonl",
+    "19:27:00"
+   ],
+   [
+    "q004_c2/subagents/helper-124.jsonl",
+    "19:27:00"
+   ],
+   [
+    "q004_c2/subagents/helper-125.jsonl",
+    "19:27:01"
+   ],
+   [
+    "q004_c2/subagents/helper-126.jsonl",
+    "19:27:01"
+   ],
+   [
+    "q004_c2/subagents/helper-127.jsonl",
+    "19:27:01"
+   ],
+   [
+    "q004_c2/subagents/helper-128.jsonl",
+    "19:27:02"
+   ],
+   [
+    "q004_c2/subagents/helper-129.jsonl",
+    "19:27:02"
+   ],
+   [
+    "q004_c2/subagents/helper-130.jsonl",
+    "19:27:03"
+   ],
+   [
+    "q004_c2/subagents/helper-131.jsonl",
+    "19:27:03"
+   ],
+   [
+    "q004_c2/subagents/helper-132.jsonl",
+    "19:27:04"
+   ],
+   [
+    "q004_c2/subagents/helper-133.jsonl",
+    "19:27:04"
+   ],
+   [
+    "q004_c2/subagents/helper-134.jsonl",
+    "19:27:04"
+   ],
+   [
+    "q004_c2/subagents/helper-135.jsonl",
+    "19:27:05"
+   ],
+   [
+    "q004_c2/subagents/helper-136.jsonl",
+    "19:27:05"
+   ],
+   [
+    "q004_c2/subagents/helper-137.jsonl",
+    "19:27:06"
+   ],
+   [
+    "q004_c2/subagents/helper-138.jsonl",
+    "19:27:06"
+   ],
+   [
+    "q004_c2/subagents/helper-139.jsonl",
+    "19:27:06"
+   ],
+   [
+    "q004_c2/subagents/helper-140.jsonl",
+    "19:27:07"
+   ],
+   [
+    "q004_c2/subagents/helper-141.jsonl",
+    "19:27:07"
+   ],
+   [
+    "q004_c2/subagents/helper-142.jsonl",
+    "19:27:08"
+   ],
+   [
+    "q004_c2/subagents/helper-143.jsonl",
+    "19:27:08"
+   ],
+   [
+    "q004_c2/subagents/helper-144.jsonl",
+    "19:27:09"
+   ],
+   [
+    "q004_c2/subagents/helper-145.jsonl",
+    "19:27:09"
+   ],
+   [
+    "q004_c2/subagents/helper-146.jsonl",
+    "19:27:09"
+   ],
+   [
+    "q004_c2/subagents/helper-147.jsonl",
+    "19:27:10"
+   ],
+   [
+    "q004_c2/subagents/helper-148.jsonl",
+    "19:27:10"
+   ],
+   [
+    "q004_c2/subagents/helper-149.jsonl",
+    "19:27:11"
+   ],
+   [
+    "q004_c2/subagents/helper-150.jsonl",
+    "19:27:11"
+   ],
+   [
+    "q004_c2/subagents/helper-151.jsonl",
+    "19:27:12"
+   ],
+   [
+    "q004_c2/subagents/helper-152.jsonl",
+    "19:27:12"
+   ],
+   [
+    "q004_c2/subagents/helper-153.jsonl",
+    "19:27:12"
+   ],
+   [
+    "q004_c2/subagents/helper-154.jsonl",
+    "19:27:13"
+   ],
+   [
+    "q004_c2/subagents/helper-155.jsonl",
+    "19:27:13"
+   ],
+   [
+    "q004_c2/subagents/helper-156.jsonl",
+    "19:27:13"
+   ],
+   [
+    "q004_c2/subagents/helper-157.jsonl",
+    "19:27:14"
+   ],
+   [
+    "q004_c2/subagents/helper-158.jsonl",
+    "19:27:14"
+   ],
+   [
+    "q004_c2/subagents/helper-159.jsonl",
+    "19:27:14"
+   ],
+   [
+    "q004_c2/subagents/helper-160.jsonl",
+    "19:27:15"
+   ],
+   [
+    "q004_c2/subagents/helper-161.jsonl",
+    "19:27:15"
+   ],
+   [
+    "q004_c2/subagents/helper-162.jsonl",
+    "19:27:16"
+   ],
+   [
+    "q004_c2/subagents/helper-163.jsonl",
+    "19:27:16"
+   ],
+   [
+    "q004_c2/subagents/helper-164.jsonl",
+    "19:27:16"
+   ],
+   [
+    "q004_c2/subagents/helper-165.jsonl",
+    "19:27:17"
+   ],
+   [
+    "q004_c2/subagents/helper-166.jsonl",
+    "19:27:17"
+   ],
+   [
+    "q004_c2/subagents/helper-167.jsonl",
+    "19:27:17"
+   ],
+   [
+    "q004_c2/subagents/helper-168.jsonl",
+    "19:27:18"
+   ],
+   [
+    "q004_c2/subagents/helper-169.jsonl",
+    "19:27:18"
+   ],
+   [
+    "q004_c2/subagents/helper-170.jsonl",
+    "19:27:18"
+   ],
+   [
+    "q004_c2/subagents/helper-171.jsonl",
+    "19:27:19"
+   ],
+   [
+    "q004_c2/subagents/helper-172.jsonl",
+    "19:27:19"
+   ],
+   [
+    "q004_c2/subagents/helper-173.jsonl",
+    "19:27:20"
+   ]
+  ],
+  "workers": 64,
+  "launched": 64,
+  "agent_types": {
+   "triz-replay-q004-c": 1,
+   "triz-worker-h45-c": 63
+  },
+  "rounds_by_time_gap": 8,
+  "orders": {
+   "issued": 174,
+   "issued_labels": 88,
+   "accepted_parsed": 170,
+   "accepted_server_sum": 170,
+   "returned_events": 30,
+   "returned_orders": 25,
+   "failed": 3,
+   "failed_ids": [
+    "Q1~cbo2d",
+    "S1-IFR1-U2~2e25m",
+    "S3-U2~21zth"
+   ],
+   "unused_events": 4,
+   "unparsed_submissions": 7,
+   "count_mismatch": [
+    [
+     "helper-120",
+     "08:27:34",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-120",
+     "08:28:23",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-120",
+     "08:29:19",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-164",
+     "08:44:19",
+     2,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-166",
+     "08:39:30",
+     13,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 5,
+   "issued_not_accepted_or_failed": [
+    "Q1~s2ghr"
+   ],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1747914,
+   "main_once_per_id": 42616,
+   "sum_over_lines": {
+    "main": 378957,
+    "workers": 5136242
+   }
+  },
+  "span": [
+   "2027-01-01T08:25:56.865Z"
+  ],
+  "stages": {
+   "counts": {
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 11,
+    "paradoxes": 10,
+    "local_added": 6,
+    "deep_answers": 8,
+    "review_answers": 6,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 4,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "group_answers": 2,
+    "groups": 23,
+    "group_variants": 120,
+    "scopes_selected": 3
+   },
+   "depth": {
+    "0": 10,
+    "1": 25
+   },
+   "raw": {
+    "pc": 30,
+    "standard": 38,
+    "trend": 30,
+    "tc": 36,
+    "known": 25,
+    "trimming": 2
+   },
+   "raw_total": 161
+  },
+  "parse_mode": {
+   "per order": 26,
+   "strict": 78,
+   "bracket repair": 7,
+   "failed": 7
+  },
+  "repaired_ids": [
+   "S1-IFR1-U1~p7avh",
+   "S1-U2~1dbo9",
+   "S1-U2~2odi9",
+   "S6-U1~2i0jm"
+  ],
+  "final_line": null,
+  "collected": {
+   "files": 170,
+   "same_as_session": 170,
+   "differ": [],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:27:25"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 2,
+    "groups": 23,
+    "group_variants": 120,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 4,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "deep_answers": 8,
+    "review_answers": 6,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 11,
+    "paradoxes": 10,
+    "local_added": 6,
+    "scopes_selected": 3
+   },
+   "depth": {
+    "0": 10,
+    "1": 25
+   },
+   "raw": {
+    "pc": 30,
+    "tc": 36,
+    "standard": 38,
+    "trend": 30,
+    "known": 25,
+    "trimming": 2
+   },
+   "raw_total": 161
+  },
+  "orders_csv": {
+   "accepted": 170,
+   "failed": 3,
+   "returned": 1
+  }
+ },
+ "q004_d2": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 54
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 399
+  },
+  "tools_main": {
+   "ToolSearch": 1,
+   "mcp:triz_solve": 1,
+   "Agent": 45,
+   "mcp:triz_next": 6
+  },
+  "tools_workers": {
+   "mcp:triz_next": 240,
+   "mcp:triz_submit": 100,
+   "mcp:triz_search_effects": 39,
+   "mcp:triz_lookup": 1
+  },
+  "tool_errors": {
+   "workers:triz_search_effects": 4,
+   "workers:triz_next": 1
+  },
+  "files": [
+   [
+    "q004_d2/main.jsonl",
+    "19:27:27"
+   ],
+   [
+    "q004_d2/subagents/helper-174.jsonl",
+    "19:27:27"
+   ],
+   [
+    "q004_d2/subagents/helper-175.jsonl",
+    "19:27:27"
+   ],
+   [
+    "q004_d2/subagents/helper-176.jsonl",
+    "19:27:28"
+   ],
+   [
+    "q004_d2/subagents/helper-177.jsonl",
+    "19:27:28"
+   ],
+   [
+    "q004_d2/subagents/helper-178.jsonl",
+    "19:27:28"
+   ],
+   [
+    "q004_d2/subagents/helper-179.jsonl",
+    "19:27:29"
+   ],
+   [
+    "q004_d2/subagents/helper-180.jsonl",
+    "19:27:29"
+   ],
+   [
+    "q004_d2/subagents/helper-181.jsonl",
+    "19:27:30"
+   ],
+   [
+    "q004_d2/subagents/helper-182.jsonl",
+    "19:27:30"
+   ],
+   [
+    "q004_d2/subagents/helper-183.jsonl",
+    "19:27:30"
+   ],
+   [
+    "q004_d2/subagents/helper-184.jsonl",
+    "19:27:31"
+   ],
+   [
+    "q004_d2/subagents/helper-185.jsonl",
+    "19:27:31"
+   ],
+   [
+    "q004_d2/subagents/helper-186.jsonl",
+    "19:27:32"
+   ],
+   [
+    "q004_d2/subagents/helper-187.jsonl",
+    "19:27:32"
+   ],
+   [
+    "q004_d2/subagents/helper-188.jsonl",
+    "19:27:33"
+   ],
+   [
+    "q004_d2/subagents/helper-189.jsonl",
+    "19:27:33"
+   ],
+   [
+    "q004_d2/subagents/helper-190.jsonl",
+    "19:27:34"
+   ],
+   [
+    "q004_d2/subagents/helper-191.jsonl",
+    "19:27:34"
+   ],
+   [
+    "q004_d2/subagents/helper-192.jsonl",
+    "19:27:34"
+   ],
+   [
+    "q004_d2/subagents/helper-193.jsonl",
+    "19:27:35"
+   ],
+   [
+    "q004_d2/subagents/helper-194.jsonl",
+    "19:27:35"
+   ],
+   [
+    "q004_d2/subagents/helper-195.jsonl",
+    "19:27:36"
+   ],
+   [
+    "q004_d2/subagents/helper-196.jsonl",
+    "19:27:36"
+   ],
+   [
+    "q004_d2/subagents/helper-197.jsonl",
+    "19:27:36"
+   ],
+   [
+    "q004_d2/subagents/helper-198.jsonl",
+    "19:27:37"
+   ],
+   [
+    "q004_d2/subagents/helper-199.jsonl",
+    "19:27:37"
+   ],
+   [
+    "q004_d2/subagents/helper-200.jsonl",
+    "19:27:37"
+   ],
+   [
+    "q004_d2/subagents/helper-201.jsonl",
+    "19:27:38"
+   ],
+   [
+    "q004_d2/subagents/helper-202.jsonl",
+    "19:27:38"
+   ],
+   [
+    "q004_d2/subagents/helper-203.jsonl",
+    "19:27:39"
+   ],
+   [
+    "q004_d2/subagents/helper-204.jsonl",
+    "19:27:39"
+   ],
+   [
+    "q004_d2/subagents/helper-205.jsonl",
+    "19:27:39"
+   ],
+   [
+    "q004_d2/subagents/helper-206.jsonl",
+    "19:27:40"
+   ],
+   [
+    "q004_d2/subagents/helper-207.jsonl",
+    "19:27:40"
+   ],
+   [
+    "q004_d2/subagents/helper-208.jsonl",
+    "19:27:40"
+   ],
+   [
+    "q004_d2/subagents/helper-209.jsonl",
+    "19:27:41"
+   ],
+   [
+    "q004_d2/subagents/helper-210.jsonl",
+    "19:27:41"
+   ],
+   [
+    "q004_d2/subagents/helper-211.jsonl",
+    "19:27:42"
+   ],
+   [
+    "q004_d2/subagents/helper-212.jsonl",
+    "19:27:42"
+   ],
+   [
+    "q004_d2/subagents/helper-213.jsonl",
+    "19:27:43"
+   ],
+   [
+    "q004_d2/subagents/helper-214.jsonl",
+    "19:27:43"
+   ],
+   [
+    "q004_d2/subagents/helper-215.jsonl",
+    "19:27:44"
+   ],
+   [
+    "q004_d2/subagents/helper-216.jsonl",
+    "19:27:44"
+   ],
+   [
+    "q004_d2/subagents/helper-217.jsonl",
+    "19:27:44"
+   ],
+   [
+    "q004_d2/subagents/helper-218.jsonl",
+    "19:27:45"
+   ]
+  ],
+  "workers": 45,
+  "launched": 45,
+  "agent_types": {
+   "triz-replay-q004-d": 1,
+   "triz-worker-h45-d": 44
+  },
+  "rounds_by_time_gap": 6,
+  "orders": {
+   "issued": 122,
+   "issued_labels": 50,
+   "accepted_parsed": 120,
+   "accepted_server_sum": 120,
+   "returned_events": 20,
+   "returned_orders": 15,
+   "failed": 2,
+   "failed_ids": [
+    "S1-U1~z13c7",
+    "S1-U4~ddqrk"
+   ],
+   "unused_events": 12,
+   "unparsed_submissions": 10,
+   "count_mismatch": [
+    [
+     "helper-174",
+     "08:59:54",
+     1,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-174",
+     "09:00:38",
+     1,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 2,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1380483,
+   "main_once_per_id": 28370,
+   "sum_over_lines": {
+    "main": 261732,
+    "workers": 4049124
+   }
+  },
+  "span": [
+   "2027-01-01T08:50:21.622Z"
+  ],
+  "stages": {
+   "counts": {
+    "deep_answers": 7,
+    "group_answers": 1,
+    "groups": 18,
+    "group_variants": 90,
+    "review_answers": 6,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 4,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "scopes_selected": 3,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 7,
+    "paradoxes": 7,
+    "local_added": 1
+   },
+   "depth": {
+    "0": 10,
+    "1": 25
+   },
+   "raw": {
+    "trend": 21,
+    "tc": 22,
+    "standard": 30,
+    "known": 30,
+    "pc": 11
+   },
+   "raw_total": 114
+  },
+  "parse_mode": {
+   "per order": 15,
+   "strict": 63,
+   "bracket repair": 12,
+   "failed": 10
+  },
+  "repaired_ids": [
+   "S1-U2~2kgqf",
+   "S2-U1~4wpjq",
+   "S2-U1~c4m7f",
+   "S2-U2~26b1u",
+   "S3-U1~qu5wx",
+   "S3-U2~1ypxa",
+   "S6-U1~6joay",
+   "S7-PC1~1q505"
+  ],
+  "final_line": [
+   "114",
+   "10",
+   "6"
+  ],
+  "collected": {
+   "files": 120,
+   "same_as_session": 120,
+   "differ": [],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:27:49"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 1,
+    "groups": 18,
+    "group_variants": 90,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 4,
+    "scopes_listed": 9,
+    "scope_analysis_answers": 2,
+    "deep_answers": 7,
+    "review_answers": 6,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 7,
+    "paradoxes": 7,
+    "local_added": 1,
+    "scopes_selected": 3
+   },
+   "depth": {
+    "0": 10,
+    "1": 25
+   },
+   "raw": {
+    "pc": 11,
+    "tc": 22,
+    "known": 30,
+    "standard": 30,
+    "trend": 21
+   },
+   "raw_total": 114
+  },
+  "orders_csv": {
+   "accepted": 120,
+   "failed": 2
+  },
+  "vs_source": {
+   "source": "q004_c2",
+   "same": 6,
+   "different": 88,
+   "label_not_in_source": 26,
+   "same_workers": {
+    "helper-206": 2,
+    "helper-214": 4
+   },
+   "same_ids": [
+    "Q1~1ejn6",
+    "S-P1~hmpj4",
+    "S-P2~16zxr",
+    "S1-TC1~1e4d0",
+    "S2-TC1~2jpo9",
+    "scopes3~l3s5b"
+   ],
+   "replay_worker": {
+    "worker": "helper-214",
+    "answers": [
+     [
+      "Q1~1ejn6",
+      "08:50:52",
+      "baseline+problems",
+      "identical",
+      "same order id"
+     ],
+     [
+      "Q1~cbo2d",
+      "08:51:49",
+      "needs+people",
+      "label+stage not in source",
+      ""
+     ],
+     [
+      "S-P1~hmpj4",
+      "08:51:49",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S-P2~16zxr",
+      "08:52:14",
+      "problem_sets+resource_catalog",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S1~1nd08",
+      "08:53:38",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S6~ij7p9",
+      "08:53:38",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S7~1ijww",
+      "08:53:38",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "scopes3~l3s5b",
+      "08:53:38",
+      "selected",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S2~zrtig",
+      "08:54:44",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S4~24h4r",
+      "08:54:44",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ],
+     [
+      "S3~mnwy5",
+      "08:55:22",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in local_problems",
+      "same order id"
+     ]
+    ]
+   }
+  }
+ },
+ "q001_a": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 61
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 471
+  },
+  "tools_main": {
+   "mcp:triz_solve": 1,
+   "Agent": 55,
+   "mcp:triz_next": 6
+  },
+  "tools_workers": {
+   "mcp:triz_next": 265,
+   "mcp:triz_submit": 127,
+   "mcp:triz_search_effects": 43,
+   "mcp:triz_lookup": 2,
+   "mcp:triz_status": 1
+  },
+  "tool_errors": {
+   "workers:triz_next": 1
+  },
+  "files": [
+   [
+    "q001_a/main.jsonl",
+    "19:27:50"
+   ],
+   [
+    "q001_a/subagents/helper-219.jsonl",
+    "19:27:50"
+   ],
+   [
+    "q001_a/subagents/helper-220.jsonl",
+    "19:27:51"
+   ],
+   [
+    "q001_a/subagents/helper-221.jsonl",
+    "19:27:51"
+   ],
+   [
+    "q001_a/subagents/helper-222.jsonl",
+    "19:27:51"
+   ],
+   [
+    "q001_a/subagents/helper-223.jsonl",
+    "19:27:52"
+   ],
+   [
+    "q001_a/subagents/helper-224.jsonl",
+    "19:27:53"
+   ],
+   [
+    "q001_a/subagents/helper-225.jsonl",
+    "19:27:53"
+   ],
+   [
+    "q001_a/subagents/helper-226.jsonl",
+    "19:27:54"
+   ],
+   [
+    "q001_a/subagents/helper-227.jsonl",
+    "19:27:54"
+   ],
+   [
+    "q001_a/subagents/helper-228.jsonl",
+    "19:27:54"
+   ],
+   [
+    "q001_a/subagents/helper-229.jsonl",
+    "19:27:55"
+   ],
+   [
+    "q001_a/subagents/helper-230.jsonl",
+    "19:27:55"
+   ],
+   [
+    "q001_a/subagents/helper-231.jsonl",
+    "19:27:56"
+   ],
+   [
+    "q001_a/subagents/helper-232.jsonl",
+    "19:27:56"
+   ],
+   [
+    "q001_a/subagents/helper-233.jsonl",
+    "19:27:57"
+   ],
+   [
+    "q001_a/subagents/helper-234.jsonl",
+    "19:27:57"
+   ],
+   [
+    "q001_a/subagents/helper-235.jsonl",
+    "19:27:58"
+   ],
+   [
+    "q001_a/subagents/helper-236.jsonl",
+    "19:27:58"
+   ],
+   [
+    "q001_a/subagents/helper-237.jsonl",
+    "19:27:59"
+   ],
+   [
+    "q001_a/subagents/helper-238.jsonl",
+    "19:27:59"
+   ],
+   [
+    "q001_a/subagents/helper-239.jsonl",
+    "19:28:00"
+   ],
+   [
+    "q001_a/subagents/helper-240.jsonl",
+    "19:28:00"
+   ],
+   [
+    "q001_a/subagents/helper-241.jsonl",
+    "19:28:01"
+   ],
+   [
+    "q001_a/subagents/helper-242.jsonl",
+    "19:28:01"
+   ],
+   [
+    "q001_a/subagents/helper-243.jsonl",
+    "19:28:01"
+   ],
+   [
+    "q001_a/subagents/helper-244.jsonl",
+    "19:28:02"
+   ],
+   [
+    "q001_a/subagents/helper-245.jsonl",
+    "19:28:02"
+   ],
+   [
+    "q001_a/subagents/helper-246.jsonl",
+    "19:28:03"
+   ],
+   [
+    "q001_a/subagents/helper-247.jsonl",
+    "19:28:03"
+   ],
+   [
+    "q001_a/subagents/helper-248.jsonl",
+    "19:28:04"
+   ],
+   [
+    "q001_a/subagents/helper-249.jsonl",
+    "19:28:04"
+   ],
+   [
+    "q001_a/subagents/helper-250.jsonl",
+    "19:28:04"
+   ],
+   [
+    "q001_a/subagents/helper-251.jsonl",
+    "19:28:05"
+   ],
+   [
+    "q001_a/subagents/helper-252.jsonl",
+    "19:28:05"
+   ],
+   [
+    "q001_a/subagents/helper-253.jsonl",
+    "19:28:06"
+   ],
+   [
+    "q001_a/subagents/helper-254.jsonl",
+    "19:28:06"
+   ],
+   [
+    "q001_a/subagents/helper-255.jsonl",
+    "19:28:06"
+   ],
+   [
+    "q001_a/subagents/helper-256.jsonl",
+    "19:28:07"
+   ],
+   [
+    "q001_a/subagents/helper-257.jsonl",
+    "19:28:08"
+   ],
+   [
+    "q001_a/subagents/helper-258.jsonl",
+    "19:28:08"
+   ],
+   [
+    "q001_a/subagents/helper-259.jsonl",
+    "19:28:09"
+   ],
+   [
+    "q001_a/subagents/helper-260.jsonl",
+    "19:28:09"
+   ],
+   [
+    "q001_a/subagents/helper-261.jsonl",
+    "19:28:09"
+   ],
+   [
+    "q001_a/subagents/helper-262.jsonl",
+    "19:28:10"
+   ],
+   [
+    "q001_a/subagents/helper-263.jsonl",
+    "19:28:10"
+   ],
+   [
+    "q001_a/subagents/helper-264.jsonl",
+    "19:28:11"
+   ],
+   [
+    "q001_a/subagents/helper-265.jsonl",
+    "19:28:11"
+   ],
+   [
+    "q001_a/subagents/helper-266.jsonl",
+    "19:28:11"
+   ],
+   [
+    "q001_a/subagents/helper-267.jsonl",
+    "19:28:12"
+   ],
+   [
+    "q001_a/subagents/helper-268.jsonl",
+    "19:28:12"
+   ],
+   [
+    "q001_a/subagents/helper-269.jsonl",
+    "19:28:13"
+   ],
+   [
+    "q001_a/subagents/helper-270.jsonl",
+    "19:28:13"
+   ],
+   [
+    "q001_a/subagents/helper-271.jsonl",
+    "19:28:13"
+   ],
+   [
+    "q001_a/subagents/helper-272.jsonl",
+    "19:28:14"
+   ],
+   [
+    "q001_a/subagents/helper-273.jsonl",
+    "19:28:14"
+   ]
+  ],
+  "workers": 55,
+  "launched": 55,
+  "agent_types": {
+   "triz-worker-h45-a": 55
+  },
+  "rounds_by_time_gap": 6,
+  "orders": {
+   "issued": 199,
+   "issued_labels": 110,
+   "accepted_parsed": 198,
+   "accepted_server_sum": 198,
+   "returned_events": 18,
+   "returned_orders": 16,
+   "failed": 1,
+   "failed_ids": [
+    "S10-IFR1-U1~y8syv"
+   ],
+   "unused_events": 15,
+   "unparsed_submissions": 7,
+   "count_mismatch": [
+    [
+     "helper-223",
+     "08:50:15",
+     2,
+     0,
+     "(server message removed)"
+    ],
+    [
+     "helper-252",
+     "08:53:06",
+     4,
+     0,
+     "(server message removed)"
+    ]
+   ],
+   "n_mismatch": 2,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1796523,
+   "main_once_per_id": 40000,
+   "sum_over_lines": {
+    "main": 335997,
+    "workers": 5267206
+   }
+  },
+  "span": [
+   "2027-01-01T08:32:42.855Z"
+  ],
+  "stages": {
+   "counts": {
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 13,
+    "paradoxes": 12,
+    "local_added": 6,
+    "deep_answers": 8,
+    "problems": 1,
+    "problem_sets": 7,
+    "scopes_listed": 14,
+    "scope_analysis_answers": 2,
+    "review_answers": 7,
+    "picked_for_research": 8,
+    "scopes_selected": 4,
+    "group_answers": 2,
+    "groups": 47,
+    "group_variants": 148
+   },
+   "depth": {
+    "0": 14,
+    "1": 28,
+    "2": 41
+   },
+   "raw": {
+    "trimming": 4,
+    "tc": 35,
+    "pc": 44,
+    "trend": 30,
+    "standard": 53,
+    "known": 31
+   },
+   "raw_total": 197
+  },
+  "parse_mode": {
+   "strict": 80,
+   "per order": 27,
+   "bracket repair": 13,
+   "failed": 7
+  },
+  "repaired_ids": [
+   "S1-U11~18640",
+   "S1-U11~2exps",
+   "S1-U11~45k2r",
+   "S10-U1~lcl0s",
+   "S10-U1~lxq9a",
+   "S1~3hts3",
+   "S2-IFR1-PC1-SEP-CONDITION~28exc",
+   "S2-IFR1-TC1~m09cu",
+   "S2-IFR1-U3~1d5fa",
+   "S2-IFR1~2i5dw",
+   "S2-U2~2275x",
+   "S2-U2~q1tfk",
+   "S4~emibr"
+  ],
+  "final_line": [
+   "197",
+   "20",
+   "7"
+  ],
+  "collected": {
+   "files": 198,
+   "same_as_session": 198,
+   "differ": [],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:28:37"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 2,
+    "groups": 47,
+    "group_variants": 148,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 7,
+    "scopes_listed": 14,
+    "scope_analysis_answers": 2,
+    "deep_answers": 8,
+    "review_answers": 7,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 13,
+    "paradoxes": 12,
+    "local_added": 6,
+    "scopes_selected": 4
+   },
+   "depth": {
+    "0": 14,
+    "1": 28,
+    "2": 41
+   },
+   "raw": {
+    "tc": 35,
+    "trend": 30,
+    "standard": 53,
+    "pc": 44,
+    "trimming": 4,
+    "known": 31
+   },
+   "raw_total": 197
+  },
+  "orders_csv": {
+   "accepted": 198,
+   "failed": 1
+  }
+ },
+ "q001_c": {
+  "models_main": {
+   "claude-haiku-4-5-20251001": 51
+  },
+  "models_workers": {
+   "claude-haiku-4-5-20251001": 342
+  },
+  "tools_main": {
+   "mcp:triz_solve": 1,
+   "Agent": 41,
+   "mcp:triz_next": 5
+  },
+  "tools_workers": {
+   "mcp:triz_next": 208,
+   "mcp:triz_submit": 84,
+   "mcp:triz_search_effects": 17
+  },
+  "tool_errors": {
+   "workers:triz_next": 9
+  },
+  "files": [
+   [
+    "q001_c/main.jsonl",
+    "19:29:40"
+   ],
+   [
+    "q001_c/subagents/helper-274.jsonl",
+    "19:29:40"
+   ],
+   [
+    "q001_c/subagents/helper-275.jsonl",
+    "19:29:41"
+   ],
+   [
+    "q001_c/subagents/helper-276.jsonl",
+    "19:29:42"
+   ],
+   [
+    "q001_c/subagents/helper-277.jsonl",
+    "19:29:42"
+   ],
+   [
+    "q001_c/subagents/helper-278.jsonl",
+    "19:29:43"
+   ],
+   [
+    "q001_c/subagents/helper-279.jsonl",
+    "19:29:44"
+   ],
+   [
+    "q001_c/subagents/helper-280.jsonl",
+    "19:29:44"
+   ],
+   [
+    "q001_c/subagents/helper-281.jsonl",
+    "19:29:45"
+   ],
+   [
+    "q001_c/subagents/helper-282.jsonl",
+    "19:29:46"
+   ],
+   [
+    "q001_c/subagents/helper-283.jsonl",
+    "19:29:46"
+   ],
+   [
+    "q001_c/subagents/helper-284.jsonl",
+    "19:29:47"
+   ],
+   [
+    "q001_c/subagents/helper-285.jsonl",
+    "19:29:47"
+   ],
+   [
+    "q001_c/subagents/helper-286.jsonl",
+    "19:29:48"
+   ],
+   [
+    "q001_c/subagents/helper-287.jsonl",
+    "19:29:48"
+   ],
+   [
+    "q001_c/subagents/helper-288.jsonl",
+    "19:29:49"
+   ],
+   [
+    "q001_c/subagents/helper-289.jsonl",
+    "19:29:49"
+   ],
+   [
+    "q001_c/subagents/helper-290.jsonl",
+    "19:29:50"
+   ],
+   [
+    "q001_c/subagents/helper-291.jsonl",
+    "19:29:50"
+   ],
+   [
+    "q001_c/subagents/helper-292.jsonl",
+    "19:29:51"
+   ],
+   [
+    "q001_c/subagents/helper-293.jsonl",
+    "19:29:51"
+   ],
+   [
+    "q001_c/subagents/helper-294.jsonl",
+    "19:29:52"
+   ],
+   [
+    "q001_c/subagents/helper-295.jsonl",
+    "19:29:52"
+   ],
+   [
+    "q001_c/subagents/helper-296.jsonl",
+    "19:29:53"
+   ],
+   [
+    "q001_c/subagents/helper-297.jsonl",
+    "19:29:53"
+   ],
+   [
+    "q001_c/subagents/helper-298.jsonl",
+    "19:29:54"
+   ],
+   [
+    "q001_c/subagents/helper-299.jsonl",
+    "19:29:54"
+   ],
+   [
+    "q001_c/subagents/helper-300.jsonl",
+    "19:29:55"
+   ],
+   [
+    "q001_c/subagents/helper-301.jsonl",
+    "19:29:55"
+   ],
+   [
+    "q001_c/subagents/helper-302.jsonl",
+    "19:29:56"
+   ],
+   [
+    "q001_c/subagents/helper-303.jsonl",
+    "19:29:56"
+   ],
+   [
+    "q001_c/subagents/helper-304.jsonl",
+    "19:29:57"
+   ],
+   [
+    "q001_c/subagents/helper-305.jsonl",
+    "19:29:57"
+   ],
+   [
+    "q001_c/subagents/helper-306.jsonl",
+    "19:29:58"
+   ],
+   [
+    "q001_c/subagents/helper-307.jsonl",
+    "19:29:58"
+   ],
+   [
+    "q001_c/subagents/helper-308.jsonl",
+    "19:29:59"
+   ],
+   [
+    "q001_c/subagents/helper-309.jsonl",
+    "19:29:59"
+   ],
+   [
+    "q001_c/subagents/helper-310.jsonl",
+    "19:30:00"
+   ],
+   [
+    "q001_c/subagents/helper-311.jsonl",
+    "19:30:01"
+   ],
+   [
+    "q001_c/subagents/helper-312.jsonl",
+    "19:30:01"
+   ],
+   [
+    "q001_c/subagents/helper-313.jsonl",
+    "19:30:02"
+   ],
+   [
+    "q001_c/subagents/helper-314.jsonl",
+    "19:30:02"
+   ]
+  ],
+  "workers": 41,
+  "launched": 41,
+  "agent_types": {
+   "triz-replay-q001-c": 1,
+   "triz-worker-h45-c": 40
+  },
+  "rounds_by_time_gap": 5,
+  "orders": {
+   "issued": 120,
+   "issued_labels": 47,
+   "accepted_parsed": 118,
+   "accepted_server_sum": 118,
+   "returned_events": 11,
+   "returned_orders": 8,
+   "failed": 2,
+   "failed_ids": [
+    "S1-U1~2rgcc",
+    "S3-U1~645qu"
+   ],
+   "unused_events": 0,
+   "unparsed_submissions": 5,
+   "count_mismatch": [],
+   "n_mismatch": 0,
+   "issued_not_accepted_or_failed": [],
+   "accepted_not_issued": []
+  },
+  "tokens": {
+   "workers_once_per_id": 1128767,
+   "main_once_per_id": 31543,
+   "sum_over_lines": {
+    "main": 265966,
+    "workers": 3294683
+   }
+  },
+  "span": [
+   "2027-01-01T09:13:47.112Z"
+  ],
+  "stages": {
+   "counts": {
+    "problems": 1,
+    "problem_sets": 8,
+    "scopes_listed": 12,
+    "scope_analysis_answers": 2,
+    "scopes_selected": 4,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 6,
+    "paradoxes": 5,
+    "local_added": 3,
+    "review_answers": 6,
+    "deep_answers": 8,
+    "group_answers": 1,
+    "groups": 31,
+    "group_variants": 87,
+    "picked_for_research": 8
+   },
+   "depth": {
+    "0": 17,
+    "1": 33
+   },
+   "raw": {
+    "trend": 24,
+    "pc": 9,
+    "trimming": 1,
+    "standard": 35,
+    "tc": 11,
+    "known": 27
+   },
+   "raw_total": 107
+  },
+  "parse_mode": {
+   "strict": 49,
+   "per order": 16,
+   "bracket repair": 14,
+   "failed": 5
+  },
+  "repaired_ids": [
+   "S1-IFR1-U1~2fa00",
+   "S3-U1~1ngtg",
+   "S3-U1~v0khs",
+   "S3-U2~1oyzr",
+   "S3-U2~2dcev",
+   "S7-PC1~4gd2o",
+   "S7-U1~1kakx",
+   "S7-U1~1of4l",
+   "S7-U1~28xrb",
+   "S7-U2~2az0y",
+   "S7-U2~ae6hi",
+   "S7-U7~1nto2",
+   "S7-U7~20h48",
+   "S7-U7~2r3um"
+  ],
+  "final_line": [
+   "107",
+   "18",
+   "6"
+  ],
+  "collected": {
+   "files": 118,
+   "same_as_session": 113,
+   "differ": [
+    "S3-U2~1oyzr",
+    "S3-U2~2dcev",
+    "S7-U1~28xrb",
+    "S7-U7~20h48",
+    "S7-U7~2r3um"
+   ],
+   "only_collected": [],
+   "only_session": [],
+   "mtime_orders_csv": "19:30:06"
+  },
+  "stages_from_collected": {
+   "counts": {
+    "group_answers": 1,
+    "groups": 31,
+    "group_variants": 87,
+    "picked_for_research": 8,
+    "problems": 1,
+    "problem_sets": 8,
+    "scopes_listed": 12,
+    "scope_analysis_answers": 2,
+    "deep_answers": 8,
+    "review_answers": 5,
+    "scopes_analysed": 6,
+    "local_original": 6,
+    "trade_offs": 6,
+    "paradoxes": 5,
+    "local_added": 3,
+    "scopes_selected": 4
+   },
+   "depth": {
+    "0": 17,
+    "1": 33
+   },
+   "raw": {
+    "pc": 9,
+    "tc": 11,
+    "standard": 35,
+    "trend": 24,
+    "trimming": 1,
+    "known": 27
+   },
+   "raw_total": 107
+  },
+  "orders_csv": {
+   "accepted": 118,
+   "failed": 2
+  },
+  "vs_source": {
+   "source": "q001_a",
+   "same": 2,
+   "different": 60,
+   "label_not_in_source": 56,
+   "same_workers": {
+    "helper-274": 2
+   },
+   "same_ids": [
+    "Q1~266iw",
+    "Q1~d6i9k"
+   ],
+   "replay_worker": {
+    "worker": "helper-274",
+    "answers": [
+     [
+      "Q1~266iw",
+      "09:14:16",
+      "baseline+problems",
+      "identical",
+      "same order id"
+     ],
+     [
+      "Q1~d6i9k",
+      "09:15:36",
+      "needs+people",
+      "identical",
+      "same order id"
+     ],
+     [
+      "S-P1~e88l3",
+      "09:15:36",
+      "problem_sets+resource_catalog",
+      "DIFFERENT in resource_catalog,problem_sets",
+      "same order id"
+     ],
+     [
+      "S-P2~l2ze3",
+      "09:16:15",
+      "problem_sets+resource_catalog",
+      "DIFFERENT in resource_catalog,problem_sets",
+      "same order id"
+     ],
+     [
+      "S1~247j7",
+      "09:17:36",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in added_resources,added_physics,added_constraints,resource_mappings,local_problems",
+      ""
+     ],
+     [
+      "S7~1ym6g",
+      "09:17:36",
+      "added_constraints+added_physics+added_re",
+      "label+stage not in source",
+      ""
+     ],
+     [
+      "scopes4~lkuuu",
+      "09:17:36",
+      "selected",
+      "DIFFERENT in selected",
+      ""
+     ],
+     [
+      "S10~2u21c",
+      "09:18:19",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in added_resources,added_physics,added_constraints,resource_mappings,local_problems",
+      ""
+     ],
+     [
+      "S2~1rjiy",
+      "09:18:19",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in added_resources,added_physics,added_constraints,resource_mappings,local_problems",
+      ""
+     ],
+     [
+      "S3~2jpm3",
+      "09:18:19",
+      "added_constraints+added_physics+added_re",
+      "label+stage not in source",
+      ""
+     ],
+     [
+      "S6~6ywc4",
+      "09:18:19",
+      "added_constraints+added_physics+added_re",
+      "DIFFERENT in added_resources,added_physics,added_constraints,resource_mappings,local_problems",
+      ""
+     ]
+    ]
+   }
+  }
+ }
+}

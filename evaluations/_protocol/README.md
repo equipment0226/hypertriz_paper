@@ -34,6 +34,7 @@
 | `worker_rules/replay-template.md` | 재생 작업자 정의의 틀 |
 | `worker_rules/baseline-h45.md` | 계획서를 고정할 때의 단일 호출 작업자 정의. 쓰지 않는다 |
 | `worker_rules/baseline-h45r.md` | 실제로 쓰는 단일 호출 작업자 정의 |
+| `worker_rules/triz-worker-h55-a.md` | CT-01의 작업자 정의. 조건 A의 정의와 이름, 설명, 모델 줄만 다르다 |
 
 변경 1 뒤에는 조건 B와 D도 더한 국소 문제를 작업자 규칙이 아니라 재생 목록에서 지워 끈다. `replay-template.md`는 커밋 `c3784fc` 때의 글이다. 지금 쓰는 재생 규칙은 그 뒤 세 번 보강한 `../tools/make_replay.py`에 있으며, 둘이 다르면 스크립트의 글이 맞다.
 
