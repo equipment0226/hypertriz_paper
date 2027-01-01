@@ -1,0 +1,258 @@
+{
+ "doi": "10.1016/j.rser.2015.07.095",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:30Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.rser.2015.07.095",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S136403211500742X"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-19T21:51:58Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20170727113025000"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-07-27T18:24:47Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-08-29T23:11:11Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:30Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       29
+      ]
+     ],
+     "date-time": "2026-12-29T18:41:20Z",
+     "timestamp": 1798569680246,
+     "version": "4.11.3"
+    },
+    "reference-count": 81,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         3,
+         1
+        ]
+       ],
+       "date-time": "2016-03-01T00:00:00Z",
+       "timestamp": 1456790400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.rser.2015.07.095",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       29
+      ]
+     ],
+     "date-time": "2015-08-29T23:11:10Z",
+     "timestamp": 1440889870000
+    },
+    "page": "1370-1379",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 43,
+    "special_numbering": "C",
+    "title": [
+     "Sustainable human resources: Examining the status of organizational work–life balance practices in the United Arab Emirates"
+    ],
+    "prefix": "10.1016",
+    "volume": "55",
+    "author": [
+     {
+      "given": "Mohammed",
+      "family": "Parakandi",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mohamed",
+      "family": "Behery",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S136403211500742X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S136403211500742X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2020,
+       9,
+       7
+      ]
+     ],
+     "date-time": "2020-09-07T19:38:49Z",
+     "timestamp": 1599507529000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S136403211500742X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "references-count": 81,
+    "alternative-id": [
+     "S136403211500742X"
+    ],
+    "URL": "https://doi.org/10.1016/j.rser.2015.07.095",
+    "relation": {},
+    "ISSN": [
+     "1364-0321"
+    ],
+    "issn-type": [
+     {
+      "value": "1364-0321",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Sustainable human resources: Examining the status of organizational work–life balance practices in the United Arab Emirates",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Renewable and Sustainable Energy Reviews",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.rser.2015.07.095",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

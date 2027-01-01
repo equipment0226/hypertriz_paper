@@ -1,0 +1,295 @@
+{
+ "doi": "10.1016/j.powtec.2016.08.025",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:05Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.powtec.2016.08.025",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0032591016305101"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-09T07:00:05Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20161122095059000"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-11-22T21:42:18Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-08-13T00:44:40Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:06Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       26
+      ]
+     ],
+     "date-time": "2026-02-26T04:33:42Z",
+     "timestamp": 1772080422824,
+     "version": "3.50.1"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         12,
+         1
+        ]
+       ],
+       "date-time": "2016-12-01T00:00:00Z",
+       "timestamp": 1480550400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51322606"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51322606"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "National Excellent 100 Doctoral Dissertation",
+      "award": [
+       "201151"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "201151"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Powder Technology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.powtec.2016.08.025",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       8,
+       13
+      ]
+     ],
+     "date-time": "2016-08-13T00:44:36Z",
+     "timestamp": 1471049076000
+    },
+    "page": "89-100",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 28,
+    "special_numbering": "C",
+    "title": [
+     "Fluidization behavior in high-pressure water at temperature from ambient to supercritical"
+    ],
+    "prefix": "10.1016",
+    "volume": "304",
+    "author": [
+     {
+      "given": "Liping",
+      "family": "Wei",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Youjun",
+      "family": "Lu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Powder Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0032591016305101?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0032591016305101?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       9
+      ]
+     ],
+     "date-time": "2018-09-09T07:00:05Z",
+     "timestamp": 1536476405000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0032591016305101"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       12
+      ]
+     ]
+    },
+    "references-count": 48,
+    "alternative-id": [
+     "S0032591016305101"
+    ],
+    "URL": "https://doi.org/10.1016/j.powtec.2016.08.025",
+    "relation": {},
+    "ISSN": [
+     "0032-5910"
+    ],
+    "issn-type": [
+     {
+      "value": "0032-5910",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       12
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Fluidization behavior in high-pressure water at temperature from ambient to supercritical",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Powder Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.powtec.2016.08.025",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

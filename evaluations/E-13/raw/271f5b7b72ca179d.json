@@ -1,0 +1,360 @@
+{
+ "doi": "10.1007/s41471-024-00198-y",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:19Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s41471-024-00198-y",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s41471-024-00198-y"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-02T15:14:46Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20250312153218802"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-03-12T15:32:57Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-02T15:14:46Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:20Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       11
+      ]
+     ],
+     "date-time": "2026-11-11T11:01:47Z",
+     "timestamp": 1794394907803,
+     "version": "4.9.0"
+    },
+    "reference-count": 62,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         12,
+         2
+        ]
+       ],
+       "date-time": "2024-12-02T00:00:00Z",
+       "timestamp": 1733097600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         12,
+         2
+        ]
+       ],
+       "date-time": "2024-12-02T00:00:00Z",
+       "timestamp": 1733097600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Innovation Fund of the German Federal Joint Committee",
+      "award": [
+       "NVF2_2016-042"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "NVF2_2016-042"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Schmalenbach J Bus Res"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2025,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1007/s41471-024-00198-y",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2024-12-02T15:14:44Z",
+     "timestamp": 1733152484000
+    },
+    "page": "1-26",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+     "Strategizing in an Inter-organizational Setting—The Case of a German Healthcare Partnership"
+    ],
+    "prefix": "10.1007",
+    "volume": "77",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-6109-1917",
+      "authenticated-orcid": false,
+      "given": "Henrike",
+      "family": "Schmidt",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7243-5984",
+      "authenticated-orcid": false,
+      "given": "Eva-Maria",
+      "family": "Wild",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-3779-7714",
+      "authenticated-orcid": false,
+      "given": "Claus Dietrich",
+      "family": "Jacobs",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6719-0038",
+      "authenticated-orcid": false,
+      "given": "Carl Rudolf",
+      "family": "Blankart",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       2
+      ]
+     ]
+    },
+    "container-title": [
+     "Schmalenbach Journal of Business Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s41471-024-00198-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s41471-024-00198-y/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s41471-024-00198-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       12
+      ]
+     ],
+     "date-time": "2025-03-12T15:33:01Z",
+     "timestamp": 1741793581000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s41471-024-00198-y"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       2
+      ]
+     ]
+    },
+    "references-count": 62,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        3
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "198"
+    ],
+    "URL": "https://doi.org/10.1007/s41471-024-00198-y",
+    "relation": {},
+    "ISSN": [
+     "0341-2687",
+     "2366-6153"
+    ],
+    "issn-type": [
+     {
+      "value": "0341-2687",
+      "type": "print"
+     },
+     {
+      "value": "2366-6153",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2 December 2022",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "25 October 2024",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "2 December 2024",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "H. Schmidt, E.-M. Wild, C.D. Jacobs and C.R. Blankart declare that they have no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Conflict of interest"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

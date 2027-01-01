@@ -1,0 +1,339 @@
+{
+ "doi": "10.1016/j.agee.2017.03.004",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:21Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.agee.2017.03.004",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0167880917301147"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-27T17:50:58Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025092815395600000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-29T07:59:37Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-04-07T16:00:49Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-29T07:59:37Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:22Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2025-10-08T15:26:58Z",
+     "timestamp": 1759937218860,
+     "version": "3.44.0"
+    },
+    "reference-count": 50,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2017-05-01T00:00:00Z",
+       "timestamp": 1493596800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2017-05-01T00:00:00Z",
+       "timestamp": 1493596800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Agriculture, Ecosystems &amp; Environment"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.agee.2017.03.004",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       4,
+       7
+      ]
+     ],
+     "date-time": "2017-04-07T12:00:48Z",
+     "timestamp": 1491566448000
+    },
+    "page": "76-88",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 11,
+    "special_numbering": "C",
+    "title": [
+     "Effects of long-term application of mineral and organic fertilizers on dynamics of nitrogen pools in the sandy soil of the Sahel region, Niger"
+    ],
+    "prefix": "10.1016",
+    "volume": "242",
+    "author": [
+     {
+      "given": "Kanako",
+      "family": "Suzuki",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Ryoichi",
+      "family": "Matsunaga",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Keiichi",
+      "family": "Hayashi",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Naruo",
+      "family": "Matsumoto",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Satoshi",
+      "family": "Tobita",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "André",
+      "family": "Bationo",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Kensuke",
+      "family": "Okada",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Agriculture, Ecosystems &amp; Environment"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0167880917301147?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0167880917301147?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       29
+      ]
+     ],
+     "date-time": "2025-09-29T07:59:43Z",
+     "timestamp": 1759132783000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0167880917301147"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "references-count": 50,
+    "alternative-id": [
+     "S0167880917301147"
+    ],
+    "URL": "https://doi.org/10.1016/j.agee.2017.03.004",
+    "relation": {},
+    "ISSN": [
+     "0167-8809"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0167-8809"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effects of long-term application of mineral and organic fertilizers on dynamics of nitrogen pools in the sandy soil of the Sahel region, Niger",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Agriculture, Ecosystems & Environment",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.agee.2017.03.004",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

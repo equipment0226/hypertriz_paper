@@ -1,0 +1,300 @@
+{
+ "doi": "10.1109/tac.2019.2953456",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:31Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1109/tac.2019.2953456",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://ieeexplore.ieee.org/document/8901127/"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-14T22:29:15Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20201026152233308"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-10-26T20:40:37Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1109",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-14T22:29:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:32Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       23
+      ]
+     ],
+     "date-time": "2026-01-23T16:51:27Z",
+     "timestamp": 1769187087952,
+     "version": "3.49.0"
+    },
+    "reference-count": 60,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "10",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IEEE Trans. Automat. Contr."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1109/tac.2019.2953456",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       14
+      ]
+     ],
+     "date-time": "2019-11-14T22:29:15Z",
+     "timestamp": 1573770555000
+    },
+    "page": "3961-3976",
+    "source": "Crossref",
+    "is-referenced-by-count": 6,
+    "title": [
+     "Optimal Continuous-Discrete Linear Filter and Moment Equations for Nonlinear Diffusions"
+    ],
+    "prefix": "10.1109",
+    "volume": "65",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-1060-744X",
+      "authenticated-orcid": false,
+      "given": "Filippo",
+      "family": "Cacace",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-1965-9054",
+      "authenticated-orcid": false,
+      "given": "Valerio",
+      "family": "Cusimano",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4457-8800",
+      "authenticated-orcid": false,
+      "given": "Alfredo",
+      "family": "Germani",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-9371-2802",
+      "authenticated-orcid": false,
+      "given": "Pasquale",
+      "family": "Palumbo",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7583-4702",
+      "authenticated-orcid": false,
+      "given": "Marco",
+      "family": "Papi",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "container-title": [
+     "IEEE Transactions on Automatic Control"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/9/9205698/08901127.pdf?arnumber=8901127",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       27
+      ]
+     ],
+     "date-time": "2022-04-27T16:28:20Z",
+     "timestamp": 1651076900000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/8901127/"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "references-count": 60,
+    "journal-issue": {
+     "issue": "10"
+    },
+    "URL": "https://doi.org/10.1109/tac.2019.2953456",
+    "relation": {},
+    "ISSN": [
+     "0018-9286",
+     "1558-2523",
+     "2334-3303"
+    ],
+    "issn-type": [
+     {
+      "value": "0018-9286",
+      "type": "print"
+     },
+     {
+      "value": "1558-2523",
+      "type": "electronic"
+     },
+     {
+      "value": "2334-3303",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

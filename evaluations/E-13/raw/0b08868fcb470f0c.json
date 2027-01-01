@@ -1,0 +1,204 @@
+{
+ "doi": "10.1109/tbme.2007.903521",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:37Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1109/tbme.2007.903521",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://ieeexplore.ieee.org/document/4352066/"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-22T21:46:09Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "15106026980160630"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-11-14T05:41:09Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1109",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-22T21:46:09Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:37Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       27
+      ]
+     ],
+     "date-time": "2026-09-27T15:23:37Z",
+     "timestamp": 1790522617565,
+     "version": "4.1.0"
+    },
+    "reference-count": 18,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "11",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2007,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2007-11-01T00:00:00Z",
+       "timestamp": 1193875200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IEEE Trans. Biomed. Eng."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2007,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1109/tbme.2007.903521",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2007,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2007-10-23T18:19:03Z",
+     "timestamp": 1193163543000
+    },
+    "page": "1927-1939",
+    "source": "Crossref",
+    "is-referenced-by-count": 39,
+    "title": [
+     "Probabilistic Inference of Multijoint Movements, Skeletal Parameters and Marker Attachments From Diverse Motion Capture Data"
+    ],
+    "prefix": "10.1109",
+    "volume": "54",
+    "author": [
+     {
+      "given": "Emanuel",
+      "family": "Todorov",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "container-title": [
+     "IEEE Transactions on Biomedical Engineering"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx5/10/4352047/04352066.pdf?arnumber=4352066",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       21
+      ]
+     ],
+     "date-time": "2025-01-21T21:04:57Z",
+     "timestamp": 1737493497000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/4352066/"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2007,
+       11
+      ]
+     ]
+    },
+    "references-count": 18,
+    "journal-issue": {
+     "issue": "11"
+    },
+    "URL": "https://doi.org/10.1109/tbme.2007.903521",
+    "relation": {},
+    "ISSN": [
+     "0018-9294"
+    ],
+    "issn-type": [
+     {
+      "value": "0018-9294",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2007,
+       11
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

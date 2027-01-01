@@ -1,0 +1,331 @@
+{
+ "doi": "10.1007/s10260-024-00751-3",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:33Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s10260-024-00751-3",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s10260-024-00751-3"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-04-04T12:11:55Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20240723160144401"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-07-23T15:21:45Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-04-04T12:11:55Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:34Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2026-12-30T10:01:06Z",
+     "timestamp": 1798624866498,
+     "version": "4.11.3"
+    },
+    "reference-count": 51,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         4,
+         4
+        ]
+       ],
+       "date-time": "2024-04-04T00:00:00Z",
+       "timestamp": 1712188800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         4,
+         4
+        ]
+       ],
+       "date-time": "2024-04-04T00:00:00Z",
+       "timestamp": 1712188800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Alma Mater Studiorum - Università di Bologna"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Stat Methods Appl"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2024,
+       7
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10260-024-00751-3",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       4
+      ]
+     ],
+     "date-time": "2024-04-04T12:01:41Z",
+     "timestamp": 1712232101000
+    },
+    "page": "943-971",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Reverse engineering the last-minute on-line pricing practices: an application to hotels"
+    ],
+    "prefix": "10.1007",
+    "volume": "33",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0001-8674-7604",
+      "authenticated-orcid": false,
+      "given": "Andrea",
+      "family": "Guizzardi",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Luca Vincenzo",
+      "family": "Ballestra",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Enzo",
+      "family": "D’Innocenzo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       4
+      ]
+     ]
+    },
+    "container-title": [
+     "Statistical Methods &amp; Applications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10260-024-00751-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s10260-024-00751-3/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10260-024-00751-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       23
+      ]
+     ],
+     "date-time": "2024-07-23T15:21:54Z",
+     "timestamp": 1721748114000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s10260-024-00751-3"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       4
+      ]
+     ]
+    },
+    "references-count": 51,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        7
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "751"
+    ],
+    "URL": "https://doi.org/10.1007/s10260-024-00751-3",
+    "relation": {},
+    "ISSN": [
+     "1618-2510",
+     "1613-981X"
+    ],
+    "issn-type": [
+     {
+      "value": "1618-2510",
+      "type": "print"
+     },
+     {
+      "value": "1613-981X",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       4
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "10 March 2024",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "4 April 2024",
+      "order": 2,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The authors have no conflicts of interests or Conflict of interest to declare.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Conflict of interest"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

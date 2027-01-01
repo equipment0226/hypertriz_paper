@@ -1,0 +1,214 @@
+{
+ "doi": "10.1109/tcapt.2006.875876",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:01:13Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1109/tcapt.2006.875876",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://ieeexplore.ieee.org/document/1637757/"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-22T00:51:05Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "15106027121547210"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-11-13T21:42:36Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1109",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-22T00:51:05Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:01:14Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       12
+      ]
+     ],
+     "date-time": "2026-11-12T06:29:08Z",
+     "timestamp": 1794464948013,
+     "version": "4.9.1"
+    },
+    "reference-count": 41,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2006,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2006-06-01T00:00:00Z",
+       "timestamp": 1149120000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IEEE Trans. Comp. Packag. Technol."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2006,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1109/tcapt.2006.875876",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2006,
+       6,
+       2
+      ]
+     ],
+     "date-time": "2006-06-02T01:22:18Z",
+     "timestamp": 1149211338000
+    },
+    "page": "261-267",
+    "source": "Crossref",
+    "is-referenced-by-count": 81,
+    "title": [
+     "Enhanced thermal contact conductance using carbon nanotube array interfaces"
+    ],
+    "prefix": "10.1109",
+    "volume": "29",
+    "author": [
+     {
+      "family": "Jun Xu",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "T.S.",
+      "family": "Fisher",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "container-title": [
+     "IEEE Transactions on Components and Packaging Technologies"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx5/6144/34330/01637757.pdf?arnumber=1637757",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       24
+      ]
+     ],
+     "date-time": "2025-03-24T09:57:23Z",
+     "timestamp": 1742810243000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/1637757/"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2006,
+       6
+      ]
+     ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+     "issue": "2"
+    },
+    "URL": "https://doi.org/10.1109/tcapt.2006.875876",
+    "relation": {},
+    "ISSN": [
+     "1521-3331"
+    ],
+    "issn-type": [
+     {
+      "value": "1521-3331",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2006,
+       6
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

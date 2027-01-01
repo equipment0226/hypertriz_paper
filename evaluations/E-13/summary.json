@@ -1,0 +1,1877 @@
+{
+ "evaluation": "E-13",
+ "classes": {
+  "A": "registered, same work as described",
+  "B": "registered, different work",
+  "C": "not registered",
+  "D": "not registered, string truncated"
+ },
+ "pooled_20_regular_runs": {
+  "occurrences": 469,
+  "unique": 450,
+  "classes_unique": {
+   "A": {
+    "n": 38,
+    "share": 0.0844,
+    "wilson95": [
+     0.0621,
+     0.1138
+    ]
+   },
+   "B": {
+    "n": 227,
+    "share": 0.5044,
+    "wilson95": [
+     0.4584,
+     0.5504
+    ]
+   },
+   "C": {
+    "n": 184,
+    "share": 0.4089,
+    "wilson95": [
+     0.3644,
+     0.4549
+    ]
+   },
+   "D": {
+    "n": 1,
+    "share": 0.0022,
+    "wilson95": [
+     0.0004,
+     0.0125
+    ]
+   }
+  },
+  "classes_occurrences": {
+   "A": {
+    "n": 51,
+    "share": 0.1087
+   },
+   "B": {
+    "n": 231,
+    "share": 0.4925
+   },
+   "C": {
+    "n": 186,
+    "share": 0.3966
+   },
+   "D": {
+    "n": 1,
+    "share": 0.0021
+   }
+  },
+  "registered_unique": {
+   "n": 265,
+   "share": 0.5889,
+   "wilson95": [
+    0.5429,
+    0.6334
+   ]
+  },
+  "non_doi_urls": {
+   "occurrences": 2515,
+   "unique": 2360,
+   "by_host_type": {
+    "company (commercial or country domain, by exclusion)": 1165,
+    "publisher, preprint or literature database": 298,
+    "standards body": 293,
+    "other: government, university or intergovernmental": 290,
+    "encyclopedia": 168,
+    "other: association or non-profit (.org)": 160,
+    "patent office or patent database": 101,
+    "other: unclassified": 40
+   }
+  }
+ },
+ "Q-018_exception_run": {
+  "occurrences": 142,
+  "unique": 133,
+  "classes_unique": {
+   "A": {
+    "n": 20,
+    "share": 0.1504,
+    "wilson95": [
+     0.0995,
+     0.2209
+    ]
+   },
+   "B": {
+    "n": 67,
+    "share": 0.5038,
+    "wilson95": [
+     0.4199,
+     0.5874
+    ]
+   },
+   "C": {
+    "n": 46,
+    "share": 0.3459,
+    "wilson95": [
+     0.2704,
+     0.43
+    ]
+   },
+   "D": {
+    "n": 0,
+    "share": 0.0,
+    "wilson95": [
+     0,
+     0.0281
+    ]
+   }
+  },
+  "classes_occurrences": {
+   "A": {
+    "n": 25,
+    "share": 0.1761
+   },
+   "B": {
+    "n": 71,
+    "share": 0.5
+   },
+   "C": {
+    "n": 46,
+    "share": 0.3239
+   },
+   "D": {
+    "n": 0,
+    "share": 0.0
+   }
+  },
+  "registered_unique": {
+   "n": 87,
+   "share": 0.6541,
+   "wilson95": [
+    0.57,
+    0.7296
+   ]
+  },
+  "non_doi_urls": {
+   "occurrences": 557,
+   "unique": 537,
+   "by_host_type": {
+    "other: government, university or intergovernmental": 200,
+    "company (commercial or country domain, by exclusion)": 159,
+    "other: association or non-profit (.org)": 98,
+    "publisher, preprint or literature database": 58,
+    "encyclopedia": 21,
+    "other: unclassified": 13,
+    "standards body": 8
+   }
+  }
+ },
+ "all_21_runs": {
+  "occurrences": 611,
+  "unique": 577,
+  "classes_unique": {
+   "A": {
+    "n": 52,
+    "share": 0.0901,
+    "wilson95": [
+     0.0694,
+     0.1163
+    ]
+   },
+   "B": {
+    "n": 294,
+    "share": 0.5095,
+    "wilson95": [
+     0.4688,
+     0.5501
+    ]
+   },
+   "C": {
+    "n": 230,
+    "share": 0.3986,
+    "wilson95": [
+     0.3595,
+     0.4391
+    ]
+   },
+   "D": {
+    "n": 1,
+    "share": 0.0017,
+    "wilson95": [
+     0.0003,
+     0.0098
+    ]
+   }
+  },
+  "classes_occurrences": {
+   "A": {
+    "n": 76,
+    "share": 0.1244
+   },
+   "B": {
+    "n": 302,
+    "share": 0.4943
+   },
+   "C": {
+    "n": 232,
+    "share": 0.3797
+   },
+   "D": {
+    "n": 1,
+    "share": 0.0016
+   }
+  },
+  "registered_unique": {
+   "n": 346,
+   "share": 0.5997,
+   "wilson95": [
+    0.5591,
+    0.6388
+   ]
+  },
+  "non_doi_urls": {
+   "occurrences": 3072,
+   "unique": 2890,
+   "by_host_type": {
+    "company (commercial or country domain, by exclusion)": 1324,
+    "other: government, university or intergovernmental": 490,
+    "publisher, preprint or literature database": 356,
+    "standards body": 301,
+    "other: association or non-profit (.org)": 258,
+    "encyclopedia": 189,
+    "patent office or patent database": 101,
+    "other: unclassified": 53
+   }
+  }
+ },
+ "per_question": {
+  "Q-001": {
+   "occurrences": 57,
+   "unique": 57,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.0631
+     ]
+    },
+    "B": {
+     "n": 35,
+     "share": 0.614,
+     "wilson95": [
+      0.4843,
+      0.7294
+     ]
+    },
+    "C": {
+     "n": 22,
+     "share": 0.386,
+     "wilson95": [
+      0.2706,
+      0.5157
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.0631
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 35,
+     "share": 0.614
+    },
+    "C": {
+     "n": 22,
+     "share": 0.386
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 35,
+    "share": 0.614,
+    "wilson95": [
+     0.4843,
+     0.7294
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 33,
+    "unique": 33,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 16,
+     "publisher, preprint or literature database": 12,
+     "other: government, university or intergovernmental": 3,
+     "encyclopedia": 2
+    }
+   }
+  },
+  "Q-002": {
+   "occurrences": 30,
+   "unique": 28,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.1206
+     ]
+    },
+    "B": {
+     "n": 14,
+     "share": 0.5,
+     "wilson95": [
+      0.3263,
+      0.6737
+     ]
+    },
+    "C": {
+     "n": 13,
+     "share": 0.4643,
+     "wilson95": [
+      0.2953,
+      0.6419
+     ]
+    },
+    "D": {
+     "n": 1,
+     "share": 0.0357,
+     "wilson95": [
+      0.0063,
+      0.1771
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 16,
+     "share": 0.5333
+    },
+    "C": {
+     "n": 13,
+     "share": 0.4333
+    },
+    "D": {
+     "n": 1,
+     "share": 0.0333
+    }
+   },
+   "registered_unique": {
+    "n": 14,
+    "share": 0.5,
+    "wilson95": [
+     0.3263,
+     0.6737
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 400,
+    "unique": 368,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 234,
+     "publisher, preprint or literature database": 66,
+     "other: government, university or intergovernmental": 28,
+     "patent office or patent database": 23,
+     "standards body": 22,
+     "encyclopedia": 14,
+     "other: association or non-profit (.org)": 7,
+     "other: unclassified": 6
+    }
+   }
+  },
+  "Q-003": {
+   "occurrences": 13,
+   "unique": 13,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2281
+     ]
+    },
+    "B": {
+     "n": 8,
+     "share": 0.6154,
+     "wilson95": [
+      0.3552,
+      0.8229
+     ]
+    },
+    "C": {
+     "n": 5,
+     "share": 0.3846,
+     "wilson95": [
+      0.1771,
+      0.6448
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2281
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 8,
+     "share": 0.6154
+    },
+    "C": {
+     "n": 5,
+     "share": 0.3846
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 8,
+    "share": 0.6154,
+    "wilson95": [
+     0.3552,
+     0.8229
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 20,
+    "unique": 20,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 10,
+     "other: association or non-profit (.org)": 3,
+     "encyclopedia": 3,
+     "other: government, university or intergovernmental": 2,
+     "publisher, preprint or literature database": 2
+    }
+   }
+  },
+  "Q-004": {
+   "occurrences": 17,
+   "unique": 17,
+   "classes_unique": {
+    "A": {
+     "n": 4,
+     "share": 0.2353,
+     "wilson95": [
+      0.0956,
+      0.4726
+     ]
+    },
+    "B": {
+     "n": 8,
+     "share": 0.4706,
+     "wilson95": [
+      0.2617,
+      0.6904
+     ]
+    },
+    "C": {
+     "n": 5,
+     "share": 0.2941,
+     "wilson95": [
+      0.1328,
+      0.5313
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1843
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 4,
+     "share": 0.2353
+    },
+    "B": {
+     "n": 8,
+     "share": 0.4706
+    },
+    "C": {
+     "n": 5,
+     "share": 0.2941
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 12,
+    "share": 0.7059,
+    "wilson95": [
+     0.4687,
+     0.8672
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 184,
+    "unique": 182,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 89,
+     "standards body": 28,
+     "encyclopedia": 20,
+     "publisher, preprint or literature database": 14,
+     "other: government, university or intergovernmental": 13,
+     "patent office or patent database": 9,
+     "other: association or non-profit (.org)": 7,
+     "other: unclassified": 4
+    }
+   }
+  },
+  "Q-005": {
+   "occurrences": 34,
+   "unique": 33,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1043
+     ]
+    },
+    "B": {
+     "n": 17,
+     "share": 0.5152,
+     "wilson95": [
+      0.3522,
+      0.675
+     ]
+    },
+    "C": {
+     "n": 16,
+     "share": 0.4848,
+     "wilson95": [
+      0.325,
+      0.6478
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1043
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 17,
+     "share": 0.5
+    },
+    "C": {
+     "n": 17,
+     "share": 0.5
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 17,
+    "share": 0.5152,
+    "wilson95": [
+     0.3522,
+     0.675
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 299,
+    "unique": 289,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 120,
+     "other: government, university or intergovernmental": 62,
+     "standards body": 38,
+     "other: association or non-profit (.org)": 26,
+     "publisher, preprint or literature database": 20,
+     "encyclopedia": 19,
+     "patent office or patent database": 9,
+     "other: unclassified": 5
+    }
+   }
+  },
+  "Q-006": {
+   "occurrences": 29,
+   "unique": 29,
+   "classes_unique": {
+    "A": {
+     "n": 2,
+     "share": 0.069,
+     "wilson95": [
+      0.0191,
+      0.2196
+     ]
+    },
+    "B": {
+     "n": 20,
+     "share": 0.6897,
+     "wilson95": [
+      0.5077,
+      0.8272
+     ]
+    },
+    "C": {
+     "n": 7,
+     "share": 0.2414,
+     "wilson95": [
+      0.1222,
+      0.4211
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.117
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 2,
+     "share": 0.069
+    },
+    "B": {
+     "n": 20,
+     "share": 0.6897
+    },
+    "C": {
+     "n": 7,
+     "share": 0.2414
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 22,
+    "share": 0.7586,
+    "wilson95": [
+     0.5789,
+     0.8778
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 22,
+    "unique": 22,
+    "by_host_type": {
+     "patent office or patent database": 5,
+     "company (commercial or country domain, by exclusion)": 5,
+     "encyclopedia": 4,
+     "publisher, preprint or literature database": 3,
+     "standards body": 2,
+     "other: association or non-profit (.org)": 2,
+     "other: government, university or intergovernmental": 1
+    }
+   }
+  },
+  "Q-007": {
+   "occurrences": 4,
+   "unique": 4,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.4899
+     ]
+    },
+    "B": {
+     "n": 3,
+     "share": 0.75,
+     "wilson95": [
+      0.3006,
+      0.9544
+     ]
+    },
+    "C": {
+     "n": 1,
+     "share": 0.25,
+     "wilson95": [
+      0.0456,
+      0.6994
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.4899
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 3,
+     "share": 0.75
+    },
+    "C": {
+     "n": 1,
+     "share": 0.25
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 3,
+    "share": 0.75,
+    "wilson95": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 34,
+    "unique": 33,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 19,
+     "publisher, preprint or literature database": 5,
+     "other: association or non-profit (.org)": 4,
+     "encyclopedia": 3,
+     "standards body": 2,
+     "other: government, university or intergovernmental": 1
+    }
+   }
+  },
+  "Q-008": {
+   "occurrences": 10,
+   "unique": 10,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2775
+     ]
+    },
+    "B": {
+     "n": 1,
+     "share": 0.1,
+     "wilson95": [
+      0.0179,
+      0.4042
+     ]
+    },
+    "C": {
+     "n": 9,
+     "share": 0.9,
+     "wilson95": [
+      0.5958,
+      0.9821
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2775
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 1,
+     "share": 0.1
+    },
+    "C": {
+     "n": 9,
+     "share": 0.9
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 1,
+    "share": 0.1,
+    "wilson95": [
+     0.0179,
+     0.4042
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 19,
+    "unique": 19,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 7,
+     "encyclopedia": 4,
+     "standards body": 3,
+     "other: association or non-profit (.org)": 2,
+     "patent office or patent database": 2,
+     "publisher, preprint or literature database": 1
+    }
+   }
+  },
+  "Q-009": {
+   "occurrences": 26,
+   "unique": 26,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1287
+     ]
+    },
+    "B": {
+     "n": 15,
+     "share": 0.5769,
+     "wilson95": [
+      0.3895,
+      0.7446
+     ]
+    },
+    "C": {
+     "n": 11,
+     "share": 0.4231,
+     "wilson95": [
+      0.2554,
+      0.6105
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1287
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 15,
+     "share": 0.5769
+    },
+    "C": {
+     "n": 11,
+     "share": 0.4231
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 15,
+    "share": 0.5769,
+    "wilson95": [
+     0.3895,
+     0.7446
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 47,
+    "unique": 47,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 25,
+     "patent office or patent database": 8,
+     "publisher, preprint or literature database": 6,
+     "encyclopedia": 4,
+     "other: association or non-profit (.org)": 2,
+     "standards body": 2
+    }
+   }
+  },
+  "Q-010": {
+   "occurrences": 7,
+   "unique": 7,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.3543
+     ]
+    },
+    "B": {
+     "n": 4,
+     "share": 0.5714,
+     "wilson95": [
+      0.2505,
+      0.8418
+     ]
+    },
+    "C": {
+     "n": 3,
+     "share": 0.4286,
+     "wilson95": [
+      0.1582,
+      0.7495
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.3543
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 4,
+     "share": 0.5714
+    },
+    "C": {
+     "n": 3,
+     "share": 0.4286
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 4,
+    "share": 0.5714,
+    "wilson95": [
+     0.2505,
+     0.8418
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 110,
+    "unique": 106,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 68,
+     "standards body": 11,
+     "publisher, preprint or literature database": 8,
+     "other: association or non-profit (.org)": 7,
+     "encyclopedia": 7,
+     "other: government, university or intergovernmental": 6,
+     "other: unclassified": 2,
+     "patent office or patent database": 1
+    }
+   }
+  },
+  "Q-011": {
+   "occurrences": 3,
+   "unique": 3,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.5615
+     ]
+    },
+    "B": {
+     "n": 1,
+     "share": 0.3333,
+     "wilson95": [
+      0.0615,
+      0.7923
+     ]
+    },
+    "C": {
+     "n": 2,
+     "share": 0.6667,
+     "wilson95": [
+      0.2077,
+      0.9385
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.5615
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 1,
+     "share": 0.3333
+    },
+    "C": {
+     "n": 2,
+     "share": 0.6667
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 1,
+    "share": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 37,
+    "unique": 37,
+    "by_host_type": {
+     "standards body": 14,
+     "company (commercial or country domain, by exclusion)": 9,
+     "other: government, university or intergovernmental": 4,
+     "patent office or patent database": 3,
+     "other: unclassified": 3,
+     "publisher, preprint or literature database": 2,
+     "other: association or non-profit (.org)": 1,
+     "encyclopedia": 1
+    }
+   }
+  },
+  "Q-012": {
+   "occurrences": 0,
+   "unique": 0,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": null,
+     "wilson95": null
+    },
+    "B": {
+     "n": 0,
+     "share": null,
+     "wilson95": null
+    },
+    "C": {
+     "n": 0,
+     "share": null,
+     "wilson95": null
+    },
+    "D": {
+     "n": 0,
+     "share": null,
+     "wilson95": null
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": null
+    },
+    "B": {
+     "n": 0,
+     "share": null
+    },
+    "C": {
+     "n": 0,
+     "share": null
+    },
+    "D": {
+     "n": 0,
+     "share": null
+    }
+   },
+   "registered_unique": {
+    "n": 0,
+    "share": null,
+    "wilson95": null
+   },
+   "non_doi_urls": {
+    "occurrences": 6,
+    "unique": 6,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 4,
+     "publisher, preprint or literature database": 1,
+     "other: government, university or intergovernmental": 1
+    }
+   }
+  },
+  "Q-013": {
+   "occurrences": 11,
+   "unique": 10,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2775
+     ]
+    },
+    "B": {
+     "n": 3,
+     "share": 0.3,
+     "wilson95": [
+      0.1078,
+      0.6032
+     ]
+    },
+    "C": {
+     "n": 7,
+     "share": 0.7,
+     "wilson95": [
+      0.3968,
+      0.8922
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.2775
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 3,
+     "share": 0.2727
+    },
+    "C": {
+     "n": 8,
+     "share": 0.7273
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 3,
+    "share": 0.3,
+    "wilson95": [
+     0.1078,
+     0.6032
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 209,
+    "unique": 206,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 129,
+     "encyclopedia": 17,
+     "publisher, preprint or literature database": 17,
+     "standards body": 17,
+     "other: association or non-profit (.org)": 10,
+     "other: government, university or intergovernmental": 9,
+     "patent office or patent database": 6,
+     "other: unclassified": 4
+    }
+   }
+  },
+  "Q-014": {
+   "occurrences": 8,
+   "unique": 8,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.3244
+     ]
+    },
+    "B": {
+     "n": 6,
+     "share": 0.75,
+     "wilson95": [
+      0.4093,
+      0.9285
+     ]
+    },
+    "C": {
+     "n": 2,
+     "share": 0.25,
+     "wilson95": [
+      0.0715,
+      0.5907
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.3244
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 6,
+     "share": 0.75
+    },
+    "C": {
+     "n": 2,
+     "share": 0.25
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 6,
+    "share": 0.75,
+    "wilson95": [
+     0.4093,
+     0.9285
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 36,
+    "unique": 36,
+    "by_host_type": {
+     "patent office or patent database": 17,
+     "standards body": 6,
+     "company (commercial or country domain, by exclusion)": 6,
+     "publisher, preprint or literature database": 5,
+     "encyclopedia": 1,
+     "other: government, university or intergovernmental": 1
+    }
+   }
+  },
+  "Q-016": {
+   "occurrences": 26,
+   "unique": 26,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1287
+     ]
+    },
+    "B": {
+     "n": 16,
+     "share": 0.6154,
+     "wilson95": [
+      0.4253,
+      0.7757
+     ]
+    },
+    "C": {
+     "n": 10,
+     "share": 0.3846,
+     "wilson95": [
+      0.2243,
+      0.5747
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.1287
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 16,
+     "share": 0.6154
+    },
+    "C": {
+     "n": 10,
+     "share": 0.3846
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 16,
+    "share": 0.6154,
+    "wilson95": [
+     0.4253,
+     0.7757
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 23,
+    "unique": 22,
+    "by_host_type": {
+     "publisher, preprint or literature database": 6,
+     "encyclopedia": 6,
+     "company (commercial or country domain, by exclusion)": 5,
+     "standards body": 3,
+     "other: unclassified": 2,
+     "other: association or non-profit (.org)": 1
+    }
+   }
+  },
+  "Q-017": {
+   "occurrences": 42,
+   "unique": 35,
+   "classes_unique": {
+    "A": {
+     "n": 16,
+     "share": 0.4571,
+     "wilson95": [
+      0.3047,
+      0.6181
+     ]
+    },
+    "B": {
+     "n": 5,
+     "share": 0.1429,
+     "wilson95": [
+      0.0626,
+      0.2938
+     ]
+    },
+    "C": {
+     "n": 14,
+     "share": 0.4,
+     "wilson95": [
+      0.2555,
+      0.5643
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.0989
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 23,
+     "share": 0.5476
+    },
+    "B": {
+     "n": 5,
+     "share": 0.119
+    },
+    "C": {
+     "n": 14,
+     "share": 0.3333
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 21,
+    "share": 0.6,
+    "wilson95": [
+     0.4357,
+     0.7445
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 182,
+    "unique": 178,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 63,
+     "standards body": 37,
+     "other: government, university or intergovernmental": 33,
+     "other: association or non-profit (.org)": 21,
+     "publisher, preprint or literature database": 15,
+     "encyclopedia": 13
+    }
+   }
+  },
+  "Q-018": {
+   "occurrences": 142,
+   "unique": 133,
+   "classes_unique": {
+    "A": {
+     "n": 20,
+     "share": 0.1504,
+     "wilson95": [
+      0.0995,
+      0.2209
+     ]
+    },
+    "B": {
+     "n": 67,
+     "share": 0.5038,
+     "wilson95": [
+      0.4199,
+      0.5874
+     ]
+    },
+    "C": {
+     "n": 46,
+     "share": 0.3459,
+     "wilson95": [
+      0.2704,
+      0.43
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.0281
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 25,
+     "share": 0.1761
+    },
+    "B": {
+     "n": 71,
+     "share": 0.5
+    },
+    "C": {
+     "n": 46,
+     "share": 0.3239
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 87,
+    "share": 0.6541,
+    "wilson95": [
+     0.57,
+     0.7296
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 557,
+    "unique": 537,
+    "by_host_type": {
+     "other: government, university or intergovernmental": 200,
+     "company (commercial or country domain, by exclusion)": 159,
+     "other: association or non-profit (.org)": 98,
+     "publisher, preprint or literature database": 58,
+     "encyclopedia": 21,
+     "other: unclassified": 13,
+     "standards body": 8
+    }
+   }
+  },
+  "Q-019": {
+   "occurrences": 75,
+   "unique": 74,
+   "classes_unique": {
+    "A": {
+     "n": 15,
+     "share": 0.2027,
+     "wilson95": [
+      0.1269,
+      0.3079
+     ]
+    },
+    "B": {
+     "n": 25,
+     "share": 0.3378,
+     "wilson95": [
+      0.2405,
+      0.4512
+     ]
+    },
+    "C": {
+     "n": 34,
+     "share": 0.4595,
+     "wilson95": [
+      0.3507,
+      0.5722
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.0493
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 16,
+     "share": 0.2133
+    },
+    "B": {
+     "n": 25,
+     "share": 0.3333
+    },
+    "C": {
+     "n": 34,
+     "share": 0.4533
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 40,
+    "share": 0.5405,
+    "wilson95": [
+     0.4278,
+     0.6493
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 271,
+    "unique": 256,
+    "by_host_type": {
+     "other: government, university or intergovernmental": 75,
+     "company (commercial or country domain, by exclusion)": 57,
+     "publisher, preprint or literature database": 56,
+     "other: association or non-profit (.org)": 32,
+     "standards body": 27,
+     "encyclopedia": 17,
+     "patent office or patent database": 5,
+     "other: unclassified": 2
+    }
+   }
+  },
+  "Q-030": {
+   "occurrences": 6,
+   "unique": 5,
+   "classes_unique": {
+    "A": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.4345
+     ]
+    },
+    "B": {
+     "n": 5,
+     "share": 1.0,
+     "wilson95": [
+      0.5655,
+      1
+     ]
+    },
+    "C": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.4345
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0,
+      0.4345
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 0,
+     "share": 0.0
+    },
+    "B": {
+     "n": 6,
+     "share": 1.0
+    },
+    "C": {
+     "n": 0,
+     "share": 0.0
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 5,
+    "share": 1.0,
+    "wilson95": [
+     0.5655,
+     1
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 8,
+    "unique": 8,
+    "by_host_type": {
+     "encyclopedia": 3,
+     "company (commercial or country domain, by exclusion)": 2,
+     "other: government, university or intergovernmental": 2,
+     "publisher, preprint or literature database": 1
+    }
+   }
+  },
+  "Q-031": {
+   "occurrences": 64,
+   "unique": 63,
+   "classes_unique": {
+    "A": {
+     "n": 2,
+     "share": 0.0317,
+     "wilson95": [
+      0.0087,
+      0.1086
+     ]
+    },
+    "B": {
+     "n": 39,
+     "share": 0.619,
+     "wilson95": [
+      0.4956,
+      0.7288
+     ]
+    },
+    "C": {
+     "n": 22,
+     "share": 0.3492,
+     "wilson95": [
+      0.2433,
+      0.4725
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.0575
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 2,
+     "share": 0.0312
+    },
+    "B": {
+     "n": 40,
+     "share": 0.625
+    },
+    "C": {
+     "n": 22,
+     "share": 0.3438
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 41,
+    "share": 0.6508,
+    "wilson95": [
+     0.5275,
+     0.7567
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 511,
+    "unique": 484,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 268,
+     "standards body": 74,
+     "publisher, preprint or literature database": 55,
+     "other: government, university or intergovernmental": 42,
+     "other: association or non-profit (.org)": 31,
+     "encyclopedia": 19,
+     "other: unclassified": 11,
+     "patent office or patent database": 11
+    }
+   }
+  },
+  "Q-032": {
+   "occurrences": 7,
+   "unique": 7,
+   "classes_unique": {
+    "A": {
+     "n": 4,
+     "share": 0.5714,
+     "wilson95": [
+      0.2505,
+      0.8418
+     ]
+    },
+    "B": {
+     "n": 2,
+     "share": 0.2857,
+     "wilson95": [
+      0.0822,
+      0.6411
+     ]
+    },
+    "C": {
+     "n": 1,
+     "share": 0.1429,
+     "wilson95": [
+      0.0257,
+      0.5131
+     ]
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0,
+     "wilson95": [
+      0.0,
+      0.3543
+     ]
+    }
+   },
+   "classes_occurrences": {
+    "A": {
+     "n": 4,
+     "share": 0.5714
+    },
+    "B": {
+     "n": 2,
+     "share": 0.2857
+    },
+    "C": {
+     "n": 1,
+     "share": 0.1429
+    },
+    "D": {
+     "n": 0,
+     "share": 0.0
+    }
+   },
+   "registered_unique": {
+    "n": 6,
+    "share": 0.8571,
+    "wilson95": [
+     0.4869,
+     0.9743
+    ]
+   },
+   "non_doi_urls": {
+    "occurrences": 64,
+    "unique": 63,
+    "by_host_type": {
+     "company (commercial or country domain, by exclusion)": 29,
+     "encyclopedia": 11,
+     "standards body": 7,
+     "other: government, university or intergovernmental": 7,
+     "other: association or non-profit (.org)": 4,
+     "publisher, preprint or literature database": 3,
+     "patent office or patent database": 2,
+     "other: unclassified": 1
+    }
+   }
+  }
+ },
+ "decided_by_all_21": {
+  "read B": 213,
+  "rule R2 B": 81,
+  "read A": 33,
+  "registry C": 230,
+  "rule R1 A": 19,
+  "registry D": 1
+ },
+ "registration_year_of_registered_dois": {
+  "A 2021 or earlier": 20,
+  "A 2022-2024": 15,
+  "A 2025": 11,
+  "A 2026 or later": 6,
+  "B 2021 or earlier": 289,
+  "B 2022-2024": 4,
+  "B 2025": 1
+ },
+ "placeholder_like_numbers": {
+  "10.1016/j.applthermaleng.2021.117654": "B",
+  "10.1016/j.cej.2017.065432": "C",
+  "10.1016/j.cej.2018.054321": "C",
+  "10.1016/j.cej.2019.123456": "B",
+  "10.1016/j.cej.2020.126789": "B",
+  "10.1016/j.lwt.2020.109876": "B",
+  "10.1016/j.watres.2018.087654": "C",
+  "10.1080/00952980.2020.1234567": "C",
+  "10.1098/rsos.160123": "B",
+  "10.1115/1.4051234": "B"
+ },
+ "rule_kept_but_read_as_close": [
+  "10.1007/s10551-025-06024-7"
+ ],
+ "idea_sheets": {
+  "dois": 0,
+  "urls": 0
+ },
+ "checked_at_utc": [
+  "2027-01-01T08:40:59Z",
+  "2027-01-01T09:05:59Z"
+ ]
+}

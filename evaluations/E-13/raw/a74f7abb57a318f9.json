@@ -1,0 +1,328 @@
+{
+ "doi": "10.1007/s10726-026-10016-x",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:43Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s10726-026-10016-x",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s10726-026-10016-x"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-07-17T08:06:49Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20261008070209521"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-10-08T07:02:14Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-07-17T08:06:49Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:44Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       23
+      ]
+     ],
+     "date-time": "2026-12-23T03:29:48Z",
+     "timestamp": 1797996588739,
+     "version": "4.11.3"
+    },
+    "reference-count": 92,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         7,
+         17
+        ]
+       ],
+       "date-time": "2026-07-17T00:00:00Z",
+       "timestamp": 1784246400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         7,
+         17
+        ]
+       ],
+       "date-time": "2026-07-17T00:00:00Z",
+       "timestamp": 1784246400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "name": "University of Agder",
+      "id": [
+       {
+        "id": "https://ror.org/03x297z98",
+        "id-type": "ROR",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Group Decis Negot"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2026,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10726-026-10016-x",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       17
+      ]
+     ],
+     "date-time": "2026-07-17T08:06:48Z",
+     "timestamp": 1784275608000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "title": [
+     "Integrating Artificial Intelligence in Strategic Decision-Making: Contexts for Delegation and Augmentation"
+    ],
+    "prefix": "10.1007",
+    "volume": "35",
+    "author": [
+     {
+      "given": "Ram",
+      "family": "Srinivas",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sahana Swaroop",
+      "family": "Chetan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       17
+      ]
+     ]
+    },
+    "container-title": [
+     "Group Decision and Negotiation"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10726-026-10016-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s10726-026-10016-x",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10726-026-10016-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2026-10-08T07:02:22Z",
+     "timestamp": 1791442942000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s10726-026-10016-x"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       17
+      ]
+     ]
+    },
+    "references-count": 92,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10016"
+    ],
+    "URL": "https://doi.org/10.1007/s10726-026-10016-x",
+    "relation": {},
+    "ISSN": [
+     "0926-2644",
+     "1572-9907"
+    ],
+    "issn-type": [
+     {
+      "value": "0926-2644",
+      "type": "print"
+     },
+     {
+      "value": "1572-9907",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       17
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "15 July 2025",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "6 July 2026",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "17 July 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "label": "Conflict of interest",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     }
+    ],
+    "article-number": "59"
+   }
+  }
+ }
+}

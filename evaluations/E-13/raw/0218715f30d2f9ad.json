@@ -1,0 +1,313 @@
+{
+ "doi": "10.1016/j.catena.2017.11.011",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:56Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.catena.2017.11.011",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S034181621730379X"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-18T14:31:40Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180719235257000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-20T08:42:18Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-11-16T23:16:21Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:57Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       15
+      ]
+     ],
+     "date-time": "2026-11-15T02:48:02Z",
+     "timestamp": 1794710882272,
+     "version": "4.9.1"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2018-09-01T00:00:00Z",
+       "timestamp": 1535760000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "CATENA"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.catena.2017.11.011",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2017-11-16T18:16:21Z",
+     "timestamp": 1510856181000
+    },
+    "page": "141-152",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 10,
+    "special_numbering": "C",
+    "title": [
+     "Microstructure and palygorskite neoformation in pedogenic calcretes of central Morocco"
+    ],
+    "prefix": "10.1016",
+    "volume": "168",
+    "author": [
+     {
+      "given": "Claudio",
+      "family": "Zucca",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Franco",
+      "family": "Previtali",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Salvatore",
+      "family": "Madrau",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Selahattin",
+      "family": "Kadir",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Muhsin",
+      "family": "Eren",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Erhan",
+      "family": "Akça",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Selim",
+      "family": "Kapur",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "CATENA"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S034181621730379X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S034181621730379X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       8,
+       7
+      ]
+     ],
+     "date-time": "2022-08-07T10:40:08Z",
+     "timestamp": 1659868808000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S034181621730379X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "references-count": 48,
+    "alternative-id": [
+     "S034181621730379X"
+    ],
+    "URL": "https://doi.org/10.1016/j.catena.2017.11.011",
+    "relation": {},
+    "ISSN": [
+     "0341-8162"
+    ],
+    "issn-type": [
+     {
+      "value": "0341-8162",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Microstructure and palygorskite neoformation in pedogenic calcretes of central Morocco",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "CATENA",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.catena.2017.11.011",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

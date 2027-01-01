@@ -1,0 +1,28 @@
+{
+ "doi": "10.3390/polym13060991",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:05:42Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.3390/polym13060991"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:05:43Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:05:44Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

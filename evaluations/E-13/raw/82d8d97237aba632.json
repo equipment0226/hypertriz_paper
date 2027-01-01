@@ -1,0 +1,278 @@
+{
+ "doi": "10.1145/347057.347421",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1145/347057.347421",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://dl.acm.org/doi/10.1145/347057.347421"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-09-09T23:33:04Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023090407341600749"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-09-04T16:09:58Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1145",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-12-06T19:13:41Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       15
+      ]
+     ],
+     "date-time": "2026-12-15T13:02:55Z",
+     "timestamp": 1797339775685,
+     "version": "4.11.3"
+    },
+    "reference-count": 13,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2000,
+         8,
+         28
+        ]
+       ],
+       "date-time": "2000-08-28T00:00:00Z",
+       "timestamp": 967420800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "dl.acm.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "SIGCOMM Comput. Commun. Rev."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2000,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1145/347057.347421",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2004,
+       10,
+       12
+      ]
+     ],
+     "date-time": "2004-10-12T13:44:32Z",
+     "timestamp": 1097588672000
+    },
+    "page": "151-160",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 431,
+    "title": [
+     "Fluid-based analysis of a network of AQM routers supporting TCP flows with an application to RED"
+    ],
+    "prefix": "10.1145",
+    "volume": "30",
+    "author": [
+     {
+      "given": "Vishal",
+      "family": "Misra",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wei-Bo",
+      "family": "Gong",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Don",
+      "family": "Towsley",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "320",
+    "published-online": {
+     "date-parts": [
+      [
+       2000,
+       8,
+       28
+      ]
+     ]
+    },
+    "container-title": [
+     "ACM SIGCOMM Computer Communication Review"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://dl.acm.org/doi/10.1145/347057.347421",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/347057.347421",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       17
+      ]
+     ],
+     "date-time": "2025-06-17T20:18:54Z",
+     "timestamp": 1750191534000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/347057.347421"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2000,
+       8,
+       28
+      ]
+     ]
+    },
+    "references-count": 13,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        10
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1145/347057.347421"
+    ],
+    "URL": "https://doi.org/10.1145/347057.347421",
+    "relation": {
+     "is-identical-to": [
+      {
+       "id-type": "doi",
+       "id": "10.1145/347059.347421",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "0146-4833"
+    ],
+    "issn-type": [
+     {
+      "value": "0146-4833",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2000,
+       8,
+       28
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2000-08-28",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

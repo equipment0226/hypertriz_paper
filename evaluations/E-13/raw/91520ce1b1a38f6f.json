@@ -1,0 +1,28 @@
+{
+ "doi": "10.1016/j.mssp.2008.12.004",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:49:46Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1016/j.mssp.2008.12.004"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:49:46Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:49:50Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

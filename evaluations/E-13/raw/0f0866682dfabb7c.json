@@ -1,0 +1,379 @@
+{
+ "doi": "10.1056/nejmsa0810119",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:59Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1056/nejmsa0810119",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://www.nejm.org/doi/abs/10.1056/NEJMsa0810119"
+     },
+     "ttl": 86400,
+     "timestamp": "2010-07-30T11:56:21Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2012012012582800758"
+     },
+     "ttl": 86400,
+     "timestamp": "2012-01-20T21:54:03Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1056",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-11-02T20:12:01Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:00Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T19:42:12Z",
+     "timestamp": 1798746132384,
+     "version": "4.11.3"
+    },
+    "reference-count": 25,
+    "publisher": "Massachusetts Medical Society",
+    "issue": "5",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "N Engl J Med"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2009,
+       1,
+       29
+      ]
+     ]
+    },
+    "DOI": "10.1056/nejmsa0810119",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2009,
+       1,
+       14
+      ]
+     ],
+     "date-time": "2009-01-14T22:53:06Z",
+     "timestamp": 1231973586000
+    },
+    "page": "491-499",
+    "source": "Crossref",
+    "is-referenced-by-count": 4746,
+    "title": [
+     "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population"
+    ],
+    "prefix": "10.1056",
+    "volume": "360",
+    "author": [
+     {
+      "given": "Alex B.",
+      "family": "Haynes",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Thomas G.",
+      "family": "Weiser",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "William R.",
+      "family": "Berry",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stuart R.",
+      "family": "Lipsitz",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Abdel-Hadi S.",
+      "family": "Breizat",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "E. Patchen",
+      "family": "Dellinger",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Teodoro",
+      "family": "Herbosa",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sudhir",
+      "family": "Joseph",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Pascience L.",
+      "family": "Kibatala",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marie Carmela M.",
+      "family": "Lapitan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alan F.",
+      "family": "Merry",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Krishna",
+      "family": "Moorthy",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Richard K.",
+      "family": "Reznick",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bryce",
+      "family": "Taylor",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Atul A.",
+      "family": "Gawande",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "150",
+    "container-title": [
+     "New England Journal of Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://www.nejm.org/doi/pdf/10.1056/NEJMsa0810119",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       17
+      ]
+     ],
+     "date-time": "2019-05-17T04:08:06Z",
+     "timestamp": 1558066086000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://www.nejm.org/doi/abs/10.1056/NEJMsa0810119"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2009,
+       1,
+       29
+      ]
+     ]
+    },
+    "references-count": 25,
+    "journal-issue": {
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        1,
+        29
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1056/NEJMsa0810119"
+    ],
+    "URL": "https://doi.org/10.1056/nejmsa0810119",
+    "relation": {
+     "has-review": [
+      {
+       "id-type": "doi",
+       "id": "10.3410/f.1158143.8936054",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.3410/f.1158143.618252",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.3410/f.1158143.626470",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "0028-4793",
+     "1533-4406"
+    ],
+    "issn-type": [
+     {
+      "value": "0028-4793",
+      "type": "print"
+     },
+     {
+      "value": "1533-4406",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       1,
+       29
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

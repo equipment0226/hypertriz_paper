@@ -1,0 +1,28 @@
+{
+ "doi": "10.1109/semi.2001.956388",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:26Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1109/semi.2001.956388"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:27Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:28Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

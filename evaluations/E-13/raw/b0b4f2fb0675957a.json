@@ -1,0 +1,214 @@
+{
+ "doi": "10.1109/iros.2015.7353650",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:59Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1109/iros.2015.7353650",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://ieeexplore.ieee.org/document/7353650/"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-29T21:45:34Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20151217160031723"
+     },
+     "ttl": 86400,
+     "timestamp": "2015-12-17T21:54:11Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1109",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-29T21:45:34Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:59Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       25
+      ]
+     ],
+     "date-time": "2025-10-25T12:19:08Z",
+     "timestamp": 1761394748321,
+     "version": "3.28.0"
+    },
+    "reference-count": 25,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1109/iros.2015.7353650",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2015-12-17T21:52:55Z",
+     "timestamp": 1450389175000
+    },
+    "page": "2058-2063",
+    "source": "Crossref",
+    "is-referenced-by-count": 8,
+    "title": [
+     "Motion planning using first-order synergies"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Nestor",
+      "family": "Garcia",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jan",
+      "family": "Rosell",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Raul",
+      "family": "Suarez",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "event": {
+     "name": "2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+     "start": {
+      "date-parts": [
+       [
+        2015,
+        9,
+        28
+       ]
+      ]
+     },
+     "location": "Hamburg, Germany",
+     "end": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        2
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/7347169/7353104/07353650.pdf?arnumber=7353650",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       9,
+       2
+      ]
+     ],
+     "date-time": "2019-09-02T17:07:18Z",
+     "timestamp": 1567444038000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/7353650/"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       9
+      ]
+     ]
+    },
+    "references-count": 25,
+    "URL": "https://doi.org/10.1109/iros.2015.7353650",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       9
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

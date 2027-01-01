@@ -1,0 +1,405 @@
+{
+ "doi": "10.1007/s10696-023-09501-1",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s10696-023-09501-1",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s10696-023-09501-1"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-06-16T18:03:26Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20240531200204836"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-05-31T18:38:59Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2023-06-16T18:03:26Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2026-12-30T17:41:44Z",
+     "timestamp": 1798652504586,
+     "version": "4.11.3"
+    },
+    "reference-count": 40,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         6,
+         16
+        ]
+       ],
+       "date-time": "2023-06-16T00:00:00Z",
+       "timestamp": 1686873600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         6,
+         16
+        ]
+       ],
+       "date-time": "2023-06-16T00:00:00Z",
+       "timestamp": 1686873600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Flex Serv Manuf J"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2024,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10696-023-09501-1",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2023-06-16T18:02:12Z",
+     "timestamp": 1686938532000
+    },
+    "page": "567-596",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 29,
+    "title": [
+     "Data-driven aggregate modeling of a semiconductor wafer fab to predict WIP levels and cycle time distributions"
+    ],
+    "prefix": "10.1007",
+    "volume": "36",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-0623-9982",
+      "authenticated-orcid": false,
+      "given": "Patrick C.",
+      "family": "Deenen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jeroen",
+      "family": "Middelhuis",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alp",
+      "family": "Akcay",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ivo J. B. F.",
+      "family": "Adan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       16
+      ]
+     ]
+    },
+    "updated-by": [
+     {
+      "DOI": "10.1007/s10696-023-09504-y",
+      "type": "correction",
+      "label": "Correction",
+      "source": "publisher",
+      "updated": {
+       "date-parts": [
+        [
+         2023,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2023-08-01T00:00:00Z",
+       "timestamp": 1690848000000
+      }
+     }
+    ],
+    "container-title": [
+     "Flexible Services and Manufacturing Journal"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10696-023-09501-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s10696-023-09501-1/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10696-023-09501-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       31
+      ]
+     ],
+     "date-time": "2024-05-31T18:39:04Z",
+     "timestamp": 1717180744000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s10696-023-09501-1"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       16
+      ]
+     ]
+    },
+    "references-count": 40,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9501"
+    ],
+    "URL": "https://doi.org/10.1007/s10696-023-09501-1",
+    "relation": {
+     "correction": [
+      {
+       "id-type": "doi",
+       "id": "10.1007/s10696-023-09504-y",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "1936-6582",
+     "1936-6590"
+    ],
+    "issn-type": [
+     {
+      "value": "1936-6582",
+      "type": "print"
+     },
+     {
+      "value": "1936-6590",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       16
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "6 May 2023",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "16 June 2023",
+      "order": 2,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "1 August 2023",
+      "order": 3,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "Correction",
+      "order": 4,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "A Correction to this paper has been published:",
+      "order": 5,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "https://doi.org/10.1007/s10696-023-09504-y",
+      "URL": "https://doi.org/10.1007/s10696-023-09504-y",
+      "order": 6,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The author(s) declare no conflict of interest (financial or non-financial).",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Conflict of interest"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

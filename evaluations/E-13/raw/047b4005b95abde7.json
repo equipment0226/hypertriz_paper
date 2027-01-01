@@ -1,0 +1,379 @@
+{
+ "doi": "10.1007/s10551-025-06024-7",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:34Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s10551-025-06024-7",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s10551-025-06024-7"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-05-19T09:37:02Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20260113102314101"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-01-13T10:23:20Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2025-05-19T09:37:02Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:35Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       23
+      ]
+     ],
+     "date-time": "2026-12-23T11:57:25Z",
+     "timestamp": 1798027045474,
+     "version": "4.11.3"
+    },
+    "reference-count": 52,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         5,
+         19
+        ]
+       ],
+       "date-time": "2025-05-19T00:00:00Z",
+       "timestamp": 1747612800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         5,
+         19
+        ]
+       ],
+       "date-time": "2025-05-19T00:00:00Z",
+       "timestamp": 1747612800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100009572",
+      "name": "University of St.Gallen",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/100009572",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "J Bus Ethics"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2026,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10551-025-06024-7",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       19
+      ]
+     ],
+     "date-time": "2025-05-19T05:37:02Z",
+     "timestamp": 1747633022000
+    },
+    "page": "631-648",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 11,
+    "title": [
+     "Structuring Private Sustainability Governance: Combining Rule-Based and Goal-Based Mechanisms"
+    ],
+    "prefix": "10.1007",
+    "volume": "203",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0001-3828-3486",
+      "authenticated-orcid": false,
+      "given": "Daniel",
+      "family": "Wörner",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Niklas",
+      "family": "Letmathe",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marin",
+      "family": "Jovanovic",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Thomas",
+      "family": "Friedli",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       19
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Business Ethics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10551-025-06024-7.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s10551-025-06024-7",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10551-025-06024-7.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       13
+      ]
+     ],
+     "date-time": "2026-01-13T10:23:21Z",
+     "timestamp": 1768299801000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s10551-025-06024-7"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       19
+      ]
+     ]
+    },
+    "references-count": 52,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "6024"
+    ],
+    "URL": "https://doi.org/10.1007/s10551-025-06024-7",
+    "relation": {},
+    "ISSN": [
+     "0167-4544",
+     "1573-0697"
+    ],
+    "issn-type": [
+     {
+      "value": "0167-4544",
+      "type": "print"
+     },
+     {
+      "value": "1573-0697",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       19
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "22 January 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "7 May 2025",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "19 May 2025",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "We are not aware of any conflicts of interest.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Conflict of interest"
+      }
+     },
+     {
+      "value": "We informed all interviewees and informants involved at the beginning of each interview and explained the further processing of the interview data.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Research Involving Human Participants"
+      }
+     },
+     {
+      "value": "We have a recorded informed consent from all 33 interviewees listed in the interview data table (see Table \n                      \n                      ). In addition, further data of informants who took part in the three company visits, two industry conferences, and industry-specific networking activities were also informed and gave their consent.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Informed Consent"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "doi": "10.1016/j.ultsonch.2019.104914",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:35Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.ultsonch.2019.104914",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1350417719304079"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-02T12:44:16Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102205112100000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-22T20:39:22Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-02T12:44:16Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-02T12:44:16Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:36Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       5
+      ]
+     ],
+     "date-time": "2026-09-05T07:09:22Z",
+     "timestamp": 1788592162364,
+     "version": "build-2803163510"
+    },
+    "reference-count": 34,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2020-05-01T00:00:00Z",
+       "timestamp": 1588291200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2020-05-01T00:00:00Z",
+       "timestamp": 1588291200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001409",
+      "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001409",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Ultrasonics Sonochemistry"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.ultsonch.2019.104914",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2019-12-02T07:44:15Z",
+     "timestamp": 1575272655000
+    },
+    "page": "104914",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "special_numbering": "C",
+    "title": [
+     "Intensification of delignification of Tectona grandis saw dust as sustainable biomass using acoustic cavitational devices"
+    ],
+    "prefix": "10.1016",
+    "volume": "63",
+    "author": [
+     {
+      "given": "Sushmitha",
+      "family": "Devadasu",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Saurabh M.",
+      "family": "Joshi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Parag R.",
+      "family": "Gogate",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shirish H.",
+      "family": "Sonawane",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Srinath",
+      "family": "Suranani",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Ultrasonics Sonochemistry"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1350417719304079?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1350417719304079?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2025-10-22T20:39:27Z",
+     "timestamp": 1761165567000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1350417719304079"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "references-count": 34,
+    "alternative-id": [
+     "S1350417719304079"
+    ],
+    "URL": "https://doi.org/10.1016/j.ultsonch.2019.104914",
+    "relation": {},
+    "ISSN": [
+     "1350-4177"
+    ],
+    "issn-type": [
+     {
+      "value": "1350-4177",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Intensification of delignification of Tectona grandis saw dust as sustainable biomass using acoustic cavitational devices",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Ultrasonics Sonochemistry",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.ultsonch.2019.104914",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2019 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "104914"
+   }
+  }
+ }
+}

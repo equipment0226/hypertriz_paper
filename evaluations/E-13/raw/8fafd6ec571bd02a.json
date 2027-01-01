@@ -1,0 +1,515 @@
+{
+ "doi": "10.1371/journal.pone.0161957",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1371/journal.pone.0161957",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://dx.plos.org/10.1371/journal.pone.0161957"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-05-09T13:49:58Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20170312121627"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-03-12T19:16:33Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1371",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-05-09T13:49:58Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       24
+      ]
+     ],
+     "date-time": "2026-12-24T12:48:17Z",
+     "timestamp": 1798116497453,
+     "version": "4.11.3"
+    },
+    "reference-count": 32,
+    "publisher": "Public Library of Science (PLoS)",
+    "issue": "9",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         9,
+         22
+        ]
+       ],
+       "date-time": "2016-09-22T00:00:00Z",
+       "timestamp": 1474502400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100000865",
+      "name": "Bill and Melinda Gates Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "OPPGH5310"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "OPPGH5310"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000865",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "www.plosone.org"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "PLoS ONE"
+    ],
+    "DOI": "10.1371/journal.pone.0161957",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2016-09-22T18:16:43Z",
+     "timestamp": 1474568203000
+    },
+    "page": "e0161957",
+    "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 40,
+    "title": [
+     "Effectiveness of Onsite Nurse Mentoring in Improving Quality of Institutional Births in the Primary Health Centres of High Priority Districts of Karnataka, South India: A Cluster Randomized Trial"
+    ],
+    "prefix": "10.1371",
+    "volume": "11",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-0224-2543",
+      "authenticated-orcid": false,
+      "given": "Krishnamurthy",
+      "family": "Jayanna",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Janet",
+      "family": "Bradley",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Prem",
+      "family": "Mony",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Troy",
+      "family": "Cunningham",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Maryann",
+      "family": "Washington",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Swarnarekha",
+      "family": "Bhat",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Suman",
+      "family": "Rao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Annamma",
+      "family": "Thomas",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Rajaram",
+      "family": "S",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Arin",
+      "family": "Kar",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Swaroop",
+      "family": "N",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ramesh",
+      "family": "B M",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mohan",
+      "family": "H L",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Elizabeth",
+      "family": "Fischer",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Maryanne",
+      "family": "Crockett",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "James",
+      "family": "Blanchard",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stephen",
+      "family": "Moses",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lisa",
+      "family": "Avery",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "340",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       9,
+       22
+      ]
+     ]
+    },
+    "container-title": [
+     "PLOS ONE"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://dx.plos.org/10.1371/journal.pone.0161957",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2020,
+       5,
+       9
+      ]
+     ],
+     "date-time": "2020-05-09T13:49:58Z",
+     "timestamp": 1589032198000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0161957"
+     }
+    },
+    "subtitle": [],
+    "editor": [
+     {
+      "given": "Jacqueline",
+      "family": "Ho",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     }
+    ],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       9,
+       22
+      ]
+     ]
+    },
+    "references-count": 32,
+    "journal-issue": {
+     "issue": "9",
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        9,
+        22
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1371/journal.pone.0161957",
+    "relation": {
+     "has-part": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.g001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.g002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.t001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.t002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.t003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.t004",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s004",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s005",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s006",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0161957.s007",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "1932-6203"
+    ],
+    "issn-type": [
+     {
+      "value": "1932-6203",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       9,
+       22
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

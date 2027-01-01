@@ -1,0 +1,347 @@
+{
+ "doi": "10.1016/j.msea.2015.12.067",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:45Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.msea.2015.12.067",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0921509315307577"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-16T17:56:16Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20191102152112000"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-02T20:16:16Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-12-22T18:18:46Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-02T20:16:16Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:45Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2026-12-02T12:49:09Z",
+     "timestamp": 1796215749964,
+     "version": "4.11.3"
+    },
+    "reference-count": 31,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2016-02-01T00:00:00Z",
+       "timestamp": 1454284800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100012166",
+      "name": "National Basic Research Program of China",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "2013CB632204"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2013CB632204"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100012166",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51350110332"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51350110332"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51421001"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51421001"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Materials Science and Engineering: A"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.msea.2015.12.067",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       22
+      ]
+     ],
+     "date-time": "2015-12-22T13:18:41Z",
+     "timestamp": 1450790321000
+    },
+    "page": "244-250",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 54,
+    "special_numbering": "C",
+    "title": [
+     "Influence of material parameters on modeling plastic deformation of Mg alloys"
+    ],
+    "prefix": "10.1016",
+    "volume": "655",
+    "author": [
+     {
+      "given": "Adrien",
+      "family": "Chapuis",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zhi-qiang",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Qing",
+      "family": "Liu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Materials Science and Engineering: A"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509315307577?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509315307577?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       2
+      ]
+     ],
+     "date-time": "2019-11-02T16:16:20Z",
+     "timestamp": 1572711380000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0921509315307577"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "references-count": 31,
+    "alternative-id": [
+     "S0921509315307577"
+    ],
+    "URL": "https://doi.org/10.1016/j.msea.2015.12.067",
+    "relation": {},
+    "ISSN": [
+     "0921-5093"
+    ],
+    "issn-type": [
+     {
+      "value": "0921-5093",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Influence of material parameters on modeling plastic deformation of Mg alloys",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Materials Science and Engineering: A",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.msea.2015.12.067",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

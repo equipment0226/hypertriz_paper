@@ -1,0 +1,242 @@
+{
+ "doi": "10.3390/a16080386",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:35Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3390/a16080386",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.mdpi.com/1999-4893/16/8/386"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-08-11T14:38:10Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20230811163218"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-08-11T14:38:10Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3390",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2023-08-11T14:38:10Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:36Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       14
+      ]
+     ],
+     "date-time": "2026-10-14T23:28:19Z",
+     "timestamp": 1792020499375,
+     "version": "4.4.0"
+    },
+    "reference-count": 52,
+    "publisher": "MDPI AG",
+    "issue": "8",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         8,
+         11
+        ]
+       ],
+       "date-time": "2023-08-11T00:00:00Z",
+       "timestamp": 1691712000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Algorithms"
+    ],
+    "DOI": "10.3390/a16080386",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       11
+      ]
+     ],
+     "date-time": "2023-08-11T10:33:23Z",
+     "timestamp": 1691750003000
+    },
+    "page": "386",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 4,
+    "title": [
+     "Reducing Nervousness in Master Production Planning: A Systematic Approach Incorporating Product-Driven Strategies"
+    ],
+    "prefix": "10.3390",
+    "volume": "16",
+    "author": [
+     {
+      "given": "Patricio",
+      "family": "Sáez",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Carlos",
+      "family": "Herrera",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Victor",
+      "family": "Parada",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1968",
+    "published-online": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "Algorithms"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.mdpi.com/1999-4893/16/8/386/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       10
+      ]
+     ],
+     "date-time": "2025-10-10T20:31:10Z",
+     "timestamp": 1760128270000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.mdpi.com/1999-4893/16/8/386"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       11
+      ]
+     ]
+    },
+    "references-count": 52,
+    "journal-issue": {
+     "issue": "8",
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        8
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "a16080386"
+    ],
+    "URL": "https://doi.org/10.3390/a16080386",
+    "relation": {},
+    "ISSN": [
+     "1999-4893"
+    ],
+    "issn-type": [
+     {
+      "value": "1999-4893",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       11
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

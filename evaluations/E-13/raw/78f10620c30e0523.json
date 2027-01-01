@@ -1,0 +1,418 @@
+{
+ "doi": "10.1016/j.mineng.2018.10.012",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:24Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.mineng.2018.10.012",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0892687518304527"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-16T10:32:00Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20181116040602000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-11-16T04:10:56Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-16T10:32:00Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:25Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       11
+      ]
+     ],
+     "date-time": "2026-12-11T12:34:12Z",
+     "timestamp": 1796992452991,
+     "version": "4.11.3"
+    },
+    "reference-count": 36,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2019-01-01T00:00:00Z",
+       "timestamp": 1546300800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51704212"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51704212"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51704220"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51704220"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51504169"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51504169"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003819",
+      "name": "Natural Science Foundation of Hubei Province",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2017CFB280"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2017CFB280"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100003819",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100008869",
+      "name": "Wuhan Institute of Technology",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "K201733"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "K201733"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100008869",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Minerals Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.mineng.2018.10.012",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       16
+      ]
+     ],
+     "date-time": "2018-10-16T06:31:59Z",
+     "timestamp": 1539671519000
+    },
+    "page": "101-109",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 88,
+    "special_numbering": "C",
+    "title": [
+     "Effect of Cu2+ and Fe3+ on the depression of molybdenite in flotation"
+    ],
+    "prefix": "10.1016",
+    "volume": "130",
+    "author": [
+     {
+      "given": "Bingqiao",
+      "family": "Yang",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Deru",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tianshuai",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hanquan",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-2781-1984",
+      "authenticated-orcid": false,
+      "given": "Feifei",
+      "family": "Jia",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-5318-6705",
+      "authenticated-orcid": false,
+      "given": "Shaoxian",
+      "family": "Song",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Minerals Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0892687518304527?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0892687518304527?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       11,
+       15
+      ]
+     ],
+     "date-time": "2018-11-15T23:11:06Z",
+     "timestamp": 1542323466000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0892687518304527"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       1
+      ]
+     ]
+    },
+    "references-count": 36,
+    "alternative-id": [
+     "S0892687518304527"
+    ],
+    "URL": "https://doi.org/10.1016/j.mineng.2018.10.012",
+    "relation": {},
+    "ISSN": [
+     "0892-6875"
+    ],
+    "issn-type": [
+     {
+      "value": "0892-6875",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effect of Cu2+ and Fe3+ on the depression of molybdenite in flotation",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Minerals Engineering",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.mineng.2018.10.012",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

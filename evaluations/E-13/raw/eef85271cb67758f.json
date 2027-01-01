@@ -1,0 +1,261 @@
+{
+ "doi": "10.1121/1.1898123",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:18Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1121/1.1898123",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://pubs.aip.org/jasa/article/117/6/3478/543608/Phase-space-analysis-of-acoustics-fields-and-its"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-07-14T02:27:11Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023071402265817900"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-07-14T02:27:11Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1121",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2023-04-20T19:28:35Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:19Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       30
+      ]
+     ],
+     "date-time": "2026-04-30T18:00:11Z",
+     "timestamp": 1777572011383,
+     "version": "3.51.4"
+    },
+    "reference-count": 25,
+    "publisher": "Acoustical Society of America (ASA)",
+    "issue": "6",
+    "content-domain": {
+     "domain": [
+      "pubs.aip.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2005,
+       6,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1121/1.1898123",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2005,
+       6,
+       2
+      ]
+     ],
+     "date-time": "2005-06-02T17:10:39Z",
+     "timestamp": 1117732239000
+    },
+    "page": "3478-3488",
+    "update-policy": "https://doi.org/10.1063/aip-crossmark-policy-page",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+     "Phase-space analysis of acoustics fields and its application to waveguide"
+    ],
+    "prefix": "10.1121",
+    "volume": "117",
+    "author": [
+     {
+      "given": "B.",
+      "family": "Teyssandier",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "V.",
+      "family": "Pagneux",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "L.",
+      "family": "Simon",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "C.",
+      "family": "Depollier",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "231",
+    "published-online": {
+     "date-parts": [
+      [
+       2005,
+       5,
+       31
+      ]
+     ]
+    },
+    "container-title": [
+     "The Journal of the Acoustical Society of America"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://pubs.aip.org/asa/jasa/article-pdf/117/6/3478/8095854/3478_1_online.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+     },
+     {
+      "URL": "https://pubs.aip.org/asa/jasa/article-pdf/117/6/3478/8095854/3478_1_online.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       14
+      ]
+     ],
+     "date-time": "2023-07-14T02:27:28Z",
+     "timestamp": 1689301648000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://pubs.aip.org/jasa/article/117/6/3478/543608/Phase-space-analysis-of-acoustics-fields-and-its"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2005,
+       5,
+       31
+      ]
+     ]
+    },
+    "references-count": 25,
+    "journal-issue": {
+     "issue": "6",
+     "published-print": {
+      "date-parts": [
+       [
+        2005,
+        6,
+        1
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1121/1.1898123",
+    "relation": {},
+    "ISSN": [
+     "0001-4966",
+     "1520-8524"
+    ],
+    "issn-type": [
+     {
+      "value": "0001-4966",
+      "type": "print"
+     },
+     {
+      "value": "1520-8524",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published-other": {
+     "date-parts": [
+      [
+       2005,
+       6
+      ]
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       5,
+       31
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

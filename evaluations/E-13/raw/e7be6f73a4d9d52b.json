@@ -1,0 +1,400 @@
+{
+ "doi": "10.1186/s12912-026-04644-6",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:13Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1186/s12912-026-04644-6",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1186/s12912-026-04644-6"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-05-23T10:52:56Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20260716224239449"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-07-16T22:42:43Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1186",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-05-23T10:52:56Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:14Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       16
+      ]
+     ],
+     "date-time": "2026-07-16T23:10:45Z",
+     "timestamp": 1784243445508,
+     "version": "3.55.0"
+    },
+    "reference-count": 59,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         5,
+         23
+        ]
+       ],
+       "date-time": "2026-05-23T00:00:00Z",
+       "timestamp": 1779494400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         7,
+         17
+        ]
+       ],
+       "date-time": "2026-07-17T00:00:00Z",
+       "timestamp": 1784246400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 55,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "BMC Nurs"
+    ],
+    "DOI": "10.1186/s12912-026-04644-6",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       23
+      ]
+     ],
+     "date-time": "2026-05-23T10:52:56Z",
+     "timestamp": 1779533576000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Partnering an implementation strategy with a multi-modal education to improve delirium practices"
+    ],
+    "prefix": "10.1186",
+    "volume": "25",
+    "author": [
+     {
+      "given": "Kaye",
+      "family": "Rolls",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mandana",
+      "family": "Mayahi-Neysi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Arjay",
+      "family": "Clamonte",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Angela",
+      "family": "Williams",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Nadine",
+      "family": "Oborn",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Elle",
+      "family": "Waters",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Susan",
+      "family": "Hair",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Victoria",
+      "family": "Traynor",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Josephine Sau Fan",
+      "family": "Chow",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       23
+      ]
+     ]
+    },
+    "container-title": [
+     "BMC Nursing"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/article/10.1186/s12912-026-04644-6",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s12912-026-04644-6.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s12912-026-04644-6.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       16
+      ]
+     ],
+     "date-time": "2026-07-16T22:42:55Z",
+     "timestamp": 1784241775000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1186/s12912-026-04644-6"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       23
+      ]
+     ]
+    },
+    "references-count": 59,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "4644"
+    ],
+    "URL": "https://doi.org/10.1186/s12912-026-04644-6",
+    "relation": {},
+    "ISSN": [
+     "1472-6955"
+    ],
+    "issn-type": [
+     {
+      "value": "1472-6955",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       23
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "20 October 2025",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "7 April 2026",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "23 May 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The study was undertaken in accordance with the National Statement on Ethical conduct in Human Research 2023 published by the National Health and Medical Research Council and Australian Research Council. The study was given site-specific approval by South Western Sydney Local Health District Human Research Committee 2022/STE02275 following on from full ethics approval from University of Wollongong HREC (2019_ETH037). Participants provided informed consent.",
+      "order": 1,
+      "name": "Ethics",
+      "label": "Ethical approval and consent to participate",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 2,
+      "name": "Ethics",
+      "label": "Consent for publication",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 3,
+      "name": "Ethics",
+      "label": "Competing interests",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     }
+    ],
+    "article-number": "633"
+   }
+  }
+ }
+}

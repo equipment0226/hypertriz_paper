@@ -1,0 +1,28 @@
+{
+ "doi": "10.1148/radiol.2017161442",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:03:47Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1148/radiol.2017161442"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:03:47Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:03:49Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

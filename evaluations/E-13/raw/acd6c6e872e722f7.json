@@ -1,0 +1,398 @@
+{
+ "doi": "10.1016/j.compositesb.2019.107279",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:46Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.compositesb.2019.107279",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1359836819326666"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-13T16:02:31Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102305590200000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-23T17:10:29Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-13T16:02:31Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-13T16:02:31Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:47Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       14
+      ]
+     ],
+     "date-time": "2026-11-14T11:37:09Z",
+     "timestamp": 1794656229168,
+     "version": "4.9.1"
+    },
+    "reference-count": 45,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2019-11-01T00:00:00Z",
+       "timestamp": 1572566400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2019-11-01T00:00:00Z",
+       "timestamp": 1572566400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100006477",
+      "name": "National Textile University",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100006477",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "National Center for Composite Materials"
+     },
+     {
+      "name": "National Textile Research Center"
+     },
+     {
+      "DOI": "10.13039/501100001475",
+      "name": "NTU",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001475",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "Pakistan and School of Materials and Mineral Resources Engineering"
+     },
+     {
+      "DOI": "10.13039/501100004595",
+      "name": "Universiti Sains Malaysia, Malaysia",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100004595",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100004595",
+      "name": "Universiti Sains Malaysia",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "FRGS 203/PAERO/6071410"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "FRGS 203/PAERO/6071410"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100004595",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Composites Part B: Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.compositesb.2019.107279",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       8,
+       13
+      ]
+     ],
+     "date-time": "2019-08-13T12:02:26Z",
+     "timestamp": 1565697746000
+    },
+    "page": "107279",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 58,
+    "special_numbering": "C",
+    "title": [
+     "Effect of comingling techniques on mechanical properties of natural fibre reinforced cross-ply thermoplastic composites"
+    ],
+    "prefix": "10.1016",
+    "volume": "177",
+    "author": [
+     {
+      "given": "Habib",
+      "family": "Awais",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yasir",
+      "family": "Nawab",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Adnan",
+      "family": "Amjad",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Anjang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hazizan",
+      "family": "Md Akil",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M. Shukur",
+      "family": "Zainol Abidin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Composites Part B: Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359836819326666?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359836819326666?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2025-10-23T17:10:34Z",
+     "timestamp": 1761239434000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359836819326666"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    },
+    "references-count": 45,
+    "alternative-id": [
+     "S1359836819326666"
+    ],
+    "URL": "https://doi.org/10.1016/j.compositesb.2019.107279",
+    "relation": {},
+    "ISSN": [
+     "1359-8368"
+    ],
+    "issn-type": [
+     {
+      "value": "1359-8368",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effect of comingling techniques on mechanical properties of natural fibre reinforced cross-ply thermoplastic composites",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Composites Part B: Engineering",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.compositesb.2019.107279",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2019 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "107279"
+   }
+  }
+ }
+}

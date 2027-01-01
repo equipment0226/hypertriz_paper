@@ -1,0 +1,461 @@
+{
+ "doi": "10.1038/s41598-025-03341-9",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1038/s41598-025-03341-9",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.nature.com/articles/s41598-025-03341-9"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-07-02T05:04:52Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20250702050445565"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-07-02T05:04:52Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1038",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2025-07-02T05:04:52Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T17:25:24Z",
+     "timestamp": 1796145924160,
+     "version": "4.11.3"
+    },
+    "reference-count": 44,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         7,
+         2
+        ]
+       ],
+       "date-time": "2025-07-02T00:00:00Z",
+       "timestamp": 1751414400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         7,
+         2
+        ]
+       ],
+       "date-time": "2025-07-02T00:00:00Z",
+       "timestamp": 1751414400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001659",
+      "name": "Deutsche Forschungsgemeinschaft",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "402778716"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "402778716"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001659",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001659",
+      "name": "Deutsche Forschungsgemeinschaft",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "402778716"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "402778716"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001659",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001659",
+      "name": "Deutsche Forschungsgemeinschaft",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "402778716"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "402778716"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001659",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001659",
+      "name": "Deutsche Forschungsgemeinschaft",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "402778716"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "402778716"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001659",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Sci Rep"
+    ],
+    "DOI": "10.1038/s41598-025-03341-9",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       2
+      ]
+     ],
+     "date-time": "2025-07-02T05:04:52Z",
+     "timestamp": 1751432692000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Partner familiarity enhances performance in a manual precision task"
+    ],
+    "prefix": "10.1038",
+    "volume": "15",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0009-1249-3512",
+      "authenticated-orcid": false,
+      "given": "Johannes",
+      "family": "Heidersberger",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-8205-1052",
+      "authenticated-orcid": false,
+      "given": "Jakob",
+      "family": "Kaiser",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-9159-1277",
+      "authenticated-orcid": false,
+      "given": "Shail",
+      "family": "Jadav",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0005-3655-0922",
+      "authenticated-orcid": false,
+      "given": "Lucija",
+      "family": "Mihić Zidar",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4874-9320",
+      "authenticated-orcid": false,
+      "given": "Arianna",
+      "family": "Curioni",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-2441-3163",
+      "authenticated-orcid": false,
+      "given": "Leif",
+      "family": "Johannsen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1897-7664",
+      "authenticated-orcid": false,
+      "given": "Dongheui",
+      "family": "Lee",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       2
+      ]
+     ]
+    },
+    "container-title": [
+     "Scientific Reports"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/s41598-025-03341-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41598-025-03341-9",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41598-025-03341-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       2
+      ]
+     ],
+     "date-time": "2025-07-02T05:04:55Z",
+     "timestamp": 1751432695000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/s41598-025-03341-9"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       2
+      ]
+     ]
+    },
+    "references-count": 44,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "3341"
+    ],
+    "URL": "https://doi.org/10.1038/s41598-025-03341-9",
+    "relation": {},
+    "ISSN": [
+     "2045-2322"
+    ],
+    "issn-type": [
+     {
+      "value": "2045-2322",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "28 January 2025",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "20 May 2025",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "2 July 2025",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "23381"
+   }
+  }
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "doi": "10.1016/j.conbuildmat.2016.08.023",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:55Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.conbuildmat.2016.08.023",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816312867"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-09T07:51:48Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101405314300000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-15T21:16:04Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-08-12T14:40:37Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-29T18:47:44Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:56Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       30
+      ]
+     ],
+     "date-time": "2026-10-30T03:24:59Z",
+     "timestamp": 1793330699103,
+     "version": "4.5.0"
+    },
+    "reference-count": 34,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2016-10-01T00:00:00Z",
+       "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2016-10-01T00:00:00Z",
+       "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Construction and Building Materials"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.conbuildmat.2016.08.023",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       8,
+       12
+      ]
+     ],
+     "date-time": "2016-08-12T10:40:36Z",
+     "timestamp": 1470998436000
+    },
+    "page": "12-20",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 31,
+    "special_numbering": "C",
+    "title": [
+     "Effects of sulfate attack and dry-wet circulation on creep of fly-ash slag concrete"
+    ],
+    "prefix": "10.1016",
+    "volume": "125",
+    "author": [
+     {
+      "given": "Jian",
+      "family": "Gong",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jian",
+      "family": "Cao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuan-feng",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Construction and Building Materials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816312867?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816312867?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2025-10-15T21:16:08Z",
+     "timestamp": 1760562968000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816312867"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "references-count": 34,
+    "alternative-id": [
+     "S0950061816312867"
+    ],
+    "URL": "https://doi.org/10.1016/j.conbuildmat.2016.08.023",
+    "relation": {},
+    "ISSN": [
+     "0950-0618"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-0618",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effects of sulfate attack and dry-wet circulation on creep of fly-ash slag concrete",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Construction and Building Materials",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.conbuildmat.2016.08.023",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

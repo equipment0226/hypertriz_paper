@@ -1,0 +1,425 @@
+{
+ "doi": "10.1016/j.jmrt.2021.03.084",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:05Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jmrt.2021.03.084",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S2238785421003112"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-03-27T00:21:16Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025110517322200000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-11-06T07:42:15Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-03-27T00:21:16Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-03-27T00:21:16Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:06Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T19:21:54Z",
+     "timestamp": 1795634514021,
+     "version": "4.11.3"
+    },
+    "reference-count": 40,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2021-05-01T00:00:00Z",
+       "timestamp": 1619827200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2021-05-01T00:00:00Z",
+       "timestamp": 1619827200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         3,
+         22
+        ]
+       ],
+       "date-time": "2021-03-22T00:00:00Z",
+       "timestamp": 1616371200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51679076"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51679076"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "52079048"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "52079048"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100013058",
+      "name": "Jiangsu Provincial Key Research and Development Program",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "BE2020780"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "BE2020780"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100013058",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Materials Research and Technology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jmrt.2021.03.084",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       3,
+       26
+      ]
+     ],
+     "date-time": "2021-03-26T20:21:15Z",
+     "timestamp": 1616790075000
+    },
+    "page": "1473-1485",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 43,
+    "special_numbering": "C",
+    "title": [
+     "Effect of current density and agitation modes on the structural and corrosion behavior of Ni/diamond composite coatings"
+    ],
+    "prefix": "10.1016",
+    "volume": "12",
+    "author": [
+     {
+      "given": "Weiwei",
+      "family": "Zhang",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tianyong",
+      "family": "Mei",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7806-3744",
+      "authenticated-orcid": false,
+      "given": "Baosong",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lu",
+      "family": "Yang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Shengsong",
+      "family": "Du",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yicheng",
+      "family": "Miao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hongqiang",
+      "family": "Chu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Materials Research and Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2238785421003112?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2238785421003112?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2025-11-06T07:42:21Z",
+     "timestamp": 1762414941000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2238785421003112"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       5
+      ]
+     ]
+    },
+    "references-count": 40,
+    "alternative-id": [
+     "S2238785421003112"
+    ],
+    "URL": "https://doi.org/10.1016/j.jmrt.2021.03.084",
+    "relation": {},
+    "ISSN": [
+     "2238-7854"
+    ],
+    "issn-type": [
+     {
+      "value": "2238-7854",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effect of current density and agitation modes on the structural and corrosion behavior of Ni/diamond composite coatings",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Materials Research and Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jmrt.2021.03.084",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2021 The Author(s). Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

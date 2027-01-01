@@ -1,0 +1,256 @@
+{
+ "doi": "10.1016/j.procir.2016.06.113",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:15Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.procir.2016.06.113",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S2212827117300641"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-01T18:28:04Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20190822161255000"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-22T16:53:07Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-05-18T04:39:17Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-22T16:53:07Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:16Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       23
+      ]
+     ],
+     "date-time": "2026-12-23T17:36:18Z",
+     "timestamp": 1798047378362,
+     "version": "4.11.3"
+    },
+    "reference-count": 36,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2017-01-01T00:00:00Z",
+       "timestamp": 1483228800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         2,
+         7
+        ]
+       ],
+       "date-time": "2017-02-07T00:00:00Z",
+       "timestamp": 1486425600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 37,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Procedia CIRP"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.procir.2016.06.113",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       5,
+       18
+      ]
+     ],
+     "date-time": "2017-05-18T04:39:17Z",
+     "timestamp": 1495082357000
+    },
+    "page": "165-169",
+    "source": "Crossref",
+    "is-referenced-by-count": 107,
+    "special_numbering": "C",
+    "title": [
+     "Analysis of Control Architectures in the Context of Industry 4.0"
+    ],
+    "prefix": "10.1016",
+    "volume": "62",
+    "author": [
+     {
+      "given": "Hermann",
+      "family": "Meissner",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Rebecca",
+      "family": "Ilsen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jan C.",
+      "family": "Aurich",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Procedia CIRP"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2212827117300641?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2212827117300641?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       18
+      ]
+     ],
+     "date-time": "2025-06-18T17:45:24Z",
+     "timestamp": 1750268724000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2212827117300641"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    },
+    "references-count": 36,
+    "alternative-id": [
+     "S2212827117300641"
+    ],
+    "URL": "https://doi.org/10.1016/j.procir.2016.06.113",
+    "relation": {},
+    "ISSN": [
+     "2212-8271"
+    ],
+    "issn-type": [
+     {
+      "value": "2212-8271",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2017
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

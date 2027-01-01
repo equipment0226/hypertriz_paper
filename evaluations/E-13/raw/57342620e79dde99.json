@@ -1,0 +1,328 @@
+{
+ "doi": "10.1098/rsos.160123",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:31Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1098/rsos.160123",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://royalsocietypublishing.org/doi/10.1098/rsos.160123"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-07-19T04:14:39Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2021021410580000686"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-02-19T12:10:37Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1098",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-06-15T16:25:49Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:32Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       21
+      ]
+     ],
+     "date-time": "2025-02-21T21:38:14Z",
+     "timestamp": 1740173894287,
+     "version": "3.37.3"
+    },
+    "reference-count": 40,
+    "publisher": "The Royal Society",
+    "issue": "6",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2016-06-01T00:00:00Z",
+       "timestamp": 1464739200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "the National Natural Science Foundation of China",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "31572647"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "31572647"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "royalsocietypublishing.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "R. Soc. open sci."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1098/rsos.160123",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       15
+      ]
+     ],
+     "date-time": "2016-06-15T16:25:28Z",
+     "timestamp": 1466007928000
+    },
+    "page": "160123",
+    "update-policy": "https://doi.org/10.1098/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+     "Enhanced antimicrobial peptide-induced activity in the mollusc Toll-2 family through evolution via tandem Toll/interleukin-1 receptor"
+    ],
+    "prefix": "10.1098",
+    "volume": "3",
+    "author": [
+     {
+      "given": "Jun",
+      "family": "Cao",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yihong",
+      "family": "Chen",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Min",
+      "family": "Jin",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Qian",
+      "family": "Ren",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "175",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "container-title": [
+     "Royal Society Open Science"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.160123",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://royalsocietypublishing.org/doi/full-xml/10.1098/rsos.160123",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.160123",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2022-07-01T19:23:47Z",
+     "timestamp": 1656703427000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://royalsocietypublishing.org/doi/10.1098/rsos.160123"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "references-count": 40,
+    "journal-issue": {
+     "issue": "6",
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1098/rsos.160123"
+    ],
+    "URL": "https://doi.org/10.1098/rsos.160123",
+    "relation": {},
+    "ISSN": [
+     "2054-5703"
+    ],
+    "issn-type": [
+     {
+      "type": "electronic",
+      "value": "2054-5703"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2016-02-22",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2016-05-12",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2016-06-01",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

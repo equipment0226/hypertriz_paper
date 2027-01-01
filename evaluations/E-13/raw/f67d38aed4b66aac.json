@@ -1,0 +1,321 @@
+{
+ "doi": "10.1016/j.ijheatmasstransfer.2016.02.055",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:55Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.ijheatmasstransfer.2016.02.055",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0017931015302969"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-06T19:00:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025091604132500000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-16T22:46:54Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-03-10T23:08:11Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-31T01:55:54Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:56Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       8
+      ]
+     ],
+     "date-time": "2026-01-08T05:56:44Z",
+     "timestamp": 1767851804842,
+     "version": "3.49.0"
+    },
+    "reference-count": 35,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2016-06-01T00:00:00Z",
+       "timestamp": 1464739200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2016-06-01T00:00:00Z",
+       "timestamp": 1464739200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100003621",
+      "name": "Ministry of Science, ICT and Future Planning",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003621",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003725",
+      "name": "National Research Foundation of Korea",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003725",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "International Journal of Heat and Mass Transfer"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.ijheatmasstransfer.2016.02.055",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       3,
+       10
+      ]
+     ],
+     "date-time": "2016-03-10T18:08:08Z",
+     "timestamp": 1457633288000
+    },
+    "page": "1102-1119",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 32,
+    "special_numbering": "C",
+    "title": [
+     "Thermo-dynamic irreversibility induced by natural convection in square enclosure with inner cylinder. Part-I: Effect of tilted angle of enclosure"
+    ],
+    "prefix": "10.1016",
+    "volume": "97",
+    "author": [
+     {
+      "given": "Gi Su",
+      "family": "Mun",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jeong Hoon",
+      "family": "Doo",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Man Yeong",
+      "family": "Ha",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "International Journal of Heat and Mass Transfer"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0017931015302969?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0017931015302969?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       16
+      ]
+     ],
+     "date-time": "2025-09-16T22:46:59Z",
+     "timestamp": 1758062819000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0017931015302969"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "references-count": 35,
+    "alternative-id": [
+     "S0017931015302969"
+    ],
+    "URL": "https://doi.org/10.1016/j.ijheatmasstransfer.2016.02.055",
+    "relation": {},
+    "ISSN": [
+     "0017-9310"
+    ],
+    "issn-type": [
+     {
+      "value": "0017-9310",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       6
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Thermo-dynamic irreversibility induced by natural convection in square enclosure with inner cylinder. Part-I: Effect of tilted angle of enclosure",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "International Journal of Heat and Mass Transfer",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.ijheatmasstransfer.2016.02.055",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2016 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

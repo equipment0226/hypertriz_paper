@@ -1,0 +1,512 @@
+{
+ "doi": "10.1371/journal.pone.0315674",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:45Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1371/journal.pone.0315674",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://dx.plos.org/10.1371/journal.pone.0315674"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-27T18:23:48Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "202412271023410000"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-27T18:23:48Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1371",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-27T18:23:48Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:46Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       19
+      ]
+     ],
+     "date-time": "2026-12-19T09:16:22Z",
+     "timestamp": 1797671782784,
+     "version": "4.11.3"
+    },
+    "reference-count": 42,
+    "publisher": "Public Library of Science (PLoS)",
+    "issue": "12",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         12,
+         27
+        ]
+       ],
+       "date-time": "2024-12-27T00:00:00Z",
+       "timestamp": 1735257600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "1942124"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "1942124"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000001",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2200410"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2200410"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000001",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100000006",
+      "name": "Office of Naval Research",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "N000142212181"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "N000142212181"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000006",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2229881"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2229881"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000001",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100000009",
+      "name": "Foundation for the National Institutes of Health",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "R01HL159805"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "R01HL159805"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000009",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "www.plosone.org"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "PLoS ONE"
+    ],
+    "DOI": "10.1371/journal.pone.0315674",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       27
+      ]
+     ],
+     "date-time": "2024-12-27T18:23:48Z",
+     "timestamp": 1735323828000
+    },
+    "page": "e0315674",
+    "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+     "A randomized controlled trial on anonymizing reviewers to each other in peer review discussions"
+    ],
+    "prefix": "10.1371",
+    "volume": "19",
+    "author": [
+     {
+      "given": "Charvi",
+      "family": "Rastogi",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiangchen",
+      "family": "Song",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zhijing",
+      "family": "Jin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ivan",
+      "family": "Stelmakh",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hal",
+      "family": "Daumé",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kun",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-5158-9677",
+      "authenticated-orcid": true,
+      "given": "Nihar B.",
+      "family": "Shah",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "340",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       27
+      ]
+     ]
+    },
+    "container-title": [
+     "PLOS ONE"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0315674",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       27
+      ]
+     ],
+     "date-time": "2024-12-27T18:24:02Z",
+     "timestamp": 1735323842000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0315674"
+     }
+    },
+    "subtitle": [],
+    "editor": [
+     {
+      "given": "Henry Hugh",
+      "family": "Bailey",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     }
+    ],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       27
+      ]
+     ]
+    },
+    "references-count": 42,
+    "journal-issue": {
+     "issue": "12",
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        27
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1371/journal.pone.0315674",
+    "relation": {
+     "has-part": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g004",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g005",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.g006",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.t001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.t002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.t003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.s001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.s002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.s003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.s004",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r003",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r004",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r005",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0315674.r006",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "1932-6203"
+    ],
+    "issn-type": [
+     {
+      "value": "1932-6203",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       27
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "doi": "10.1016/j.ijpvp.2016.03.004",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:13Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.ijpvp.2016.03.004",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0308016116301016"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-14T10:53:06Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20160709212330000"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-07-10T03:08:52Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-03-12T01:16:35Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:14Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       6
+      ]
+     ],
+     "date-time": "2026-03-06T14:28:40Z",
+     "timestamp": 1772807320781,
+     "version": "3.50.1"
+    },
+    "reference-count": 8,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         3,
+         1
+        ]
+       ],
+       "date-time": "2016-03-01T00:00:00Z",
+       "timestamp": 1456790400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "International Journal of Pressure Vessels and Piping"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.ijpvp.2016.03.004",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       3,
+       12
+      ]
+     ],
+     "date-time": "2016-03-12T01:16:35Z",
+     "timestamp": 1457745395000
+    },
+    "page": "61-68",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 7,
+    "special_numbering": "C",
+    "title": [
+     "The study of weld strength mismatch effect on limit loads of part surface and embedded flaws in plate"
+    ],
+    "prefix": "10.1016",
+    "volume": "139-140",
+    "author": [
+     {
+      "given": "Lei",
+      "family": "Zhu",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Xiao Ya",
+      "family": "Tao",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "International Journal of Pressure Vessels and Piping"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0308016116301016?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0308016116301016?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       14
+      ]
+     ],
+     "date-time": "2018-09-14T10:53:06Z",
+     "timestamp": 1536922386000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0308016116301016"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "references-count": 8,
+    "alternative-id": [
+     "S0308016116301016"
+    ],
+    "URL": "https://doi.org/10.1016/j.ijpvp.2016.03.004",
+    "relation": {},
+    "ISSN": [
+     "0308-0161"
+    ],
+    "issn-type": [
+     {
+      "value": "0308-0161",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       3
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "The study of weld strength mismatch effect on limit loads of part surface and embedded flaws in plate",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "International Journal of Pressure Vessels and Piping",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.ijpvp.2016.03.004",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

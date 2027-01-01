@@ -1,0 +1,289 @@
+{
+ "doi": "10.1016/j.seppur.2015.09.054",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:44Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.seppur.2015.09.054",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S138358661530229X"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-19T05:25:09Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20160903135002000"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-12T15:01:00Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-09-26T16:04:13Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:45Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ],
+     "date-time": "2026-04-29T06:55:05Z",
+     "timestamp": 1777445705518,
+     "version": "3.51.4"
+    },
+    "reference-count": 34,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         12,
+         1
+        ]
+       ],
+       "date-time": "2015-12-01T00:00:00Z",
+       "timestamp": 1448928000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100006961",
+      "name": "Caltech",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/100006961",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "Nanopac, Ltd of Suwon, Korea"
+     },
+     {
+      "name": "Nanopac"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Separation and Purification Technology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.seppur.2015.09.054",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       26
+      ]
+     ],
+     "date-time": "2015-09-26T16:04:13Z",
+     "timestamp": 1443283453000
+    },
+    "page": "915-921",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 17,
+    "special_numbering": "P3",
+    "title": [
+     "Photocatalytic hydrogen production with visible light using nanocomposites of CdS and Ni on niobium oxide"
+    ],
+    "prefix": "10.1016",
+    "volume": "156",
+    "author": [
+     {
+      "given": "William C.",
+      "family": "Balcerski",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Su Young",
+      "family": "Ryu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Michael R.",
+      "family": "Hoffmann",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Separation and Purification Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S138358661530229X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S138358661530229X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       19
+      ]
+     ],
+     "date-time": "2018-09-19T05:25:09Z",
+     "timestamp": 1537334709000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S138358661530229X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "references-count": 34,
+    "alternative-id": [
+     "S138358661530229X"
+    ],
+    "URL": "https://doi.org/10.1016/j.seppur.2015.09.054",
+    "relation": {},
+    "ISSN": [
+     "1383-5866"
+    ],
+    "issn-type": [
+     {
+      "value": "1383-5866",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Photocatalytic hydrogen production with visible light using nanocomposites of CdS and Ni on niobium oxide",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Separation and Purification Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.seppur.2015.09.054",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

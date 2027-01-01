@@ -1,0 +1,271 @@
+{
+ "doi": "10.1061/(asce)st.1943-541x.0000754",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:28Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1061/(asce)st.1943-541x.0000754",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000754"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-06-10T18:05:49Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2022061008334000360"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-06-10T18:05:49Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1061",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2013-10-15T17:40:44Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:28Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       28
+      ]
+     ],
+     "date-time": "2026-10-28T12:27:35Z",
+     "timestamp": 1793190455125,
+     "version": "4.5.0"
+    },
+    "reference-count": 18,
+    "publisher": "American Society of Civil Engineers (ASCE)",
+    "issue": "11",
+    "content-domain": {
+     "domain": [
+      "ascelibrary.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "J. Struct. Eng."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1061/(asce)st.1943-541x.0000754",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2012,
+       10,
+       13
+      ]
+     ],
+     "date-time": "2012-10-13T20:33:35Z",
+     "timestamp": 1350160415000
+    },
+    "page": "2010-2018",
+    "update-policy": "https://doi.org/10.1061/do.news.20190416.0001",
+    "source": "Crossref",
+    "is-referenced-by-count": 64,
+    "title": [
+     "Full-Scale Shaking-Table Tests of XLam Panel Systems and Numerical Verification: Specimen 1"
+    ],
+    "prefix": "10.1061",
+    "volume": "139",
+    "author": [
+     {
+      "given": "Viktor",
+      "family": "Hristovski",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bruno",
+      "family": "Dujic",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marta",
+      "family": "Stojmanovska",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Violeta",
+      "family": "Mircevska",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "30",
+    "container-title": [
+     "Journal of Structural Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://ascelibrary.org/doi/pdf/10.1061/%28ASCE%29ST.1943-541X.0000754",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       10
+      ]
+     ],
+     "date-time": "2022-06-10T18:05:49Z",
+     "timestamp": 1654884349000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://ascelibrary.org/doi/10.1061/%28ASCE%29ST.1943-541X.0000754"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "references-count": 18,
+    "journal-issue": {
+     "issue": "11",
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        11
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1061/(ASCE)ST.1943-541X.0000754"
+    ],
+    "URL": "https://doi.org/10.1061/(asce)st.1943-541x.0000754",
+    "relation": {},
+    "ISSN": [
+     "0733-9445",
+     "1943-541X"
+    ],
+    "issn-type": [
+     {
+      "value": "0733-9445",
+      "type": "print"
+     },
+     {
+      "value": "1943-541X",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2011-09-26",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2012-10-11",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2012-10-13",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

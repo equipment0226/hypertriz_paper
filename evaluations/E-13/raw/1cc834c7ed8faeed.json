@@ -1,0 +1,467 @@
+{
+ "doi": "10.1016/j.compstruct.2015.08.113",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:48Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.compstruct.2015.08.113",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0263822315008090"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-25T10:00:32Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180625075212000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-25T10:00:32Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-09-04T02:11:22Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:49Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       17
+      ]
+     ],
+     "date-time": "2026-04-17T07:19:57Z",
+     "timestamp": 1776410397913,
+     "version": "3.51.2"
+    },
+    "reference-count": 34,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         12,
+         1
+        ]
+       ],
+       "date-time": "2015-12-01T00:00:00Z",
+       "timestamp": 1448928000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11090330"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11090330"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11090331"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11090331"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11102003"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11102003"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11472038"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11472038"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012166",
+      "name": "National Basic Research Program of China",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "2010CB832701"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2010CB832701"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100012166",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012166",
+      "name": "National Basic Research Program of China",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "2011CB610303"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2011CB610303"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100012166",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "name": "Foundation of the Author of National Excellent Doctoral Dissertation of China",
+      "award": [
+       "201029"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "201029"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Composite Structures"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.compstruct.2015.08.113",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       3
+      ]
+     ],
+     "date-time": "2015-09-03T22:11:22Z",
+     "timestamp": 1441318282000
+    },
+    "page": "680-688",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 58,
+    "special_numbering": "C",
+    "title": [
+     "Load distribution in threads of porous metal–ceramic functionally graded composite joints subjected to thermomechanical loading"
+    ],
+    "prefix": "10.1016",
+    "volume": "134",
+    "author": [
+     {
+      "given": "Wenbin",
+      "family": "Zhou",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Rubing",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Shigang",
+      "family": "Ai",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Rujie",
+      "family": "He",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Yongmao",
+      "family": "Pei",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Daining",
+      "family": "Fang",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Composite Structures"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0263822315008090?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0263822315008090?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2020,
+       5,
+       15
+      ]
+     ],
+     "date-time": "2020-05-15T16:21:02Z",
+     "timestamp": 1589559662000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0263822315008090"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "references-count": 34,
+    "alternative-id": [
+     "S0263822315008090"
+    ],
+    "URL": "https://doi.org/10.1016/j.compstruct.2015.08.113",
+    "relation": {
+     "has-preprint": [
+      {
+       "id-type": "doi",
+       "id": "10.31224/osf.io/zty6j",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.31224/osf.io/t8jc4",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.31224/osf.io/j6vyg",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "0263-8223"
+    ],
+    "issn-type": [
+     {
+      "value": "0263-8223",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       12
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Load distribution in threads of porous metal–ceramic functionally graded composite joints subjected to thermomechanical loading",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Composite Structures",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.compstruct.2015.08.113",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

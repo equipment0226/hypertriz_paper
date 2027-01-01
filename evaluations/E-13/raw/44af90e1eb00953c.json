@@ -1,0 +1,28 @@
+{
+ "doi": "10.1016/j.ijpe.2020.107706",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:47:08Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1016/j.ijpe.2020.107706"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:47:09Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:47:10Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

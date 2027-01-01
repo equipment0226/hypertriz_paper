@@ -1,0 +1,401 @@
+{
+ "doi": "10.1007/s43621-025-01324-4",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:20Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s43621-025-01324-4",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s43621-025-01324-4"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-05-28T00:54:40Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20250528005429679"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-05-28T00:54:40Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2025-05-28T00:54:40Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:21Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       27
+      ]
+     ],
+     "date-time": "2026-06-27T21:56:19Z",
+     "timestamp": 1782597379633,
+     "version": "3.54.5"
+    },
+    "reference-count": 55,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         5,
+         28
+        ]
+       ],
+       "date-time": "2025-05-28T00:00:00Z",
+       "timestamp": 1748390400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         5,
+         28
+        ]
+       ],
+       "date-time": "2025-05-28T00:00:00Z",
+       "timestamp": 1748390400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Center for Management Development, Universitas Islam Indonesia"
+     },
+     {
+      "name": "Research Management Innovation Center (RMIC), Universiti Sains Islam Malaysia, Malaysia"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Discov Sustain"
+    ],
+    "DOI": "10.1007/s43621-025-01324-4",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       28
+      ]
+     ],
+     "date-time": "2025-05-28T00:54:40Z",
+     "timestamp": 1748393680000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Mapping the journey path for sustainable innovation: how a start-up pursues growth through leveraging dynamic capabilities"
+    ],
+    "prefix": "10.1007",
+    "volume": "6",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-4607-1595",
+      "authenticated-orcid": false,
+      "given": "Anjar",
+      "family": "Priyono",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6705-858X",
+      "authenticated-orcid": false,
+      "given": "Siti Nurulhuda binti",
+      "family": "Nordin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-8649-2875",
+      "authenticated-orcid": false,
+      "given": "Tri Lestari Wahyuning",
+      "family": "Utami",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0342-5069",
+      "authenticated-orcid": false,
+      "given": "Norasikin Hj",
+      "family": "Salikin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-6572-8495",
+      "authenticated-orcid": false,
+      "given": "Mahdhir",
+      "family": "Abdullah",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-2772-6106",
+      "authenticated-orcid": false,
+      "given": "Sumaiyah Abd",
+      "family": "Aziz",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       28
+      ]
+     ]
+    },
+    "container-title": [
+     "Discover Sustainability"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s43621-025-01324-4.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s43621-025-01324-4/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s43621-025-01324-4.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       28
+      ]
+     ],
+     "date-time": "2025-05-28T00:54:43Z",
+     "timestamp": 1748393683000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s43621-025-01324-4"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       28
+      ]
+     ]
+    },
+    "references-count": 55,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "1324"
+    ],
+    "URL": "https://doi.org/10.1007/s43621-025-01324-4",
+    "relation": {},
+    "ISSN": [
+     "2662-9984"
+    ],
+    "issn-type": [
+     {
+      "value": "2662-9984",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       28
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "3 October 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "16 May 2025",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "28 May 2025",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Ethics approval and consent to participate"
+      }
+     },
+     {
+      "value": "Informed consent was obtained from all participants.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Informed consent"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Consent for publication"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 5,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "467"
+   }
+  }
+ }
+}

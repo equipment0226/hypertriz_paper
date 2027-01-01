@@ -1,0 +1,317 @@
+{
+ "doi": "10.1038/nrd.2015.37",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:00Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1038/nrd.2015.37",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.nature.com/articles/nrd.2015.37"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-05-19T03:34:31Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20200317200546442"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-03-17T19:12:34Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1038",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2023-05-19T03:34:31Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:02Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2026-12-30T17:19:58Z",
+     "timestamp": 1798651198183,
+     "version": "4.11.3"
+    },
+    "reference-count": 298,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "5",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         2,
+         12
+        ]
+       ],
+       "date-time": "2016-02-12T00:00:00Z",
+       "timestamp": 1455235200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nat Rev Drug Discov"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1038/nrd.2015.37",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       2,
+       12
+      ]
+     ],
+     "date-time": "2016-02-12T11:27:30Z",
+     "timestamp": 1455276450000
+    },
+    "page": "327-347",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1425,
+    "title": [
+     "Coronaviruses — drug discovery and therapeutic options"
+    ],
+    "prefix": "10.1038",
+    "volume": "15",
+    "author": [
+     {
+      "given": "Alimuddin",
+      "family": "Zumla",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jasper F. W.",
+      "family": "Chan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Esam I.",
+      "family": "Azhar",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David S. C.",
+      "family": "Hui",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kwok-Yung",
+      "family": "Yuen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       2,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "Nature Reviews Drug Discovery"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://www.nature.com/articles/nrd.2015.37.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://www.nature.com/articles/nrd.2015.37",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://www.nature.com/articles/nrd.2015.37.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       18
+      ]
+     ],
+     "date-time": "2023-05-18T23:34:30Z",
+     "timestamp": 1684452870000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/nrd.2015.37"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       2,
+       12
+      ]
+     ]
+    },
+    "references-count": 298,
+    "journal-issue": {
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        5
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "BFnrd201537"
+    ],
+    "URL": "https://doi.org/10.1038/nrd.2015.37",
+    "relation": {},
+    "ISSN": [
+     "1474-1776",
+     "1474-1784"
+    ],
+    "issn-type": [
+     {
+      "value": "1474-1776",
+      "type": "print"
+     },
+     {
+      "value": "1474-1784",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       2,
+       12
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "12 February 2016",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "J. F.-W. C. has received travel grants from Pfizer Corporation Hong Kong and Astellas Pharma Hong Kong Corporation Limited. The funding sources had no role in study design, data collection, analysis or interpretation or writing of the report. The corresponding author had full access to all the data in the study and had final responsibility for the decision to submit for publication.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     },
+     {
+      "value": "This content has been made available to all.",
+      "name": "free",
+      "label": "Free to read"
+     }
+    ]
+   }
+  }
+ }
+}

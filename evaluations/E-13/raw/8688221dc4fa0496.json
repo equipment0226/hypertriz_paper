@@ -1,0 +1,462 @@
+{
+ "doi": "10.1038/s41467-019-13282-3",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:14Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1038/s41467-019-13282-3",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.nature.com/articles/s41467-019-13282-3"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-12-17T02:05:58Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20221217025450080"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-12-17T02:05:58Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1038",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-12-02T06:29:02Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:15Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       25
+      ]
+     ],
+     "date-time": "2026-02-25T06:34:46Z",
+     "timestamp": 1772001286799,
+     "version": "3.50.1"
+    },
+    "reference-count": 58,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         20
+        ]
+       ],
+       "date-time": "2019-11-20T00:00:00Z",
+       "timestamp": 1574208000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         11,
+         20
+        ]
+       ],
+       "date-time": "2019-11-20T00:00:00Z",
+       "timestamp": 1574208000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "35571115"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "35571115"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "31930052"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "31930052"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "31421003"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "31421003"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "31671168"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "31671168"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "31930053"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "31930053"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nat Commun"
+    ],
+    "DOI": "10.1038/s41467-019-13282-3",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       20
+      ]
+     ],
+     "date-time": "2019-11-20T11:04:02Z",
+     "timestamp": 1574247842000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 36,
+    "title": [
+     "Competing rhythmic neural representations of orientations during concurrent attention to multiple orientation features"
+    ],
+    "prefix": "10.1038",
+    "volume": "10",
+    "author": [
+     {
+      "given": "Ce",
+      "family": "Mo",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Junshi",
+      "family": "Lu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Bichan",
+      "family": "Wu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jianrong",
+      "family": "Jia",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-8349-9796",
+      "authenticated-orcid": false,
+      "given": "Huan",
+      "family": "Luo",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7718-2354",
+      "authenticated-orcid": false,
+      "given": "Fang",
+      "family": "Fang",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       20
+      ]
+     ]
+    },
+    "container-title": [
+     "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/s41467-019-13282-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41467-019-13282-3",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/s41467-019-13282-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2022-12-17T02:06:00Z",
+     "timestamp": 1671242760000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/s41467-019-13282-3"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       20
+      ]
+     ]
+    },
+    "references-count": 58,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "13282"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-019-13282-3",
+    "relation": {},
+    "ISSN": [
+     "2041-1723"
+    ],
+    "issn-type": [
+     {
+      "value": "2041-1723",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       20
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "9 May 2019",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "30 October 2019",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "20 November 2019",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "5264"
+   }
+  }
+ }
+}

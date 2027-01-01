@@ -1,0 +1,245 @@
+{
+ "doi": "10.1029/2004wr003822",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:54:46Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1029/2004wr003822",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2004WR003822"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-10-12T11:11:20Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023101016511000948"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-10-12T11:11:20Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1029",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-21T22:28:03Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:54:47Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       3
+      ]
+     ],
+     "date-time": "2026-10-03T08:36:20Z",
+     "timestamp": 1791016580253,
+     "version": "4.1.0"
+    },
+    "reference-count": 45,
+    "publisher": "American Geophysical Union (AGU)",
+    "issue": "8",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2005,
+         8,
+         17
+        ]
+       ],
+       "date-time": "2005-08-17T00:00:00Z",
+       "timestamp": 1124236800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 16,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Water Resources Research"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2005,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1029/2004wr003822",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2005,
+       8,
+       16
+      ]
+     ],
+     "date-time": "2005-08-16T20:33:08Z",
+     "timestamp": 1124224388000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 36,
+    "title": [
+     "Non‐power‐law‐scale properties of rainfall in space and time"
+    ],
+    "prefix": "10.1029",
+    "volume": "41",
+    "author": [
+     {
+      "given": "Marco",
+      "family": "Marani",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "13",
+    "published-online": {
+     "date-parts": [
+      [
+       2005,
+       8,
+       17
+      ]
+     ]
+    },
+    "container-title": [
+     "Water Resources Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F2004WR003822",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F2004WR003822",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2004WR003822",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       12
+      ]
+     ],
+     "date-time": "2023-10-12T11:11:22Z",
+     "timestamp": 1697109082000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2004WR003822"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2005,
+       8
+      ]
+     ]
+    },
+    "references-count": 45,
+    "journal-issue": {
+     "issue": "8",
+     "published-print": {
+      "date-parts": [
+       [
+        2005,
+        8
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1029/2004WR003822"
+    ],
+    "URL": "https://doi.org/10.1029/2004wr003822",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+     "0043-1397",
+     "1944-7973"
+    ],
+    "issn-type": [
+     {
+      "value": "0043-1397",
+      "type": "print"
+     },
+     {
+      "value": "1944-7973",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       8
+      ]
+     ]
+    },
+    "article-number": "2004WR003822"
+   }
+  }
+ }
+}

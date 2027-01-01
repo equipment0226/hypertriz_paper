@@ -1,0 +1,215 @@
+{
+ "doi": "10.3386/w16658",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:30Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3386/w16658",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://www.nber.org/papers/w16658.pdf"
+     },
+     "ttl": 86400,
+     "timestamp": "2013-11-17T02:55:41Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20261019112912"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-10-19T11:30:29Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3386",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2013-11-17T02:55:41Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:31Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "institution": [
+     {
+      "name": "National Bureau of Economic Research",
+      "acronym": [
+       "NBER"
+      ],
+      "place": [
+       "Cambridge, MA"
+      ]
+     }
+    ],
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       19
+      ]
+     ],
+     "date-time": "2026-10-19T11:49:54Z",
+     "timestamp": 1792410594493,
+     "version": "4.4.0"
+    },
+    "publisher-location": "Cambridge, MA",
+    "reference-count": 0,
+    "publisher": "National Bureau of Economic Research",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "DOI": "10.3386/w16658",
+    "type": "report",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       1,
+       8
+      ]
+     ],
+     "date-time": "2011-01-08T22:04:34Z",
+     "timestamp": 1294524274000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 51,
+    "title": [
+     "Does Management Matter? Evidence from India"
+    ],
+    "prefix": "10.3386",
+    "author": [
+     {
+      "given": "Nicholas",
+      "family": "Bloom",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Benn",
+      "family": "Eifert",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Aprajit",
+      "family": "Mahajan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David",
+      "family": "McKenzie",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "John",
+      "family": "Roberts",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1960",
+    "published-online": {
+     "date-parts": [
+      [
+       2011,
+       1
+      ]
+     ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       19
+      ]
+     ],
+     "date-time": "2026-10-19T11:30:29Z",
+     "timestamp": 1792409429000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://www.nber.org/papers/w16658.pdf"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       1
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.3386/w16658",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       1
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

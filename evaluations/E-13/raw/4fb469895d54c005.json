@@ -1,0 +1,284 @@
+{
+ "doi": "10.1016/0014-3057(94)90160-0",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:36Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/0014-3057(94)90160-0",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/0014305794901600"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-20T08:50:18Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025090507513800000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-05T14:02:15Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-20T08:50:18Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-05T14:02:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:37Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       28
+      ]
+     ],
+     "date-time": "2026-09-28T16:26:06Z",
+     "timestamp": 1790612766202,
+     "version": "4.1.0"
+    },
+    "reference-count": 25,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         1994,
+         2,
+         1
+        ]
+       ],
+       "date-time": "1994-02-01T00:00:00Z",
+       "timestamp": 760060800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         1994,
+         2,
+         1
+        ]
+       ],
+       "date-time": "1994-02-01T00:00:00Z",
+       "timestamp": 760060800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "European Polymer Journal"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1994,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1016/0014-3057(94)90160-0",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2003,
+       6,
+       20
+      ]
+     ],
+     "date-time": "2003-06-20T18:47:46Z",
+     "timestamp": 1056134866000
+    },
+    "page": "197-204",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 37,
+    "title": [
+     "Thermo-oxidation of lactam-based polyamides with carboxylic end-groups. Decomposition of 6-hydroperoxy-6-hexanelactam in the presence of carboxylic acids"
+    ],
+    "prefix": "10.1016",
+    "volume": "30",
+    "author": [
+     {
+      "given": "B.",
+      "family": "Lánská",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "European Polymer Journal"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:0014305794901600?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:0014305794901600?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       5
+      ]
+     ],
+     "date-time": "2025-09-05T14:02:18Z",
+     "timestamp": 1757080938000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/0014305794901600"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1994,
+       2
+      ]
+     ]
+    },
+    "references-count": 25,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1994,
+        2
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "0014305794901600"
+    ],
+    "URL": "https://doi.org/10.1016/0014-3057(94)90160-0",
+    "relation": {},
+    "ISSN": [
+     "0014-3057"
+    ],
+    "issn-type": [
+     {
+      "value": "0014-3057",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1994,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Thermo-oxidation of lactam-based polyamides with carboxylic end-groups. Decomposition of 6-hydroperoxy-6-hexanelactam in the presence of carboxylic acids",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "European Polymer Journal",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/0014-3057(94)90160-0",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "converted-article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 1994 Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

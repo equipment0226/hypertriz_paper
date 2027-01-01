@@ -1,0 +1,274 @@
+{
+ "doi": "10.1016/j.marpol.2017.06.020",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:39Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.marpol.2017.06.020",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0308597X17300520"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-08-30T07:30:03Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20190131072932000"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-01-31T07:41:13Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-07-13T08:17:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:40Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       8
+      ]
+     ],
+     "date-time": "2026-11-08T13:50:11Z",
+     "timestamp": 1794145811167,
+     "version": "4.8.0"
+    },
+    "reference-count": 102,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         7,
+         1
+        ]
+       ],
+       "date-time": "2018-07-01T00:00:00Z",
+       "timestamp": 1530403200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         6,
+         26
+        ]
+       ],
+       "date-time": "2017-06-26T00:00:00Z",
+       "timestamp": 1498435200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Marine Policy"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       7
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.marpol.2017.06.020",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       7,
+       13
+      ]
+     ],
+     "date-time": "2017-07-13T08:17:14Z",
+     "timestamp": 1499933834000
+    },
+    "page": "214-222",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 139,
+    "special_numbering": "C",
+    "title": [
+     "Connecting SDG 14 with the other Sustainable Development Goals through marine spatial planning"
+    ],
+    "prefix": "10.1016",
+    "volume": "93",
+    "author": [
+     {
+      "given": "Mara",
+      "family": "Ntona",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Elisa",
+      "family": "Morgera",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Marine Policy"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0308597X17300520?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0308597X17300520?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       30
+      ]
+     ],
+     "date-time": "2022-07-30T22:24:54Z",
+     "timestamp": 1659219894000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0308597X17300520"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       7
+      ]
+     ]
+    },
+    "references-count": 102,
+    "alternative-id": [
+     "S0308597X17300520"
+    ],
+    "URL": "https://doi.org/10.1016/j.marpol.2017.06.020",
+    "relation": {},
+    "ISSN": [
+     "0308-597X"
+    ],
+    "issn-type": [
+     {
+      "value": "0308-597X",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       7
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Connecting SDG 14 with the other Sustainable Development Goals through marine spatial planning",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Marine Policy",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.marpol.2017.06.020",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 The Authors. Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

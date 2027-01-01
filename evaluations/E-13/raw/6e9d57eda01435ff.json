@@ -1,0 +1,229 @@
+{
+ "doi": "10.2514/3.8284",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:01Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.2514/3.8284",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://arc.aiaa.org/doi/10.2514/3.8284"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-18T14:01:26Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2021020907323300622"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-02-11T11:13:51Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.2514",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-10-20T04:42:50Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:02Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T05:50:55Z",
+     "timestamp": 1798696255613,
+     "version": "4.11.3"
+    },
+    "reference-count": 17,
+    "publisher": "American Institute of Aeronautics and Astronautics (AIAA)",
+    "issue": "11",
+    "content-domain": {
+     "domain": [
+      "arc.aiaa.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "AIAA Journal"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1983,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.2514/3.8284",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2008,
+       6,
+       6
+      ]
+     ],
+     "date-time": "2008-06-06T12:56:35Z",
+     "timestamp": 1212756995000
+    },
+    "page": "1525-1532",
+    "update-policy": "https://doi.org/10.2514/aiaa_crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3766,
+    "title": [
+     "Numerical study of the turbulent flow past an airfoil with trailing edge separation"
+    ],
+    "prefix": "10.2514",
+    "volume": "21",
+    "author": [
+     {
+      "given": "C. M.",
+      "family": "Rhie",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "W. L.",
+      "family": "Chow",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1387",
+    "container-title": [
+     "AIAA Journal"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://arc.aiaa.org/doi/pdf/10.2514/3.8284",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       11
+      ]
+     ],
+     "date-time": "2021-02-11T06:14:06Z",
+     "timestamp": 1613024046000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://arc.aiaa.org/doi/10.2514/3.8284"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1983,
+       11
+      ]
+     ]
+    },
+    "references-count": 17,
+    "journal-issue": {
+     "issue": "11",
+     "published-print": {
+      "date-parts": [
+       [
+        1983,
+        11
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.2514/3.8284"
+    ],
+    "URL": "https://doi.org/10.2514/3.8284",
+    "relation": {},
+    "ISSN": [
+     "0001-1452",
+     "1533-385X"
+    ],
+    "issn-type": [
+     {
+      "value": "0001-1452",
+      "type": "print"
+     },
+     {
+      "value": "1533-385X",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1983,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2012-05-17",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "doi": "10.1016/j.indcrop.2020.112341",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:16Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.indcrop.2020.112341",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0926669020302570"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-05-29T04:44:37Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101309153100000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-15T00:08:10Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-05-29T04:44:37Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-05-29T04:44:37Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:17Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       4
+      ]
+     ],
+     "date-time": "2026-12-04T21:57:23Z",
+     "timestamp": 1796421443695,
+     "version": "4.11.3"
+    },
+    "reference-count": 62,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         5,
+         29
+        ]
+       ],
+       "date-time": "2021-05-29T00:00:00Z",
+       "timestamp": 1622246400000
+      },
+      "content-version": "am",
+      "delay-in-days": 240,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100002476",
+      "name": "Bridgestone Americas",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/100002476",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Industrial Crops and Products"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.indcrop.2020.112341",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       5,
+       29
+      ]
+     ],
+     "date-time": "2020-05-29T00:44:32Z",
+     "timestamp": 1590713072000
+    },
+    "page": "112341",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "special_numbering": "C",
+    "title": [
+     "Downregulation of an allene oxide synthase gene improves photosynthetic rate and alters phytohormone homeostasis in field-grown guayule"
+    ],
+    "prefix": "10.1016",
+    "volume": "153",
+    "author": [
+     {
+      "given": "Dante F.",
+      "family": "Placido",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David A.",
+      "family": "Dierig",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Von Mark V.",
+      "family": "Cruz",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Grisel",
+      "family": "Ponciano",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Chen",
+      "family": "Dong",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Niu",
+      "family": "Dong",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Trinh",
+      "family": "Huynh",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tina",
+      "family": "Williams",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Rebecca E.",
+      "family": "Cahoon",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Gerard W.",
+      "family": "Wall",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-0894-6362",
+      "authenticated-orcid": false,
+      "given": "Delilah F.",
+      "family": "Wood",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-3485-9417",
+      "authenticated-orcid": false,
+      "given": "Colleen",
+      "family": "McMahan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Industrial Crops and Products"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0926669020302570?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0926669020302570?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2025-10-15T00:08:17Z",
+     "timestamp": 1760486897000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0926669020302570"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "references-count": 62,
+    "alternative-id": [
+     "S0926669020302570"
+    ],
+    "URL": "https://doi.org/10.1016/j.indcrop.2020.112341",
+    "relation": {},
+    "ISSN": [
+     "0926-6690"
+    ],
+    "issn-type": [
+     {
+      "value": "0926-6690",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Downregulation of an allene oxide synthase gene improves photosynthetic rate and alters phytohormone homeostasis in field-grown guayule",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Industrial Crops and Products",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.indcrop.2020.112341",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "112341"
+   }
+  }
+ }
+}

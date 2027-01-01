@@ -1,0 +1,28 @@
+{
+ "doi": "10.1016/j.colsurfa.2017.08.045",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:45:23Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1016/j.colsurfa.2017.08.045"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:45:24Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:45:30Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

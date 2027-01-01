@@ -1,0 +1,380 @@
+{
+ "doi": "10.1007/s00170-024-13184-9",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:16Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s00170-024-13184-9",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s00170-024-13184-9"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-02-09T03:02:19Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20250208042016702"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-02-08T04:21:27Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-02-09T03:02:19Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:17Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T15:34:57Z",
+     "timestamp": 1795620897170,
+     "version": "4.11.2"
+    },
+    "reference-count": 51,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "9",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         2,
+         9
+        ]
+       ],
+       "date-time": "2024-02-09T00:00:00Z",
+       "timestamp": 1707436800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         2,
+         9
+        ]
+       ],
+       "date-time": "2024-02-09T00:00:00Z",
+       "timestamp": 1707436800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100008814",
+      "name": "Universidade do Minho",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100008814",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Int J Adv Manuf Technol"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2025,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1007/s00170-024-13184-9",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       8
+      ]
+     ],
+     "date-time": "2024-02-08T22:02:05Z",
+     "timestamp": 1707429725000
+    },
+    "page": "3883-3897",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 22,
+    "title": [
+     "Quality costs and Industry 4.0: inspection strategy modelling and reviewing"
+    ],
+    "prefix": "10.1007",
+    "volume": "136",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-1111-9499",
+      "authenticated-orcid": false,
+      "given": "Angélica Muffato",
+      "family": "Reis",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6602-4185",
+      "authenticated-orcid": false,
+      "given": "Alaíze",
+      "family": "Dall-Orsoletta",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-2912-0658",
+      "authenticated-orcid": false,
+      "given": "Eusébio",
+      "family": "Nunes",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4772-4404",
+      "authenticated-orcid": false,
+      "given": "Lino",
+      "family": "Costa",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-3631-6440",
+      "authenticated-orcid": false,
+      "given": "Sérgio",
+      "family": "Sousa",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "The International Journal of Advanced Manufacturing Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s00170-024-13184-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s00170-024-13184-9/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s00170-024-13184-9.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       7
+      ]
+     ],
+     "date-time": "2025-02-07T23:21:39Z",
+     "timestamp": 1738970499000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s00170-024-13184-9"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       9
+      ]
+     ]
+    },
+    "references-count": 51,
+    "journal-issue": {
+     "issue": "9",
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        2
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "13184"
+    ],
+    "URL": "https://doi.org/10.1007/s00170-024-13184-9",
+    "relation": {},
+    "ISSN": [
+     "0268-3768",
+     "1433-3015"
+    ],
+    "issn-type": [
+     {
+      "value": "0268-3768",
+      "type": "print"
+     },
+     {
+      "value": "1433-3015",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       9
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "31 January 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "1 February 2024",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "9 February 2024",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Conflict of interest"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

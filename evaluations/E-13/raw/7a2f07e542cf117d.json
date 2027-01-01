@@ -1,0 +1,324 @@
+{
+ "doi": "10.1016/j.actamat.2018.11.045",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:00Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.actamat.2018.11.045",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1359645418309212"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-11-27T10:30:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102305254100000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-23T14:17:21Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-11-27T10:30:14Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-04T18:32:45Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:01Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       2
+      ]
+     ],
+     "date-time": "2026-04-02T21:58:25Z",
+     "timestamp": 1775167105449,
+     "version": "3.50.1"
+    },
+    "reference-count": 42,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Helmholtz Programme Science and Technology of Nanosystems (STN)"
+     },
+     {
+      "DOI": "10.13039/501100001659",
+      "name": "Deutsche Forschungsgemeinschaft",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "PA 2023/2"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "PA 2023/2"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001659",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Acta Materialia"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.actamat.2018.11.045",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       11,
+       27
+      ]
+     ],
+     "date-time": "2018-11-27T05:30:13Z",
+     "timestamp": 1543296613000
+    },
+    "page": "577-586",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 18,
+    "special_numbering": "C",
+    "title": [
+     "Glass formation by severe plastic deformation of crystalline Cu|Zr nano-layers"
+    ],
+    "prefix": "10.1016",
+    "volume": "165",
+    "author": [
+     {
+      "given": "Suzhi",
+      "family": "Li",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-8351-7336",
+      "authenticated-orcid": false,
+      "given": "Lars",
+      "family": "Pastewka",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Peter",
+      "family": "Gumbsch",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Acta Materialia"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359645418309212?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359645418309212?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2025-10-23T14:17:25Z",
+     "timestamp": 1761229045000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359645418309212"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    },
+    "references-count": 42,
+    "alternative-id": [
+     "S1359645418309212"
+    ],
+    "URL": "https://doi.org/10.1016/j.actamat.2018.11.045",
+    "relation": {},
+    "ISSN": [
+     "1359-6454"
+    ],
+    "issn-type": [
+     {
+      "value": "1359-6454",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Glass formation by severe plastic deformation of crystalline Cu|Zr nano-layers",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Acta Materialia",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.actamat.2018.11.045",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

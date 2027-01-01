@@ -1,0 +1,254 @@
+{
+ "doi": "10.1016/0892-6875(93)90019-j",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:43:47Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/0892-6875(93)90019-j",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/089268759390019J"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-25T07:51:05Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20110807090000000"
+     },
+     "ttl": 86400,
+     "timestamp": "2012-02-09T05:59:06Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-25T07:51:05Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:43:48Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2025-11-06T05:50:38Z",
+     "timestamp": 1762408238003
+    },
+    "reference-count": 8,
+    "publisher": "Elsevier BV",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         1993,
+         4,
+         1
+        ]
+       ],
+       "date-time": "1993-04-01T00:00:00Z",
+       "timestamp": 733622400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Minerals Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1993,
+       4
+      ]
+     ]
+    },
+    "DOI": "10.1016/0892-6875(93)90019-j",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2003,
+       3,
+       15
+      ]
+     ],
+     "date-time": "2003-03-15T06:41:30Z",
+     "timestamp": 1047710490000
+    },
+    "page": "405-413",
+    "source": "Crossref",
+    "is-referenced-by-count": 21,
+    "title": [
+     "Fluoride aided potassium extraction from glauconitic sandstone for liquid fertilizer"
+    ],
+    "prefix": "10.1016",
+    "volume": "6",
+    "author": [
+     {
+      "given": "B.R.",
+      "family": "Rao",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "L.S.",
+      "family": "Rao",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.K.",
+      "family": "Mazumdar",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "T.C.",
+      "family": "Rao",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Minerals Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:089268759390019J?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:089268759390019J?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       25
+      ]
+     ],
+     "date-time": "2019-03-25T07:51:05Z",
+     "timestamp": 1553500265000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/089268759390019J"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1993,
+       4
+      ]
+     ]
+    },
+    "references-count": 8,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        1993,
+        4
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "089268759390019J"
+    ],
+    "URL": "https://doi.org/10.1016/0892-6875(93)90019-j",
+    "relation": {},
+    "ISSN": [
+     "0892-6875"
+    ],
+    "issn-type": [
+     {
+      "value": "0892-6875",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1993,
+       4
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "doi": "10.1016/j.cej.2020.126341",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:12Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.cej.2020.126341",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1385894720324694"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-21T07:42:22Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102314475100000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-24T18:58:34Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-21T07:42:22Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-21T07:42:22Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:13Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2026-12-30T11:29:04Z",
+     "timestamp": 1798630144677,
+     "version": "4.11.3"
+    },
+    "reference-count": 36,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2021-01-01T00:00:00Z",
+       "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2021-01-01T00:00:00Z",
+       "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003995",
+      "name": "Natural Science Foundation of Anhui Province",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003995",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Chemical Engineering Journal"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.cej.2020.126341",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       7,
+       21
+      ]
+     ],
+     "date-time": "2020-07-21T03:42:22Z",
+     "timestamp": 1595302942000
+    },
+    "page": "126341",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 45,
+    "special_numbering": "C",
+    "title": [
+     "Mechanically tough, healable hydrogels synergistically reinforced by UV-responsive crosslinker and metal coordination interaction for wound healing application"
+    ],
+    "prefix": "10.1016",
+    "volume": "403",
+    "author": [
+     {
+      "given": "Hong",
+      "family": "Chen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Can",
+      "family": "Peng",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lei",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaoxia",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mei",
+      "family": "Yang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Huanhuan",
+      "family": "Liu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Haili",
+      "family": "Qin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Weidong",
+      "family": "Chen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Chemical Engineering Journal"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1385894720324694?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1385894720324694?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2025-10-24T18:58:39Z",
+     "timestamp": 1761332319000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1385894720324694"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "references-count": 36,
+    "alternative-id": [
+     "S1385894720324694"
+    ],
+    "URL": "https://doi.org/10.1016/j.cej.2020.126341",
+    "relation": {},
+    "ISSN": [
+     "1385-8947"
+    ],
+    "issn-type": [
+     {
+      "value": "1385-8947",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Mechanically tough, healable hydrogels synergistically reinforced by UV-responsive crosslinker and metal coordination interaction for wound healing application",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Chemical Engineering Journal",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.cej.2020.126341",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "126341"
+   }
+  }
+ }
+}

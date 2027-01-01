@@ -1,0 +1,268 @@
+{
+ "doi": "10.1080/00031305.2016.1154108",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:37Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1080/00031305.2016.1154108",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-10-10T18:27:46Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2026012907431600798"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-01-29T17:23:27Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1080",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-03-07T14:21:41Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:38Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T23:27:58Z",
+     "timestamp": 1798759678759,
+     "version": "4.11.3"
+    },
+    "reference-count": 51,
+    "publisher": "Informa UK Limited",
+    "issue": "2",
+    "content-domain": {
+     "domain": [
+      "www.tandfonline.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "The American Statistician"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       4,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1080/00031305.2016.1154108",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       3,
+       7
+      ]
+     ],
+     "date-time": "2016-03-07T09:21:40Z",
+     "timestamp": 1457342500000
+    },
+    "page": "129-133",
+    "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+    "source": "Crossref",
+    "is-referenced-by-count": 5998,
+    "title": [
+     "The ASA Statement on\n                    <i>p</i>\n                    -Values: Context, Process, and Purpose"
+    ],
+    "prefix": "10.1080",
+    "volume": "70",
+    "author": [
+     {
+      "given": "Ronald L.",
+      "family": "Wasserstein",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Nicole A.",
+      "family": "Lazar",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "301",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       9
+      ]
+     ]
+    },
+    "container-title": [
+     "The American Statistician"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.tandfonline.com/doi/pdf/10.1080/00031305.2016.1154108",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       29
+      ]
+     ],
+     "date-time": "2026-01-29T17:23:29Z",
+     "timestamp": 1769707409000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       4,
+       2
+      ]
+     ]
+    },
+    "references-count": 51,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        4,
+        2
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1080/00031305.2016.1154108"
+    ],
+    "URL": "https://doi.org/10.1080/00031305.2016.1154108",
+    "relation": {
+     "has-review": [
+      {
+       "id-type": "doi",
+       "id": "10.3410/f.726196469.793520092",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.3410/f.726196469.793515455",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "0003-1305",
+     "1537-2731"
+    ],
+    "issn-type": [
+     {
+      "value": "0003-1305",
+      "type": "print"
+     },
+     {
+      "value": "1537-2731",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       4,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+      "order": 1,
+      "name": "peerreview_statement",
+      "label": "Peer Review Statement"
+     },
+     {
+      "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=utas20",
+      "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=utas20",
+      "order": 2,
+      "name": "aims_and_scope_url",
+      "label": "Aim & Scope"
+     },
+     {
+      "value": "2016-06-09",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}
