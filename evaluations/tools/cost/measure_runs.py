@@ -2,13 +2,20 @@
 
 usage: python -I measure_runs.py <sessions dir> <registry file> <collected dir> <prices.json> <out dir>
            [--model ID] [--condition CT] [--questions Q-001,Q-002,...] [--failed Q-00X,...] [--preview]
+           [--partial [--activity FOLDER ...]]
 
 Writes attempts.csv, runs.csv, token_tiers.csv, stalls.json, summary.json, table.md and METHOD.md. All seven are
 written together and replace the old ones; summary.json holds the SHA-256 of the others and of the price file.
 Numbers are written only when every question of the list is settled (one chosen run, or named in --failed after
 two attempts). Until then attempts.csv lists the attempts without tokens or cost, and the other tables are empty.
 --preview writes the numbers anyway and marks the output as partial (never publish it).
-Exit code: 0 settled, 3 not settled yet, 1 nothing to measure or bad input.
+--partial writes a reference for publication from the eligible finished runs alone. Every file name starts with
+partial_NNofMM_ and every table says "부분 참고값: N문항 / 계획 M문항". It goes into a folder of its own and adds
+conditions.csv (start, end, other sessions running at the same time, silences over 8 minutes). --activity names
+folders with session records to count those sessions in: snapshots, or a projects folder of the client. Default: the
+sessions folder, which holds only the sessions that were copied.
+Exit code: 0 settled or partial reference written, 3 not settled yet (--partial: no finished eligible run, nothing
+written), 1 nothing to measure or bad input.
 Registry line: name|session id|question|condition|attempt|   (an empty attempt is attempt 1).
 """
 import argparse, collections, csv, glob, hashlib, io, json, os, re, statistics, sys
@@ -25,6 +32,12 @@ MODEL = 'claude-haiku-5-5'
 QUESTIONS = ['Q-%03d' % n for n in list(range(1, 15)) + [16, 17, 19, 30, 31, 32]]
 MAX_ATTEMPTS = 2         # PROTOCOL.md, section 6: an unfinished run is run again once
 OUTPUTS = ('attempts.csv', 'runs.csv', 'token_tiers.csv', 'stalls.json', 'table.md', 'METHOD.md', 'summary.json')
+PARTIAL_OUTPUTS = OUTPUTS[:-1] + ('conditions.csv', 'summary.json')
+PARTIAL_NAME = re.compile(r'partial_\d+of\d+_')
+SILENCE_S = 480          # conditions.csv: silences longer than 8 minutes
+WINDOW_S = 600           # conditions.csv: a session counts as active in a 10-minute window if it wrote a row in it
+EVAL_AGENTS = ('triz-worker-', 'triz-replay-', 'ab-judge-', 'ma-judge-', 'baseline-')
+STAMP = re.compile(rb'"timestamp": ?"(20[0-9T:.-]{17,24}Z)"')
 RUN_ID = re.compile(r'ht-\d{8}-\d{6}-[0-9a-f]{6}')
 
 
@@ -39,7 +52,7 @@ def text_of(block):
 
 def read_transcript(path):
     resp, calls, order, results, rows, models = {}, {}, [], {}, [], collections.Counter()
-    q, ledger, last = collections.Counter(), [], None
+    q, ledger, last, interrupted = collections.Counter(), [], None, False
     with open(path, encoding='utf-8', errors='replace') as f:
         for n, line in enumerate(f):
             try:
@@ -87,6 +100,7 @@ def read_transcript(path):
                     new = old['usage'] if old else None
                 resp[mid] = {'model': m.get('model') or 'unknown', 'usage': new,   # last row of an id wins
                              'time': old['time'] if old else (ts(t) if t else None)}
+            interrupted = interrupted or kind == 'user' and any((b.get('text') or '').startswith('[Request interrupted') for b in blocks)
             for b in blocks:
                 if b.get('type') == 'tool_use' and b.get('id') not in calls:
                     calls[b['id']] = (b.get('name') or '', ts(t) if t else None)
@@ -95,7 +109,7 @@ def read_transcript(path):
                     results.setdefault(b['tool_use_id'], (text_of(b), ts(t) if t else None))
     q['responses_without_usage'] = sum(1 for v in resp.values() if not v['usage'])
     return {'resp': resp, 'models': models, 'calls': calls, 'order': order, 'results': results, 'rows': rows,
-            'quality': q, 'ledger': ledger[-1] if ledger else None, 'last_stop': last}
+            'quality': q, 'ledger': ledger[-1] if ledger else None, 'last_stop': last, 'interrupted': interrupted}
 
 
 def completion(tr):
@@ -221,7 +235,9 @@ def measure(reg, src, collected, sets, model):
     facts = {'question': question, 'attempt': attempt, 'name': name, 'run_id': run_ids[0] if run_ids else '',
              't_start': iso(t0), 't_end': iso(t1), 'wall_s': wall, 'workers': len(workers),
              'models_leader': '+'.join(sorted(m_lead)), 'models_workers': '+'.join(sorted(m_work)),
-             'responses': len(both), 'responses_without_usage': q['responses_without_usage'], '_why': why}
+             'responses': len(both), 'responses_without_usage': q['responses_without_usage'], '_why': why,
+             '_t': (t0, t1), '_rows': sorted(x for tr in [lead] + workers for x, _ in tr['rows']), '_lead_rows': sorted(x for x, _ in lead['rows']),
+             'workers_interrupted': sum(1 for w in workers if w['interrupted'])}
 
     stalls = []
     if wall and wall > 0:
@@ -240,6 +256,9 @@ def measure(reg, src, collected, sets, model):
         elif 'triz_' in n:
             fresh = True
     cdir = os.path.join(collected, run_folder(question, cond, attempt))
+    by_run = glob.glob(os.path.join(glob.escape(collected), '*_' + run_ids[0])) if run_ids else []
+    if len(by_run) == 1:                    # folders of the newer collector end with the server's run id
+        cdir = by_run[0]
     try:
         with open(os.path.join(cdir, 'run.json'), encoding='utf-8') as f:
             col = json.load(f)
@@ -280,6 +299,97 @@ def measure(reg, src, collected, sets, model):
     return facts, row, tier_rows(key, 'leader', L) + tier_rows(key, 'worker', W), stalls
 
 
+def long_path(p):
+    """Session folders of the client can pass the 260 characters Windows allows by default."""
+    p = os.path.abspath(p)
+    return '\\\\?\\' + p if os.name == 'nt' and not p.startswith('\\\\?\\') else p
+
+
+def leading_sessions(folder):
+    """{session id: [files]} of a folder of snapshots (<name>/main.jsonl) or a projects folder (<id>.jsonl)."""
+    found, root = {}, long_path(folder)
+    for n in sorted(os.listdir(root)):
+        base = os.path.join(root, n)
+        if n.endswith('.jsonl') and os.path.isfile(base):
+            sid, main, sub = n[:-6], base, os.path.join(root, n[:-6], 'subagents')
+        elif os.path.isfile(os.path.join(base, 'main.jsonl')):
+            main, sub = os.path.join(base, 'main.jsonl'), os.path.join(base, 'subagents')
+            with open(main, 'rb') as f:
+                m = next((m for m in (re.search(rb'"sessionId":"([^"]+)"', l) for l in f) if m), None)
+            sid = m.group(1).decode() if m else n
+        else:
+            continue
+        found.setdefault(sid, []).append((main, sub))
+    return found
+
+
+def activity(folders, since):
+    """{session id: (evaluation session?, sorted times of its rows)}. Reads time stamps and helper types only."""
+    out = {}
+    for folder in folders:
+        for sid, copies in leading_sessions(folder).items():
+            times, is_eval = out.get(sid, (set(), False))
+            for main, sub in copies:
+                files = [main]
+                for n in os.listdir(sub) if os.path.isdir(sub) else []:
+                    p = os.path.join(sub, n)
+                    if n.endswith('.jsonl'):
+                        files.append(p)
+                    elif n.endswith('.meta.json'):
+                        try:
+                            with open(p, encoding='utf-8') as f:
+                                is_eval = is_eval or str(json.load(f).get('agentType') or '').startswith(EVAL_AGENTS)
+                        except (OSError, ValueError):
+                            pass
+                for p in files:
+                    if os.path.getmtime(p) < since:
+                        continue                     # last written before the first run started
+                    with open(p, 'rb') as f:
+                        for l in f:
+                            times.update(STAMP.findall(l))
+            out[sid] = (times, is_eval)
+    return {s: (e, sorted(ts(x.decode()) for x in t)) for s, (t, e) in out.items()}
+
+
+def silences(times, t0, t1):
+    """Count and sum of the gaps over SILENCE_S between rows in t0..t1."""
+    v = [t0] + [x for x in times if t0 < x < t1] + [t1]
+    gaps = [b - a for a, b in zip(v, v[1:]) if b - a > SILENCE_S]
+    return len(gaps), round(sum(gaps), 1)
+
+
+def conditions(f, sessions, ct_ids):
+    """Facts for the note on the measuring conditions. An unfinished run gets its start and last record only."""
+    t0, t1 = f.get('_t') or (None, None)
+    iso = lambda t: datetime.fromtimestamp(t, timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+    row = {k: f.get(k) for k in ('question', 'attempt', 'run_id', 't_start', 't_end', 'wall_s', 'eligible', 'workers', 'workers_interrupted')}
+    row['last_record'] = iso(f['_rows'][-1]) if f.get('_rows') else None
+    if not t0 or not t1 or t1 <= t0:
+        return row
+    n = max(1, -int(-(t1 - t0) // WINDOW_S))
+    active, seen = [set() for _ in range(n)], {True: set(), False: set()}
+    for sid, (is_eval, times) in sessions.items():
+        if sid == f['_sid']:
+            continue
+        is_eval = is_eval or sid in ct_ids
+        for x in times:
+            if t0 <= x <= t1:
+                seen[is_eval].add(sid)
+                if is_eval:
+                    active[min(int((x - t0) // WINDOW_S), n - 1)].add(sid)
+    counts = [len(x) for x in active]
+    row.update(other_eval_sessions=len(seen[True]), of_which_ct01=len(seen[True] & ct_ids), other_eval_sessions_mean_per_10min=round(statistics.mean(counts), 1),
+               other_eval_sessions_min_per_10min=min(counts), other_eval_sessions_max_per_10min=max(counts), sessions_not_evaluation=len(seen[False]))
+    row['silent_over_8min_count'], row['silent_over_8min_s'] = silences(f['_rows'], t0, t1)
+    row['leader_silent_over_8min_count'], row['leader_silent_over_8min_s'] = silences(f['_lead_rows'], t0, t1)
+    return row
+
+
+C_FIELDS = ['question', 'attempt', 'run_id', 'eligible', 't_start', 't_end', 'last_record', 'wall_s', 'workers', 'workers_interrupted', 'other_eval_sessions',
+            'of_which_ct01', 'other_eval_sessions_mean_per_10min', 'other_eval_sessions_min_per_10min', 'other_eval_sessions_max_per_10min', 'sessions_not_evaluation',
+            'silent_over_8min_count', 'silent_over_8min_s', 'leader_silent_over_8min_count', 'leader_silent_over_8min_s']
+
+
 def choose(facts, questions):
     """Marks every attempt eligible or not and picks at most one per question: the first eligible attempt."""
     for f in facts:
@@ -310,39 +420,64 @@ def stats(vals):
     return {'n': len(v), 'mean': round(statistics.mean(v), 4), 'median': round(statistics.median(v), 4), 'min': round(min(v), 4), 'max': round(max(v), 4)}
 
 
-def pipe(rows, head, cells):
-    """One row per run, then mean and median of every numeric column."""
+def pipe(rows, head, cells, extra=()):
+    """One row per run, then mean and median (and extra) of every numeric column."""
     num = lambda x, d: '–' if x is None else format(x, ',.%df' % d)
     out = ['| ' + ' | '.join(h for h, _ in head) + ' |', '|' + '---|' + '---:|' * (len(head) - 1)]
     body = [cells(r) for r in rows]
     for b in body:
         out.append('| ' + b[0] + ' | ' + ' | '.join(num(x, d) for x, (_, d) in zip(b[1:], head[1:])) + ' |')
-    for label, fn in (('평균', statistics.mean), ('중앙값', statistics.median)):
+    for label, fn in (('평균', statistics.mean), ('중앙값', statistics.median)) + tuple(extra):
         cols = [[x for x in c if x is not None] for c in list(zip(*body))[1:]]
         out.append('| ' + label + ' | ' + ' | '.join(num(fn(c) if c else None, max(d, 1) if d == 0 and i < 4 else d)
                    for i, (c, (_, d)) in enumerate(zip(cols, head[1:]))) + ' |')
     return out
 
 
-def table(rows, sets, model, questions, failed, settled):
+def table(rows, sets, model, questions, failed, settled, label_partial='', left_out=()):
     if not rows:
         return '아직 모든 문항이 정해지지 않아 수를 싣지 않는다. 시도의 목록은 attempts.csv에 있다.\n'
     out = [] if settled else ['**중간 집계이다. 공개하거나 인용하지 않는다.**', '']
+    first, extra = '문항', ()
+    if label_partial:
+        out = ['# CT-01 ' + label_partial, '', '계획한 측정의 결과가 아니다. 끝난 적격 실행만 모은 참고값이며, 실행하는 동안 같은 컴퓨터에서 다른 작업이 함께 돌았다(conditions.csv).', '']
+        first, extra = '문항 (%s)' % label_partial, (('최소', min), ('최대', max))
     label = lambda r: r['question'] + (' (%d번째 시도)' % r['attempt'] if r['attempt'] > 1 else '')
     col = lambda r, m, c: r['usd_%s__%s' % (m, c)]
     out += ['모델 %s, 문항마다 적격 실행 하나, %d개 중 %d개. 토큰은 천 개, 비용은 미국 달러 단위이다.' % (model, len(questions), len(rows)), '']
-    head = [('문항', 0), ('작업자 수', 0), ('회차 수', 0), ('통과한 주문', 0), ('소요 시간(분)', 1), ('멈춤 제외(분)', 1),
+    head = [(first, 0), ('작업자 수', 0), ('회차 수', 0), ('통과한 주문', 0), ('소요 시간(분)', 1), ('멈춤 제외(분)', 1),
             ('캐시 안 된 입력', 1), ('캐시 쓰기', 0), ('캐시 읽기', 0), ('출력', 0)] + [('비용: ' + c, 2) for _, c in CONV]
     out += pipe(rows, head, lambda r: [label(r), r['workers'], r['rounds'], r['accepted_orders'], r['wall_s'] / 60, r['wall_without_stalls_s'] / 60]
-                + [r[k + '_total'] / 1000 for k in KINDS] + [col(r, model, c) for c, _ in CONV])
+                + [r[k + '_total'] / 1000 for k in KINDS] + [col(r, model, c) for c, _ in CONV], extra)
     others = [m for m in sets if m != model]
     if others:
         out += ['', '같은 토큰 수에 다른 모델의 단가를 곱한 값(달러). 그 모델로 실행한 비용이 아니다.', '']
-        out += pipe(rows, [('문항', 0)] + [(m + ': ' + c, 2) for m in others for _, c in CONV],
-                    lambda r: [label(r)] + [col(r, m, c) for m in others for c, _ in CONV])
+        out += pipe(rows, [(first, 0)] + [(m + ': ' + c, 2) for m in others for _, c in CONV],
+                    lambda r: [label(r)] + [col(r, m, c) for m in others for c, _ in CONV], extra)
     if failed:
         out += ['', '두 번 모두 실패해 뺀 문항: ' + ', '.join(failed)]
+    if left_out:
+        out += ['', '빠진 문항과 시도 (%s)' % label_partial, '', '| 문항 | 시도 | 까닭 |', '|---|---:|---|']
+        out += ['| %s | %s | %s |' % x for x in left_out]
     return '\n'.join(out) + '\n'
+
+
+METHOD_PARTIAL = """# %(label)s
+
+This folder is a partial reference, not the planned measurement of %(planned)d questions. It holds the eligible finished runs of %(n)d questions.
+- File names start with `partial_NNofMM_` (runs in the table, questions planned). Every CSV has the column `scope`, and summary.json and stalls.json the field `scope`, with the text above. A folder never holds a partial reference and a full result together.
+- Runs are judged and chosen by the same rules as in the full measurement (below). Statistics cover the chosen runs only. attempts.csv and the last table of table.md list everything left out with the reason: unfinished, not eligible, not started. An unfinished run has no tokens, time or cost here.
+- The %(n)d questions are not a random sample of the %(planned)d, so the mean does not estimate that of the %(planned)d.
+
+## conditions.csv
+- `t_start`, `t_end`, `wall_s`: as below. `last_record`: last time stamp of the leader or any worker, also after the end.
+- `other_eval_sessions`: other leading sessions that wrote at least one transcript row (leader or helper) between `t_start` and `t_end` and that launched at least one helper whose type starts with %(agents)s (or that are in the CT-01 registry). `of_which_ct01`: those in the CT-01 registry. `..._per_10min`: number of them that wrote a row, per 10-minute window counted from `t_start` (mean, minimum, maximum). Sessions without such a helper are in `sessions_not_evaluation`. Searched in: %(where)s. A session whose record is not there is not counted.
+- `silent_over_8min_*`: gaps of more than 8 minutes without a row of the leader or any worker, within `t_start`..`t_end`: number and sum in seconds. `leader_silent_over_8min_*`: the same over the leader's rows alone. The leader writes nothing while it waits for its workers, so those gaps are mostly waiting, not idle time.
+- `workers_interrupted`: workers whose transcript holds the client's own row for an interrupted request. Their tokens are counted as far as the transcript has them; the count of a response that was cut off can be too low.
+
+---
+
+"""
 
 
 METHOD = """# How attempts.csv, runs.csv, token_tiers.csv, summary.json and table.md are computed
@@ -395,14 +530,14 @@ def csv_text(rows, fields):
     return '\ufeff' + f.getvalue()
 
 
-def write_all(out, files):
+def write_all(out, files, prefix=''):
     """Old outputs go first, so a file of an earlier run can never stand beside a new summary."""
     os.makedirs(out, exist_ok=True)
-    for n in OUTPUTS:
-        if os.path.exists(os.path.join(out, n)):
+    for n in os.listdir(out):
+        if (PARTIAL_NAME.match(n) and PARTIAL_NAME.sub('', n, count=1) in PARTIAL_OUTPUTS) if prefix else n in OUTPUTS:
             os.remove(os.path.join(out, n))
-    for n in OUTPUTS:                       # summary.json is last
-        with open(os.path.join(out, n), 'w', encoding='utf-8', newline='') as f:
+    for n in PARTIAL_OUTPUTS if prefix else OUTPUTS:                       # summary.json is last
+        with open(os.path.join(out, prefix + n), 'w', encoding='utf-8', newline='') as f:
             f.write(files[n])
 
 
@@ -416,7 +551,17 @@ def main():
     ap.add_argument('--questions', default=','.join(QUESTIONS))
     ap.add_argument('--failed', default='')
     ap.add_argument('--preview', action='store_true')
+    ap.add_argument('--partial', action='store_true')
+    ap.add_argument('--activity', action='append')
     a = ap.parse_args()
+    if a.partial and a.preview:
+        sys.exit('--partial and --preview exclude each other')
+    there = os.listdir(a.out) if os.path.isdir(a.out) else []
+    if any(n in OUTPUTS for n in there) if a.partial else any(PARTIAL_NAME.match(n) for n in there):
+        sys.exit('the output folder holds a %s result: use another folder' % ('full' if a.partial else 'partial'))
+    for d in a.activity or []:
+        if not os.path.isdir(long_path(d)):
+            sys.exit('no such folder for --activity')
     questions = a.questions.split(',')
     if len(set(questions)) != len(questions):
         sys.exit('a question is listed twice')
@@ -458,7 +603,14 @@ def main():
             sys.exit(q + ' cannot be declared failed: it has an eligible run or fewer than %d attempts' % MAX_ATTEMPTS)
     open_q = [q for q in questions if q not in taken and q not in failed]
     settled = not open_q and bool(taken)
-    show = settled or a.preview
+    if a.partial and settled:
+        sys.exit('every question is settled: write the full result, without --partial')
+    if a.partial and not taken:
+        for f in facts:
+            print(f['question'], 'attempt', f['attempt'], f['name'], '|', f['reason'])
+        print('no finished eligible run: nothing written')
+        return 3 if rows else 1
+    show = settled or a.preview or a.partial
 
     ended = [f for f in facts if f.get('t_end')] if show else []
     chosen = [rows[id(taken[q])] for q in questions if q in taken] if show else []
@@ -477,6 +629,25 @@ def main():
              'stalls.json': json.dumps(stalls if show else {}, ensure_ascii=False, indent=1),
              'table.md': table(chosen, sets, a.model, questions, failed, settled),
              'METHOD.md': METHOD % {'done': DONE, 'stall': STALL_S, 'model': a.model, 'max': MAX_ATTEMPTS}}
+    prefix, scope = '', ''
+    if a.partial:
+        scope = '부분 참고값: %d문항 / 계획 %d문항' % (len(chosen), len(questions))
+        prefix = 'partial_%02dof%02d_' % (len(chosen), len(questions))
+        absent = [{'question': q, 'attempt': '', 'eligible': False, 'chosen': False, 'reason': 'not started'}
+                  for q in questions if not any(f['question'] == q for f in facts)]
+        listed = sorted(facts + absent, key=lambda f: (f['question'], str(f['attempt'])))
+        mark = lambda rs: [dict(r, scope=scope) for r in rs]
+        starts = [f['_t'][0] for f in facts if f.get('_t') and f['_t'][0]]
+        sessions = activity(a.activity or [a.sessions], min(starts) if starts else 0)
+        where = 'the session records of the client on the measuring computer' if a.activity else 'the sessions copied for the evaluation'
+        ct_ids = {f['_sid'] for f in facts}
+        files = {'attempts.csv': csv_text(mark(listed), ['scope'] + a_fields),
+                 'runs.csv': csv_text(mark(chosen), ['scope'] + list(chosen[0])),
+                 'token_tiers.csv': csv_text(mark(r for f in ended for r in tiers[id(f)]), ['scope'] + t_fields),
+                 'conditions.csv': csv_text(mark(conditions(f, sessions, ct_ids) for f in facts), ['scope'] + C_FIELDS),
+                 'stalls.json': json.dumps({'scope': scope, 'stalls': stalls}, ensure_ascii=False, indent=1),
+                 'table.md': table(chosen, sets, a.model, questions, failed, True, scope, [(f['question'], f['attempt'] or '–', f['reason']) for f in listed if not f['chosen']]),
+                 'METHOD.md': METHOD_PARTIAL % {'label': scope, 'n': len(chosen), 'planned': len(questions), 'where': where, 'agents': ', '.join('`%s`' % x for x in EVAL_AGENTS)} + files['METHOD.md']}
     sha = lambda b: hashlib.sha256(b).hexdigest()
     summary = {'status': 'settled' if settled else 'partial, not for publication', 'model': a.model, 'condition': a.condition,
                'questions': questions, 'attempts': len(facts), 'chosen': {q: taken[q]['attempt'] for q in questions if q in taken},
@@ -484,15 +655,20 @@ def main():
                'not_eligible': ['%s attempt %d: %s' % (f['question'], f['attempt'], f['reason']) for f in facts if not f['eligible']],
                'statistics_over_chosen_runs': {k: stats([r[k] for r in chosen]) for k in fields} if chosen else None,
                'stall_limit_s': STALL_S, 'prices_sha256': sha(raw_prices),
-               'files_sha256': {n: sha(x.encode('utf-8')) for n, x in files.items()}}
+               'files_sha256': {prefix + n: sha(x.encode('utf-8')) for n, x in files.items()}}
+    if a.partial:
+        summary = {'scope': scope, **summary, 'status': 'partial reference', 'not_started': [f['question'] for f in absent]}
     files['summary.json'] = json.dumps(summary, ensure_ascii=False, indent=1)
-    write_all(a.out, files)
+    write_all(a.out, files, prefix)
     for f in facts:
         print(f['question'], 'attempt', f['attempt'], f['name'], '| eligible', f['eligible'], '| chosen', f['chosen'], '|', f['reason'])
     print('questions settled: %d of %d; registry rows of other conditions: %d' % (len(questions) - len(open_q), len(questions), other))
     if not rows:
         print('ERROR: no transcript was read')
         return 1
+    if a.partial:
+        print(scope + ' | files ' + prefix + '*')
+        return 0
     return 0 if settled else 3
 
 

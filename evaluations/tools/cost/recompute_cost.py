@@ -5,14 +5,18 @@ usage: python -I recompute_cost.py <folder written by measure_runs.py> <prices.j
 Shares no code with measure_runs.py. Costs are exact decimals: the product of public token counts and list prices must
 equal the sum over single requests that measure_runs.py wrote, to the last digit. Exit code 0 = all equal;
 1 = a difference, a missing or stale file, or nothing to compare.
+A folder of a partial reference (files partial_NNofMM_*) is checked the same way, and also that the name, the label
+of every file and the number of runs agree and that conditions.csv fits attempts.csv.
 """
-import csv, hashlib, json, os, statistics, sys
+import csv, hashlib, json, os, re, statistics, sys
+from datetime import datetime
 from collections import defaultdict
 from decimal import Decimal as D
 
 KINDS = {'uncached_input': 'base_input', 'cache_write_5m': 'cache_write_5m', 'cache_write_1h': 'cache_write_1h', 'cache_read': 'cache_read'}
 TIERS = {'up_to_100000': (0, 100000), 'over_100000': (100001, None)}
-bad, n = [], 0
+PLANNED = ['Q-%03d' % k for k in (*range(1, 15), 16, 17, 19, 30, 31, 32)]
+bad, n, prefix = [], 0, ''
 
 
 def eq(what, a, b):
@@ -23,7 +27,7 @@ def eq(what, a, b):
 
 
 def rd(d, name):
-    with open(os.path.join(d, name), encoding='utf-8-sig', newline='') as f:
+    with open(os.path.join(d, prefix + name), encoding='utf-8-sig', newline='') as f:
         return list(csv.DictReader(f))
 
 
@@ -52,12 +56,49 @@ def cost(cells, tiers):
     return {'list_no_cache_discount': plain / 1000000, 'cache_rates': cached / 1000000}
 
 
+def check_partial(d, S, runs, attempts):
+    have, planned = map(int, re.fullmatch(r'partial_(\d+)of(\d+)_', prefix).groups())
+    label = '부분 참고값: %d문항 / 계획 %d문항' % (have, planned)
+    eq('status', S['status'], 'partial reference')
+    eq('runs in the file name', have, len(runs))
+    eq('planned questions in the file name', planned, len(S['questions']))
+    if planned == len(PLANNED):
+        eq('planned questions', S['questions'], PLANNED)
+    eq('a partial reference lacks a question', bool(S['not_settled']), True)
+    eq('label of the summary', S['scope'], label)
+    for name in ('attempts.csv', 'runs.csv', 'token_tiers.csv', 'conditions.csv'):
+        eq('label in ' + name, {r['scope'] for r in rd(d, name)}, {label})
+    for name in ('table.md', 'METHOD.md', 'stalls.json'):
+        with open(os.path.join(d, prefix + name), encoding='utf-8') as f:
+            eq('label in ' + name, label in f.read(), True)
+    for a in attempts:
+        eq('%s attempt %s left out with a reason' % (a['question'], a['attempt']), bool(a['reason']), True)
+    eq('questions not started', S['not_started'], [a['question'] for a in attempts if a['reason'] == 'not started'])
+    eq('every question has a row in attempts.csv', set(S['questions']) - {a['question'] for a in attempts}, set())
+    key, started = (lambda r: (r['question'], r['attempt'])), [a for a in attempts if a['attempt']]
+    cond = {key(c): c for c in rd(d, 'conditions.csv')}
+    eq('conditions.csv lists the started attempts', sorted(cond), sorted(key(a) for a in started))
+    sec = lambda s: datetime.fromisoformat(s.replace('Z', '+00:00')).timestamp()
+    for r in runs:
+        c = cond.get(key(r), {})
+        eq(r['question'] + ' start and end in conditions.csv', (c.get('t_start'), c.get('t_end')), (r['t_start'], r['t_end']))
+        eq(r['question'] + ' wall time', round(sec(r['t_end']) - sec(r['t_start']), 1), float(r['wall_s']))
+        eq(r['question'] + ' silences within the run', 0 <= float(c.get('silent_over_8min_s') or -1) <= float(r['wall_s']) + .1, True)
+
+
 def main():
+    global prefix
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     sys.stdout.reconfigure(encoding='utf-8')
     d, prices = sys.argv[1:]
-    with open(os.path.join(d, 'summary.json'), encoding='utf-8') as f:
+    found = sorted(x for x in os.listdir(d) if re.fullmatch(r'(partial_\d+of\d+_)?summary\.json', x))
+    if len(found) != 1:
+        sys.exit('MISMATCH the folder must hold exactly one summary, it holds %d' % len(found))
+    prefix = found[0][:-len('summary.json')]
+    strays = [x for x in os.listdir(d) if re.match(r'partial_\d+of\d+_', x) and not (prefix and x.startswith(prefix))]
+    eq('no file of another partial reference', strays, [])
+    with open(os.path.join(d, prefix + 'summary.json'), encoding='utf-8') as f:
         S = json.load(f)
     raw = open(prices, 'rb').read()
     eq('price file is the one used', hashlib.sha256(raw).hexdigest(), S['prices_sha256'])
@@ -103,6 +144,8 @@ def main():
     for k, T in (S['statistics_over_chosen_runs'] or {}).items():
         v = [float(r[k]) for r in runs if r[k] != '']
         eq('summary ' + k, [len(v)] + [round(f(v), 4) if v else None for f in (statistics.mean, statistics.median, min, max)], [T[x] for x in ('n', 'mean', 'median', 'min', 'max')])
+    if prefix:
+        check_partial(d, S, runs, attempts)
     if not compared:
         bad.append('no cost was compared')
     for b in bad[:40]:

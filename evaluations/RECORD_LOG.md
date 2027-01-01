@@ -17,6 +17,7 @@
 | E-13 | 측정과 표까지 저장소에 있다 | 있음(`E-13/README.md`). 사람의 확인은 아직 없다 |
 | MA-01 ~ MA-06 | 계획, 표본 번호, 묶음의 해시, 지시문, 스크립트를 고정했다. 심사는 진행 중이다 | 아직 없음 |
 | AB-01, AB-02, AB-03, AB-07, AB-13 | 여섯 문항의 실행, 심사, 분석이 끝났다(27번 항목). 실행 기록 35건이 `runs/`에 있다(28번 항목). 이 줄만 28번 항목 시점에 고쳤다 | 있음(`AB/_judging/all/analysis/`). AI 심사의 예비 결과이고 사람의 확인은 아직 없다 |
+| CT-01 | 9문항의 부분 참고값이 `CT-01/partial/`에 있다(29번 항목). 20문항 측정은 하지 않았다. 이 줄은 29번 항목에서 더했다 | 있음(부분 참고). 운영 서버의 비용이 아니고 통제한 조건의 시간이 아니다 |
 | JR-01 | 일치도를 내는 방법만 MA와 AB의 계획서에 있다. 폴더는 아직 없다 | 아직 없음 |
 | E-04 | AI 예비 판정 통합 문서가 있다(커밋 `20cf295`) | 예비 결과만 있음. 상태는 `계획` 그대로다 |
 
@@ -346,7 +347,7 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 
 ---
 
-### 28. "Add the run records of the 35 AB workflow attempts" 2027-01-02 00:10 무렵
+### 28. `74619a2` "Add the run records of the 35 AB workflow attempts" 2027-01-02 00:10 무렵
 
 - **평가 번호**: AB-01, AB-02, AB-03, AB-07, AB-13 (실행 기록. 새 측정이나 새 심사는 없다)
 - **더한 것**: `runs/`(시도 35건의 폴더와 `runs/README.md`), `tools/eval_privacy_instr_check.py`. 고친 것은 `README.md`의 `runs/` 줄, `AB/README.md`의 실행 기록 줄, 이 문서의 상태표 AB 줄과 27번 항목의 커밋 번호다.
@@ -354,6 +355,20 @@ tr -d '\r' < evaluations/AB/_judging/GROUP_PROMPT.md | sha256sum
 - **점검과 결과**: 전체 점검은 파일 4,571개에서 발견 1,382건(서버 문장 1,380건, 경로 모양 2건)이다. 서버 문장은 리포트와 "고칠 답" 구역이 그 실행의 답을 다시 실은 것이어서 지시문이 아니며, 지시문 구역만 대조하면 파일 1개의 2문장이었다. 가린 뒤 `REPO/evaluations/runs`에 지시문 구역 점검을 다시 돌려 `4571 files checked, 3401 instruction sentences compared, 0 files found`를 확인했다. 경로 모양 2건은 답의 글에서 글자 C 뒤에 쌍점과 줄바꿈이 온 자리다. 리포트 주소, 서버의 파일 경로, 계정 이름, 앱 내부 번호를 따로 찾아 0건을 확인했다. 이미 공개한 `AB/` 폴더에도 지시문 구역 점검을 돌려 `630 files checked, 3401 instruction sentences compared, 0 files found`를 확인했다. 분석을 다시 돌리지는 않았다(가린 파일은 검토 단계의 답이고, 심사 입력은 27번 항목에서 고정한 것을 그대로 쓴다).
 - **방법이 적힌 곳**: `runs/README.md`, `tools/README.md`(파일의 열과 값), `AB/eligibility/eligibility.md`(시도의 선택과 제외).
 - **다시 검증하는 방법**: `eligibility.csv`에서 `condition`이 `BASE`가 아닌 35행의 `run_id`가 `runs/`의 폴더 이름 끝과 하나씩 맞는지 본다. `find evaluations/runs -path "*/answers/*" -type f | wc -l`은 4,396이다. 점검의 재실행에는 공개하지 않는 세션 기록이 필요하다.
+
+### 29. "Add the partial cost and time reference of nine CT-01 runs" 2027-01-02 00:25 무렵
+
+- **평가 번호**: CT-01, 부분 참고(9문항 / 계획 20문항). 작성 도구: 집계 도구와 그 시험은 Claude Opus 5.6, 집계의 실행, `tier_shares.py`, 문서와 이 항목은 Claude Fable 5.2.
+- **결정**: 저자, 2027-01-01. 시작한 9문항만 끝까지 돌리고 11문항은 시작하지 않는다. 9문항의 값을 "9문항 기준"이라는 메모와 함께 논문에 쓴다(`DEVIATIONS.md` 55행. 41행을 바꾼다).
+- **더한 것**: `CT-01/partial/partial_09of20_*` 여덟 파일(`attempts.csv`, `runs.csv`, `token_tiers.csv`, `stalls.json`, `conditions.csv`, `table.md`, `METHOD.md`, `summary.json`), `tools/cost/tier_shares.py`. 고친 것: `tools/cost/measure_runs.py`(`--partial`, `--activity`), `tools/cost/recompute_cost.py`(부분 참고 폴더의 검산), `tools/cost/test_measure.py`(시험 44개에서 70개), `CT-01/README.md`, `README.md`의 CT-01 줄, `DEVIATIONS.md`의 새 행, 이 문서의 상태표 CT-01 줄과 28번 항목의 커밋 번호.
+- **실행**: 모델 `claude-haiku-5-5`(이끄는 세션과 작업자), 문항마다 한 번, 대조 실험 조건 A와 같은 설정. 실행 번호는 `CT-01/README.md`의 표에 있다. 10:42Z 무렵 Q-004, Q-001, Q-007을, 11:22Z 무렵 Q-003, Q-006, Q-013을, 11:47Z 무렵 Q-002, Q-005, Q-008을 시작했고 마지막 실행은 15:07:50Z에 끝났다. 9건 모두 완료 응답을 받았고, 집계 뒤 서버의 실행 목록에서도 완료로 표시되었다.
+- **중단과 재개**: 11:57:25Z~11:58:54Z에 9건에 중단을 지시했고 12:01:29Z 무렵 거두었다. 작업자 기록에 중단 표시가 있는 것은 28명이고 시각은 11:59:07Z~11:59:30Z다: Q-003 10, Q-001 4, 나머지 일곱 문항 각 2.
+- **만든 방법**: 15:16Z~15:18Z에 세션 기록을 다시 떠서 집계했다. `python -I tools/cost/measure_runs.py SESSIONS REGISTRY COLLECTED CT-01/prices.json CT-01/partial --partial --activity CLIENT_RECORDS`. 받은 주문 수는 대조 실험의 수집 도구(`tools/eval_collect_all.sh`)를 조건 A로 돌려 얻었다. 이 도구는 CT 조건과 Haiku 5.5를 모르므로 그 모델·도구 점검 결과는 쓰지 않았다.
+- **결과**: 문항마다 한 번 실행한 9건에서 소요 시간의 중앙값 198.1분(169.7~225.4), 멈춤을 뺀 시간 129.1분(115.5~154.9), 작업자 54명(43~58), 출력 토큰 10,933천 개(8,889~12,988), 금액은 정가·캐시 할인 없음으로 49.05달러(32.63~53.66), 캐시 요금 적용으로 26.75달러(21.27~32.80). 요청 4,984개 가운데 프롬프트가 10만 토큰을 넘는 2,458개(49.3%)가 캐시 할인 없는 정가 금액의 92.3%를 차지한다. 받은 주문 2,009개 가운데 2,005개가 통과했다. Q-004는 `물리적 모순 분류` 1개에 답이 제출되지 않았고 Q-007은 `심층 연구` 3개가 오류로 끝났다.
+- **점검**: `test_measure.py` `70 of 70 checks passed`. `recompute_cost.py`는 `status: partial reference | comparisons 317 | costs compared 72 | mismatches 0`. `eval_privacy_check.py`는 `CT-01` 폴더의 파일 11개와 `tools/cost`의 파일 4개에서 발견 0건. 같은 집계 방식을 대조 실험의 조건 A 실행(6문항, Haiku 4.5)에 시험으로 돌려 비교 258건이 모두 맞았다. 그 수치는 올리지 않는다.
+- **한계**: 계획한 측정의 결과가 아니라 참고값이다. 9문항은 무작위 표본이 아니고, 같은 PC에서 다른 평가 세션이 함께 돌았으며(실행별 평균으로 10분마다 10.2~13.5개), 문항마다 한 번만 실행했다. 운영 서버의 비용이 아니라 채팅 클라이언트에서 하위 에이전트를 띄운 경로의 값이고, 청구액이 아니라 기록된 토큰에 정가를 곱한 값이다. `gpt-6-luna` 열은 비어 있다(기록된 단가는 프롬프트 27만 2천 토큰 이하의 요청에만 해당하고 9건 모두에 그보다 긴 요청이 있다). 세션 기록은 공개하지 않으므로 겹친 세션 수, 기록이 없는 구간, 멈춘 작업자 수는 저장소만으로 다시 셀 수 없다.
+- **방법이 적힌 곳**: `CT-01/README.md`, `CT-01/partial/partial_09of20_METHOD.md`, `CT-01/PROTOCOL.md`, `DEVIATIONS.md` 41행과 55행.
+- **다시 검증하는 방법**: `python -I evaluations/tools/cost/recompute_cost.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/tier_shares.py evaluations/CT-01/partial evaluations/CT-01/prices.json`, `python -I evaluations/tools/cost/test_measure.py evaluations/CT-01/prices.json`.
 
 ## 다음 항목의 틀
 
