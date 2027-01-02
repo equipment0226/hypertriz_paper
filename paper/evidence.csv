@@ -16,3 +16,4 @@
 5.9,5.20–23,inputs/human.csv,evaluations/RAILWAY-STAGES/pairs.csv,"원안 210건, 대표 1644건"
 5.9,그림 5.15,curves/budget.csv,evaluations/RAILWAY-STAGES/pairs.csv,"채택 129건, 보고서 1565건"
 부록 K,모듈별 표,funnel/rates.csv,evaluations/MA,"72개 지표, 행렬은 matrices.csv"
+5.9 및 부록 L,그림 5.12 후속 분석,../evaluations/JA-01/summary.csv,evaluations/JA-01,전체 1644건 연결 및 사후 120건 판정

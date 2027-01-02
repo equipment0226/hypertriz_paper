@@ -1,6 +1,6 @@
 # AI 주도형 TRIZ를 활용한 의사결정 대안의 탐색과 선별
 
-**HyperTRIZ · 논문 검수본 Rev 0.6**　[서비스](https://trizstudio.online) · [문항별 검산표](paper/questions.csv) · [논문 표와 데이터 연결표](paper/evidence.csv) · [재현 절차](paper/README.md)
+**HyperTRIZ · 논문 검수본 Rev 0.7**　[서비스](https://trizstudio.online) · [문항별 검산표](paper/questions.csv) · [논문 표와 데이터 연결표](paper/evidence.csv) · [재현 절차](paper/README.md)
 
 문항 하나를 확인할 때는 아래 표의 문항을 연다. 전체 수치부터 보려면 [논문 표 순서](paper/evidence.csv)로 이동한다. 모든 자료는 main 기준이다. 개별 실험 폴더의 과거 절 번호·일정은 당시 계획을 기록한 것으로, 현재 원고와의 대응은 이 페이지를 따른다.
 
@@ -29,6 +29,7 @@
 | 5.7 · MA-06 | 추천 정밀도와 표시 순서 | [추천 검산](paper/funnel/ranking.csv) · [문항별 원표](evaluations/MA/results/regular20/ranking_per_question.csv) |
 | 5.8 · AB-01/02/03/07/13 | 반복, 자원, 국소 문제, 교호작용, 단일 호출 | [실행별 표](paper/funnel/runs.csv) · [단계별 차이](paper/funnel/contrasts.csv) · [계획 지표](evaluations/AB/_judging/all/analysis/contrasts.csv) · [제외](evaluations/AB/_judging/all/analysis/exclusions.csv) |
 | 5.9 | 사람이 제안·채택한 해법과의 대응 | [원안](paper/inputs/human.csv) · [18,026쌍](evaluations/RAILWAY-STAGES/pairs.csv) · [열람량](paper/curves/budget.csv) |
+| 5.9 · 부록 L | 고유해 적합성, 설명의 공백, 개입 유형 | [JA-01 절차](evaluations/JA-01/) · [1,644건 연결](evaluations/JA-01/links.csv) · [사후 120건의 근거](evaluations/JA-01/ratings.csv) · [집계](evaluations/JA-01/summary.csv) |
 | 6장 | 기업 적용과 패널 평가 | 현장 3사례와 패널은 미실시. [CT-01](evaluations/CT-01/partial/partial_09of20_table.md)은 별도 모델 9/20문항의 참고값 |
 | 부록 I·K | 실행 연결과 심사 지표 | [회차별 원판정](evaluations/MA/verdict_tables/) · [표집](evaluations/MA/sampling_table.csv) · [재현 방법](paper/) |
 
