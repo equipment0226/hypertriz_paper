@@ -1,0 +1,134 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "절삭력",
+   "type": "TOOL",
+   "role": "절삭 환경에서 발생하여 부품에 작용하는 외부 하중",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "절삭 진동",
+   "type": "TOOL",
+   "role": "절삭 중 발생하는 진동",
+   "resource_basis": []
+  },
+  {
+   "name": "회전 속도 제어",
+   "type": "TOOL",
+   "role": "절삭 조건(공구 속도·이송)을 제어하여 절삭력 억제",
+   "resource_basis": [
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "박벽 부품",
+   "type": "PRODUCT",
+   "role": "절삭 대상이자 변형 위험에 노출된 저강성 부품",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R31",
+    "ENV-S1-R32"
+   ]
+  },
+  {
+   "name": "5축 머시닝센터",
+   "type": "SUPERSYSTEM",
+   "role": "절삭 프로세스와 속도 제어를 수행하는 상위 시스템",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "effect": "HARMFUL",
+   "note": "절삭력이 박벽 부품(낮은 강성)에 작용하면 탄성 변형을 유발한다."
+  },
+  {
+   "subject": "절삭 진동",
+   "object": "박벽 부품",
+   "effect": "HARMFUL",
+   "note": "절삭 진동이 박벽 부품에 작용하여 변형을 악화시킬 수 있다."
+  },
+  {
+   "subject": "회전 속도 제어",
+   "object": "절삭력",
+   "effect": "USEFUL",
+   "note": "절삭 조건(속도·이송)을 최적화하면 절삭력을 억제할 수 있다."
+  },
+  {
+   "subject": "5축 머시닝센터",
+   "object": "회전 속도 제어",
+   "effect": "USEFUL",
+   "note": "머시닝센터가 절삭 속도 제어 기능을 제공한다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "회전 속도 제어",
+   "object": "절삭력",
+   "action": "절삭 조건 최적화로 절삭력 억제",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "절삭력 크기/절삭 시간",
+   "problem_link": "절삭력으로 인한 부품 변형 제한",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[절삭력 계산][필연] ENV-S1-R20/ENV-S1-R26: 절삭 면적 = 두께 t × 이송 f. 절삭력 = k × t × f. 이송↑ 또는 속도↑(간접적으로 절삭 면적 증가) → 절삭력↑ → 부품 변형↑"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "절삭력",
+   "object": "박벽 부품",
+   "action": "탄성 변형 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 탄성 변형량",
+   "problem_link": "절삭력으로 인한 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[절삭력 계산][필연]...절삭력↑ → 부품 변형↑"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "절삭 진동",
+   "object": "박벽 부품",
+   "action": "진동 악화/공진 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 진동 진폭/변형",
+   "problem_link": "절삭 진동으로 인한 부품 변형",
+   "resource_basis": [],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "5축 머시닝센터",
+   "object": "회전 속도 제어",
+   "action": "절삭 속도 제어 기능 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "절삭 조건 제어 능력",
+   "problem_link": "절삭 조건 최적화를 통한 부품 변형 제한",
+   "resource_basis": [],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

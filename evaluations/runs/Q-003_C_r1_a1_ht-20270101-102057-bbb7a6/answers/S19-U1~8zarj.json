@@ -1,0 +1,22 @@
+{
+ "unique_id": "S19-U1",
+ "generalized_function": "실시간 모니터링 기반 자동 프로세스 전환",
+ "cases": [
+  {
+   "leading_area": "반도체 제조 자동 검사",
+   "title": "반도체 제조의 자동 검사 및 단계 제어 시스템",
+   "transferred_feature": "거칠기 센서로 실시간 측정 후 기준 도달 자동 감지, 단계 자동 전환",
+   "adaptation_note": "거칠기 센서의 측정 정확도(Ra ±0.05 μm 이내 목표). rough 단계 종료 기준(Ra 약 1.0-1.2 μm), finish 단계 종료 기준(Ra ≤ 0.6 μm) 프로그래밍",
+   "source": ""
+  },
+  {
+   "leading_area": "CNC 머신",
+   "title": "CNC 머신의 피드백 기반 자동 단계 전환",
+   "transferred_feature": "깊이 또는 거칠기 기준에 도달하면 프로그래밍된 절차에 따라 자동으로 다음 단계로 전환",
+   "adaptation_note": "단계 전환의 수치 기준 설정 및 센서 응답 시간(50 ms 이하) 확보. 자동 제어의 안정성 및 오류 대응 절차",
+   "source": ""
+  }
+ ],
+ "goal_change": "처리 시간 최적화(거칠기 기준 달성 자동 전환, 수작업 단계 판정 제거)",
+ "obstacle": "거칠기 센서의 정확도, 자동 단계 전환 기준의 명확화, 자동화 오류 시 수동 개입 프로세스"
+}

@@ -1,0 +1,261 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "로터리와 쟁기의 부하를 받으면서 연료 분사 제어를 통해 토크를 생성하여 변속기에 공급",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "크랭크축",
+   "type": "TOOL",
+   "role": "엔진의 토크를 변속기 입력축으로 전달하는 회전축",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "변속기",
+   "type": "TOOL",
+   "role": "엔진 출력을 수신하고 부하 신호에 따라 클러치 제어 명령을 수행",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "변속기 부하 감지 시스템",
+   "type": "TOOL",
+   "role": "변속기 입력축의 부하를 감지하여 제어 신호로 변환",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "유압 제어 시스템",
+   "type": "TOOL",
+   "role": "[조건부] 변속기 부하 신호에 반응하여 클러치 명령을 생성하나, 유압 오일의 압축성(약 0.5-0.6% per 100bar)과 밸브 개폐 속도 한계로 인해 실제 클러치 작동은 부하 변동에 뒤따름",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R29",
+    "[ENV-S1-R14][유압 제어][필연] 변속기 유압 제어 시스템: 유압 오일의 압축성, 제어 밸브 개폐 속도, 클러치 실린더 작동으로 인한 필연적 제어 지연"
+   ]
+  },
+  {
+   "name": "습식 클러치 A",
+   "type": "TOOL",
+   "role": "[조건부] 유압 제어 명령에 따라 동력을 전달하거나 차단하나, 부하 급변에 따른 빈번한 작동으로 마찰재 마모 촉진 및 유압유 온도 상승 유발",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "습식 클러치 B",
+   "type": "TOOL",
+   "role": "[조건부] 유압 제어 명령에 따라 동력을 전달하거나 차단하나, 부하 급변에 따른 빈번한 작동으로 마찰재 마모 촉진 및 유압유 온도 상승 유발",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "기계식 CVT",
+   "type": "TOOL",
+   "role": "[조건부: 평가 대상] 부하에 따라 자동으로 변속비를 조절하여 필요한 토크 전달",
+   "resource_basis": [
+    "기계-유압식 CVT(평가 대상)"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "SUPERSYSTEM",
+   "role": "토양에 작용하여 토양 저항을 발생시키고, 이 저항이 엔진과 변속기에 부하로 작용",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "SUPERSYSTEM",
+   "role": "토양에 작용하여 토양 저항을 발생시키고, 이 저항이 엔진과 변속기에 부하로 작용",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "크랭크축",
+   "effect": "HARMFUL",
+   "note": "밭 토양의 저항 변동이 크랭크축 저항으로 작용하여 RPM 저하 및 토크 요동을 유발"
+  },
+  {
+   "subject": "쟁기",
+   "object": "크랭크축",
+   "effect": "HARMFUL",
+   "note": "밭 토양의 저항 변동이 크랭크축 저항으로 작용하여 RPM 저하 및 토크 요동을 유발"
+  },
+  {
+   "subject": "엔진",
+   "object": "크랭크축",
+   "effect": "USEFUL",
+   "note": "엔진이 생성한 토크가 크랭크축에 전달되어 동력 공급"
+  },
+  {
+   "subject": "크랭크축",
+   "object": "변속기",
+   "effect": "MIXED",
+   "note": "크랭크축이 토크를 변속기에 전달하나, 부하 변동으로 인한 토크 요동이 변속기의 불안정성을 야기"
+  },
+  {
+   "subject": "변속기",
+   "object": "변속기 부하 감지 시스템",
+   "effect": "USEFUL",
+   "note": "변속기 입력축의 부하가 감지 시스템에 의해 감지되어 제어 신호 생성"
+  },
+  {
+   "subject": "변속기 부하 감지 시스템",
+   "object": "유압 제어 시스템",
+   "effect": "MIXED",
+   "note": "부하 신호가 유압 제어 시스템에 전달되나, 유압 제어의 응답 지연(수십 밀리초)으로 인해 실제 클러치 작동은 부하 변동에 뒤따름"
+  },
+  {
+   "subject": "유압 제어 시스템",
+   "object": "습식 클러치 A",
+   "effect": "MIXED",
+   "note": "유압 명령에 따라 클러치가 작동하나, 지연된 명령으로 인한 빈번한 작동이 마모를 촉진"
+  },
+  {
+   "subject": "유압 제어 시스템",
+   "object": "습식 클러치 B",
+   "effect": "MIXED",
+   "note": "유압 명령에 따라 클러치가 작동하나, 지연된 명령으로 인한 빈번한 작동이 마모를 촉진"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "엔진",
+   "object": "변속기",
+   "action": "부하 변동에도 안정적인 토크 공급",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "토크 크기, 토크 안정성, RPM 안정성",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 부하 급변(밀리초 단위)에 즉각 대응하지 못하여 토크 요동 발생",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ],
+   "physics_basis": [
+    "[엔진 동특성][필연] ENV-S1-R25/ENV-S1-R26/ENV-S1-R47: 부하 급증→크랭크축 저항↑→RPM 저하; 동시에 연료 분사량 증가로 토크 회복 시도하나, 연료 분사 지연(밀리초~10밀리초) 및 연소·토크 발생 지연(수십 밀리초)으로 RPM 저하에 즉각 대응 불가능; 결과적으로 RPM 저하-토크 저하-회복 과정에서 토크 요동 발생"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "변속기 부하 감지 시스템",
+   "object": "변속기",
+   "action": "부하 신호 감지 및 제어 신호 생성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 신호의 정확성",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 부하를 정확히 감지하기 위해 필요한 기능",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "유압 제어 시스템",
+   "object": "습식 클러치 A",
+   "action": "부하 변화에 따른 클러치 명령 생성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 명령의 응답 속도",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 부하 급변에 선제적으로 대응해야 하나 응답 지연으로 뒤따름",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[유압 제어 지연][조건부] ENV-S1-R14/ENV-S1-R29: 변속기 부하 신호 감지부터 클러치 명령 생성까지 지연(ΔT_trans), 유압 오일 압축성(약 0.5-0.6% per 100bar), 밸브 개폐 속도, 클러치 실린더 작동까지의 총 지연(ΔT_hyd, 수십 밀리초); 부하 급변의 시간 스케일(밀리초~십 밀리초)과 비교하여 제어 지연이 상당하므로 실제 클러치 작동은 부하 변동에 뒤따름"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "엔진",
+   "object": "변속기",
+   "action": "토크 요동 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "토크 안정성, RPM 안정성",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 변속기 부하 신호가 엔진 제어에 피드백되지 않아 후행적 제어만 가능",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "[엔진-변속기 미연동][추론] ENV-S1-R25/ENV-S1-R29: 변속기의 부하 신호가 엔진 제어 시스템에 피드백되지 않으므로, 엔진은 부하 변동을 선제적으로 감지할 수 없음; RPM 저하 후에야 연료 분사 증가하는 후행적 제어만 가능하며, 이 과정에서 토크 요동이 불가피"
+   ]
+  },
+  {
+   "function_id": "S2-F5",
+   "subject": "유압 제어 시스템",
+   "object": "습식 클러치 A",
+   "action": "지연된 명령으로 인한 빈번한 클러치 작동 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "클러치 작동 빈도, 변속기 신뢰성",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 유압 제어 응답 지연으로 인해 클러치가 부하 변동에 뒤따라 빈번하게 작동",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R11",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[유압 제어 지연][조건부] ENV-S1-R14/ENV-S1-R29: 변속기 부하 신호 감지부터 클러치 명령 생성까지 지연(ΔT_trans), 유압 오일 압축성(약 0.5-0.6% per 100bar), 밸브 개폐 속도, 클러치 실린더 작동까지의 총 지연(ΔT_hyd, 수십 밀리초); 부하 급변의 시간 스케일(밀리초~십 밀리초)과 비교하여 제어 지연이 상당하므로 실제 클러치 작동은 부하 변동에 뒤따름"
+   ]
+  },
+  {
+   "function_id": "S2-F6",
+   "subject": "습식 클러치 A",
+   "object": "변속기",
+   "action": "빈번한 작동으로 인한 마모 촉진 및 유압유 온도 상승",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "마찰재 수명, 유압유 온도, 변속기 신뢰성",
+   "problem_link": "엔진의 토크 변동과 변속기 부하의 불일치로 변속기가 빈번한 설정 변경 필요 — 변속기 설정 변경의 직접 원인이 클러치 빈번 작동이고, 이는 신뢰성 저하의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S2-TR1",
+   "target_component": "유압 제어 시스템",
+   "function_id": "S2-F5",
+   "rule": "C",
+   "reason": "유압 제어 시스템의 수십 밀리초 응답 지연으로 인한 클러치 빈번 작동이 신뢰성 저하의 직접 원인이나, 입력 자원 목록의 기계-유압식 CVT(평가 대상)는 부하에 자동으로 대응하여 필요한 변속기능을 수행하므로, 유압 제어 시스템을 제거하고 기계식 CVT로 대체해도 필요한 동력 전달 및 토크 안정화 기능을 유지하면서 동시에 제어 지연 문제를 근본적으로 해결할 수 있다.",
+   "replacement_component": "기계식 CVT",
+   "uses_resources": [
+    "기계-유압식 CVT(평가 대상)"
+   ]
+  }
+ ]
+}

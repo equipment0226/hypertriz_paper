@@ -1,0 +1,337 @@
+{
+ "doi": "10.1016/j.triboint.2015.04.040",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:19Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.triboint.2015.04.040",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0301679X15001929"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-22T21:53:38Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20150716134404000"
+     },
+     "ttl": 86400,
+     "timestamp": "2015-07-17T07:04:31Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-05-05T16:57:21Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:20Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       23
+      ]
+     ],
+     "date-time": "2026-11-23T11:41:33Z",
+     "timestamp": 1795434093416,
+     "version": "4.10.3"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2015-10-01T00:00:00Z",
+       "timestamp": 1443657600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "50975199"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "50975199"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51375333"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51375333"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Tribology International"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.triboint.2015.04.040",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       5
+      ]
+     ],
+     "date-time": "2015-05-05T16:57:19Z",
+     "timestamp": 1430845039000
+    },
+    "page": "386-392",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 18,
+    "special_numbering": "C",
+    "title": [
+     "Investigation of the running-in process of silicon nitride sliding in aqueous solutions of ethylene glycol"
+    ],
+    "prefix": "10.1016",
+    "volume": "90",
+    "author": [
+     {
+      "given": "Shuai",
+      "family": "Yan",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bin",
+      "family": "Lin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaofeng",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Anying",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaoxue",
+      "family": "Zhou",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Tribology International"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0301679X15001929?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0301679X15001929?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2018-09-22T21:53:38Z",
+     "timestamp": 1537653218000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0301679X15001929"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+     "S0301679X15001929"
+    ],
+    "URL": "https://doi.org/10.1016/j.triboint.2015.04.040",
+    "relation": {},
+    "ISSN": [
+     "0301-679X"
+    ],
+    "issn-type": [
+     {
+      "value": "0301-679X",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Investigation of the running-in process of silicon nitride sliding in aqueous solutions of ethylene glycol",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Tribology International",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.triboint.2015.04.040",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

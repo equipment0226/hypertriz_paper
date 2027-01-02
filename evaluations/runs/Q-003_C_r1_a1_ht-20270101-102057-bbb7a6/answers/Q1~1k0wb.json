@@ -1,0 +1,308 @@
+{
+ "parts": [
+  {
+   "child_id": "S7-U7-C1",
+   "has": [
+    "고압 에어 노즐로 3-5 bar 기류로 부스러기 탈리",
+    "포집 시스템으로 탈리된 부스러기 포집",
+    "건조 시스템으로 롤 표면 수분 제거"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "거칠기 측정 설비(스타일러스 또는 광학 센서)로 객관적 수치 측정",
+    "자동 기준값 비교로 합격/불합격 판정",
+    "거칠기 피드백 제어로 연마 강도 자동 조정"
+   ]
+  },
+  {
+   "child_id": "S16-U2-C1",
+   "has": [
+    "습도 제어(가습→제습)로 정전기 약화",
+    "다단계 기류 제어로 부착 입자 제거",
+    "PLC로 습도·기류 연쇄 제어"
+   ]
+  },
+  {
+   "child_id": "S7-IFR1-U6-C1",
+   "has": [
+    "기준 프레임·프로파일로 거리·각도 길이 방향 전체에서 일정 유지",
+    "속도 제어로 모터 속도 ±3% 일정성",
+    "접촉 압력 제어로 200-500 N ±10% 범위 유지",
+    "냉각 시스템으로 온도 <60°C 제어",
+    "거칠기 모니터링 센서로 연마 파라미터 자동 조절"
+   ]
+  },
+  {
+   "child_id": "S16-U1-C1",
+   "has": [
+    "강기류 노즐(1.75 m/s)로 부착 입자 직접 제거",
+    "약기류 채널(0.4 m/s)로 입자 재부착 방지",
+    "기류 강도 일정성 피드백 제어"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "접촉 압력을 단계별로 조절하여 거칠기 기준 달성",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U6-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 센서와 유압 피드백으로 자동 미세조정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "closest": "S1-IFR1-U1-C1",
+   "shared": "거칠기 기준을 객관적 수치로 명확히 하여 판정 일관성 확보",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U4-C1",
+   "closest": "S1-U3-C1",
+   "shared": "거친 휠과 미세 휠로 두 단계 연마하여 거칠기 편차 제거",
+   "relation": "same",
+   "difference": "S12-U4-C1은 휠 교체 강조, S1-U3-C1은 압력 차등 강조하나 모두 다단계로 기준 달성"
+  },
+  {
+   "child_id": "S12-U5-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "구간별로 접촉 압력을 다르게 제어하여 거칠기 편차 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "냉각액 또는 냉각 에어로 열 제어 및 효율 향상",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "closest": "S1-U2-C1",
+   "shared": "냉각액 공급으로 윤활 및 열 제어",
+   "relation": "same",
+   "difference": "S1-U1-C1은 휠 자체의 다공질 구조, S1-U2-C1은 냉각액 공급 방식"
+  },
+  {
+   "child_id": "S13-U1-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 편차 제거로 기준 달성",
+   "relation": "other",
+   "difference": "S13-U1-C1은 휠 드레싱으로 불균일 마모 보정, S7-IFR1-U6-C1은 피드백 제어로 편차 제거"
+  },
+  {
+   "child_id": "S7-IFR1-U1-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "압력 센서와 피드백 루프로 자동 거칠기 보정",
+   "relation": "same",
+   "difference": "S7-IFR1-U1-C1은 압력 센서 기반, S7-IFR1-U6-C1은 거칠기 센서 기반"
+  },
+  {
+   "child_id": "S7-IFR1-U2-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 편차 제거로 기준 달성",
+   "relation": "other",
+   "difference": "S7-IFR1-U2-C1은 여러 소형 휠 배치, S7-IFR1-U6-C1은 기계적 가이드"
+  },
+  {
+   "child_id": "S10-U1-C1",
+   "closest": "S1-IFR1-U1-C1",
+   "shared": "거칠기 기준 샘플로 판정 일관성 확보",
+   "relation": "other",
+   "difference": "S10-U1-C1은 레퍼런스 샘플 육안 비교, S1-IFR1-U1-C1은 자동 측정 기기"
+  },
+  {
+   "child_id": "S7-U3-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 수준에 맞춘 차등 압력 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "closest": "S1-IFR1-U1-C1",
+   "shared": "거칠기 센서로 측정하고 기준 달성",
+   "relation": "same",
+   "difference": "S7-U1-C1은 연마 중 실시간 제어, S1-IFR1-U1-C1은 연마 후 검사"
+  },
+  {
+   "child_id": "S7-U2-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 편차 제거 및 표면 손상 방지",
+   "relation": "other",
+   "difference": "S7-U2-C1은 휠의 탄성 중간층, S7-IFR1-U6-C1은 기계적 가이드·압력 제어"
+  },
+  {
+   "child_id": "S7-U4-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "롤 지지로 거리·각도 일정 유지하여 거칠기 편차 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S19-U1-C1",
+   "closest": "S1-U3-C1",
+   "shared": "깊은 접촉과 얕은 접촉의 두 단계로 거칠기 기준 달성",
+   "relation": "same",
+   "difference": "S19-U1-C1은 스트라이 패턴 깊이 제거 강조, S1-U3-C1은 압력 차등 강조"
+  },
+  {
+   "child_id": "S7-IFR1-U3-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "거칠기 편차 제거 및 연마 효율 향상",
+   "relation": "other",
+   "difference": "S7-IFR1-U3-C1은 초음파 진동 추가, S7-IFR1-U6-C1은 기계적 제어"
+  },
+  {
+   "child_id": "S7-IFR1-U4-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "롤 표면 불균일에 자동 적응으로 거칠기 편차 제거",
+   "relation": "other",
+   "difference": "S7-IFR1-U4-C1은 탄성 요소, S7-IFR1-U6-C1은 선형 레일 기계적 가이드"
+  },
+  {
+   "child_id": "S7-IFR1-U5-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "롤 회전과 헤드 이동의 동조 제어로 거칠기 편차 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S10-U2-C1",
+   "closest": "S10-U1-C1",
+   "shared": "기준 샘플로 검사 기준 일관성 확보",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U5-C1",
+   "closest": "S10-U1-C1",
+   "shared": "검사 방식으로 판정 기준 확보",
+   "relation": "other",
+   "difference": "S13-U5-C1은 샘플링 검사로 시간 단축, S10-U1-C1은 기준 샘플 비교로 판정 일관성"
+  },
+  {
+   "child_id": "S13-U6-C1",
+   "closest": "S7-U7-C1",
+   "shared": "포집 시스템으로 부스러기 제거 및 차단",
+   "relation": "same",
+   "difference": "S13-U6-C1은 연마 중 부스러기 회수, S7-U7-C1은 연마 전 부스러기 제거"
+  },
+  {
+   "child_id": "S7-U5-C1",
+   "closest": "S7-U7-C1",
+   "shared": "고압 기류 또는 초음파로 주기적 부스러기 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S9-U2-C1",
+   "closest": "S16-U1-C1",
+   "shared": "압력 배치로 기능 최적화",
+   "relation": "other",
+   "difference": "S9-U2-C1은 교정 롤과 스트립의 편평 기능 목표, 연마 거칠기와 무관"
+  },
+  {
+   "child_id": "S8-U1-C1",
+   "closest": "S1-U3-C1",
+   "shared": "다단계 입도 구조로 거칠기 편차 제거",
+   "relation": "same",
+   "difference": "S8-U1-C1은 휠의 입도 구배 구조, S1-U3-C1은 시간별 단계"
+  },
+  {
+   "child_id": "S12-U1-C1",
+   "closest": "S7-U7-C1",
+   "shared": "자성 포획으로 부스러기 포집 효율 향상",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U2-C1",
+   "closest": "S7-U7-C1",
+   "shared": "고압 공기 또는 초음파로 부스러기 사전 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S9-U1-C1",
+   "closest": "S16-U1-C1",
+   "shared": "표면 구조 변경으로 부착 입자 제어",
+   "relation": "other",
+   "difference": "S9-U1-C1은 레이저 에칭 미세 기공, 연마 절차 개선과 무관"
+  },
+  {
+   "child_id": "S13-U2-C1",
+   "closest": "S8-U1-C1",
+   "shared": "비대칭 또는 구배 휠로 거칠기 편차 제거",
+   "relation": "same",
+   "difference": "S13-U2-C1은 비대칭 구성, S8-U1-C1은 구배 구성"
+  },
+  {
+   "child_id": "S13-U3-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "다방향 균등 연마로 거칠기 편차 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U4-C1",
+   "closest": "S1-U3-C1",
+   "shared": "조입도와 정밀 휠로 단계별 거칠기 기준 달성",
+   "relation": "same",
+   "difference": "S13-U4-C1은 휠 교체 절차, S1-U3-C1은 압력 차등"
+  },
+  {
+   "child_id": "S12-U3-C1",
+   "closest": "S7-IFR1-U6-C1",
+   "shared": "펄스형 또는 변동 압력으로 절삭 효율 향상 및 표면 손상 방지",
+   "relation": "other",
+   "difference": "S12-U3-C1은 펄스 제어, S7-IFR1-U6-C1은 일정 압력 유지"
+  },
+  {
+   "child_id": "S16-U3-C1",
+   "closest": "S16-U1-C1",
+   "shared": "기류 환기 시스템으로 부스러기 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S7-IFR1-U3-C1",
+   "shared": "초음파 또는 저주파 진동으로 부착 입자 제거 효율 향상",
+   "relation": "same",
+   "difference": "S1-U4-C1은 일반적 진동, S7-IFR1-U3-C1은 저주파 초음파 구체화"
+  },
+  {
+   "child_id": "S13-U7-C1",
+   "closest": "S1-U3-C1",
+   "shared": "거친 휠에서 세밀한 휠로 자동 교체하여 거칠기 기준 달성",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U8-C1",
+   "closest": "S7-U4-C1",
+   "shared": "3-4점 고정으로 거칠기 편차 제거",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S13-U9-C1",
+   "closest": "S7-U7-C1",
+   "shared": "사전 단계로 부스러기 제거 및 연마 효율 향상",
+   "relation": "other",
+   "difference": "S13-U9-C1은 스트립 외부 세척 포함, S7-U7-C1은 롤 사전 처리"
+  }
+ ],
+ "versions": []
+}

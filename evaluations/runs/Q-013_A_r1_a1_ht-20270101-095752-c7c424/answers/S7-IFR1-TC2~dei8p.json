@@ -1,0 +1,11 @@
+{
+ "tc_id": "S7-IFR1-TC2",
+ "improve_parameter": {
+  "parameter_number": 27,
+  "parameter_name": "Reliability"
+ },
+ "worsen_parameter": {
+  "parameter_number": 15,
+  "parameter_name": "Duration of action of moving object"
+ }
+}

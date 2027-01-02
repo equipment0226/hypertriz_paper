@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U1",
+ "generalized_function": "기능을 필수/부가로 분리하고 필수만 기기에 탑재하여 비용·무게 제약을 충족하고 시장 진입을 쉽게 함",
+ "cases": [
+  {
+   "leading_area": "소프트웨어·IT 제품",
+   "title": "Microsoft Office 버전 분리(Standard vs Professional vs Enterprise)",
+   "transferred_feature": "기본형에 핵심 기능(문서 작성·편집)만 포함, 부가 기능(협업·클라우드·분석)은 상위 버전에서 유료 제공",
+   "adaptation_note": "스마트 잠금의 기본형(도난 감지·경보만)과 프리미엄형(GPS 추적·클라우드 분석)으로 나누되, 기본형 RM215 미만 부품 원가 유지 필수; 두 버전 간 명확한 기능 차이 표시로 구매 혼동 방지",
+   "source": ""
+  },
+  {
+   "leading_area": "소비자 전자제품·자동차",
+   "title": "Apple iPhone SE vs Pro, BMW 기본형 vs M 스포츠 라인",
+   "transferred_feature": "SE/기본형: 핵심 기능(통신·기본 카메라)만, Pro/고급형: 고급 카메라·프로세서·디스플레이 등 추가",
+   "adaptation_note": "제품 라인 관리 비용·마케팅 비용 증가를 감수하되, 고객 세그먼테이션으로 모든 가격대 사용자 확보 가능; 부품 공급망·조립 프로세스 통합으로 원가 관리",
+   "source": ""
+  }
+ ],
+ "goal_change": "부품 원가 RM215 초과 → 기본형 RM215 미만 유지(모든 필수 기능 포함, 프리미엄형은 선택적)",
+ "obstacle": "기본형 기능 부족으로 인한 초기 불만족 및 프리미엄으로의 업그레이드 유도 전략 부재"
+}

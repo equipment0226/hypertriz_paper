@@ -1,0 +1,94 @@
+{
+ "scope_id": "S9-IFR1",
+ "components": [
+  {
+   "name": "주인 전화",
+   "type": "SUPERSYSTEM",
+   "role": "(조건부) 근거리 신호를 읽어 접근 방향을 보인다",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R57"
+   ]
+  },
+  {
+   "name": "자전거 단말",
+   "type": "TOOL",
+   "role": "근거리 신호를 낸다",
+   "resource_basis": []
+  },
+  {
+   "name": "실물 위치 판단",
+   "type": "PRODUCT",
+   "role": "어느 층 어느 칸인지 좁혀지는 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "벽과 금속면",
+   "type": "SUPERSYSTEM",
+   "role": "신호를 반사해 세기를 흔든다",
+   "resource_basis": [
+    "ENV-S1-R66"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "자전거 단말",
+   "object": "주인 전화",
+   "effect": "USEFUL",
+   "note": "수신 세기를 준다"
+  },
+  {
+   "subject": "벽과 금속면",
+   "object": "주인 전화",
+   "effect": "HARMFUL",
+   "note": "거리 추정 흔들림"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S9-IFR1-F1",
+   "subject": "주인 전화",
+   "object": "실물 위치 판단",
+   "action": "접근 방향을 좁힌다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "탐색 범위",
+   "problem_link": "층·칸을 모름",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-IFR1-F2",
+   "subject": "자전거 단말",
+   "object": "주인 전화",
+   "action": "근거리 신호를 보낸다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "송신 출력",
+   "problem_link": "도달과 분해능의 상충",
+   "resource_basis": [],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-IFR1-F3",
+   "subject": "벽과 금속면",
+   "object": "주인 전화",
+   "action": "수신 세기를 흔든다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거리 추정 오차",
+   "problem_link": "자리를 가리지 못함",
+   "resource_basis": [
+    "ENV-S1-R66"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

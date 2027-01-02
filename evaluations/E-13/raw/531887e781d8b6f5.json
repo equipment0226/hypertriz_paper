@@ -1,0 +1,330 @@
+{
+ "doi": "10.1179/1743280412y.0000000011",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:10Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1179/1743280412y.0000000011",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://journals.sagepub.com/doi/full/10.1179/1743280412Y.0000000011"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-05-03T10:35:32Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2016033103370900641"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-03-31T18:18:35Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1177",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-05-03T10:35:32Z"
+    },
+    {
+     "index": 1000,
+     "type": "10320/loc",
+     "data": {
+      "format": "string",
+      "value": "<locations chooseby=\"locatt,country,weighted\"><location id=\"0\" href=\"https://journals.sagepub.com/doi/full/10.1179/1743280412Y.0000000011\" weight=\"1\" /><location id=\"1\" href=\"https://sage.cnpereading.com/doi/10.1179/1743280412Y.0000000011\" country=\"CN\" weight=\"0\" /></locations>"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-04-29T11:10:42Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:11Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       25
+      ]
+     ],
+     "date-time": "2026-12-25T04:29:35Z",
+     "timestamp": 1798172975769,
+     "version": "4.11.3"
+    },
+    "reference-count": 443,
+    "publisher": "SAGE Publications",
+    "issue": "4",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "International Materials Reviews"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2013,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1179/1743280412y.0000000011",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       4,
+       5
+      ]
+     ],
+     "date-time": "2013-04-05T12:56:52Z",
+     "timestamp": 1365166612000
+    },
+    "page": "203-259",
+    "source": "Crossref",
+    "is-referenced-by-count": 458,
+    "title": [
+     "Recent progress in some composite materials and structures for specific electromagnetic applications"
+    ],
+    "prefix": "10.1177",
+    "volume": "58",
+    "author": [
+     {
+      "given": "L B",
+      "family": "Kong",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Z W",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "L",
+      "family": "Liu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R",
+      "family": "Huang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M",
+      "family": "Abshinova",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Z H",
+      "family": "Yang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "C B",
+      "family": "Tang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "P K",
+      "family": "Tan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "C R",
+      "family": "Deng",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S",
+      "family": "Matitsine",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "179",
+    "published-online": {
+     "date-parts": [
+      [
+       2013,
+       11,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "International Materials Reviews"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://www.tandfonline.com/doi/pdf/10.1179/1743280412Y.0000000011",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ],
+     "date-time": "2026-04-29T11:10:42Z",
+     "timestamp": 1777461042000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://journals.sagepub.com/doi/full/10.1179/1743280412Y.0000000011"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2013,
+       5
+      ]
+     ]
+    },
+    "references-count": 443,
+    "journal-issue": {
+     "issue": "4",
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        12
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        5
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1179/1743280412Y.0000000011"
+    ],
+    "URL": "https://doi.org/10.1179/1743280412y.0000000011",
+    "relation": {},
+    "ISSN": [
+     "0950-6608",
+     "1743-2804"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-6608",
+      "type": "print"
+     },
+     {
+      "value": "1743-2804",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       5
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

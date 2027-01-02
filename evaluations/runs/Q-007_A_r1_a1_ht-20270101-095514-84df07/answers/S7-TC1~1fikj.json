@@ -1,0 +1,11 @@
+{
+ "tc_id": "S7-TC1",
+ "improve_parameter": {
+  "parameter_number": 25,
+  "parameter_name": "Loss of time"
+ },
+ "worsen_parameter": {
+  "parameter_number": 36,
+  "parameter_name": "Device complexity"
+ }
+}

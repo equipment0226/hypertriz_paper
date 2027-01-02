@@ -1,0 +1,354 @@
+{
+ "doi": "10.1016/j.addma.2020.101683",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:10Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.addma.2020.101683",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S2214860420310551"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-10-31T03:51:18Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025110516365300000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-11-06T04:58:17Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-10-31T03:51:18Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-10-31T03:51:18Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:11Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       14
+      ]
+     ],
+     "date-time": "2026-12-14T06:59:57Z",
+     "timestamp": 1797231597509,
+     "version": "4.11.3"
+    },
+    "reference-count": 35,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2021-01-01T00:00:00Z",
+       "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2021-01-01T00:00:00Z",
+       "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100000770",
+      "name": "University of Manchester",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100000770",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Additive Manufacturing"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.addma.2020.101683",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       10,
+       30
+      ]
+     ],
+     "date-time": "2020-10-30T23:51:18Z",
+     "timestamp": 1604101878000
+    },
+    "page": "101683",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 32,
+    "special_numbering": "C",
+    "title": [
+     "Understanding of process and material behaviours in additive manufacturing of Invar36/Cu10Sn multiple material components via laser-based powder bed fusion"
+    ],
+    "prefix": "10.1016",
+    "volume": "37",
+    "author": [
+     {
+      "given": "Chao",
+      "family": "Wei",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Heng",
+      "family": "Gu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Qian",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zhe",
+      "family": "Sun",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuan-hui",
+      "family": "Chueh",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zhu",
+      "family": "Liu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lin",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Additive Manufacturing"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2214860420310551?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S2214860420310551?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2025-11-06T04:58:22Z",
+     "timestamp": 1762405102000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2214860420310551"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "references-count": 35,
+    "alternative-id": [
+     "S2214860420310551"
+    ],
+    "URL": "https://doi.org/10.1016/j.addma.2020.101683",
+    "relation": {},
+    "ISSN": [
+     "2214-8604"
+    ],
+    "issn-type": [
+     {
+      "value": "2214-8604",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Understanding of process and material behaviours in additive manufacturing of Invar36/Cu10Sn multiple material components via laser-based powder bed fusion",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Additive Manufacturing",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.addma.2020.101683",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "101683"
+   }
+  }
+ }
+}

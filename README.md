@@ -1,81 +1,68 @@
-# HyperTRIZ 논문 증적 저장소
+# AI 주도형 TRIZ를 활용한 의사결정 대안의 탐색과 선별
 
-논문에 쓰는 실행 기록과 평가 결과를 모아 둔 저장소다. 이 문서는 **어떤 평가가 논문의 어느 절을 위한 것인지**를 한 표로 보여 준다. 평가를 하나씩 점검할 때 이 표에서 시작한다.
+**HyperTRIZ · 논문 검수본 Rev 0.6**　[서비스](https://trizstudio.online) · [문항별 검산표](paper/questions.csv) · [논문 표와 데이터 연결표](paper/evidence.csv) · [재현 절차](paper/README.md)
 
-절 번호는 2027-01-01 기준 논문 초안(1장 서론, 2장 배경과 선행연구, 3장 설계, 4장 평가, 5장 마치며)의 번호다. 초안의 절 번호가 바뀌면 이 표도 같이 고친다.
+문항 하나를 확인할 때는 아래 표의 문항을 연다. 전체 수치부터 보려면 [논문 표 순서](paper/evidence.csv)로 이동한다. 모든 자료는 main 기준이다. 개별 실험 폴더의 과거 절 번호·일정은 당시 계획을 기록한 것으로, 현재 원고와의 대응은 이 페이지를 따른다.
 
-## 1. 저장소 구성
+## 먼저 확인할 세 숫자
 
-| 위치 | 내용 |
-| --- | --- |
-| `Q-XXX/` | 운영 파이프라인으로 실행한 21문항의 리포트, 원문 문제 문서, 단계별 로그(`logs/`) |
-| `total evalset.xlsx` | 평가 문항, 출처, 사람이 낸 참조 해법 |
-| `evaluations/` | 21건만으로는 판정할 수 없어 새로 실행한 평가. 평가마다 폴더 하나 |
-| `evaluations/_protocol/` | 실행 전에 고정한 계획서, 문항 표본, 조건별 작업자 규칙 |
-| `evaluations/runs/` | 대조 실험의 실행 기록. 여러 평가가 같은 실행을 같이 쓰므로 한 곳에 둔다 |
-| `evaluations/DEVIATIONS.md` | 계획서를 고정한 뒤 달라진 점 |
-| `evaluations/tools/` | 세션 기록에서 실행 기록을 뽑는 수집 도구, 조건 준수 점검, 재생 목록 작성 도구 |
-| `evaluations/runs_unshared/` | 설계를 바꾸기 전 Q-004의 B, C, D(분석에 쓰지 않음)의 조건 준수 점검 결과 |
+| 단계 | 정규 20문항 | 검산 근거 |
+|---|---:|---|
+| 발상 | 원시안 43,273건 | [경로별 원시안](evaluations/RAILWAY-STAGES/results/tracks.csv) |
+| 병합 | 최종 고유해 1,644건 | [자원·IFR 출처](paper/funnel/source_counts.csv) |
+| 보고 | 1,565건 수록, 60건 추천 | [보고서·작업자](paper/funnel/reports_workers.csv) · [대표 번호](paper/inputs/parents.csv) |
 
-## 2. 평가와 논문 절의 대응
+원문에서 채택한 129건 중 핵심 일치 20건과 부분 일치 65건을 확인했다. 미판정 대표 79건은 신규안으로 환산하지 않는다. Q-018은 별도 사례다. 원안 전수 집계, 모듈별 표본 심사, 6문항 대조 실험은 분모가 다르다.
 
-상태는 `계획`, `실행 중`, `수집 중`, `분석 중`, `검수 완료` 가운데 하나다.
+## 논문에서 원자료까지
 
-### 2.1 대조 실험 (MCP 채팅 추론 경로, Claude Haiku 4.5 고정)
+| 절 | 확인할 내용 | 검산표 및 원자료 |
+|---|---|---|
+| 3장, 부록 A | 에이전트 구성과 실제 실행의 입출력 | [운영 단계 자료 21건](evaluations/RAILWAY-STAGES/) · [분기](evaluations/RAILWAY-STAGES/results/branches.csv) |
+| 4장 | 어떤 문항을 어느 조건에서 평가했는가 | [고정 계획](evaluations/_protocol/PROTOCOL.md) · [변경](evaluations/_protocol/AMENDMENT-01.md) · [예외](evaluations/DEVIATIONS.md) · [기록 일지](evaluations/RECORD_LOG.md) |
+| 5.1 · MA-01 | 문제 해석과 공학·경영 분기 | [20문항](paper/funnel/domains.csv) · [혼동행렬](paper/funnel/matrices.csv) |
+| 5.2 · MA-02 | 범위와 신규 자원, TC·PC | [입력 대비 자원 판독](paper/inputs/resource_review.csv) · [모순 추적](paper/funnel/tcpc_summary.csv) |
+| 5.3 · MA-03 | 추가 IFR이 병합 후 어디에 남았는가 | [깊이별 연결](paper/funnel/depth_path.csv) · [원시안 재집계](paper/funnel/source_counts.csv) |
+| 5.4 | 여섯 경로의 비중과 Shannon 엔트로피 | [경로별 분할](paper/funnel/track_attribution.csv) · [원시안](evaluations/TRACK-COUNTS/) |
+| 5.5 · MA-04, 04b | 병합, 판본, 발견 곡선 | [가림 재심](evaluations/MA/ma04b/results/) · [곡선](paper/curves/accumulation.csv) |
+| 5.6 · MA-05, E-13 | 다른 분야 사례, 효과, 인용문맥 | [기준별 판정](paper/funnel/rates.csv) · [DOI 출현 문맥](evaluations/E-13/occurrence_decisions.tsv) |
+| 5.7 · MA-06 | 추천 정밀도와 표시 순서 | [추천 검산](paper/funnel/ranking.csv) · [문항별 원표](evaluations/MA/results/regular20/ranking_per_question.csv) |
+| 5.8 · AB-01/02/03/07/13 | 반복, 자원, 국소 문제, 교호작용, 단일 호출 | [실행별 표](paper/funnel/runs.csv) · [단계별 차이](paper/funnel/contrasts.csv) · [계획 지표](evaluations/AB/_judging/all/analysis/contrasts.csv) · [제외](evaluations/AB/_judging/all/analysis/exclusions.csv) |
+| 5.9 | 사람이 제안·채택한 해법과의 대응 | [원안](paper/inputs/human.csv) · [18,026쌍](evaluations/RAILWAY-STAGES/pairs.csv) · [열람량](paper/curves/budget.csv) |
+| 6장 | 기업 적용과 패널 평가 | 현장 3사례와 패널은 미실시. [CT-01](evaluations/CT-01/partial/partial_09of20_table.md)은 별도 모델 9/20문항의 참고값 |
+| 부록 I·K | 실행 연결과 심사 지표 | [회차별 원판정](evaluations/MA/verdict_tables/) · [표집](evaluations/MA/sampling_table.csv) · [재현 방법](paper/) |
 
-조건은 A(두 구조 모두 켬), B(추가 국소 문제·IFR 끔), C(깊이 2 자원 끔), D(둘 다 끔)이다. 문항은 고정 시드로 뽑은 6개(Q-004, Q-001, Q-007, Q-003, Q-006, Q-013)다.
+## 문항별 검수
 
-같은 문항의 실행들은 처치가 처음 갈리는 단계 앞까지 기준 실행(A)의 답을 그대로 다시 내어 같은 출발점에서 갈라진다. 추가 국소 문제를 끄는 처치는 모델에게 시키지 않고, 기준 실행의 문제 확장 분석 답에서 더해진 국소 문제를 스크립트로 지워 적용한다. 이 설계와 그렇게 바꾼 까닭은 `evaluations/_protocol/AMENDMENT-01.md`에 있다.
+[평가셋 원본](total%20evalset.xlsx) · [문헌 대응 통합표](HyperTRIZ_21_ideas_evaluation.xlsx) · [로그 색인](logs_index.csv) · [로그 해설](logs_README.md) · [원문 점검](evalset_source_check.md) · [평가 전체 목록](evaluations/README.md)
 
-| 평가 | 논문 절 | 판정하려는 것 | 비교 | 폴더 | 상태 |
-| --- | --- | --- | --- | --- | --- |
-| AB-01 반복 실행의 잡음 폭 | 4.8 통계 분석, 4.9 결과 | 같은 조건을 두 번 실행하면 유용 원리 수와 해법 구성이 얼마나 흔들리는가. 다른 대조의 차이를 읽는 기준선 | A 대 A(반복) | `evaluations/AB-01/` | 실행 중 |
-| AB-02 자원 2단계 분해의 효과 | 3.4 사전 분석(설계), 4.3 실행 조건, 4.9 결과 | 깊이 2 자원을 빼면 유용 원리 수가 줄어드는가 | A 대 C, B 대 D | `evaluations/AB-02/` | 실행 중 |
-| AB-03 추가 국소 문제·IFR의 효과 | 3.5 문제 확장 분석(설계), 4.3, 4.9 | 범위마다 국소 문제와 IFR을 더 찾는 단계를 빼면 유용 원리 수가 줄어드는가 | A 대 B, C 대 D | `evaluations/AB-03/` | 실행 중 |
-| AB-07 두 구조의 상호작용 | 4.8, 4.9 | 두 구조의 효과가 서로 더해지는가, 겹치는가 | (A−B)−(C−D) | `evaluations/AB-07/` | 실행 중 |
-| AB-13 단일 호출 대비 | 4.1 판정 기준, 4.9 | 워크플로 없이 모델에 한 번 물은 답보다 나은가. 판정 기준의 바닥선 | A 대 도구 없는 단일 호출(20문항) | `evaluations/AB-13/` | 계획 |
+각 Q 폴더에는 원문과 출처, 사람이 제안한 원안(-original_ideas.xlsx), 모델 산출물(_ideas.xlsx), 대응 판정(_ideas_evaluation.xlsx), 보고서와 logs가 있다. 병합 직후의 분모는 08·09 단계에서 복원한다. 정규 집계에서 제외한 Q-018은 마지막 행에 두었다.
 
-### 2.2 모듈별 정밀도와 정확도 (이 워크플로에만 있는 흐름)
+| 문항 | 원시안 | 고유해 | 보고 | 추천 | 채택 원안 대응 | 실행 자료 |
+|---|---:|---:|---:|---:|---:|---|
+| [Q-001](Q-001/) | 2045 | 54 | 54 | 3 | 4/6 | [로그](Q-001/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-001.tar.xz) |
+| [Q-002](Q-002/) | 3024 | 185 | 178 | 3 | 8/9 | [로그](Q-002/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-002.tar.xz) |
+| [Q-003](Q-003/) | 1875 | 32 | 31 | 3 | 3/8 | [로그](Q-003/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-003.tar.xz) |
+| [Q-004](Q-004/) | 3457 | 128 | 120 | 3 | 2/5 | [로그](Q-004/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-004.tar.xz) |
+| [Q-005](Q-005/) | 3858 | 202 | 191 | 3 | 4/4 | [로그](Q-005/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-005.tar.xz) |
+| [Q-006](Q-006/) | 1493 | 43 | 39 | 3 | 1/2 | [로그](Q-006/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-006.tar.xz) |
+| [Q-007](Q-007/) | 1084 | 24 | 21 | 3 | 4/5 | [로그](Q-007/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-007.tar.xz) |
+| [Q-008](Q-008/) | 579 | 22 | 20 | 3 | 3/3 | [로그](Q-008/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-008.tar.xz) |
+| [Q-009](Q-009/) | 1606 | 61 | 56 | 3 | 3/4 | [로그](Q-009/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-009.tar.xz) |
+| [Q-010](Q-010/) | 1624 | 78 | 78 | 3 | 8/13 | [로그](Q-010/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-010.tar.xz) |
+| [Q-011](Q-011/) | 1127 | 31 | 29 | 3 | 5/7 | [로그](Q-011/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-011.tar.xz) |
+| [Q-012](Q-012/) | 1129 | 20 | 20 | 3 | 3/3 | [로그](Q-012/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-012.tar.xz) |
+| [Q-013](Q-013/) | 4625 | 88 | 84 | 3 | 4/5 | [로그](Q-013/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-013.tar.xz) |
+| [Q-014](Q-014/) | 1280 | 26 | 25 | 3 | 5/7 | [로그](Q-014/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-014.tar.xz) |
+| [Q-016](Q-016/) | 905 | 24 | 24 | 3 | 8/8 | [로그](Q-016/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-016.tar.xz) |
+| [Q-017](Q-017/) | 2498 | 121 | 116 | 3 | 2/2 | [로그](Q-017/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-017.tar.xz) |
+| [Q-019](Q-019/) | 5465 | 173 | 163 | 5 | 2/2 | [로그](Q-019/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-019.tar.xz) |
+| [Q-030](Q-030/) | 429 | 21 | 19 | 3 | 3/9 | [로그](Q-030/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-030.tar.xz) |
+| [Q-031](Q-031/) | 3774 | 259 | 250 | 1 | 8/19 | [로그](Q-031/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-031.tar.xz) |
+| [Q-032](Q-032/) | 1396 | 52 | 47 | 3 | 5/8 | [로그](Q-032/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-032.tar.xz) |
+| [Q-018](Q-018/) | 13500 | 524 | 257 | 5 | 별도 사례 | [로그](Q-018/logs/) · [단계 압축본](evaluations/RAILWAY-STAGES/Q-018.tar.xz) |
 
-대조 실험의 조건 A 실행은 단계별 답이 모두 남으므로 그 기록에서 잰다. 운영 21건은 로그와 리포트에 남은 범위에서 잰다. 이 묶음은 계획서를 고정한 뒤 더한 평가이며, 대조 실험의 분석 방법은 바꾸지 않는다.
+## 판본
 
-| 평가 | 논문 절 | 판정하려는 것 | 폴더 | 상태 |
-| --- | --- | --- | --- | --- |
-| MA-01 문제 재정의 | 3.3, 4.7 | 나눈 문제가 서로 다른 타당한 문제인가, 공학·경영 경로 분류가 맞는가 | `evaluations/MA-01/` | 계획 |
-| MA-02 자원 2단계와 범위 | 3.4, 4.7 | 깊이별 자원이 실제로 있는 자원인가, 부모 연결이 맞는가, 범위 분류와 범위-자원 대응이 맞는가 | `evaluations/MA-02/` | 계획 |
-| MA-03 추가 국소 문제·IFR | 3.5, 4.7 | 더한 국소 문제가 근거가 있고 원래 쌍과 다른가 | `evaluations/MA-03/` | 계획 |
-| MA-04 계층적 병합 | 3.7, 4.7 | 같은 묶음에 든 아이디어가 실제로 같은 해법인가, 빠뜨린 아이디어가 없는가 | `evaluations/MA-04/` | 계획 |
-| MA-05 FOS와 효과 DB 적용 | 3.8, 4.7 | 붙인 사례와 효과가 그 해법에 맞게 쓰였는가 | `evaluations/MA-05/` | 계획 |
-| MA-06 리포트의 상위 해법 선별 | 3.9, 4.7 | 내부 검토 점수와 선별 순위가 심사에서 유용하다고 본 해법을 앞에 두는가 | `evaluations/MA-06/` | 계획 |
-
-### 2.3 심사와 근거의 신뢰도
-
-| 평가 | 논문 절 | 판정하려는 것 | 폴더 | 상태 |
-| --- | --- | --- | --- | --- |
-| JR-01 LLM 심사자의 신뢰도 | 4.4 유용성 심사 절차 | 심사 회차 사이의 일치, 제시 순서를 바꿨을 때의 일관성, 답 길이와의 상관, 사람 심사 표본과의 일치 | `evaluations/JR-01/` | 계획 |
-| E-13 모델이 쓴 DOI의 실재 여부 | 4.7, 4.12 타당성 위협 | 웹 검색 없이 쓴 리포트 속 DOI가 실제로 등록된 것인가 | `evaluations/E-13/` | 계획 |
-
-### 2.4 운영 21건으로 재는 것
-
-| 평가 | 논문 절 | 판정하려는 것 | 자료 | 상태 |
-| --- | --- | --- | --- | --- |
-| E-04 사람 해법 대응과 커버리지 | 4.5 TRIZ 관점의 지표, 4.9 | 사람 전문가가 낸 해법을 어느 수준까지 찾았는가, 사람 해법에 없는 유용한 해법을 얼마나 더했는가 | `Q-XXX/`, `total evalset.xlsx` | 계획 |
-| 단계별 규모와 비용 | 4.6 AI 워크플로 관점의 지표, 4.9 | 단계마다 몇 개가 만들어지고 병합에서 몇 개로 줄어드는가, 호출·시간이 어디에 쓰이는가 | `Q-XXX/logs/` | 분석 중 |
-
-### 2.5 논문에 자리만 둔 평가
-
-| 평가 | 논문 절 | 내용 | 상태 |
-| --- | --- | --- | --- |
-| 난제 적용 | 4.11 | 어려운 공학·경영 문제를 최신 모델과 웹 검색으로 풀고 외부 심사자가 평가 | 계획 |
-
-## 3. 점검 순서
-
-1. `evaluations/_protocol/PROTOCOL.md`에서 조건, 모델, 문항 표본이 실행 전에 고정됐는지 본다(커밋 시각과 실행 시각 비교).
-2. `evaluations/runs/<문항>_<조건>/run.json`에서 모델 ID, 도구 사용, 시각을 본다.
-3. 같은 폴더의 `compliance.json`에서 조건이 지켜졌는지, 재생한 답이 기준 실행의 답과 같은지(`replay`) 본다.
-4. 평가 폴더의 집계 스크립트를 다시 돌려 결과 표와 같은 값이 나오는지 본다.
-5. `evaluations/_verification/`의 독립 검수 기록과 대조한다.
-
-## 4. 공개하지 않는 것
-
-제품 서버가 주는 지침문(프롬프트 원문), 계정과 개인 식별 값, 서버 경로는 이 저장소에 두지 않는다. 실행 기록에는 모델이 낸 답, 단계별 산출물, 집계 수치, 모델 ID, 집계 스크립트만 둔다.
+- [기존 평가와 대조 실험](https://github.com/equipment0226/hypertriz_paper/tree/d0201c5360088430f474c7d74f6fb1cbfe580f98) · [운영 단계 자료](https://github.com/equipment0226/hypertriz_paper/tree/f0c3956556fccba188901fb2d9d20e80418afb86) · [기존 설명](https://github.com/equipment0226/hypertriz_paper/blob/f0c3956556fccba188901fb2d9d20e80418afb86/README.md)
+- 새 분석은 paper 아래에 모았다. 보존된 평가 입력과 응답, 재시도·제외 기록 및 원본 판정은 위 판본의 내용을 유지한다. 기존 파일 이름의 R5, R5_1은 집계 스크립트 판본을 나타낸다.

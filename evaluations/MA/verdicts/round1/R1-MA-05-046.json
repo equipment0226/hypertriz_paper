@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-046", "verdicts": [
+  {"key": "ke53ecd", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "보수 설계를 이름 붙임. 내부 목재 보강은 일치"},
+  {"key": "k21cd87", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "병렬 필터·미분에 기준 차분 작용이 없음"},
+  {"key": "k49b325", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세그먼트 설계 자체를 효과명으로 적음"},
+  {"key": "k4b0edf", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "판 축방향 압축으로 토크 파동 흡수는 어긋남"},
+  {"key": "kafcba4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "단순 비례 보정뿐, 예측·최적화가 없음"},
+  {"key": "kd403bc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉면을 넓혀 압력을 낮추는 원리대로 씀"},
+  {"key": "kcd2c54", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수중 기포 효과는 공기 중 윙렛과 무관"},
+  {"key": "k7f5973", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "핵심은 에어쿠션. 집진은 벽에서 떼기와 반대"},
+  {"key": "k4562d8", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "흡착층 설계를 이름 붙임. 완충 방향은 맞음"},
+  {"key": "k21004a", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "작업 절차임. 임계값 이상 판정은 방향 반대"},
+  {"key": "k76b628", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수분 증발의 열 흡수를 방향대로 활용"},
+  {"key": "kf7a917", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "출구 아치 붕괴는 표면 오염 탈착과 다름"},
+  {"key": "k1892d6", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "울타리 설치 계획 자체를 효과명으로 적음"},
+  {"key": "kadbf55", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "통신 자원 배분 원리는 발열 분산과 무관"},
+  {"key": "kef473d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "용수 배분 할 일을 이름 붙여 적음"},
+  {"key": "k061b30", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "접촉면에 고무 패드를 붙여 저마찰이 안 남"},
+  {"key": "k56a4d3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "진동의 접촉 교란이 메시 분리에 쓰임"},
+  {"key": "k0574c0", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "무동력 경사판 해법에 회전 디스크는 안 쓰임"},
+  {"key": "k3c3e9f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "모래 피복은 덮은 채 침투를 돕는데 반대로 씀"},
+  {"key": "k53f7a6", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "도포 시점 변경으로는 도착 시각이 안 바뀜"},
+  {"key": "k64fcb2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "받음각으로 다운포스를 조절, 원리와 일치"}
+]}

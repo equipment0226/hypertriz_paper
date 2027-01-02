@@ -1,0 +1,356 @@
+{
+ "doi": "10.1016/j.jfoodeng.2015.09.015",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:35Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jfoodeng.2015.09.015",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0260877415004136"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-19T10:53:59Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025100106504900000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-01T23:29:15Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-09-15T18:32:26Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-01T23:29:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:36Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       8
+      ]
+     ],
+     "date-time": "2026-12-08T21:20:35Z",
+     "timestamp": 1796764835691,
+     "version": "4.11.3"
+    },
+    "reference-count": 43,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2016-02-01T00:00:00Z",
+       "timestamp": 1454284800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2016-02-01T00:00:00Z",
+       "timestamp": 1454284800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Spanish Ministerio de Economia y Competitividad (MINECO)"
+     },
+     {
+      "name": "European Regional Development Fund (ERDF)"
+     },
+     {
+      "DOI": "10.13039/501100003046",
+      "name": "Embrapa",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100003046",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002322",
+      "name": "CAPES",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100002322",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     },
+     {
+      "name": "Universidade Federal Rural do Rio de Janeiro, Brazil"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Food Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jfoodeng.2015.09.015",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       15
+      ]
+     ],
+     "date-time": "2015-09-15T14:32:25Z",
+     "timestamp": 1442327545000
+    },
+    "page": "108-118",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 122,
+    "special_numbering": "C",
+    "title": [
+     "Effects of high-intensity ultrasound on drying kinetics and antioxidant properties of passion fruit peel"
+    ],
+    "prefix": "10.1016",
+    "volume": "170",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-3592-4046",
+      "authenticated-orcid": false,
+      "given": "Elisabete M.G.C.",
+      "family": "do Nascimento",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Antonio",
+      "family": "Mulet",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "José Luis Ramírez",
+      "family": "Ascheri",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Carlos Wanderlei Piler",
+      "family": "de Carvalho",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-3796-6146",
+      "authenticated-orcid": false,
+      "given": "Juan A.",
+      "family": "Cárcel",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Food Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0260877415004136?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0260877415004136?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2025-10-01T23:29:22Z",
+     "timestamp": 1759361362000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0260877415004136"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "references-count": 43,
+    "alternative-id": [
+     "S0260877415004136"
+    ],
+    "URL": "https://doi.org/10.1016/j.jfoodeng.2015.09.015",
+    "relation": {},
+    "ISSN": [
+     "0260-8774"
+    ],
+    "issn-type": [
+     {
+      "value": "0260-8774",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effects of high-intensity ultrasound on drying kinetics and antioxidant properties of passion fruit peel",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Food Engineering",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jfoodeng.2015.09.015",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

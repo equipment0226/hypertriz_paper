@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-024", "verdicts": [
+  {"key": "kcc387a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "강성 다른 층의 비대칭 배치가 같음. 착용 보호대 계열"},
+  {"key": "k126ac2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필터 경계 진동 에너지로 분진 탈리. 배기 여과 계열"},
+  {"key": "k39f907", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "핵생성은 같으나 플럭스 입자가 CGHAZ에 못 감"},
+  {"key": "kc7ea1b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "사이클론 원심 분리를 그대로 씀. 분진 포집 계열"},
+  {"key": "kb66fce", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거리별 단계 표지로 진입 유도하는 작용이 같음"},
+  {"key": "k4b6dbc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 포트 매니폴드 집적이 같고 진공에도 성립"},
+  {"key": "k879af3", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "임팩터는 가속·분급 장치라 감속 분산과 다름"},
+  {"key": "k4bb6f6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "말단 배치로 모멘트 팔 확보. 항공우주 같은 분야"},
+  {"key": "k6ffd72", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "전원 의존 자력 고정은 침대 하중 조인트에 안 맞음"},
+  {"key": "k2045e9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "토질 측정 후 위험 등급화와 대응 결정이 같음"},
+  {"key": "kd6de93", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "사이즈별 밴드 제공이 같음. 착용 센서 고정 계열"},
+  {"key": "kb6b563", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "절삭 하중과 재장착 오차에는 저장값 보정 불성립"},
+  {"key": "k198c30", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "임계 뒤 입력 감량은 같으나 후기 발열은 미미"},
+  {"key": "k69db15", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "범위·고착 감지와 기록이 같음. 산업 자동화"},
+  {"key": "kcf939c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "모세관 관수는 같으나 높은 유산 토벽엔 부적합"},
+  {"key": "kaa3b3d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "리블렛 마찰 저감은 난류면에서 성립 가능"},
+  {"key": "kfa18d2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 초과 시 보수적 제어 전환이 같고 성립"},
+  {"key": "ke5a690", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "1/4파장 정합은 입자 충격 과도파에 안 맞음"},
+  {"key": "k75037e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분할 프레임 개별 가압 작용이 같고 옮겨 씀"},
+  {"key": "kd7a73e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비활성기에 토양·식생을 정비하는 작용이 같음"}
+]}

@@ -1,0 +1,305 @@
+{
+ "doi": "10.3390/en14051261",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:38Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3390/en14051261",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.mdpi.com/1996-1073/14/5/1261"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-02-26T03:03:13Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "202407081835146814"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-07-08T19:02:41Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3390",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-02-26T03:03:13Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:40Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2026-11-06T17:40:55Z",
+     "timestamp": 1793986855887,
+     "version": "4.8.0"
+    },
+    "reference-count": 33,
+    "publisher": "MDPI AG",
+    "issue": "5",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         2,
+         25
+        ]
+       ],
+       "date-time": "2021-02-25T00:00:00Z",
+       "timestamp": 1614211200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Austrian Climate and Energy Funds: Energieforschung (e!MISSION), Energieforschung 5. Ausschreibung 2018",
+      "award": [
+       "FFG number 871684"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "FFG number 871684"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Energies"
+    ],
+    "DOI": "10.3390/en14051261",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       25
+      ]
+     ],
+     "date-time": "2021-02-25T21:16:53Z",
+     "timestamp": 1614287813000
+    },
+    "page": "1261",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 19,
+    "title": [
+     "A Combined Approach for Model-Based PV Power Plant Failure Detection and Diagnostic"
+    ],
+    "prefix": "10.3390",
+    "volume": "14",
+    "author": [
+     {
+      "given": "Christopher",
+      "family": "Gradwohl",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Vesna",
+      "family": "Dimitrievska",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-3248-5391",
+      "authenticated-orcid": false,
+      "given": "Federico",
+      "family": "Pittino",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wolfgang",
+      "family": "Muehleisen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7853-8685",
+      "authenticated-orcid": false,
+      "given": "András",
+      "family": "Montvay",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Franz",
+      "family": "Langmayr",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Thomas",
+      "family": "Kienberger",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1968",
+    "published-online": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       25
+      ]
+     ]
+    },
+    "container-title": [
+     "Energies"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.mdpi.com/1996-1073/14/5/1261/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       11
+      ]
+     ],
+     "date-time": "2025-10-11T05:28:30Z",
+     "timestamp": 1760160510000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.mdpi.com/1996-1073/14/5/1261"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       25
+      ]
+     ]
+    },
+    "references-count": 33,
+    "journal-issue": {
+     "issue": "5",
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        3
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "en14051261"
+    ],
+    "URL": "https://doi.org/10.3390/en14051261",
+    "relation": {},
+    "ISSN": [
+     "1996-1073"
+    ],
+    "issn-type": [
+     {
+      "value": "1996-1073",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       25
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

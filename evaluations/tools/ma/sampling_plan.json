@@ -1,0 +1,23 @@
+{
+ "comment": "Targets per kind. 'all' takes every item. Equal allocation per question; what a question cannot supply goes to the others. 'exception' is Q-018. 'stage' is the later stratum of condition-A runs and is never pooled with the others.",
+ "regular": {
+  "problem": "all", "problem_pair": "all", "frame": "all",
+  "scope_label": 300,
+  "original": "all", "additional": "all", "additional_vs_original": "all", "same_row_control": "all",
+  "other_version": 400, "also_covers": 300, "nearest_neighbour": 400, "random_control": "all",
+  "case": 400, "effect": 400,
+  "key_pick": "all", "not_picked": 340
+ },
+ "exception": {
+  "problem": "all", "problem_pair": "all", "frame": "all",
+  "scope_label": "all",
+  "original": "all", "additional": "all", "additional_vs_original": "all", "same_row_control": "all",
+  "other_version": 150, "also_covers": 100, "nearest_neighbour": 150, "random_control": "all",
+  "case": 150, "effect": 150,
+  "key_pick": 0, "not_picked": 0
+ },
+ "stage": {
+  "depth_0": 100, "depth_1": 200, "depth_2": 300, "scope_record": "all", "scope_link": 300,
+  "original": "all", "additional": "all"
+ }
+}

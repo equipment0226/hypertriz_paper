@@ -1,0 +1,133 @@
+{
+ "scope_id": "S14-IFR1",
+ "components": [
+  {
+   "name": "토양 저항력",
+   "type": "SUPERSYSTEM",
+   "role": "로터리/쟁기에 급격한 저항 토크 변동을 야기하는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R38"
+   ]
+  },
+  {
+   "name": "로터리 축",
+   "type": "TOOL",
+   "role": "회전 관성모멘트 제공으로 부하 변동 시 각속도 변동 완화",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "로터리 깃",
+   "type": "TOOL",
+   "role": "회전 관성모멘트 제공으로 부하 변동 시 각속도 변동 완화",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ]
+  },
+  {
+   "name": "로터리 기어박스",
+   "type": "TOOL",
+   "role": "회전 관성모멘트 제공으로 부하 변동 시 각속도 변동 완화",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "TOOL",
+   "role": "토양 저항력 변동 중에도 회전 속도를 비교적 일정하게 유지하는 회전체",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R35"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리 축",
+   "object": "토양 저항력",
+   "effect": "MIXED",
+   "note": "로터리 축의 회전 관성모멘트가 토양 저항력 급변 중에 로터리 각속도의 급격한 변동을 완화하는 기계적 필터링 작용"
+  },
+  {
+   "subject": "로터리 깃",
+   "object": "토양 저항력",
+   "effect": "MIXED",
+   "note": "로터리 깃의 회전 관성모멘트(질량 × 거리²)가 토양 저항력 급변 중에 로터리 각속도의 급격한 변동을 완화"
+  },
+  {
+   "subject": "로터리 기어박스",
+   "object": "토양 저항력",
+   "effect": "MIXED",
+   "note": "로터리 기어박스의 회전 관성모멘트가 토양 저항력 급변 중에 로터리 각속도의 급격한 변동을 완화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S14-IFR1-F1",
+   "subject": "로터리 축",
+   "object": "로터리",
+   "action": "회전 관성모멘트 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "각속도 변동 크기",
+   "problem_link": "로터리/쟁기의 회전 관성이 부족하여 토양 저항력 급변에 대응하지 못할 가능성",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S14-IFR1-F2",
+   "subject": "로터리 깃",
+   "object": "로터리",
+   "action": "회전 관성모멘트 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "각속도 변동 크기",
+   "problem_link": "로터리/쟁기의 회전 관성이 부족하여 토양 저항력 급변에 대응하지 못할 가능성",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S14-IFR1-F3",
+   "subject": "로터리 기어박스",
+   "object": "로터리",
+   "action": "회전 관성모멘트 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "각속도 변동 크기",
+   "problem_link": "로터리/쟁기의 회전 관성이 부족하여 토양 저항력 급변에 대응하지 못할 가능성",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S14-IFR1-F4",
+   "subject": "토양 저항력",
+   "object": "로터리",
+   "action": "저항 토크 급변 작용",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 각속도 변동률",
+   "problem_link": "로터리/쟁기의 회전 관성이 부족하여 토양 저항력 급변에 대응하지 못할 가능성",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

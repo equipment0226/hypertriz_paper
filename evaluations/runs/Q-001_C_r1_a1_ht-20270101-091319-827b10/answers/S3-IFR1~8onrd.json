@@ -1,0 +1,108 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류의 방향 전환, 곡률 반지름에 따라 원심력 결정",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡률에 의해 속도 분포 불균형이 유발되는 운반 매질",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되는 이송 대상",
+   "resource_basis": [
+    "석탄 입자"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "기류와 입자 충돌 대상",
+   "resource_basis": [
+    "관벽"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "HARMFUL",
+   "note": "곡률이 작을수록 속도 분포 불균형이 심함. 곡률 1D에서 원심력 4500 m/s²로 외측 30% 이상 긴 경로"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 입자 운반"
+  },
+  {
+   "subject": "기류",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고속 기류가 관벽과 충돌하여 침식"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "곡률 반지름 증가에 따른 속도 분포 불균형 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "외측/내측 속도 차이",
+   "problem_link": "곡관의 곡률 반지름이 속도 분포 불균형을 스스로 저감",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[원심 가속도][필연] ENV-S1-R10/ENV-S1-R18/ENV-S1-R24: 곡률 반지름 R=0.2m, 속도 V=30m/s에서 a_c=V²/R≈4500 m/s²"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "이송 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "운반 속도, 처리량",
+   "problem_link": "제한된 설치 공간 내에서 이송 기능을 유지",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-IFR1-F3",
+   "subject": "기류",
+   "object": "관벽",
+   "action": "외측 고속 흐름에 의한 충돌",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식율",
+   "problem_link": "곡률 반지름 증가로 불균형 완화 필요",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

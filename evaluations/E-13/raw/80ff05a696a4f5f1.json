@@ -1,0 +1,490 @@
+{
+ "doi": "10.1016/j.scitotenv.2021.148892",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:43Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.scitotenv.2021.148892",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721039644"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-07T09:54:35Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025092310475700000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-24T12:53:38Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-07T09:54:35Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-07T09:54:35Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:44Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T07:31:29Z",
+     "timestamp": 1796110289336,
+     "version": "4.11.3"
+    },
+    "reference-count": 120,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2021-11-01T00:00:00Z",
+       "timestamp": 1635724800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100010954",
+      "name": "Qingdao National Laboratory for Marine Science and Technology",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "OF2018NO04"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "OF2018NO04"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100010954",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012166",
+      "name": "National Key Research and Development Program of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100012166",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100013290",
+      "name": "National Key Research and Development Program of China Stem Cell and Translational Research",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2016YF0601401"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2016YF0601401"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100013290",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100015047",
+      "name": "Qingdao National Laboratory for Marine Science and Technology",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100015047",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "91751115"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "91751115"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Science of The Total Environment"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.scitotenv.2021.148892",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       7,
+       7
+      ]
+     ],
+     "date-time": "2021-07-07T05:54:35Z",
+     "timestamp": 1625637275000
+    },
+    "page": "148892",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 25,
+    "special_numbering": "C",
+    "title": [
+     "Composition change and decreased diversity of microbial eukaryotes in the coastal upwelling waters of South China Sea"
+    ],
+    "prefix": "10.1016",
+    "volume": "795",
+    "author": [
+     {
+      "given": "Xiuping",
+      "family": "Liu",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ningdong",
+      "family": "Xie",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mohan",
+      "family": "Bai",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jiaqian",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Guangyi",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Science of The Total Environment"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0048969721039644?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0048969721039644?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       24
+      ]
+     ],
+     "date-time": "2025-09-24T12:53:55Z",
+     "timestamp": 1758718435000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721039644"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       11
+      ]
+     ]
+    },
+    "references-count": 120,
+    "alternative-id": [
+     "S0048969721039644"
+    ],
+    "URL": "https://doi.org/10.1016/j.scitotenv.2021.148892",
+    "relation": {},
+    "ISSN": [
+     "0048-9697"
+    ],
+    "issn-type": [
+     {
+      "value": "0048-9697",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Composition change and decreased diversity of microbial eukaryotes in the coastal upwelling waters of South China Sea",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Science of The Total Environment",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.scitotenv.2021.148892",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2021 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "148892"
+   }
+  }
+ }
+}

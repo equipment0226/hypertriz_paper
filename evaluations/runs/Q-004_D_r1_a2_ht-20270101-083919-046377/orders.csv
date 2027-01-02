@@ -1,0 +1,4 @@
+﻿order_id,stage,helper,submitted_at,outcome,answer_chars,times_returned,issued_at,confirmed_by
+Q1~1ejn6,문제 재정의,sub-1,2027-01-01T08:40:04.998Z,accepted,926,0,2027-01-01T08:39:45.979Z,reply
+Q1~cbo2d,읽는 사람이 찾을 것,,,not_answered,0,0,2027-01-01T08:40:05.575Z,
+S-P1~hmpj4,자원과 범위 분석,,,not_answered,0,0,2027-01-01T08:40:05.575Z,

@@ -1,0 +1,133 @@
+{
+ "scope_id": "S11",
+ "components": [
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "부품을 고정하고 테이블 인터페이스와 기계적으로 연결되며 단계별 교체 대상",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "테이블 인터페이스",
+   "type": "TOOL",
+   "role": "고정구를 연결하고 유격/간섭의 기하학적 특성으로 위치를 결정하며 좌표 기준점 역할",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "클램핑 인터페이스",
+   "type": "TOOL",
+   "role": "고정구 교체 시점에 클램핑 인터페이스의 기하학적 정밀도로 기준 위치 유지",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "고정구 교체 시스템",
+   "type": "TOOL",
+   "role": "수동으로 기존 고정구를 탈거하고 신규 고정구를 장착하는 프로세스",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "자동 교환 메커니즘",
+   "type": "TOOL",
+   "role": "고정구를 자동으로 탈거하고 신규 고정구를 연결하며 반복 정위성 확보",
+   "resource_basis": [
+    "[ENV-S1-R27][자동화][추론] 자동 고정구 교환 메커니즘: 수동 교체 대신 자동으로 고정구를 연결/분리하는 시스템(예: 빠른 커플러)"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "MIXED",
+   "note": "정밀한 위치 결정(필요)과 교체 용이성(해로움)이 유격 크기에 따라 상충"
+  },
+  {
+   "subject": "클램핑 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "USEFUL",
+   "note": "고정구를 테이블에 고정하고 교체 후 위치 기준 역할"
+  },
+  {
+   "subject": "고정구 교체 시스템",
+   "object": "기존 범용 고정구",
+   "effect": "HARMFUL",
+   "note": "수동 교체에 긴 시간 소요"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-F1",
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "고정구를 테이블에 연결하고 유격/간섭의 기하학적 특성으로 위치 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "고정구 위치 정확도, 교체 후 부품 위치 편차",
+   "problem_link": "고정구 교체 후에도 부품 위치 기준 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[기계설계][필연] 테이블 인터페이스의 유격 ↓ → 기계적 위치 정확도 ↑ → 교체 후 부품 위치 편차 ↓; 동일 유격 ↓ → 기존 고정구의 교체 용이성 ↓ → 교체 시간 ↑"
+   ]
+  },
+  {
+   "function_id": "S11-F2",
+   "subject": "클램핑 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "고정구를 테이블에 고정하고 교체 후 위치 기준 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "위치 기준점 안정성, 부품 위치 편차",
+   "problem_link": "고정구 교체 후 부품 위치 기준 변경이 기하 정밀도 저하 원인",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[기하학][필연] 테이블 좌표계의 원점이 테이블 인터페이스의 기하학적 기준으로 정의되면, 고정구 교체 후에도 같은 좌표계를 유지하려면 고정구가 테이블의 동일한 기하학적 기준과 정렬되어야 한다"
+   ]
+  },
+  {
+   "function_id": "S11-F3",
+   "subject": "고정구 교체 시스템",
+   "object": "기존 범용 고정구",
+   "action": "수동으로 탈거 및 신규 고정구 장착에 소요",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "고정구 교체 소요 시간",
+   "problem_link": "고정구 수동 교체에 소요되는 시간",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S11-TR1",
+   "target_component": "고정구 교체 시스템",
+   "function_id": "S11-F3",
+   "rule": "D",
+   "reason": "자동 교환 메커니즘이 고정구를 자동으로 탈거하고 신규 고정구를 연결하며 반복 정위성(±0.05mm 이상)으로 테이블 좌표계에서 부품 위치 기준을 유지하므로, 수동 교체 시스템을 제거해도 기하 정밀도를 유지하며 교체 시간을 단축한다. 단, 자동 교환 메커니즘의 신뢰성(반복 정위성 확보, 부품 손상 위험 제거) 확보가 전제조건이다.",
+   "replacement_component": "자동 교환 메커니즘",
+   "uses_resources": [
+    "ENV-S1-R27",
+    "[ENV-S1-R27][자동화][추론] 자동 고정구 교환 메커니즘: 수동 교체 대신 자동으로 고정구를 연결/분리하는 시스템(예: 빠른 커플러)"
+   ]
+  }
+ ]
+}

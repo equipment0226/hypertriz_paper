@@ -1,0 +1,561 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공공장소에 세워 둔 자전거와 기존 자전거 잠금장치",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "잠금장치와 자전거의 부착 관계",
+   "resource_type": "결합 관계",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.1.1",
+   "parent_id": "R1.1",
+   "depth": 2,
+   "name": "부착부의 분리 가능한 접촉면",
+   "resource_type": "접촉면",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "말레이시아 자전거 이용자",
+   "resource_type": "주체",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "이용자의 휴대전화",
+   "resource_type": "기기",
+   "basis": "conditional",
+   "condition": "스마트폰을 지닌 경우"
+  },
+  {
+   "resource_id": "R2.1.1",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "휴대전화의 지도 화면·알림·BLE 무선",
+   "resource_type": "정보·장",
+   "basis": "conditional",
+   "condition": "스마트폰을 지닌 경우"
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거 이용자 설문 응답자 55명",
+   "resource_type": "정보원",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "설문 응답",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1.1",
+   "parent_id": "R3.1",
+   "depth": 2,
+   "name": "지불 의향 가격과 GPS 추적 요구",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": "43.6% RM200 미만, 78.2% RM399 이하"
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "프레임",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.1.1",
+   "parent_id": "R4.1",
+   "depth": 2,
+   "name": "싯튜브·핸들바 안의 빈 공간",
+   "resource_type": "빈 공간",
+   "basis": "conditional",
+   "condition": "속이 빈 관에 접근 가능한 경우"
+  },
+  {
+   "resource_id": "R4.1.2",
+   "parent_id": "R4.1",
+   "depth": 2,
+   "name": "프레임의 금속 차폐면",
+   "resource_type": "재료",
+   "basis": "conditional",
+   "condition": "금속 프레임인 경우"
+  },
+  {
+   "resource_id": "R4.2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "바퀴와 구동부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4.2.1",
+   "parent_id": "R4.2",
+   "depth": 2,
+   "name": "바퀴 회전과 주행 진동",
+   "resource_type": "에너지·신호",
+   "basis": "inferred",
+   "condition": "타거나 끌 때"
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 자전거 잠금장치",
+   "resource_type": "제품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5.1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "케이블 또는 체인",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "케이블·체인형인 경우"
+  },
+  {
+   "resource_id": "R5.1.1",
+   "parent_id": "R5.1",
+   "depth": 2,
+   "name": "절단 뒤 남거나 버려지는 줄",
+   "resource_type": "폐기물",
+   "basis": "conditional",
+   "condition": "절단된 경우"
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "잠금 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6.1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "잠금 몸체",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6.1.1",
+   "parent_id": "R6.1",
+   "depth": 2,
+   "name": "몸체 내부 빈 공간",
+   "resource_type": "빈 공간",
+   "basis": "conditional",
+   "condition": "속이 빈 몸체인 경우"
+  },
+  {
+   "resource_id": "R6.1.2",
+   "parent_id": "R6.1",
+   "depth": 2,
+   "name": "몸체 강재",
+   "resource_type": "재료",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공공장소",
+   "resource_type": "상위시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7.1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "주변 사람의 휴대전화",
+   "resource_type": "주변 환경",
+   "basis": "conditional",
+   "condition": "사람이 지나는 곳"
+  },
+  {
+   "resource_id": "R7.1.1",
+   "parent_id": "R7.1",
+   "depth": 2,
+   "name": "휴대전화의 BLE 수신과 자체 위치",
+   "resource_type": "정보·장",
+   "basis": "conditional",
+   "condition": "해당 전화가 중계에 참여하는 경우"
+  },
+  {
+   "resource_id": "R7.2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "건물과 지붕",
+   "resource_type": "환경",
+   "basis": "conditional",
+   "condition": "도심·실내 주차장"
+  },
+  {
+   "resource_id": "R7.2.1",
+   "parent_id": "R7.2",
+   "depth": 2,
+   "name": "신호 가림과 반사",
+   "resource_type": "장",
+   "basis": "conditional",
+   "condition": "도심·실내"
+  },
+  {
+   "resource_id": "R7.3",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "말레이시아 경찰 신고 창구",
+   "resource_type": "상위 조직",
+   "basis": "inferred",
+   "condition": "신고가 접수되는 경우"
+  },
+  {
+   "resource_id": "R7.3.1",
+   "parent_id": "R7.3",
+   "depth": 2,
+   "name": "신고에 붙이는 위치·시각 기록",
+   "resource_type": "정보",
+   "basis": "conditional",
+   "condition": "위치 기록이 남는 경우"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "IoT 기술",
+   "resource_type": "가용 기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8.1",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "원거리 통신",
+   "resource_type": "기술",
+   "basis": "conditional",
+   "condition": "원거리 위치 전송을 두는 경우"
+  },
+  {
+   "resource_id": "R8.1.1",
+   "parent_id": "R8.1",
+   "depth": 2,
+   "name": "셀룰러 기지국 신호와 기지국 식별 정보",
+   "resource_type": "장·정보",
+   "basis": "conditional",
+   "condition": "통신 범위 안"
+  },
+  {
+   "resource_id": "R8.2",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "단말 제어부",
+   "resource_type": "부품 후보",
+   "basis": "conditional",
+   "condition": "IoT 잠금장치에 넣는 경우"
+  },
+  {
+   "resource_id": "R8.2.1",
+   "parent_id": "R8.2",
+   "depth": 2,
+   "name": "절전 대기 시간과 저장된 마지막 위치",
+   "resource_type": "시간·정보",
+   "basis": "conditional",
+   "condition": "제어부를 넣는 경우"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "",
+   "depth": 0,
+   "name": "GPS 기술",
+   "resource_type": "가용 기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.1",
+   "parent_id": "R9",
+   "depth": 1,
+   "name": "GNSS 수신",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9.1.1",
+   "parent_id": "R9.1",
+   "depth": 2,
+   "name": "위성 신호",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": "하늘이 트인 곳"
+  },
+  {
+   "resource_id": "R9.1.2",
+   "parent_id": "R9.1",
+   "depth": 2,
+   "name": "위성 궤도·시각 보조 정보",
+   "resource_type": "정보",
+   "basis": "conditional",
+   "condition": "통신으로 받는 경우"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배터리",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10.1",
+   "parent_id": "R10",
+   "depth": 1,
+   "name": "전지 셀",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10.1.1",
+   "parent_id": "R10.1",
+   "depth": 2,
+   "name": "도난 시점에 남은 전하",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "공공장소에 세워 둔 자전거와 기존 자전거 잠금장치",
+   "key_problem": "기존 자전거 잠금장치의 도난 후 회수 기능 부재",
+   "ifr": "기존 자전거 잠금장치는 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 도난 뒤 옮겨지고 숨겨지는 동안 자전거 위에서, 잠그는 기능을 유지하면서 자전거의 행방을 모르는 부족을 스스로 제거한다. 그때 주인의 화면에 자전거가 있는 자리가 보인다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "도난 자전거와 주변 휴대전화·공공장소",
+     "key_problem": "자전거 혼자서는 건물 안에서 위치를 알리지 못할 가능성",
+     "ifr": "주변 사람의 휴대전화는 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 숨겨진 동안 그 둘레에서, 평소 사용을 유지하면서 위치가 전해지지 않는 부족을 스스로 제거한다. 그때 곁을 지난 전화가 자전거의 자리를 이미 주인에게 남겨 두었다",
+     "resource_ids": [
+      "R7",
+      "R7.1",
+      "R7.1.1",
+      "R7.2",
+      "R7.2.1",
+      "R2.1",
+      "R2.1.1"
+     ],
+     "operative_zone": "자전거 둘레의 근거리 무선이 닿는 범위",
+     "operative_time": {
+      "before": "중계 참여를 갖추는 때",
+      "during": "옮겨지고 숨겨진 동안",
+      "after": "위치를 받은 뒤"
+     },
+     "co_workers": [
+      "BLE 크라우드 위치 전문가",
+      "위치 개인정보 보호 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "공공장소에 세워 둔 자전거와 기존 자전거 잠금장치",
+     "key_problem": "기존 자전거 잠금장치의 도난 후 회수 기능 부재",
+     "ifr": "기존 자전거 잠금장치는 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 도난 뒤 옮겨지고 숨겨지는 동안 자전거 위에서, 잠그는 기능을 유지하면서 자전거의 행방을 모르는 부족을 스스로 제거한다. 그때 주인의 화면에 자전거가 있는 자리가 보인다",
+     "resource_ids": [
+      "R1",
+      "R1.1",
+      "R1.1.1",
+      "R2",
+      "R2.1",
+      "R4",
+      "R5",
+      "R6",
+      "R8",
+      "R8.1",
+      "R8.2",
+      "R9",
+      "R9.1",
+      "R10"
+     ],
+     "operative_zone": "자전거와 함께 움직이는 장치 및 주인에게 가는 위치 전송 경로",
+     "operative_time": {
+      "before": "평소 장착하고 충전해 둔 때",
+      "during": "잠금이 뚫리고 옮겨지는 동안",
+      "after": "숨겨진 뒤 찾는 동안"
+     },
+     "co_workers": [
+      "GNSS 트래커 설계자",
+      "도난 회수 수사 실무 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "잠금장치와 자전거의 분리",
+     "key_problem": "도둑이 잠금장치를 버리면 위치 장치가 자전거와 떨어질 가능성",
+     "ifr": "싯튜브·핸들바 안의 빈 공간은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 잠금장치가 제거되는 동안 자전거 안에서, 타는 기능을 유지하면서 위치를 아는 수단이 떨어져 나가는 것을 스스로 제거한다. 그때 잠금장치는 바닥에 남아도 자전거는 여전히 자리를 알린다",
+     "resource_ids": [
+      "R4.1",
+      "R4.1.1",
+      "R4.1.2",
+      "R1.1",
+      "R1.1.1",
+      "R5.1.1",
+      "R6.1",
+      "R6.1.1"
+     ],
+     "operative_zone": "잠금장치와 프레임의 부착부 및 프레임 내부",
+     "operative_time": {
+      "before": "장착하는 때",
+      "during": "잠금장치를 떼는 동안",
+      "after": "자전거만 옮겨지는 동안"
+     },
+     "co_workers": [
+      "자전거 프레임 구조 설계자",
+      "변조 방지 장착 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "GNSS 수신과 전지",
+     "key_problem": "측위를 계속하면 전지가 일찍 다하고, 꺼 두면 첫 위치가 늦을 가능성",
+     "ifr": "전지 셀은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 추적 동안 전원 경로에서, 10 m 미만 측위와 30일 사용을 유지하면서 추적 도중 전력이 끊기는 것을 스스로 제거한다. 그때 자전거가 멈춘 뒤에도 위치를 한 번 더 보낼 전하가 남아 있다",
+     "resource_ids": [
+      "R10",
+      "R10.1",
+      "R10.1.1",
+      "R9.1",
+      "R9.1.1",
+      "R9.1.2",
+      "R8.2.1",
+      "R4.2.1"
+     ],
+     "operative_zone": "전지에서 GNSS·통신 회로로 가는 전원 경로",
+     "operative_time": {
+      "before": "대기하는 30일",
+      "during": "이동하며 측위·송신하는 동안",
+      "after": "전압이 낮아진 뒤"
+     },
+     "co_workers": [
+      "저전력 GNSS 펌웨어 전문가",
+      "배터리 전력 예산 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "도난이 시작되는 주차·장착 단계",
+   "key_problem": "위치 장치가 눈에 띄어 옮기기 전에 버려지거나 망가질 가능성",
+   "ifr": "잠금 몸체는 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 주차부터 공격이 끝날 때까지 장착 지점에서, 잠금 강도를 유지하면서 위치 수단이 먼저 없어지는 것을 스스로 제거한다. 그때 도둑이 잠금을 끊어도 위치 수단은 온전히 자전거에 남아 있다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "도난이 시작되는 주차·장착 단계",
+     "key_problem": "위치 장치가 눈에 띄어 옮기기 전에 버려지거나 망가질 가능성",
+     "ifr": "잠금 몸체는 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 주차부터 공격이 끝날 때까지 장착 지점에서, 잠금 강도를 유지하면서 위치 수단이 먼저 없어지는 것을 스스로 제거한다. 그때 도둑이 잠금을 끊어도 위치 수단은 온전히 자전거에 남아 있다",
+     "resource_ids": [
+      "R6",
+      "R6.1",
+      "R6.1.1",
+      "R6.1.2",
+      "R1.1",
+      "R1.1.1",
+      "R4.1",
+      "R4.1.1"
+     ],
+     "operative_zone": "위치 수단이 놓인 자리와 부착면",
+     "operative_time": {
+      "before": "장착하고 주차하는 때",
+      "during": "공격을 받는 동안",
+      "after": "자전거가 옮겨진 뒤"
+     },
+     "co_workers": [
+      "변조 방지 구조 설계자",
+      "자전거 절도 수법 연구자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "위치를 받은 뒤 되찾기까지의 경계",
+   "key_problem": "위치를 알아도 되찾는 절차로 이어지지 않을 가능성",
+   "ifr": "신고에 붙이는 위치·시각 기록은 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 신고부터 확인까지의 동안 주인과 경찰 사이에서, 개인정보 보호를 유지하면서 위치가 회수로 이어지지 않는 것을 스스로 제거한다. 그때 경찰이 받은 기록만으로 찾아갈 곳이 분명하다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "위치를 받은 뒤 되찾기까지의 경계",
+     "key_problem": "위치를 알아도 되찾는 절차로 이어지지 않을 가능성",
+     "ifr": "신고에 붙이는 위치·시각 기록은 시스템을 복잡하게 만들지 않고 유해한 영향을 일으키지 않으면서, 신고부터 확인까지의 동안 주인과 경찰 사이에서, 개인정보 보호를 유지하면서 위치가 회수로 이어지지 않는 것을 스스로 제거한다. 그때 경찰이 받은 기록만으로 찾아갈 곳이 분명하다",
+     "resource_ids": [
+      "R7.3",
+      "R7.3.1",
+      "R2",
+      "R2.1",
+      "R2.1.1",
+      "R8.1.1"
+     ],
+     "operative_zone": "위치 기록이 주인에게서 경찰로 넘어가는 지점",
+     "operative_time": {
+      "before": "자전거 식별 정보를 등록하는 때",
+      "during": "신고하고 추적하는 동안",
+      "after": "회수하거나 종결한 뒤"
+     },
+     "co_workers": [
+      "절도 수사 실무 전문가",
+      "개인정보보호법 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

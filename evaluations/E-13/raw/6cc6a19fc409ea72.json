@@ -1,0 +1,203 @@
+{
+ "doi": "10.1061/jmcea3.0000838",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:33Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1061/jmcea3.0000838",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://ascelibrary.org/doi/10.1061/JMCEA3.0000838"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-06-11T01:15:09Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2022061017432600420"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-06-11T01:15:09Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1061",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-02-03T21:10:33Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:56:35Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       27
+      ]
+     ],
+     "date-time": "2026-09-27T03:54:36Z",
+     "timestamp": 1790481276884,
+     "version": "4.1.0"
+    },
+    "reference-count": 0,
+    "publisher": "American Society of Civil Engineers (ASCE)",
+    "issue": "2",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "J. Engrg. Mech. Div."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1967,
+       4
+      ]
+     ]
+    },
+    "DOI": "10.1061/jmcea3.0000838",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       2,
+       3
+      ]
+     ],
+     "date-time": "2021-02-03T21:10:31Z",
+     "timestamp": 1612386631000
+    },
+    "page": "207-230",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Inflatable Shells: Pressurization Phase"
+    ],
+    "prefix": "10.1061",
+    "volume": "93",
+    "author": [
+     {
+      "given": "John W.",
+      "family": "Leonard",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "30",
+    "container-title": [
+     "Journal of the Engineering Mechanics Division"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://ascelibrary.org/doi/pdf/10.1061/JMCEA3.0000838",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       11
+      ]
+     ],
+     "date-time": "2022-06-11T01:15:08Z",
+     "timestamp": 1654910108000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://ascelibrary.org/doi/10.1061/JMCEA3.0000838"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1967,
+       4
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1967,
+        4
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1061/JMCEA3.0000838"
+    ],
+    "URL": "https://doi.org/10.1061/jmcea3.0000838",
+    "relation": {},
+    "ISSN": [
+     "0044-7951",
+     "2690-2427"
+    ],
+    "issn-type": [
+     {
+      "value": "0044-7951",
+      "type": "print"
+     },
+     {
+      "value": "2690-2427",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1967,
+       4
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

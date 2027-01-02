@@ -1,0 +1,50 @@
+{
+ "scope_id": "S5-IFR1",
+ "components": [
+  {
+   "name": "절삭 프로그램",
+   "type": "TOOL",
+   "role": "공차 여유를 설정하여 절삭 중 변형을 보상",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "공차 기준",
+   "type": "SUPERSYSTEM",
+   "role": "절삭 완료 후 부품 형상의 합격·불합격을 판정하는 최종 검수 기준",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭 프로그램",
+   "object": "공차 기준",
+   "effect": "USEFUL",
+   "note": "절삭 프로그램의 공차 여유 설정으로 절삭 중 누적 변형을 보상하여 최종 부품이 공차 기준을 만족"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-IFR1-F1",
+   "subject": "절삭 프로그램",
+   "object": "공차 기준",
+   "action": "공차 여유 설정으로 변형 보상",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "공차 만족도",
+   "problem_link": "절삭 프로그램에서 공차 여유를 적절히 설정하여 절삭 중 누적 변형을 보상하고 형상 오차가 공차 범위를 벗어나는 현상을 방지",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[공차 설정][조건부] ENV-S1-R28: 절삭 프로그램의 공차 여유 Δ_prog를 절삭 중 예상 누적 변형 ΔGeom_expected보다 크게 설정(Δ_prog > ΔGeom_expected)하면, 최종 부품 치수가 공차 범위 내에 들어갈 확률이 높아진다."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

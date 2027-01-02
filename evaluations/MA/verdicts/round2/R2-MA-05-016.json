@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-016", "verdicts": [
+  {"key": "k853c59", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고분자 중간층의 충격 에너지 소산에 씀"},
+  {"key": "kd60c5d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수분 유지로 발아와 근계 형성을 설명함"},
+  {"key": "kb79c10", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "데이터 거래소 설계 과제, 배분 기록과 안 맞음"},
+  {"key": "k121dc8", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "경로 폐쇄는 남은 길 혼잡을 키움"},
+  {"key": "k82d9c4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 순환 강화를 설명하는 원리"},
+  {"key": "k790e37", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "받음각 공력 설계에 공진 회피는 안 쓰임"},
+  {"key": "k55f350", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "슬라이드 교체 설명에 하중 분산은 불필요"},
+  {"key": "k030710", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표준 기록지와 멘토 표본 검증에 맞게 씀"},
+  {"key": "k60e213", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "참여 실효성 지각을 높이는 방향으로 씀"},
+  {"key": "k3ad5e6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "나사 리드로 조를 이송하는 데 그대로 씀"},
+  {"key": "k6b95fa", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "젖는 누수 틈에 진입 장벽 기대는 어긋남"},
+  {"key": "kb3a385", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "인장재 기하 강성은 클립 작동과 다름"},
+  {"key": "k436085", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계측과 등급화의 SHM 관행이 해법의 핵심"},
+  {"key": "k763ae3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "간헐 활성으로 평균 전력 절감, 방향 맞음"},
+  {"key": "kf94c5f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계면 물체 간 측방력은 탈토 작용과 무관"},
+  {"key": "kb2a9f7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "측정 오차 피드백으로 종료를 판단함"},
+  {"key": "kbbb729", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로프 경계 설계를 이름만 붙여 적음"},
+  {"key": "kae2e3d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고무층의 진동 소산으로 방향이 맞음"},
+  {"key": "k83d316", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일인 단가 수집과 BOM 계산"},
+  {"key": "k55ba03", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "전환 시 상태 정합은 일반 제어 원리"},
+  {"key": "keb3b3a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PID 피드백과 변화율 신호 제어에 맞게 씀"}
+]}

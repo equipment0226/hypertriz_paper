@@ -1,0 +1,278 @@
+{
+ "doi": "10.1093/qje/qjs044",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:30Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1093/qje/qjs044",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://academic.oup.com/qje/article/128/1/1/1838606"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-11T21:45:29Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2019111116393377700"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-11-11T21:45:29Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1093",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-05-25T13:15:59Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:31Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T09:42:38Z",
+     "timestamp": 1798710158703,
+     "version": "4.11.3"
+    },
+    "reference-count": 55,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "1",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2013,
+       2,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1093/qje/qjs044",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       18
+      ]
+     ],
+     "date-time": "2012-11-18T20:58:16Z",
+     "timestamp": 1353272296000
+    },
+    "page": "1-51",
+    "source": "Crossref",
+    "is-referenced-by-count": 1094,
+    "title": [
+     "Does Management Matter? Evidence from India\n*"
+    ],
+    "prefix": "10.1093",
+    "volume": "128",
+    "author": [
+     {
+      "given": "Nicholas",
+      "family": "Bloom",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Benn",
+      "family": "Eifert",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Aprajit",
+      "family": "Mahajan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "David",
+      "family": "McKenzie",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "John",
+      "family": "Roberts",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "286",
+    "published-online": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       18
+      ]
+     ]
+    },
+    "container-title": [
+     "The Quarterly Journal of Economics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://academic.oup.com/qje/article-pdf/128/1/1/30624754/qjs044.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+     },
+     {
+      "URL": "http://academic.oup.com/qje/article-pdf/128/1/1/30624754/qjs044.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       11
+      ]
+     ],
+     "date-time": "2019-11-11T16:45:37Z",
+     "timestamp": 1573490737000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://academic.oup.com/qje/article/128/1/1/1838606"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       18
+      ]
+     ]
+    },
+    "references-count": 55,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2012,
+        11,
+        18
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        2,
+        1
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1093/qje/qjs044",
+    "relation": {},
+    "ISSN": [
+     "0033-5533",
+     "1531-4650"
+    ],
+    "issn-type": [
+     {
+      "value": "0033-5533",
+      "type": "print"
+     },
+     {
+      "value": "1531-4650",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published-other": {
+     "date-parts": [
+      [
+       2013,
+       2
+      ]
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       18
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

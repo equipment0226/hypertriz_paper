@@ -1,0 +1,132 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡관 내에서 유동을 형성하고 입자를 운반하며, 곡관의 급격한 방향 전환으로 인해 내측에 저속 구간 형성",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "[ENV-S1-R10][기류 역학][필연] 곡관의 급격한 방향 전환으로 내측 저속 구간 형성; 내측 속도가 10m/s 이하(가정)일 때 입자 침전 가능성 증가"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자의 경로를 제공하고, 급격한 방향 전환 구조로 인해 내측에 저속 유동 구간 형성",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "[유동 구조][필연] ENV-S1-R24: 곡관 내 저속 구간은 구조적으로 필연적이고, 기류 속도 30m/s에서 내측 속도 저하를 피할 수 없음"
+   ]
+  },
+  {
+   "name": "입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되는 이송 대상이며, 저속 구간에서 유동 항력이 중력+점착력보다 작을 때 침전 가능성",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "입자 침전층",
+   "type": "TOOL",
+   "role": "[조건부] 내측 저속 유동 영역에서 입자 침전이 발생했을 때 내측 벽에 쌓이는 입자의 집합으로, 곡관의 유효 단면적 감소 유발",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "곡관",
+   "effect": "MIXED",
+   "note": "기류가 곡관의 기하학적 특성으로 인해 내측에 저속 구간 형성되며, 이는 외측 고속 흐름 유지와 필연적으로 함께 발생하는 현상"
+  },
+  {
+   "subject": "기류",
+   "object": "입자",
+   "effect": "MIXED",
+   "note": "기류의 유동 항력이 입자를 운반하여 이송 기능을 수행하는 동시에, 저속 구간에서는 항력이 중력+점착력보다 작아져 침전 유발"
+  },
+  {
+   "subject": "입자 침전층",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "침전층이 내측 벽에 누적되면서 곡관의 유효 단면적이 감소하고, 같은 기류 속도에서 국소 유속이 증가하여 압력 강하가 비선형으로 증가하며 막힘 형성"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "기류",
+   "object": "입자",
+   "action": "유동 항력으로 입자를 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자의 운동 및 이송 처리량",
+   "problem_link": "곡관 내에서 기류가 계속 흐르고 이송 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "기류",
+   "object": "곡관",
+   "action": "급격한 방향 전환 과정에서 내측 저속 구간 형성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 내 속도 분포 불균형(외측 고속, 내측 저속)",
+   "problem_link": "곡관 막힘의 원인이 되는 저속 유동 영역 형성",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "[기류 역학][필연] 곡관의 급격한 방향 전환으로 내측 저속 구간 형성; 내측 속도가 10m/s 이하(가정)일 때 입자 침전 가능성 증가"
+   ],
+   "physics_basis": [
+    "[유동 구조][필연] ENV-S1-R24: 곡관 내 저속 구간은 구조적으로 필연적이고, 기류 속도 30m/s에서 내측 속도 저하를 피할 수 없음"
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "기류",
+   "object": "입자",
+   "action": "저속 구간에서 유동 항력 < 중력+점착력으로 침전 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 침전층 형성",
+   "problem_link": "곡관 막힘 초래의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R14",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[입자 침전][필연] ENV-S1-R11/ENV-S1-R14/ENV-S1-R24: 내측 저속 구간(v < 15m/s, 가정)에서 입자가 받는 유동 항력 < 중력+점착력일 때 침전 시작; 침전 확률 P ∝ (ρ_p/ρ_f) × (d_p)^n × (g/v), n≈2, d_p는 입자 크기"
+   ]
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "입자 침전층",
+   "object": "곡관",
+   "action": "침전층 누적으로 곡관의 유효 단면적 감소 및 압력 강하 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관의 유효 단면적 및 압력 강하",
+   "problem_link": "곡관 막힘 완성",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[막힘 형성][추론] ENV-S1-R28: 침전층이 누적되면 단면적이 줄어들고, 같은 기류 속도에서 국소 유속이 증가하여 압력 강하가 비선형으로 증가; Q 일정할 때 ΔP ∝ (1/(A-A_deposit))^2"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

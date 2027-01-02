@@ -1,0 +1,204 @@
+{
+ "doi": "10.2514/6.2003-3315",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:02Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.2514/6.2003-3315",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://arc.aiaa.org/doi/10.2514/6.2003-3315"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-04-14T05:44:27Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2021041321471500393"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-04-14T05:44:27Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.2514",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2013-10-10T22:18:28Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:03Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T13:32:13Z",
+     "timestamp": 1791207133858,
+     "version": "4.1.0"
+    },
+    "publisher-location": "Reston, Virigina",
+    "reference-count": 14,
+    "publisher": "American Institute of Aeronautics and Astronautics",
+    "content-domain": {
+     "domain": [
+      "arc.aiaa.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2003,
+       5,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.2514/6.2003-3315",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2012,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2012-12-17T16:10:20Z",
+     "timestamp": 1355760620000
+    },
+    "update-policy": "https://doi.org/10.2514/aiaa_crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "title": [
+     "Sound Generation Mechanism of Shock-Associated Noise"
+    ],
+    "prefix": "10.2514",
+    "author": [
+     {
+      "given": "Calvin",
+      "family": "Lui",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sanjiva",
+      "family": "Lele",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1387",
+    "published-online": {
+     "date-parts": [
+      [
+       2003,
+       11,
+       4
+      ]
+     ]
+    },
+    "event": {
+     "name": "9th AIAA/CEAS Aeroacoustics Conference and Exhibit",
+     "location": "Hilton Head, South Carolina"
+    },
+    "container-title": [
+     "9th AIAA/CEAS Aeroacoustics Conference and Exhibit"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://arc.aiaa.org/doi/pdf/10.2514/6.2003-3315",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       4,
+       14
+      ]
+     ],
+     "date-time": "2021-04-14T05:44:46Z",
+     "timestamp": 1618379086000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://arc.aiaa.org/doi/10.2514/6.2003-3315"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2003,
+       5,
+       12
+      ]
+     ]
+    },
+    "references-count": 14,
+    "alternative-id": [
+     "10.2514/6.2003-3315",
+     "10.2514/MAERO03"
+    ],
+    "URL": "https://doi.org/10.2514/6.2003-3315",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       5,
+       12
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

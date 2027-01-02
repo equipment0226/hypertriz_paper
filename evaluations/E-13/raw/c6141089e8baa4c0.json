@@ -1,0 +1,341 @@
+{
+ "doi": "10.1016/j.phpro.2011.03.024",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:55Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.phpro.2011.03.024",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1875389211001039"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-12-03T09:57:10Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102812393600000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-29T13:59:28Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-04-08T20:13:18Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-11-05T03:03:06Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:56Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       29
+      ]
+     ],
+     "date-time": "2025-10-29T14:39:42Z",
+     "timestamp": 1761748782560,
+     "version": "build-2065373602"
+    },
+    "reference-count": 10,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2011-01-01T00:00:00Z",
+       "timestamp": 1293840000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2011-01-01T00:00:00Z",
+       "timestamp": 1293840000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2013,
+         7,
+         16
+        ]
+       ],
+       "date-time": "2013-07-16T00:00:00Z",
+       "timestamp": 1373932800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 927,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Physics Procedia"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.phpro.2011.03.024",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       4,
+       19
+      ]
+     ],
+     "date-time": "2011-04-19T15:31:57Z",
+     "timestamp": 1303227117000
+    },
+    "page": "188-193",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 11,
+    "special_numbering": "PA",
+    "title": [
+     "The Sensitivity of Hybrid Laser Welding to Variations in Workpiece Position"
+    ],
+    "prefix": "10.1016",
+    "volume": "12",
+    "author": [
+     {
+      "given": "J.",
+      "family": "Powell",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Lamas",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Karlsson",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "P.",
+      "family": "Norman",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.F.H.",
+      "family": "Kaplan",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Yañez",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Physics Procedia"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1875389211001039?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1875389211001039?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       29
+      ]
+     ],
+     "date-time": "2025-10-29T13:59:34Z",
+     "timestamp": 1761746374000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1875389211001039"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "references-count": 10,
+    "alternative-id": [
+     "S1875389211001039"
+    ],
+    "URL": "https://doi.org/10.1016/j.phpro.2011.03.024",
+    "relation": {},
+    "ISSN": [
+     "1875-3892"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "1875-3892"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "The Sensitivity of Hybrid Laser Welding to Variations in Workpiece Position",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Physics Procedia",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.phpro.2011.03.024",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2011 Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

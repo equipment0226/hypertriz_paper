@@ -1,0 +1,22 @@
+{
+ "unique_id": "S5-U4",
+ "generalized_function": "절삭 진행도에 따른 부품 강성 변화를 감지하여 절삭 프로그램 속도/깊이 동적 조절",
+ "cases": [
+  {
+   "leading_area": "제조",
+   "title": "적응형 절삭 제어(adaptive cutting control)",
+   "transferred_feature": "절삭 중 절삭력/소음 센서로 부품 강성 변화 감지 → 절삭 속도·깊이 동적 조절",
+   "adaptation_note": "절삭 진행도에 따른 부품 강성 변화를 센서/예측 모델로 감지. 절삭 프로그램 속도/깊이 실시간 조절. 부품 형상·강성 변화의 함수 관계를 미리 계산·프로그래밍 필수. 절삭력 변화 시에만 프로그램 조정",
+   "source": ""
+  },
+  {
+   "leading_area": "항공우주",
+   "title": "구조 건강 모니터링(Structural Health Monitoring, SHM)",
+   "transferred_feature": "진행도에 따른 구조 특성 변화 감지 → 유지보수/제어 전략 동적 조정",
+   "adaptation_note": "절삭 중 부품 변형 누적 감지 → 절삭력 단계적 감소. 절삭 프로그램 설계 복잡도 증가로 3-5분 추가. 필요한 만큼만 절삭력 적용으로 유해 단계 최소화",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm(절삭력 최적화로 변형 최소화), 부품당 25분 → 28분(강성 모델 프로그래밍 3분 추가)",
+ "obstacle": "절삭 진행도에 따른 강성 변화 정확한 예측 모델, 절삭 프로그램 설계 복잡도, 센서/제어 시스템 비용"
+}

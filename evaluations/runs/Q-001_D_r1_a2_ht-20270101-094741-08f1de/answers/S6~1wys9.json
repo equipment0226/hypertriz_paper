@@ -1,0 +1,79 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "송풍기",
+   "type": "TOOL",
+   "role": "기류를 일정 속도로 출사하며 초기 속도 프로파일을 형성",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "[ENV-S1-R15][명시] 기류 공급원; 일정 속도 30m/s 설정"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "PRODUCT",
+   "role": "송풍기에서 출사되어 곡관으로 이송되는 수송 매체; 속도 프로파일을 가짐",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "[ENV-S1-R10][필연] 송풍기에서 출사된 기류; 속도 프로파일"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "PRODUCT",
+   "role": "기류가 진입하며 기류의 속도 분포 불균형의 영향을 받는 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "송풍기",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "송풍기가 기류를 일정 속도로 공급하여 기류가 생성되고 출사된다"
+  },
+  {
+   "subject": "기류",
+   "object": "곡관",
+   "effect": "MIXED",
+   "note": "기류가 곡관에 필요한 이송 기능을 제공하지만 동시에 속도 분포 불균형을 야기하여 관벽 침식·마모를 초래한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "송풍기",
+   "object": "기류",
+   "action": "일정 속도(30m/s)로 기류를 출사하며 초기 속도 프로파일 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기류 속도, 속도 프로파일",
+   "problem_link": "기류가 일정한 속도로 공급되어 곡관 입구에서의 초기 속도 분포 결정",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "[ENV-S1-R15][명시] 기류 공급원; 일정 속도 30m/s 설정"
+   ],
+   "physics_basis": [
+    "[기류 출사][필연] ENV-S1-R15: 송풍기 출사구에서 기류는 원형 또는 직사각형 단면에서 나가며, 초기 속도 프로파일은 송풍기 설계에 따라 결정됨"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "기류",
+   "object": "곡관",
+   "action": "곡관 입구에서 속도 분포 불균형 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 내 속도 분포, 관벽 침식·마모",
+   "problem_link": "일정한 송풍 속도가 곡관 내 속도 분포 불균형을 초래할 가능성",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

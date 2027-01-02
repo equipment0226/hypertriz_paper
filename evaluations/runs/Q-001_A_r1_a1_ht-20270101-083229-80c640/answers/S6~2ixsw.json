@@ -1,0 +1,128 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류를 채널링하고 곡률에 의한 원심력으로 기류-입자 속도 분포 결정",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R32"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "입자의 운반 매체",
+   "resource_basis": []
+  },
+  {
+   "name": "입자",
+   "type": "PRODUCT",
+   "role": "곡관 내를 기류로 운반되면서 원심 슬립에 의해 외벽으로 편향되어 침식을 야기",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R48"
+   ]
+  },
+  {
+   "name": "곡관 외벽",
+   "type": "TOOL",
+   "role": "고속 유동 및 고속 입자 충돌의 대상",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "ENV-S1-R19"
+   ]
+  },
+  {
+   "name": "곡관 내벽",
+   "type": "TOOL",
+   "role": "저속 유동 및 저속 입자 충돌의 대상",
+   "resource_basis": [
+    "ENV-S1-R51"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "MIXED",
+   "note": "곡관의 기하학이 기류를 채널링하지만 동시에 원심력으로 인한 속도 분포 불균등화를 야기"
+  },
+  {
+   "subject": "곡관",
+   "object": "입자",
+   "effect": "MIXED",
+   "note": "곡관이 입자를 운반하지만 곡률의 원심 슬립으로 인해 외벽 편향 및 침식 강도 증가"
+  },
+  {
+   "subject": "기류",
+   "object": "입자",
+   "effect": "USEFUL",
+   "note": "기류가 입자를 운반"
+  },
+  {
+   "subject": "입자",
+   "object": "곡관 외벽",
+   "effect": "HARMFUL",
+   "note": "고속 입자의 충돌로 인한 침식"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "기류를 곡률에 따라 채널링",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기류 채널링, 방향 전환",
+   "problem_link": "피더에서 곡관으로의 필요한 방향 전환",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R32"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "곡관",
+   "object": "입자",
+   "action": "곡률에 의한 원심 슬립으로 입자를 외벽으로 편향",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 위치 분포, 외벽 편향율",
+   "problem_link": "곡관 외벽으로의 입자 집중으로 인한 침식 강도 증가",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R19",
+    "ENV-S1-R48"
+   ],
+   "physics_basis": [
+    "[곡관 유동][필연] ENV-S1-R31/R21/R50/R51: 곡률 반경이 작을수록(R/D↓) 원심력 F=ρV²/R이 증가하여 외벽으로의 기류 편향과 입자 편향 심화. R감소→원심 압력 ΔP_c↑→외벽 속도↑, 내벽 속도↓→속도 분포 불균일 심화"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "입자",
+   "object": "곡관 외벽",
+   "action": "고속으로 충돌하여 침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "침식 강도",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "[곡관 유동][필연] ENV-S1-R31/R50/R19: 외벽 고속 구간의 기류 속도 V_outer↑→입자 속도 V_particle↑→입자의 운동 에너지 Ek=½mv²↑→외벽 충돌 강도↑→침식 강도(마모율) 직관의 3~5배로부터 1배로 저감 가능"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

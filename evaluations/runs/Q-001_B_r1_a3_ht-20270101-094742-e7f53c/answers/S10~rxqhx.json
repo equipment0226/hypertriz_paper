@@ -1,0 +1,148 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자의 방향을 전환하고 구부러진 기하로 인해 속도 분포 불균일을 야기하는 구조",
+   "resource_basis": [
+    "ENV-S1-R70",
+    "[ENV-S1-R70][추론] 곡률 반지름; 조건: 곡관의 설계 기준 1D 기준"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡관을 통해 흐르면서 입자를 운반하고, 곡관의 기하에 의해 속도 분포가 불균일하게 됨",
+   "resource_basis": [
+    "ENV-S1-R73",
+    "ENV-S1-R76",
+    "[ENV-S1-R73][명시] 기류의 속도; 조건: 약 30m/s 운전 속도",
+    "[ENV-S1-R76][추론] 내측 저속 구간; 조건: 속도 분포 불균일로 인한 저속 흐름"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되면서 곡관을 통과하며, 침강 특성으로 인해 내측에 침전될 수 있음",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "[ENV-S1-R63][추론] 입자의 침강 특성; 조건: 중력과 입자 밀도에 의존"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "곡관의 경계면으로, 입자의 침전과 침식이 일어나는 부위",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "MIXED",
+   "note": "곡관은 기류의 방향을 전환하고, 동시에 원심 가속도로 인해 속도 분포를 불균일하게 만듦"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 석탄 입자를 운반하고, 기류의 속도에 의해 입자의 침강 특성이 결정됨"
+  },
+  {
+   "subject": "기류",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "내측 저속 구간에서는 입자 침강으로 인한 내벽 침전, 외측 고속 구간에서는 입자 침식으로 인한 외벽 손상이 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "운반 및 방향 전환",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "입자 운반 완성도",
+   "problem_link": "내측 저속 구간에서 기류 속도 < 입자 침강 속도로 인한 입자 침강 및 운반 실패",
+   "resource_basis": [
+    "ENV-S1-R73",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "방향 전환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "방향 각도",
+   "problem_link": "방향 전환을 유지하면서 속도 분포 불균일 제거",
+   "resource_basis": [
+    "ENV-S1-R70"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "속도 분포 불균일 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "속도 분포 균일성",
+   "problem_link": "곡관의 원심 가속도로 인한 속도 분포 불균일 및 내측 저속 구간 형성",
+   "resource_basis": [
+    "ENV-S1-R70",
+    "ENV-S1-R76"
+   ],
+   "physics_basis": [
+    "[기류 역학][필연] ENV-S1-R70/ENV-S1-R73: 곡관 원심 가속도 a_c = v²/R에서 기류 속도↑ 또는 곡률 반경↓ → 원심력↑; 외벽으로의 입자 편향력↑"
+   ]
+  },
+  {
+   "function_id": "S10-F4",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "내측 저속으로 인한 입자 침강",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 침전율",
+   "problem_link": "내측 저속 구간에서 기류 속도 < 입자 침강 속도로 인한 입자 침전 및 곡관 막힘",
+   "resource_basis": [
+    "ENV-S1-R73",
+    "ENV-S1-R76",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[입자 동역학][필연] ENV-S1-R63/ENV-S1-R76: 내측 저속 구간 기류 속도 < 입자 침강 속도(v_s)일 때 입자는 중력·침강력에 의해 내벽으로 침전; 기류 속도↓ → 침전 확률↑"
+   ]
+  },
+  {
+   "function_id": "S10-F5",
+   "subject": "기류",
+   "object": "관벽",
+   "action": "입자를 고속으로 가속시켜 외벽 침식 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식률",
+   "problem_link": "외측 고속 구간에서 기류 속도 증가로 인한 입자 운동 에너지 증가 및 외벽 침식",
+   "resource_basis": [
+    "ENV-S1-R73"
+   ],
+   "physics_basis": [
+    "[원심력과 침식][추론] ENV-S1-R73/ENV-S1-R75: 외측 고속 구간에서 기류 속도↑ → 기-고 슬립↑ → 입자의 운동 에너지(Ek = ½mv²) ↑ → 외벽 충돌 침식 강도↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

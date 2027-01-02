@@ -1,0 +1,20 @@
+{
+ "pc_id": "S11-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    12
+   ],
+   "reason": "저전력 펌웨어 설계(MCU 슬립+주기적 웨이크업, 평균 2-3mA)와 배터리 최적화(에너지 밀도 극대화, LiPo 선택)를 결합하여 500g 무게 제약 내에서 30일 배터리 수명을 달성하고, 부품 원가 제약과 성능을 동시에 만족한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3
+   ],
+   "reason": "에너지 밀도와 무게의 근본 물리적 제약을 인식하고, 저전력 제어 알고리즘 최적화(GPS/센서 주기 조정, 슬립 모드 심화)로 필요한 에너지를 절감하여 배터리 용량 선택의 영향을 최소화한다."
+  }
+ ]
+}

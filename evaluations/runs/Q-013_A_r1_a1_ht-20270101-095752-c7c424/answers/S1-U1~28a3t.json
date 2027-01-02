@@ -1,0 +1,70 @@
+{
+ "generalized_function": "제약된 원가(RM215) 내에서 저비용 부품을 선택하고, 저전력 펌웨어와 알고리즘으로 성능을 보상하여 필수 기능(도난 감지·경보·GPS 추적) 완전성 달성",
+ "candidates": [
+  {
+   "leading_area": "웨어러블 기기",
+   "title": "Apple AirTag - 저가 부품으로 배터리 3개월+ 수명 달성",
+   "transferred_feature": "저가 UWB/BLE 칩 + 저전력 MCU 슬립 모드 + 필수 기능만 구현",
+   "idea": "AirTag는 최소 칩셋으로 위치 추적과 경보를 구현하고, Find My 네트워크로 GPS 대체. MCU는 99% 이상 슬립 상태 유지, 필요시만 웨이크업하여 3개월 배터리 수명 달성",
+   "adaptation_note": "GPS 대신 BLE/WiFi 신호로 위치 근사 (±30-50m), GPS 필수 요구시 저가 GPS 칩(RM15-20)으로 부분 대체, MCU 슬립 99% 유지 원리는 동일 적용",
+   "source": ""
+  },
+  {
+   "leading_area": "자동차 텔레매틱스",
+   "title": "저가 자동차 GPS 추적기 (Spytec GL300W, Tracki)",
+   "transferred_feature": "저가 GPS 칩 선택 + 동적 주기 조정 + 선택적 기능 활성화",
+   "idea": "GPS 칩을 저가형(u-blox NEO-6M RM15-20)으로 선택하고 주기를 동적 조정(평상시 2시간, 긴급 30초), 필요시만 서버 전송으로 배터리 절감",
+   "adaptation_note": "자동차 내 설치 환경에서 GPS는 항상 수신 가능하지만, 자전거는 실내/지하 환경에서 GPS 불가능하므로 WiFi/BLE 백업 신호 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "피트니스 웨어러블",
+   "title": "Fitbit Inspire - 모션 센서 항시 + GPS 주기적 활성화",
+   "transferred_feature": "3축 가속도 센서 항시 활성(1-2mA) + GPS 주기 수신(도난 감지 시 즉시 활성화)",
+   "idea": "Fitbit은 3축 가속도로 활동 감지하고, GPS는 필요시만 수신. 슬립 MCU(1-10μA) + 센서 항시(1-2mA)로 배터리 14일 이상 유지",
+   "adaptation_note": "모션 센서 항시 활성화 원리는 도난 감지에 직접 적용 가능, GPS 주기 선택 기준은 운동 강도에서 도난 위험도로 변경",
+   "source": ""
+  }
+ ],
+ "not_used": [
+  {
+   "leading_area": "클라우드 SaaS",
+   "title": "기본/프리미염 기능 분할 (Slack, Notion, Spotify)",
+   "reason": "기능 분할은 소프트웨어 구독 모델에서는 유효하나, 하드웨어 기기에서는 동일 부품으로 두 가지 모드를 구현해야 하므로 원가 절감 효과가 없음. 이 안에는 이미 포함됨 (기본 모드 vs GPS 프리미엄 모드)"
+  },
+  {
+   "leading_area": "의료 센서",
+   "title": "저가 혈당계, 체온계의 알고리즘 보상",
+   "reason": "의료 센서는 정밀도 기준이 엄격하고 인증 비용이 매우 높아(FDA/CE 마크) 저가형 부품 선택 여지가 제한됨. 자전거 잠금장치는 인증 요구가 낮으므로 참고 가치 제한"
+  }
+ ],
+ "reason": "부품 선택 원리: 에너지 관리가 가장 중요한 원리로, 웨어러블과 모바일 기기가 배터리 제약 내에서 여러 기능을 구현하는 최고 사례를 보유. 기능 분할은 비용-성능 트레이드오프이므로 소프트웨어 SaaS 모델보다 하드웨어 모드 선택이 더 적합. 저가 부품 선택은 자동차 텔레매틱스에서 일반화된 방식으로, GPS 칩 저가형(NEO-6M) + 주기 조정이 직접 적용 가능.",
+ "child_reviews": [
+  {
+   "child_id": "S1-U1-C1",
+   "candidate_indexes": [
+    0,
+    1,
+    2
+   ],
+   "application": "S1-U1-C1(저가 부품 선택)은 AirTag의 MCU 슬립 99% 유지 + 저가 GPS 칩(RM15-20) 선택 + 필요시만 GPS/통신 활성화를 직접 적용. 또한 자동차 추적기의 GPS 주기 동적 조정(평상시 2시간 vs 도난 후 30초)과 Fitbit의 센서 항시 활성 구조를 통합하여, 기본 모드(센서만, 1-2mA)와 GPS 모드(GPS 주기, 5-15mA)를 구현. 최종 원가 RM215 = MCU RM20 + GPS RM20 + 센서 RM8 + 배터리 RM40 + 기타 RM127 이내.",
+   "evidence": "원리: 웨어러블 기기의 저전력 MCU 슬립 모드는 업계 표준(STM32L 시리즈 슬립 1-10μA, 활성 30-100mA 기준). AirTag 공개 teardown에서 슬립 모드 + 저가 부품 확인 가능. Fitbit/Apple Watch는 14-30일 배터리를 3축 센서 항시 + GPS 주기로 구현하는 공개 사례. 자동차 추적기 Spytec GL300W는 GPS 주기 2시간(기본) 30초(긴급)로 설계된 공개 제품. 미확인 조건: S1-U1의 구현에서 MCU 웨이크업 실패(타이머 오류) 시 경보 누락 위험 = AirTag도 동일 위험 보유하므로 주기적 헬스 체크(일주일마다) 필수."
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "candidate_indexes": [
+    1
+   ],
+   "application": "S1-U1-C2(BLE 단일화, WiFi 제거)는 자동차 GPS 추적기의 선택 기준을 따라, BLE만으로 스마트폰 연결 + GPS 좌표 중계. 최소 부품: NRF52840(BLE+MCU 통합, RM25-30)로 WiFi 모듈 RM20-30 절감. 자전거 환경에서 스마트폰이 자전거 주변에 있어야 하므로 스마트폰 GPS를 기기에서도 보조 신호로 활용 가능(WiFi 삭제 후 스마트폰 수동 GPS 연결).",
+   "evidence": "BLE 단일화는 AirTag 및 Tile의 설계 기준. AirTag는 ultra-wideband(UWB) + BLE로 단순화, Tile는 BLE만으로 구현. 스마트폰 연결 모드에서 GPS 좌표 중계는 Strava 앱(피트니스 앱)의 비콘 위치 추적과 유사 원리. 미확인 조건: 스마트폰이 자전거 주변에 없는 경우(도난 후 즉시 알림) 서버 GPS 기록 없음 = 기본 도난 감지(센서 경보)는 작동하나 위치 추적만 지연."
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "candidate_indexes": [
+    2
+   ],
+   "application": "S1-U1-C3(PCB 단순화 + 자동 조립)은 Fitbit/AirTag 등 웨어러블 제조 프로세스 기준으로, 부품 수 <20개, SMD 자동 조립, 펌웨어 자체 진단(BIST)으로 인력 비용 RM5-10 절감. MCU 자체 진단 기능(STM32L 내장 테스트)으로 테스트 포인트 최소화.",
+   "evidence": "웨어러블 기기는 초저가 제조(Kickstarter, 1000-5000 유닛 기준)에서 SMD 자동 조립과 펌웨어 BIST를 표준으로 적용. AirTag teardown에서 부품 수 15개 이내 확인 가능(MCU, BLE 칩, 센서 3-4개, 수동 부품). 테스트 비용 절감은 제조 초기 200-500대 소규모 생산에 필수. 미확인 조건: 펌웨어 BIST 커버리지와 초기 불량률 (업체별로 2-5% 차이)."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "pc_id": "S1-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    11,
+    15
+   ],
+   "reason": "다단계 검사 시스템을 도입하여(초기: 빠른 스크린 검사 → 경계값 근처: 정밀 검사), 빠른 검사 속도를 유지하면서 정확도가 필요한 제품에는 추가 검사를 수행한다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    23,
+    28
+   ],
+   "reason": "비접촉식 자동화 거칠기 센서와 객관적 판정 알고리즘으로 정밀도를 확보하면서, 검사 시간을 초당 1회 이상 수행 가능하게 하여 두 요구를 동시에 충족한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    28,
+    6
+   ],
+   "reason": "검사 자동화로 육안 판단을 완전히 제거하고 객관적 기준을 적용하면, 검사 정확성과 속도를 모두 확보하여 모순이 불필요해진다."
+  }
+ ]
+}

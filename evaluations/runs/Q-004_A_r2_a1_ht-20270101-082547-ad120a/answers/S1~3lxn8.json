@@ -1,0 +1,133 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "로터리 부하",
+   "type": "SUPERSYSTEM",
+   "role": "변속기에 입력되는 부하 변동 신호",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][명시] 로터리 변동 부하; 조건: 흙 저항의 변동으로 인한 동적 부하"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 변동을 감지해 변속 명령을 결정하고 클러치 제어 신호 발생",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ]
+  },
+  {
+   "name": "클러치 디스크",
+   "type": "TOOL",
+   "role": "변속 제어 신호에 따라 토크를 점진적으로 전달하며 슬립 제어",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "[ENV-S1-R20][추론] 클러치 디스크"
+   ]
+  },
+  {
+   "name": "클러치 냉각유",
+   "type": "TOOL",
+   "role": "클러치 슬립 중 발생하는 마찰열을 흡수해 온도 상승 제어",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "[ENV-S1-R21][추론] 클러치 냉각유"
+   ]
+  },
+  {
+   "name": "냉각 시스템",
+   "type": "TOOL",
+   "role": "냉각유의 온도를 제어해 점도 특성 유지",
+   "resource_basis": [
+    "[냉각 시스템][필연] ENV-S1-R20/R21: 냉각유의 냉각 시상수 τ_cool이 부하 변동 주기 T_load보다 커지면 냉각 불가능하여 온도 누적"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리 부하",
+   "object": "변속 제어 시스템",
+   "effect": "USEFUL",
+   "note": "부하 변동이 변속 신호를 통해 변속기의 기어비 조정을 촉발하여 작업 속도 안정화의 필요성을 드러낸다"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "클러치 디스크",
+   "effect": "USEFUL",
+   "note": "변속 명령이 클러치를 제어해 기어를 전환하며 동력 연쇄의 토크 비를 변경한다"
+  },
+  {
+   "subject": "클러치 디스크",
+   "object": "클러치 냉각유",
+   "effect": "HARMFUL",
+   "note": "슬립 과정에서 발생하는 마찰열이 냉각유에 전달되어 온도 상승을 야기한다"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "클러치 디스크",
+   "effect": "MIXED",
+   "note": "변속 신호의 빈도 증가는 필요한 변속을 수행하지만 동시에 클러치 슬립 누적으로 에너지 손실을 증가시킨다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "변속 제어 시스템",
+   "object": "클러치 디스크",
+   "action": "부하 변동 신호에 따라 변속 명령 발생",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "변속 명령 빈도와 타이밍",
+   "problem_link": "부하 변동으로 인한 작업 속도 불안정 제어",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R23: 부하 신호의 변화 속도가 빠르고 진폭이 크면 (고주파 성분이 많으면) 변속 제어 알고리즘이 과도하게 자주 변속 명령을 반복 발생시킨다"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "클러치 디스크",
+   "object": "클러치 냉각유",
+   "action": "슬립 과정에서 마찰열 발생 및 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "냉각유 온도 및 점도",
+   "problem_link": "변속 빈도 증가로 인한 누적 열 발생과 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R21",
+    "ENV-S1-R46",
+    "ENV-S1-R60"
+   ],
+   "physics_basis": [
+    "[열전달][추론] ENV-S1-R21/R20: 습식 클러치 냉각유 점도는 온도 상승에 따라 급격히 저하되고 마찰계수 μ는 점도에 비례하므로 μ↓ → 토크 전달 용량↓; 부하 변동 주기(T)가 냉각 시상수(τ)보다 짧으면 냉각 부족으로 온도↑ 지속"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "냉각 시스템",
+   "object": "클러치 냉각유",
+   "action": "냉각유 온도를 목표 범위 내에서 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "냉각유 온도와 점도",
+   "problem_link": "변속 빈도 증가로 인한 냉각 부족과 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ],
+   "physics_basis": [
+    "[열전달][추론] ENV-S1-R21/R20: 습식 클러치 냉각유 점도는 온도 상승에 따라 급격히 저하되고 마찰계수 μ는 점도에 비례하므로 μ↓ → 토크 전달 용량↓; 부하 변동 주기(T)가 냉각 시상수(τ)보다 짧으면 냉각 부족으로 온도↑ 지속"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

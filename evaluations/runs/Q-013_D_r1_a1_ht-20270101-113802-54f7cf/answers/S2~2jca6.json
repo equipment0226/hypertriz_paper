@@ -1,0 +1,186 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "도난 감지부",
+   "type": "TOOL",
+   "role": "도난 신호 감지 및 생성",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "도난 신호를 무선으로 전송",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "모바일 네트워크",
+   "type": "SUPERSYSTEM",
+   "role": "신호를 라우팅하여 서버로 전달",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "클라우드 서버",
+   "type": "SUPERSYSTEM",
+   "role": "신호를 처리하고 알림 생성",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "푸시 알림 서비스",
+   "type": "SUPERSYSTEM",
+   "role": "생성된 알림을 사용자에게 전달",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "사용자 스마트폰",
+   "type": "SUPERSYSTEM",
+   "role": "알림 수신 및 사용자 인지",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "도난 감지부",
+   "object": "무선 통신 모듈",
+   "effect": "USEFUL",
+   "note": "필요한 도난 신호를 전송"
+  },
+  {
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "effect": "MIXED",
+   "note": "신호는 전달되지만 네트워크 지연 발생"
+  },
+  {
+   "subject": "모바일 네트워크",
+   "object": "클라우드 서버",
+   "effect": "MIXED",
+   "note": "신호는 라우팅되지만 라우팅 지연과 RTT 누적"
+  },
+  {
+   "subject": "클라우드 서버",
+   "object": "푸시 알림 서비스",
+   "effect": "MIXED",
+   "note": "알림은 생성되지만 서버 처리 시간 누적"
+  },
+  {
+   "subject": "푸시 알림 서비스",
+   "object": "사용자 스마트폰",
+   "effect": "USEFUL",
+   "note": "알림이 최종 전달됨"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "도난 감지부",
+   "object": "무선 통신 모듈",
+   "action": "도난 신호 생성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "신호 유무",
+   "problem_link": "도난을 즉시 인지하기 위한 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "action": "신호 전송",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 전달 속도",
+   "problem_link": "2초 이내 알림 전달 요구",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R8",
+    "[ENV-S1-R8][통신][추론] 모바일 네트워크 신호 강도(RSSI, dBm)와 네트워크 지연시간(RTT, 50-200ms)"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "모바일 네트워크",
+   "object": "클라우드 서버",
+   "action": "신호 라우팅",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "라우팅 지연",
+   "problem_link": "2초 이내 알림 전달 요구",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R29",
+    "[ENV-S1-R29][시스템][추론] 클라우드 서버 응답 시간(10-100ms) 및 푸시 알림 서비스 처리 속도"
+   ],
+   "physics_basis": [
+    "[통신][필연] 네트워크 라운드 트립 시간(RTT) = 신호 전파 시간 + 서버 처리 시간"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "클라우드 서버",
+   "object": "푸시 알림 서비스",
+   "action": "알림 생성 및 라우팅",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "알림 생성 처리 속도",
+   "problem_link": "2초 이내 알림 전달 요구",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F5",
+   "subject": "푸시 알림 서비스",
+   "object": "사용자 스마트폰",
+   "action": "알림 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "알림 수신 속도",
+   "problem_link": "사용자의 앱 알림 전달 능력 유지",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F6",
+   "subject": "무선 통신 모듈",
+   "object": "모바일 네트워크",
+   "action": "신호 전송 누적 지연",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "전체 시스템 알림 지연",
+   "problem_link": "각 구간 누적 지연으로 2초 요구 미달",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R8",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[통신][조건부] 모바일 신호는 거리와 장애물에 따라 지수적으로 감쇠하며(path loss model), 도시 협곡 구조에서 신호 반사·산란으로 다중경로 간섭(multipath) 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-025", "verdicts": [
+  {"key": "kd02326", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 미세융기로 경계층 천이를 제어하는 작용이 같음"},
+  {"key": "kf6e2d0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "소량 활성슬러지 생분해 선별을 그대로 씀"},
+  {"key": "kf6de94", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "실내용 얇은 조습도료라 야외 풍사 토벽과 어긋남"},
+  {"key": "kb2c3f8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "이중 센서 편차 비교로 고장 진단하는 작용 동일"},
+  {"key": "kbdba62", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "습도별 조건표로 공정 온도를 고르는 작용 동일"},
+  {"key": "k24837e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 초과 때만 MCU를 깨우는 작용이 같음"},
+  {"key": "k033251", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성체 패드의 충격 감쇠를 그대로 이용"},
+  {"key": "kf45797", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "내열 섬유지 특성 이용, 금속로는 이웃 공정"},
+  {"key": "kf1c436", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "고정 간격으로 Re별 선택 효과를 내기 어려움"},
+  {"key": "k81e60b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "부유 입자 중화는 쌓인 파우더층에 통하기 어려움"},
+  {"key": "k367f32", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역할 분담 협의체 작용이 같고 인접 분야"},
+  {"key": "k10a544", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "체결 구멍 슬리브로 응력을 분담하는 작용 동일"},
+  {"key": "k637078", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "오버센터 걸쇠와 자석 흡착은 원리가 다름"},
+  {"key": "k67db26", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "위치별 발광 신호로 접근 경로를 유도함"},
+  {"key": "k1d79ca", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기류를 꺾어 입자를 관성 분리하는 작용 동일"},
+  {"key": "k75044b", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "밀폐 보관실 습도 제어는 야외 성벽에 불성립"},
+  {"key": "kabd278", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "구간별로 조정 감도를 달리하는 작용이 같음"},
+  {"key": "k5e5b24", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공장 제작 모듈로 현장 작업을 줄이는 작용 동일"},
+  {"key": "kbb8350", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "TiN 석출은 겹치나 압연 냉각 제어는 안 씀"},
+  {"key": "k752e2b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 식생 피복과 제한 채취를 그대로 씀"}
+]}

@@ -1,0 +1,160 @@
+{
+ "scope_id": "S5-IFR1",
+ "components": [
+  {
+   "name": "스마트 잠금장치",
+   "type": "TOOL",
+   "role": "도난 감지 및 GPS 위치 기록 수행",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ]
+  },
+  {
+   "name": "GPS 신호 환경",
+   "type": "SUPERSYSTEM",
+   "role": "실외/실내/지하 등 GPS 수신 가능 여부 결정",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "클라우드 서버",
+   "type": "TOOL",
+   "role": "GPS 신호 수신 가능한 구역의 도난 기록 저장 및 위험도 통계 계산",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "모바일 앱",
+   "type": "TOOL",
+   "role": "위험도 정보 제시 및 기록 부족 사실 명시",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  },
+  {
+   "name": "도난 사건",
+   "type": "PRODUCT",
+   "role": "GPS 좌표로 기록되는 대상",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "스마트 잠금장치",
+   "object": "GPS 신호 환경",
+   "effect": "MIXED",
+   "note": "실외 환경에서는 정확한 GPS 기록 가능(유용), 실내/지하에서는 GPS 신호 약함 또는 수신 불가(유해). 환경별 데이터 완전성 차이 발생."
+  },
+  {
+   "subject": "클라우드 서버",
+   "object": "모바일 앱",
+   "effect": "USEFUL",
+   "note": "GPS 신호 수신 가능한 환경의 도난 기록만 저장·집계하여 신뢰도 기준이 명확한 위험도 통계 제공"
+  },
+  {
+   "subject": "GPS 신호 환경",
+   "object": "클라우드 서버",
+   "effect": "HARMFUL",
+   "note": "GPS 신호 약한 환경의 도난 기록 부재로 인해 일부 주차 환경의 위험도 판단 근거 완전 부족"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-IFR1-F1",
+   "subject": "스마트 잠금장치",
+   "object": "도난 사건",
+   "action": "도난 감지 및 GPS 좌표 기록(실외 환경만 가능)",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "도난 사건의 GPS 좌표 기록 완전성",
+   "problem_link": "GPS 신호 수신 환경에 따른 도난 기록 데이터의 신뢰도 확보",
+   "resource_basis": [
+    "ENV-S1-R1",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[GPS 환경][조건부] 도난 발생 당시 스마트 잠금장치가 기록한 GPS 좌표의 정확도(±10m)에 영향을 미치는 위성 신호 수신 환경(실외 vs 실내/지하)"
+   ]
+  },
+  {
+   "function_id": "S5-IFR1-F2",
+   "subject": "GPS 신호 환경",
+   "object": "클라우드 서버",
+   "action": "GPS 신호 약한 환경의 도난 기록 부재로 인한 데이터 불완전성 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "도난 기록의 지역적 완전성(GPS 신호 약한 환경 포함 여부)",
+   "problem_link": "일부 주차 환경의 도난 위험도 판단 근거 부족",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[신호 수신 환경][조건부] GPS 신호 약한 환경(실내·지하·차고·건물 뒤): 주차 위치가 이런 환경이면 도난 기록 GPS 좌표 수집 불가능하거나 심각하게 부정확 → 해당 주차 환경의 도난 통계 부재 → 위험도 판단 근거 완전 부족"
+   ]
+  },
+  {
+   "function_id": "S5-IFR1-F3",
+   "subject": "클라우드 서버",
+   "object": "모바일 앱",
+   "action": "GPS 신호 수신 가능한 구역만 포함한 도난 기록 3개월 기간 집계",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신뢰도가 명시된 위험도 통계",
+   "problem_link": "신뢰할 수 있는 위험도 정보 제시",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[데이터 집계][추론] 도난 기록의 시공간 분포: 특정 주차 좌표 주변 반경 R(예: 100m) 내에서 시간 T(예: 3개월) 동안 발생한 도난 사건 수 → 위험도 점수 = 사건 수 / (구역 면적 × 기간). 위험도 점수가 높을수록 주차 환경의 도난 위협도 높음"
+   ]
+  },
+  {
+   "function_id": "S5-IFR1-F4",
+   "subject": "모바일 앱",
+   "object": "사용자",
+   "action": "GPS 신호 약한 환경의 기록 부족 사실을 명시하여 위험도 정보의 한계 사용자 인식",
+   "kind": "CORRECTIVE",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "사용자의 위험도 정보 신뢰도 및 판단 근거 명확성",
+   "problem_link": "GPS 신호 약한 환경의 정보 부족으로 인한 판단 오류 방지",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ],
+   "physics_basis": [
+    "[신호 수신 환경][조건부] GPS 신호 약한 환경의 명시적 표기로 사용자가 불완전한 정보 인식"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S5-IFR1-TR1",
+   "target_component": "스마트 잠금장치",
+   "function_id": "S5-IFR1-F1",
+   "rule": "D",
+   "reason": "GPS 신호 약한 환경(실내/지하)에서의 정확한 GPS 기록은 물리적 제약(SUPERSYSTEM의 GPS 신호 약화)으로 불가능. 기본 기능(도난 알림)은 유지하면서 GPS 기록은 실외 환경만 수행하고, GPS 신호 약한 환경의 도난 기록 부재를 앱에 명시(F4)하여 사용자가 정보의 한계를 투명하게 이해.",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "candidate_id": "S5-IFR1-TR2",
+   "target_component": "클라우드 서버",
+   "function_id": "S5-IFR1-F2",
+   "rule": "A",
+   "reason": "GPS 신호 약한 환경의 도난 기록 부재는 기술적 제약이므로 제거 불가능. 대신 저장 기간을 3개월로 제한하고, 신뢰도 기준을 명시하며(F3), GPS 신호 약한 환경의 정보 부족을 명시(F4)하여 위험도 판단의 투명성 확보. F2의 유해 효과는 F4의 CORRECTIVE 기능으로 완화.",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R28"
+   ]
+  }
+ ]
+}

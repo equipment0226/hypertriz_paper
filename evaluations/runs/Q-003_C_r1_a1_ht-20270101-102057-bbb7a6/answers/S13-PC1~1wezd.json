@@ -1,0 +1,21 @@
+{
+ "pc_id": "S13-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    15
+   ],
+   "reason": "120분 제약 내에서 연마 단계의 초기에 높은 접촉 압력으로 오염물과 제거량을 확보하고, 최후 단계에서 낮은 압력으로 거칠기 기준(Ra ≤ 0.6 μm)을 달성한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "전체 120분 연마 프로세스는 거칠기 기준 달성을 유지하면서, 초기 고속 거친 제거 단계와 최후 섬세한 조정 단계로 분할하여 접촉 압력의 상반된 요구를 구별한다."
+  }
+ ]
+}

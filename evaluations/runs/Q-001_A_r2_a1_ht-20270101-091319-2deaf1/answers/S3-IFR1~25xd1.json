@@ -1,0 +1,106 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "직관부",
+   "type": "TOOL",
+   "role": "곡관 앞에서 기류를 완전히 발달시켜 균일한 초기 속도 분포 형성",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "[ENV-S1-R27][유동][조건부] 곡관 앞 직관부의 유동 완성 구간; 길이 부족 시 곡관 입구에서의 초기 속도 분포가 이미 불균일할 가능성"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "2상 유동의 주체로서 직관부를 통과하며 속도 분포 발달",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R58"
+   ]
+  },
+  {
+   "name": "곡관 입구",
+   "type": "TOOL",
+   "role": "발달한 기류가 곡관 내부로 진입하는 경계",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "공압 이송 펌프",
+   "type": "SUPERSYSTEM",
+   "role": "[규칙 D 검토용] 초기 기류의 출력 특성을 제어하여 완전 발달 유동 직접 제공 가능",
+   "resource_basis": [
+    "[ENV-S1-R27][유동][조건부] 곡관 앞 직관부의 유동 완성 구간; 길이 부족 시 곡관 입구에서의 초기 속도 분포가 이미 불균일할 가능성"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "직관부",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "직관부 길이 L ≥ 4.4D 일 때 기류가 완전히 발달하여 곡관 입구에서의 속도 분포를 균일하게 형성"
+  },
+  {
+   "subject": "직관부 길이 부족",
+   "object": "기류 속도 분포",
+   "effect": "HARMFUL",
+   "note": "L < 4.4D 일 때 곡관 입구에서의 초기 속도 분포가 불완전하여 곡관 내 저속 영역 악화의 선행 조건"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "직관부",
+   "object": "기류",
+   "action": "충분한 길이로 기류를 완전히 발달시켜 균일한 속도 분포 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "곡관 입구에 도달하는 기류의 속도 분포 균일성",
+   "problem_link": "곡관 입구에 도달하기 전 직관부에서 유동이 완전히 형성되지 않은 초기 불균일성",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[유동해석][조건부] ENV-S1-R27/R33/R58: 곡관 앞 직관부 길이 L < 4.4D(완성 구간 기준)일 때 곡관 입구에서의 속도 분포가 완전하지 않아 곡관 내 저속 영역 초기값 악화"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "직관부 길이 부족",
+   "object": "기류 속도 분포",
+   "action": "불완전한 유동 발달로 곡관 입구에서 초기 불균일 속도 분포 형성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 입구에 도달하는 기류의 초기 속도 분포 불균일성",
+   "problem_link": "곡관 입구에 도달하기 전 직관부에서 유동이 완전히 형성되지 않은 초기 불균일성",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R33",
+    "ENV-S1-R58"
+   ],
+   "physics_basis": [
+    "[유동해석][조건부] ENV-S1-R27/R33/R58: 곡관 앞 직관부 길이 L < 4.4D(완성 구간 기준)일 때 곡관 입구에서의 속도 분포가 완전하지 않아 곡관 내 저속 영역 초기값 악화"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S3-IFR1-TR1",
+   "target_component": "직관부",
+   "function_id": "S3-IFR1-F1",
+   "rule": "D",
+   "reason": "공압 이송 펌프의 출력 특성을 최적화하여 초기 기류가 이미 완전히 발달한 상태로 직관부를 우회하여 곡관 입구에 도달할 수 있다면, 직관부 길이를 연장하거나 별도의 유동 발달 구간 없이 곡관 입구에서의 균일한 속도 분포 유지 기능을 펌프의 흐름 제어로 대체 가능",
+   "replacement_component": "공압 이송 펌프",
+   "uses_resources": [
+    "[ENV-S1-R27][유동][조건부] 곡관 앞 직관부의 유동 완성 구간; 길이 부족 시 곡관 입구에서의 초기 속도 분포가 이미 불균일할 가능성"
+   ]
+  }
+ ]
+}

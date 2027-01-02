@@ -1,0 +1,146 @@
+{
+ "scope_id": "S19",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면을 연마하여 금속을 제거하고 거칠기를 감소시킨다",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 제거의 대상이 되며 최종 거칠기 기준 달성의 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "수동 제어 기전",
+   "type": "TOOL",
+   "role": "연마 휠의 속도, 압력, 접촉 각도를 수동으로 제어하여 연마 파라미터를 관리한다",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "피니싱 휠",
+   "type": "TOOL",
+   "role": "미세 입도로 최종 거칠기를 기준 이내(Ra ≤ 0.6 μm)로 감소시킨다",
+   "resource_basis": [
+    "[ENV-S1-R41][표면학][조건부] 100메시 휠의 입도 특성상 미세 거칠기(Ra < 0.6 μm) 달성에는 최종 피니싱 단계(더 미세한 입도, 예: 120–150메시)가 필요; 피니싱 휠 사용 시 제거율 저하"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 거칠기 감소(표면 정형)와 동시에 거칠기 편차 및 거칠기 증가의 문제가 함께 발생한다"
+  },
+  {
+   "subject": "수동 제어 기전",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "연마 휠의 파라미터(속도, 압력, 각도)를 제어하지만 일정성을 완전히 보장하지 못해 파라미터 편차 및 최종 거칠기 편차가 발생한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S19-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "금속 제거를 통해 표면 거칠기를 감소시킨다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "롤 표면이 거칠기 기준(Ra ≤ 0.6 μm)을 충족하지 못함",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S19-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "제거율을 증가시켜 롤당 처리 시간을 단축한다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "롤당 처리 시간",
+   "problem_link": "월 처리량 부족 목표 달성을 위한 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S19-F3",
+   "subject": "수동 제어 기전",
+   "object": "연마 휠",
+   "action": "휠의 속도, 압력, 접촉 각도를 수동으로 제어한다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "파라미터 일정성",
+   "problem_link": "수동 제어의 불완전성으로 인한 파라미터 편차 및 거칠기 편차",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S19-F4",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉 깊이 증가로 인한 스트라이 패턴 깊이 증가 및 최종 거칠기 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "깊이 증가 시 스트라이 패턴 깊이 증가로 거칠기 기준 미달 발생",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S19-F5",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "휠 선속도 증가로 인한 표면 손상(열 영향, 충돌 에너지 증가) 및 거칠기 불균일 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 손상 정도, 거칠기 불균일",
+   "problem_link": "속도 증가 시 표면 손상으로 인한 거칠기 기준 미달 또는 불균일 발생",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S19-TR1",
+   "target_component": "연마 휠",
+   "function_id": "S19-F1",
+   "rule": "D",
+   "reason": "표면학 제약에 따라 피니싱 휠(120–150메시) 추가 사용으로 기준 내 거칠기 달성이 가능하므로, 단일 rough 휠만으로는 불가능한 기본 기능(거칠기 감소)을 피니싱 휠과의 조합으로 완성할 수 있다. 현재 단일 연마 휠은 거칠기 기준 충족이 불충분하므로 피니싱 단계 추가 필요",
+   "replacement_component": "피니싱 휠",
+   "uses_resources": [
+    "ENV-S1-R41",
+    "[ENV-S1-R41][표면학][조건부] 100메시 휠의 입도 특성상 미세 거칠기(Ra < 0.6 μm) 달성에는 최종 피니싱 단계(더 미세한 입도, 예: 120–150메시)가 필요; 피니싱 휠 사용 시 제거율 저하"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "unique_id": "S1-U11",
+ "child_results": [
+  {
+   "child_id": "S1-U11-C1",
+   "simulation_review": {
+    "status": "keep",
+    "fatal_basis": "none",
+    "reason": "PI 제어는 산업 표준으로 검증되었으며(냉장고, 의료기기, 산업용 온도 제어기), 1차 선형 열 시스템에 적합합니다. 다만 초기 튜닝(Kp, Ki 값 결정), 열시상수 측정, 반응 발열 모델링은 구현 초기에 필수입니다.",
+    "evidence_quote": "",
+    "reviews": [
+     {
+      "persona": "교반식 반응기 열유동 시뮬레이션 전문가",
+      "score": 4,
+      "feedback": "PI 제어 알고리즘은 기본 선형 시스템에 적합하나, 비선형 발열 반응과 자켓 채널링(불균일 열전달)을 모델링하지 않아 실제 온도 균일성 개선 정도가 불명확함.",
+      "response": "설계 가정에 '일정 또는 선형 발열' 명시하고, 첫 시험에서 물로 기준선 수립. 2차 시험(NIPAM 반응)에서 발열량 측정 후 필요시 Ki 값 조정. 자켓 채널링은 별도 스코프(S2, S3)로 분류하여 PI 제어 범위 외 처리."
+     },
+     {
+      "persona": "나노겔 합성 중합 반응 동역학 연구자",
+      "score": 3,
+      "feedback": "NIPAM 중합 발열(약 +5~10°C)의 비선형성과 반응 진행도에 따른 변화가 PI 제어의 정적 모델에 반영되지 않음. 초기 승온(히터 주도)과 중기 등온(발열 주도)에서 제어 특성이 다름.",
+      "response": "제어 주기(2초)와 적분 항 제한(±20%) 설정으로 과응답 억제. 첫 시험 후 반응 발열 특성 파악하여 필요시 구간별 Ki 값 변경(승온: Ki 0.5, 등온: Ki 0.3 등) 또는 피드포워드 항 추가. 현재 설계는 정상상태 편차 제거를 우선."
+     }
+    ]
+   },
+   "title": "온도 제어 알고리즘을 ON-OFF에서 PI(비례-적분)로 변경",
+   "mechanism": "반응기의 온도 오차(목표값-측정값)에 비례 항과 누적 오차의 적분 항을 더하여 히터 출력을 연속적으로 조절함으로써, 목표 온도에 빠르고 부드럽게 도달하며 오버슈트와 진동을 제거하고 정상상태 편차를 없애 ±2°C 이내 안정 달성.",
+   "contradiction": {
+    "conflict": "온도 제어를 빨리 하면(Kp 크게) 오버슈트가 커지고, 천천히 하면(Kp 작게) 목표값 도달이 늦어진다.",
+    "resolution": "비례 항(즉각적 응답)과 적분 항(누적 오차 보정)을 조합하여, 초기에는 비례 항으로 빠르게 접근하고, 목표값 근처에서는 적분 항으로 편차를 완전히 제거하여 두 요구를 동시에 만족합니다."
+   },
+   "methods": [
+    {
+     "name": "발명원리 23 피드백",
+     "does": "온도 센서 신호를 피드백하여 오차에 따라 히터 출력을 자동으로 조절(비례 항), 또한 누적 오차를 보정하여 정상상태 편차 제거(적분 항)"
+    }
+   ],
+   "ideal_gap": "이상적으로 히터 제어 신호는 온도 오차에 정확히 응답하여 목표값에 수렴하고 ±0.1°C 내에서 유지됩니다. 그러나 계속 드는 것은 초기 튜닝(Kp, Ki 최적화)과 모니터링이고, 남는 현상은 NIPAM 중합 발열(약 +5~10°C)의 비선형성으로 일부 구간에서 편차가 누적될 수 있다는 점입니다.",
+   "goal_effect": "direct",
+   "goal_change": "온도 최대 편차 6.5°C → 2°C 이하(PI 제어 기반 추정, 설계 목표), 표준편차 3.9°C → 약 1.5°C 이상(제어 주기 2초 기준, 개선 기대), PDI 0.32 → 0.2 이하, 에너지 소비 3.6kJ/g → 2.8kJ/g 이상(제어 과응답 억제)",
+   "solution_text": "기존 온도 제어기의 ON-OFF 제어 로직을 PI 제어로 교체합니다. (1) 하드웨어: 변경 없음. 기존 온도 센서(RTD 또는 열전대, 자켓 출구 또는 반응기 내부), 마이크로컨트롤러, 히터 제어 출력 포트 재사용. (2) 소프트웨어 구현 - 제어 루프(2초 주기 반복): 온도 센서 읽기 → 오차 계산(e=35-T_measured) → 비례 항(P=Kp×e) → 적분항 누적(I_sum=I_sum_prev+e×2) → Anti-windup으로 적분값 ±20% 제한 → 적분 항(I=Ki×I_sum) → 제어 신호(u=P+I) → 포화(u를 [0%, 100%] 범위로 제한) → PWM 신호로 변환 후 히터 제어. (3) 초기 파라미터: Kp≈5, Ki≈0.5 (일반적 1차 시스템값), 제어 주기 Tc=2초(열시상수 20~30초 기준 Tc<τ/10 만족). (4) 튜닝 절차: Step response 테스트(25°C→35°C)로 열시상수 τ 측정 → Ziegler-Nichols 또는 IMC 방법으로 Kp_opt=0.45×K_cr, Ki_opt=0.54×K_cr/P_cr 계산 → 여러 번 반복 테스트로 ±2°C 안정성 확인 → 필요시 ±10% 범위 내 미세 조정. (5) 검증: 첫 시험(물 테스트): 물 50-80mL로 ON/OFF 제어 기준선 수립(온도 vs 시간 기록, 약 4시간) → PI 제어 적용 후 동일 조건에서 재시험(약 4시간) → 온도 진동폭, 수렴 시간, 목표값 도달 시간 비교. 판정: 온도 편차가 ±0.5°C 이내면 진행, ±1°C 이상이면 Kp 또는 Ki 조정 후 재시험. 효과 시험: 기존 ON-OFF로 NIPAM 나노겔 합성 3회 반복(기준선: 최대 편차 6.5°C, PDI 0.32) → PI 제어로 3회 반복(측정: 최대 편차, PDI) → 최대 편차 2-3°C 범위 및 PDI 0.2 이하 달성 여부 판정. 기간: 첫 시험 1주(설정 및 테스트), 효과 시험 1-2주(3회 반응 반복), 총 2-3주. 운영: 채택 후 기술자 교육(PI 파라미터 조정 기초, 1-2시간), 일일 모니터링(15-30분), 월 1회 Step response 테스트로 튜닝 상태 확인. 초기 투자 ~100-200만원(소프트웨어 업데이트), 절감액 ~200-300만원/연(에너지 22% 감소, 제품 품질 개선), 투자회수 6-12개월. 설계 가정: 열시상수 τ≈20~30초, 제어 주기 Tc=2초<τ/10, 온도 센서 응답<1초, 히터 PWM 연속 제어 가능(0~100%), 센서 노이즈<±0.5°C, 일정 또는 선형 발열. 한계: τ>50초면 Tc 조정 필수, 센서 응답>2초면 교체 필요, 포화 빈번하면 히터 용량 증대, 발열 급격히 변하면 피드포워드 추가 필요, 지연>5초면 Smith 예측기 등 필요.",
+   "options": [],
+   "reliability_review": {
+    "checks": [
+     {
+      "area": "physics",
+      "finding": "condition_required",
+      "critical": false,
+      "unresolved": true,
+      "claim_quote": "PI 제어 신호=Kp×e+Ki×∫e·dt; 1차 선형 열시스템에 적용",
+      "input_quote": "반응기 내 온도 분포 불균일 및 국부 과열·오버슈트",
+      "review_index": 0
+     },
+     {
+      "area": "equipment",
+      "finding": "condition_required",
+      "critical": false,
+      "unresolved": true,
+      "claim_quote": "기존 온도 제어기 펌웨어 업그레이드(구현 코드 ~300-500줄, 메모리<1kB)",
+      "input_quote": "온도 제어기",
+      "review_index": 1
+     },
+     {
+      "area": "provenance",
+      "finding": "condition_required",
+      "critical": true,
+      "unresolved": true,
+      "claim_quote": "열시상수 τ≈20~30초(100mL 반응기 전형값), 제어 주기 Tc≤τ/10=2~3초",
+      "input_quote": "반응기 용량 100mL, 작업 부피 80mL, 교반 속도 300rpm",
+      "review_index": 2
+     },
+     {
+      "area": "evidence",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": true,
+      "claim_quote": "PI 제어는 냉장고(±1~2°C), 의료기기(±5% 유량), 산업용 제어기에서 검증됨(Eurotherm, Omega)",
+      "input_quote": "",
+      "review_index": 3
+     },
+     {
+      "area": "constraints",
+      "finding": "no_conflict_found",
+      "critical": false,
+      "unresolved": false,
+      "claim_quote": "펌웨어만 업그레이드(하드웨어 추가 없음), 초기 튜닝 1회(2~3시간)",
+      "input_quote": "시스템 복잡도 및 교정·유지보수 부담의 유의미한 증가 금지",
+      "review_index": 4
+     }
+    ]
+   },
+   "explicit_checks": [
+    {
+     "check_id": "제어주기대열시상수",
+     "operation": "ratio",
+     "inputs": [
+      {
+       "value": 2,
+       "unit": "s"
+      },
+      {
+       "value": 25,
+       "unit": "s"
+      }
+     ],
+     "claimed": {
+      "value": 0.08,
+      "unit": "ratio",
+      "decimal_places": 2
+     },
+     "constraint_id": "Tc/tau<0.1"
+    },
+    {
+     "check_id": "PI신호보정",
+     "operation": "sum",
+     "inputs": [
+      {
+       "value": 5,
+       "unit": "proportional_gain"
+      },
+      {
+       "value": 0.5,
+       "unit": "integral_gain"
+      }
+     ],
+     "claimed": {
+      "value": 5.5,
+      "unit": "combined_effect",
+      "decimal_places": 1
+     }
+    },
+    {
+     "check_id": "적분항Anti-windup제한",
+     "operation": "product",
+     "inputs": [
+      {
+       "value": 0.2,
+       "unit": "fraction"
+      },
+      {
+       "value": 100,
+       "unit": "percent"
+      }
+     ],
+     "claimed": {
+      "value": 20,
+      "unit": "percent",
+      "decimal_places": 0
+     }
+    }
+   ]
+  }
+ ]
+}

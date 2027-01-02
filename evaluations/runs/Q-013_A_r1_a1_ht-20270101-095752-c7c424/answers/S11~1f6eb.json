@@ -1,0 +1,164 @@
+{
+ "scope_id": "S11",
+ "components": [
+  {
+   "name": "GPS 수신 모듈",
+   "type": "TOOL",
+   "role": "주기적으로 신호를 수신하여 자전거의 위치 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "GPS 모듈, 탐퍼 센서, 펌웨어에 필요한 에너지 공급",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "저전력 펌웨어",
+   "type": "TOOL",
+   "role": "GPS 신호 수신 주기와 탐퍼 센서 활성화를 제어하여 배터리 소비 최소화",
+   "resource_basis": [
+    "ENV-S1-R61"
+   ]
+  },
+  {
+   "name": "탐퍼 감지 센서",
+   "type": "TOOL",
+   "role": "도난 시도 감지하여 2초 이내 알림 발생",
+   "resource_basis": [
+    "ENV-S1-R67"
+   ]
+  },
+  {
+   "name": "케이싱",
+   "type": "TOOL",
+   "role": "부품 보호 및 500g 무게 제약 내 기기 구조 유지",
+   "resource_basis": [
+    "ENV-S1-R48"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "SUPERSYSTEM",
+   "role": "스마트 잠금장치로부터 보안을 받는 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "GPS 신호 수신 시 필요한 위치 추적 기능을 제공하지만, 동시에 배터리의 에너지를 소비하여 30일 수명 달성을 어렵게 함"
+  },
+  {
+   "subject": "탐퍼 감지 센서",
+   "object": "배터리",
+   "effect": "MIXED",
+   "note": "도난 감지의 필수 기능을 제공하지만, 항상 활성 모드 시 배터리의 에너지를 급속도로 소비하여 30일 수명 달성을 어렵게 함"
+  },
+  {
+   "subject": "저전력 펌웨어",
+   "object": "GPS 수신 모듈",
+   "effect": "USEFUL",
+   "note": "GPS 신호 수신 주기를 제어하여 배터리 소비를 최소화하면서 GPS 정확도 요구와 배터리 수명 양립 시도"
+  },
+  {
+   "subject": "저전력 펌웨어",
+   "object": "탐퍼 감지 센서",
+   "effect": "USEFUL",
+   "note": "센서 활성화 모드를 제어하여 2초 응답 요구와 배터리 수명을 최대한 양립"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-F1",
+   "subject": "GPS 수신 모듈",
+   "object": "자전거",
+   "action": "위치 신호를 주기적으로 수신 및 송신",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치 좌표 정확도 및 갱신 주기",
+   "problem_link": "기존 자전거 잠금장치의 도난 후 GPS 추적 기능 부재",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S11-F2",
+   "subject": "저전력 펌웨어",
+   "object": "GPS 수신 모듈",
+   "action": "신호 수신 주기를 제어하여 평균 전력 소비 최적화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "평균 전력 소비(mA)",
+   "problem_link": "GPS 정확도 10m와 배터리 30일 수명을 동시에 달성하기 어려움",
+   "resource_basis": [
+    "ENV-S1-R61",
+    "ENV-S1-R65"
+   ],
+   "physics_basis": [
+    "[GPS 신호 수신 전력][추론] ENV-S1-R65: GPS 칩 수신 모드 ≈ 30-100mA, 슬립 모드 ≈ 0.5-5mA; 주기적 수신(1시간마다 5분)의 평균 전력 ≈ (100mA × 5/60 + 2mA × 55/60) ≈ 9.3mA; 수신 주기를 30분으로 단축 시 약 15-18mA로 증가"
+   ]
+  },
+  {
+   "function_id": "S11-F3",
+   "subject": "저전력 펌웨어",
+   "object": "탐퍼 감지 센서",
+   "action": "센서 활성화 모드를 제어하여 평균 전력 소비 최적화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "평균 전력 소비(mA)",
+   "problem_link": "탐퍼 감지 2초 응답과 배터리 30일 수명을 동시에 달성하기 어려움",
+   "resource_basis": [
+    "ENV-S1-R61",
+    "ENV-S1-R67"
+   ],
+   "physics_basis": [
+    "[탐퍼 감지 전력][추론] ENV-S1-R67: 항상 활성 모드(가속도계 + MCU 깨어난 상태) ≈ 10-50mA; 저전력 센서만 활성(항상 ≈ 0.5-1mA) + MCU 웨이크업(필요 시 ≈ 30mA, 약 1초) 모드 시 도난 부재 시 평균 ≈ 1-2mA로 감소 가능"
+   ]
+  },
+  {
+   "function_id": "S11-F4",
+   "subject": "GPS 수신 모듈",
+   "object": "배터리",
+   "action": "신호 수신 시 에너지 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 에너지(mAh)",
+   "problem_link": "30일 배터리 수명 달성 어려움",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S11-F5",
+   "subject": "탐퍼 감지 센서",
+   "object": "배터리",
+   "action": "항상 활성 모드 시 에너지 소비 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 에너지(mAh)",
+   "problem_link": "30일 배터리 수명 달성 어려움",
+   "resource_basis": [
+    "ENV-S1-R67",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

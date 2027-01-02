@@ -1,0 +1,133 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "곡률 반경/직경 비(R/D)에 따라 기-고 유동의 속도 분포와 원심 가속도를 결정하는 기하학적 구조",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R32"
+   ]
+  },
+  {
+   "name": "기-고 2상 유동",
+   "type": "TOOL",
+   "role": "곡관을 통과하며 속도 분포를 형성하고 석탄 입자를 이송하는 유체 매질",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R50",
+    "ENV-S1-R51"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기-고 유동과 함께 곡관을 통과하며 이송되는 대상; 원심 가속도로 외벽으로 편향되어 벽과 충돌",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R48"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "곡관의 내부 표면; 고에너지 입자 충돌로부터 침식 및 마모 피해를 받음",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "effect": "MIXED",
+   "note": "곡관의 기하학(R/D)이 유동을 안내하는 필요 기능(이송 채널 제공)과 외벽-내벽 속도 차이를 야기하는 유해 기능(속도 분포 비균일화)을 동시에 수행한다"
+  },
+  {
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "입자를 이송하는 필요 기능과 외벽 고속 유동이 입자의 운동 에너지를 증가시키는 유해 기능이 동시에 발생한다"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "고에너지 입자의 관벽 충돌로 인한 침식 및 마모 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "action": "곡관을 통과하도록 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자의 위치, 유속",
+   "problem_link": "원문의 이송 효율 향상이라는 목표의 필수 기능; 현재 IFR에서도 유지되어야 할 기능",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R48"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "곡관",
+   "object": "기-고 2상 유동",
+   "action": "곡률 반경/직경 비에 따라 외벽과 내벽의 속도 차이 형성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "속도 분포의 불균일성",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모의 근본 원인",
+   "resource_basis": [
+    "ENV-S1-R31",
+    "ENV-S1-R32",
+    "ENV-S1-R21",
+    "ENV-S1-R50",
+    "ENV-S1-R51"
+   ],
+   "physics_basis": [
+    "곡률 반경이 작을수록(R/D↓) 원심력 F=ρV²/R이 증가하여 외벽으로의 기류 편향과 입자 편향 심화. R감소→원심 압력 ΔP_c↑→외벽 속도↑, 내벽 속도↓→속도 분포 불균일 심화. 이 비선형 관계는 R 변경의 효과를 결정"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "기-고 2상 유동",
+   "object": "석탄 입자",
+   "action": "외벽 고속 유동이 입자에 운동 에너지 부여",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자의 운동 에너지",
+   "problem_link": "외벽 충돌 강도 극대화로 인한 침식/마모 강화의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "ENV-S1-R19",
+    "ENV-S1-R48"
+   ],
+   "physics_basis": [
+    "외벽 고속 구간의 기류 속도 V_outer↑→입자 속도 V_particle↑(슬립 속도에 의존)→입자의 운동 에너지 Ek=½mv²↑→외벽 충돌 강도↑"
+   ]
+  },
+  {
+   "function_id": "S6-F4",
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "action": "고에너지 입자의 충돌로 인한 침식 및 마모",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽의 침식율/마모량",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

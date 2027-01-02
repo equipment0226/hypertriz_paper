@@ -1,0 +1,141 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "로터리·쟁기 부하 변동으로 인한 엔진 회전수 변화를 센서로 감지하고 부하 변동 크기와 속도에 대응하는 변속 신호를 생성하여 파워시프트 변속기의 클러치 압력을 제어",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "변속 제어 신호를 받아 클러치 압력을 조정하고 출력 속도를 엔진 회전수에 동기화하여 로터리·쟁기의 작업 속도 안정성을 유지",
+   "resource_basis": [
+    "파워시프트 변속기"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "동력을 공급하며 로터리·쟁기의 부하 토크 변화에 따라 회전수가 변함",
+   "resource_basis": [
+    "300마력급 트랙터 엔진"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 기구이며 밭 조건 변화에 따라 부하 토크를 변동시켜 엔진에 작용",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 기구이며 토양 조건 변화에 따라 부하 토크를 변동시켜 엔진에 작용",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "부하 토크 증가는 엔진 토크 평형에서 회전수 감소를 초래하여 동력 손실을 야기"
+  },
+  {
+   "subject": "쟁기",
+   "object": "엔진",
+   "effect": "HARMFUL",
+   "note": "부하 토크 증가는 엔진 토크 평형에서 회전수 감소를 초래하여 동력 손실을 야기"
+  },
+  {
+   "subject": "엔진",
+   "object": "변속 제어 시스템",
+   "effect": "USEFUL",
+   "note": "엔진 회전수 변화가 센서에 의해 감지되어 변속 신호 생성의 기초 정보가 됨"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "파워시프트 변속기",
+   "effect": "USEFUL",
+   "note": "변속 신호가 클러치 압력 제어 명령으로 변환되어 출력 속도 동기화를 시도"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "변속 제어 시스템",
+   "object": "파워시프트 변속기",
+   "action": "엔진 회전수 변화에 대응하는 변속 신호를 생성하여 클러치 압력을 제어하고 변속기 출력 속도를 엔진 회전수에 동기화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "변속기 출력 속도의 변동률",
+   "problem_link": "응답 지연으로 인해 부하 변동에 신속히 대응하지 못해 목표 ±5% 달성 불가(현재 ±10-15%)",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R8/R11: 부하 변동으로 인한 엔진 회전수 변화를 감지한 후 변속 제어 신호를 생성하고 클러치를 제어하기까지 지연 t_delay가 존재한다"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "변속 제어 시스템",
+   "object": "로터리",
+   "action": "응답 지연으로 인해 부하 변동에 신속히 대응하지 못하여 작업 속도 불안정 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리의 작업 속도 변동률",
+   "problem_link": "변속 제어 응답 지연으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[제어][추론] ENV-S1-R8: 부하 감지 및 변속 제어의 응답 속도에는 물리적·기술적 한계가 있다"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "변속 제어 시스템",
+   "object": "쟁기",
+   "action": "응답 지연으로 인해 부하 변동에 신속히 대응하지 못하여 작업 속도 불안정 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "쟁기의 작업 속도 변동률",
+   "problem_link": "변속 제어 응답 지연으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[제어][추론] ENV-S1-R8: 부하 감지 및 변속 제어의 응답 속도에는 물리적·기술적 한계가 있다"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S2-TR1",
+   "target_component": "변속 제어 시스템",
+   "function_id": "S2-F1",
+   "rule": "A",
+   "reason": "변속 제어 시스템의 응답 지연(100-200ms)이 너무 커서, 실제로는 부하 변동에 신속히 대응하여 출력 속도를 ±5% 이내로 유지하는 주기능을 수행하지 못한다. 만약 파워시프트 변속기가 (예: 부하 감지 및 피드백 제어 기능을 갖춘) 스스로 또는 다른 방식의 자동 제어로 동기화할 수 있다면, 외부 변속 제어 신호 생성의 응답 지연을 우회하여 기본 기능을 유지할 수 있다.",
+   "replacement_component": "파워시프트 변속기",
+   "uses_resources": [
+    "파워시프트 변속기",
+    "[ENV-S1-R11][동역학][추론] 엔진 회전수 변화와 변속기 출력 속도의 차이(슬립각)로부터 클러치 슬립 상태 판별 가능"
+   ]
+  }
+ ]
+}

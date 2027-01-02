@@ -1,0 +1,108 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "절단 입자로 거칠기를 조절하고 오염물을 제거하는 주체",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "거칠기 조절과 오염물 제거의 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "오염물",
+   "type": "PRODUCT",
+   "role": "제거되어야 할 대상",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "SUPERSYSTEM",
+   "role": "휠-롤 접촉 압력, 속도, 방향을 조절하는 요소",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "거칠기 조절과 함께 작업자의 수작업 편차로 인해 거칠기 편차가 발생한다"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "오염물",
+   "effect": "USEFUL",
+   "note": "절단 입자가 오염물을 물리적으로 제거한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "절단 입자로 롤 표면의 거칠기를 Ra ≤ 0.6 μm 기준으로 조절한다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "표면 거칠기 불합격(Ra 0.73-1.23 μm > 0.6 μm)",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[표면학][필연] ENV-S1-R39: Ra는 절삭 입자 크기, 간격, 접촉 압력에 의해 결정됨"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "연마 휠",
+   "object": "오염물",
+   "action": "절단 입자로 오염물을 제거한다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "오염물 제거량",
+   "problem_link": "거칠기 편차 원인 중 하나인 불균일한 오염물 존재",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[재료학][추론] ENV-S1-R40: 롤 표면의 오염물이 국소적 저항 증가 및 불균일한 절삭 야기"
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "작업자",
+   "object": "롤 표면",
+   "action": "수작업으로 인한 접촉 압력 편차가 거칠기 편차를 야기한다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기 편차",
+   "problem_link": "표면 거칠기 불합격과 거칠기 편차",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[공정제어][필연] ENV-S1-R44: 작업자의 수작업으로 일정한 접촉 압력을 롤 길이 방향 전체에 유지하기 어려움"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

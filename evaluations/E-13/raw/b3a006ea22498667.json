@@ -1,0 +1,318 @@
+{
+ "doi": "10.1016/j.rser.2020.110149",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:37Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.rser.2020.110149",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1364032120304408"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-08-04T04:35:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102306270800000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-23T20:40:04Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-08-04T04:35:14Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-08-04T04:35:14Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:38Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2026-02-01T09:57:06Z",
+     "timestamp": 1769939826187,
+     "version": "3.49.0"
+    },
+    "reference-count": 74,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         12,
+         1
+        ]
+       ],
+       "date-time": "2020-12-01T00:00:00Z",
+       "timestamp": 1606780800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         12,
+         1
+        ]
+       ],
+       "date-time": "2020-12-01T00:00:00Z",
+       "timestamp": 1606780800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.rser.2020.110149",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       8,
+       4
+      ]
+     ],
+     "date-time": "2020-08-04T00:35:13Z",
+     "timestamp": 1596501313000
+    },
+    "page": "110149",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "special_numbering": "C",
+    "title": [
+     "A simulation model of the application of the solar STAF panel heat transfer and noise reduction with and without a transparent plate: A renewable energy review"
+    ],
+    "prefix": "10.1016",
+    "volume": "134",
+    "author": [
+     {
+      "given": "Dušan",
+      "family": "Strušnik",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Daniel",
+      "family": "Brandl",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Helmut",
+      "family": "Schober",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Janko",
+      "family": "Ferčec",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jurij",
+      "family": "Avsec",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1364032120304408?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1364032120304408?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2025-10-23T20:40:15Z",
+     "timestamp": 1761252015000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1364032120304408"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       12
+      ]
+     ]
+    },
+    "references-count": 74,
+    "alternative-id": [
+     "S1364032120304408"
+    ],
+    "URL": "https://doi.org/10.1016/j.rser.2020.110149",
+    "relation": {},
+    "ISSN": [
+     "1364-0321"
+    ],
+    "issn-type": [
+     {
+      "value": "1364-0321",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       12
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "A simulation model of the application of the solar STAF panel heat transfer and noise reduction with and without a transparent plate: A renewable energy review",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Renewable and Sustainable Energy Reviews",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.rser.2020.110149",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "110149"
+   }
+  }
+ }
+}

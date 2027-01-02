@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-038", "verdicts": [
+  {"key": "k99254b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "블래더 순응 파지는 같으나 절삭력·정밀도에 강성 부족"},
+  {"key": "k381bd0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조건 충족 시 다음 단계로 가는 규칙을 그대로 씀"},
+  {"key": "k4012a9", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "현가·편심 진동은 같으나 점질토는 진동만으론 부족"},
+  {"key": "kcadbc8", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "해법에 표면 연삭 작용 없음, 생형사 연삭도 곤란"},
+  {"key": "ka16c7b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "빠른 조작의 다단 고정 원리를 클립에 적용 가능"},
+  {"key": "k7c620c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "고주파 가열 건조 제어와 수동 층 완충은 작용이 다름"},
+  {"key": "k1cf838", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 공표 우선순위 배분, 마을 용수에도 성립"},
+  {"key": "k1f2cb0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "탄성력 문턱으로 커버 유지, 같은 웨어러블 제품군"},
+  {"key": "k6da03c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "질량·위치 맵 사전 계산이 동일, 같은 항공우주"},
+  {"key": "k7e6bc6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "각도 차등은 같으나 목재 절삭과 점성 흙은 조건이 다름"},
+  {"key": "ke9c84d", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "부동축 자동정렬은 콘 클립 체결과 작용이 다름"},
+  {"key": "kffc9bd", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공압 클램핑·빠른 해제를 같은 MC 환경에서 씀"},
+  {"key": "ke6d082", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "동선 위계로 흐름 유도·점포 노출하는 작용이 같음"},
+  {"key": "k853506", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정량 한계값 판정 동일, 역사지구 보행로는 이웃 분야"},
+  {"key": "kcf1fbf", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "분류는 같으나 기판 불량은 대기 중 악화하지 않음"},
+  {"key": "k4d4e7d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성·감쇠로 토크 변동 흡수, 트랙터에도 성립"},
+  {"key": "k348651", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "그룹 학습·경험 공유로 소사업 역량 강화가 동일"},
+  {"key": "k9c55c5", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "모세관 보유는 액체가 필요, 건식 이송엔 안 맞음"},
+  {"key": "ke826a1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열이력 설계는 같으나 후판 냉각은 개별 제어 곤란"},
+  {"key": "k470e3c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "동적 증감이 핵심인데 해법은 일회성 설계 판단"}
+]}

@@ -1,0 +1,97 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 부하를 변동시키는 작업기, 깊이 제어 기구에 의해 토양 접촉 깊이 조절",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 부하를 변동시키는 작업기, 깊이 제어 기구에 의해 토양 접촉 깊이 조절",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "작업 환경, 로터리·쟁기에 저항을 제공",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "깊이 제어 기구",
+   "type": "TOOL",
+   "role": "로터리·쟁기의 토양 접촉 깊이를 자동으로 유지 및 조절",
+   "resource_basis": [
+    "[제어시스템][필연] ENV-S1-R4, ENV-S1-R5: 깊이 제어 기구가 없거나 응답 느리면 토양 저항 급변에 대응 불가; 깊이 제어 기구 추가 시 시스템 복잡도·비용·신뢰성 저하 가능성"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "토양",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "토양의 고르지 않은 깊이와 경도 변화로 인한 부하 급변이 구동축에 급격한 토크 요구 발생"
+  },
+  {
+   "subject": "토양",
+   "object": "쟁기",
+   "effect": "HARMFUL",
+   "note": "토양의 고르지 않은 깊이와 경도 변화로 인한 부하 급변이 구동축에 급격한 토크 요구 발생"
+  },
+  {
+   "subject": "깊이 제어 기구",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "깊이 제어 민감성이 높으면 부하 급변 완화 효과 있지만 깊이 변동 빈번; 민감성 낮으면 깊이 안정 하지만 부하 급변 완화 불충분"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "깊이 제어 기구",
+   "object": "로터리",
+   "action": "작업 깊이를 일정하게 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토양 접촉 깊이",
+   "problem_link": "깊이 변동으로 인한 부하 급변",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ],
+   "physics_basis": [
+    "[제어이론][조건부] ENV-S1-R4, ENV-S1-R5 + ENV-S1-R25, ENV-S1-R46, ENV-S1-R47: 로터리/쟁기의 깊이를 일정하게 유지하려면 부하(또는 깊이) 피드백과 깊이 조절 기구가 필요하다. 부하 급변 속도 > 깊이 제어 응답 속도이면 깊이 제어 효과 제한됨"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "깊이 제어 기구",
+   "object": "로터리",
+   "action": "토양 저항 급변에 대응하여 깊이 자동 조절로 부하 급변 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "구동축에 전달되는 토크 변동률",
+   "problem_link": "부하 급변에 즉시 대응 불가능",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R25",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[제어이론][조건부] ENV-S1-R4, ENV-S1-R5 + ENV-S1-R25, ENV-S1-R46, ENV-S1-R47: 로터리/쟁기의 깊이를 일정하게 유지하려면 부하(또는 깊이) 피드백과 깊이 조절 기구가 필요하다. 부하 급변 속도 > 깊이 제어 응답 속도이면 깊이 제어 효과 제한됨"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

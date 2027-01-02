@@ -1,0 +1,150 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "교반 프로펠러",
+   "type": "TOOL",
+   "role": "300 rpm으로 회전하여 혼합물을 구동하고 유동을 생성하여 열을 분산",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][유동 혼합][추론] 교반 프로펠러의 회전 속도와 생성하는 유동의 강도(전단 속도, 혼합 시간)"
+   ]
+  },
+  {
+   "name": "교반 축",
+   "type": "TOOL",
+   "role": "프로펠러를 구동하고 회전을 전달하며, 진동 특성이 혼합 효율에 영향",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][기하학][추론] 교반 축의 직경·재질과 설치 정도에 따른 진동 특성"
+   ]
+  },
+  {
+   "name": "혼합물",
+   "type": "TOOL",
+   "role": "프로펠러에 의해 구동되며, 벽 근처의 뜨거운 부분과 중앙의 차가운 부분 사이의 열을 균일화",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][유동 혼합][추론] 혼합물의 점도와 유동 저항, 교반 강도의 함수"
+   ]
+  },
+  {
+   "name": "수용매",
+   "type": "TOOL",
+   "role": "반응기 내 혼합물의 열용량으로 기여하며, 열을 저장하고 분산하는 특성",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "[ENV-S1-R21][열전달][추론] 수용매의 열용량과 열 확산도(κ=k/ρc)"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "외부 히터의 열을 받아 내부로 전달하며, 혼합물과의 경계에서 온도 구배 형성",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "내부 혼합물 전체",
+   "type": "PRODUCT",
+   "role": "교반으로 인해 열이 균일하게 분산되는 대상; 벽과 중앙 부분의 온도 구배 완화의 목표",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "effect": "USEFUL",
+   "note": "회전으로 유동을 생성하여 벽 근처의 뜨거운 부분과 중앙의 차가운 부분을 섞어 열 균일화"
+  },
+  {
+   "subject": "혼합물",
+   "object": "반응기 벽",
+   "effect": "USEFUL",
+   "note": "프로펠러의 유동으로 인해 벽의 열이 중앙부로 전달되며, 중앙의 물질이 벽 근처로 이동하여 가열됨"
+  },
+  {
+   "subject": "교반 축",
+   "object": "교반 프로펠러",
+   "effect": "USEFUL",
+   "note": "회전력을 전달하여 프로펠러 유동 생성 유지"
+  },
+  {
+   "subject": "수용매",
+   "object": "혼합물",
+   "effect": "USEFUL",
+   "note": "열용량으로 인해 벽의 급격한 열 입력을 완충하고, 유동으로 분산"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "action": "300 rpm 회전으로 전단 속도를 생성하여 벽 근처와 중앙의 온도 구배를 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "혼합물의 온도 균등도 (또는 벽-중앙 온도 구배)",
+   "problem_link": "교반 강도 (300 rpm) 및 프로펠러 형태가 혼합물의 열 균일화에 부족할 가능성",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[유동 혼합][조건부] ENV-S1-R13/ENV-S1-R22: 교반 프로펠러가 만드는 전단 속도는 회전 속도와 프로펠러 반경에 비례한다. 혼합물의 점도가 높을수록 같은 회전 속도에서 유동 저항이 커지고 실제 유동 강도는 낮아진다."
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "교반 축",
+   "object": "교반 프로펠러",
+   "action": "회전력 전달로 프로펠러 회전 유지 및 구동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "프로펠러 회전 속도 (300 rpm)",
+   "problem_link": "프로펠러의 유동 생성 능력을 유지하기 위한 회전 구동",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "수용매",
+   "object": "혼합물",
+   "action": "큰 열용량 (물 4.18 J/g·K)으로 벽에서 입력되는 급격한 열 변화를 완충하고, 유동으로 분산되도록 지원",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "혼합물의 온도 상승 속도 (또는 온도 구배)",
+   "problem_link": "반응 발열(260 kJ)과 외부 히터의 열을 흡수하여 온도 불균일 완화 기초 제공",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ],
+   "physics_basis": [
+    "[열전달][조건부] ENV-S1-R21/ENV-S1-R12: 열 확산도 κ=k/(ρc)가 작을수록 열 구배 완화에 더 긴 시간이 필요하다. 수용매의 열용량이 크면 같은 열입력량으로 온도 상승속도가 느려진다."
+   ]
+  },
+  {
+   "function_id": "S4-F4",
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "action": "300 rpm의 제한된 회전 속도로 인해 혼합 시간이 길어져 벽-중앙 온도 구배 완화가 불완전",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "혼합물의 열 균일화 속도 (또는 벽-중앙 온도 구배 완화)",
+   "problem_link": "교반 강도 (300 rpm) 및 프로펠러 형태가 혼합물의 열 균일화에 부족할 가능성",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[유동 혼합][조건부] ENV-S1-R13/ENV-S1-R14: 프로펠러의 유동 생성 능력은 프로펠러 기하학(날개 면적, 각도)과 회전 속도의 함수다. 같은 회전 속도에서 프로펠러 설계에 따라 혼합 효율이 달라진다."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

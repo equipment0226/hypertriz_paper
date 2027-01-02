@@ -1,0 +1,14 @@
+{
+ "pc_id": "S1-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    2,
+    3,
+    17
+   ],
+   "reason": "송풍 단계에서는 기류 속도를 30m/s 이상으로 유지하여 처리량을 확보하고, 곡관 입구에서 속도 감속 또는 기류 확산을 통해 곡관 부위의 기류 속도를 30m/s 이하로 제어하여 침식 위험을 저감한다."
+  }
+ ]
+}

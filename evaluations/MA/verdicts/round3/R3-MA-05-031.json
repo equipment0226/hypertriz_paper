@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-031", "verdicts": [
+  {"key": "k6a33c0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연질 코팅의 접촉압 분산 설명에 맞음"},
+  {"key": "k6f55f6", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 슬롯 예약 할 일을 그대로 옮긴 것"},
+  {"key": "k62bf8a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "데이터 거래소 틀은 거래 배분 설명에 불필요"},
+  {"key": "ka626a4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "브랜드 신뢰·애착 경로는 해법에 안 쓰임"},
+  {"key": "k1f9107", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "차폐 쌍선 신호 경로를 설명함"},
+  {"key": "k9011ce", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "보정 질량·모멘트 상쇄 원리가 해법과 맞음"},
+  {"key": "k8d5f74", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "교반 흐름이 센서 열전달을 높이는 설명"},
+  {"key": "kdb7ec4", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 원가 모델 검증 규칙을 적은 것"},
+  {"key": "k1b14f2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용사 피막 원리는 웨이브 납땜과 무관"},
+  {"key": "k070ca3", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "산학협력 분석표는 주민 교육과 무관"},
+  {"key": "kf77ec7", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "매설 슬릿은 일사·바람을 깊이 못 들임"},
+  {"key": "k6325d9", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 0, "note": "간섭이 늘면 확신도 는다는 서술이 틀림"},
+  {"key": "kbd14e2", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이 해법의 2단 완화 설계에 이름 붙인 것"},
+  {"key": "kfd6c0b", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "특정 도시 사례이며 격자 가로 서술 오류"},
+  {"key": "ke7dd6e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "문자열 압축은 경로 시간 추적과 무관"},
+  {"key": "k0d5b4e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "하드웨어 인터럽트 기상이 핵심 작동"},
+  {"key": "k0ab3d2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "손상 탄성파 감지는 진동 상쇄와 무관"},
+  {"key": "k161997", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택 보조안이며 자석은 강자성체를 당김"},
+  {"key": "k5989d3", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "토치 간격에 역제곱 법칙을 적용한 오류"},
+  {"key": "k31ab89", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "단열재는 부수 요소라 핵심 설명에 불필요"},
+  {"key": "kd04b0e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고마찰 구간의 덩어리 고정·운반을 설명"}
+]}

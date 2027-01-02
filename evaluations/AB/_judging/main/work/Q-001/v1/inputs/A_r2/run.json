@@ -1,0 +1,1724 @@
+{
+ "question": "Q-001",
+ "condition": "A",
+ "repeat": 2,
+ "attempt": 1,
+ "run_id": "ht-20270101-091319-2deaf1",
+ "depth_profile": "standard",
+ "question_text": "석탄·화학·에너지 산업에서 쓰는 공압(기류) 이송 시스템의 곡관(엘보) 부위에서 여러 문제가 반복되고 있습니다. 곡관에서는 기-고 2상 유동의 속도 분포가 불균일해 관벽이 국부적으로 침식되며, 마모율이 직관부의 3~5배에 달해 배관 수명이 크게 줄어듭니다. 마모 외에도 곡관 막힘, 낮은 이송 효율, 과도한 에너지 소비, 석탄 입자 파손이 흔하게 나타납니다. 곡관의 마모·막힘과 낮은 이송 효율 문제를 줄일 수 있는 실용적인 해결 방안을 제시해 주세요.",
+ "constraints_text": "",
+ "started_at": "2027-01-01T09:13:25.366Z",
+ "ended_at": "2027-01-01T11:30:57.694Z",
+ "completion": {
+  "server_completion_response": true,
+  "closing_line": {
+   "raw_ideas": 164,
+   "unique_solutions": 12,
+   "researched": 7
+  },
+  "orders_not_settled": {},
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": true,
+  "why_not": []
+ },
+ "looks_complete": true,
+ "models": {
+  "expected": "claude-haiku-4-5-20251001",
+  "all_messages_by_model": {
+   "claude-haiku-4-5-20251001": 529
+  },
+  "only_expected_model": true,
+  "rule_by_role": "pass"
+ },
+ "lead": {
+  "messages_by_model": {
+   "claude-haiku-4-5-20251001": 71
+  },
+  "output_tokens": 37615,
+  "tools": {
+   "mcp__hypertriz__triz_solve": 1,
+   "Agent": 54,
+   "mcp__hypertriz__triz_next": 9
+  },
+  "memory_index_chars": 997
+ },
+ "helper_count": 54,
+ "spawn_rounds": [
+  {
+   "round": 1,
+   "time": "2027-01-01T09:13:34.946Z",
+   "helpers": 1
+  },
+  {
+   "round": 2,
+   "time": "2027-01-01T09:17:07.807Z",
+   "helpers": 10
+  },
+  {
+   "round": 3,
+   "time": "2027-01-01T09:28:29.292Z",
+   "helpers": 10
+  },
+  {
+   "round": 4,
+   "time": "2027-01-01T09:39:43.650Z",
+   "helpers": 10
+  },
+  {
+   "round": 5,
+   "time": "2027-01-01T09:47:30.537Z",
+   "helpers": 10
+  },
+  {
+   "round": 6,
+   "time": "2027-01-01T10:34:23.005Z",
+   "helpers": 10
+  },
+  {
+   "round": 7,
+   "time": "2027-01-01T11:17:57.898Z",
+   "helpers": 1
+  },
+  {
+   "round": 8,
+   "time": "2027-01-01T11:23:37.370Z",
+   "helpers": 2
+  }
+ ],
+ "helpers": [
+  {
+   "name": "sub-1",
+   "agent_type": "triz-replay-q001-ar",
+   "role": "both",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T09:13:34.953Z",
+   "ended_at": "2027-01-01T09:16:52.383Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 27544,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 3,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 2,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-11",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:07.815Z",
+   "ended_at": "2027-01-01T09:25:13.225Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 10
+   },
+   "output_tokens": 52274,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_search_effects": 3,
+    "mcp__hypertriz__triz_submit": 6
+   },
+   "answers_accepted": 4,
+   "answers_returned": 3,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-12",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:09.266Z",
+   "ended_at": "2027-01-01T09:21:44.683Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1408,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-13",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:10.715Z",
+   "ended_at": "2027-01-01T09:27:28.038Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 9
+   },
+   "output_tokens": 52927,
+   "tools": {
+    "mcp__hypertriz__triz_next": 5,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 1,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-14",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:12.140Z",
+   "ended_at": "2027-01-01T09:27:11.918Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 46908,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 14,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 14,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-15",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:13.592Z",
+   "ended_at": "2027-01-01T09:21:48.547Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1483,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-16",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:15.041Z",
+   "ended_at": "2027-01-01T09:21:51.793Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1653,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-17",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:16.466Z",
+   "ended_at": "2027-01-01T09:27:05.292Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 10
+   },
+   "output_tokens": 68538,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 6
+   },
+   "answers_accepted": 6,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 6,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-18",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:17.917Z",
+   "ended_at": "2027-01-01T09:27:25.010Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 9
+   },
+   "output_tokens": 56480,
+   "tools": {
+    "mcp__hypertriz__triz_next": 4,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 6,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 6,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-19",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:19.370Z",
+   "ended_at": "2027-01-01T09:21:54.983Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1466,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-20",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T09:17:20.811Z",
+   "ended_at": "2027-01-01T09:28:20.243Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 64454,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 15,
+   "answers_returned": 4,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 15,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-21",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:29.296Z",
+   "ended_at": "2027-01-01T09:38:15.579Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 11
+   },
+   "output_tokens": 43151,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 4,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-22",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:30.747Z",
+   "ended_at": "2027-01-01T09:37:55.974Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 11
+   },
+   "output_tokens": 36620,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 5,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 5,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-23",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:32.199Z",
+   "ended_at": "2027-01-01T09:37:50.958Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 11
+   },
+   "output_tokens": 30008,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 3,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-24",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:33.623Z",
+   "ended_at": "2027-01-01T09:37:38.170Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 10
+   },
+   "output_tokens": 31259,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 2
+   },
+   "answers_accepted": 3,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-25",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:35.077Z",
+   "ended_at": "2027-01-01T09:38:32.441Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 10
+   },
+   "output_tokens": 43406,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 5,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 5,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-26",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:36.525Z",
+   "ended_at": "2027-01-01T09:37:21.717Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 47009,
+   "tools": {
+    "mcp__hypertriz__triz_next": 4,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 5,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 5,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-27",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:37.950Z",
+   "ended_at": "2027-01-01T09:39:34.898Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 13
+   },
+   "output_tokens": 42010,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 4,
+    "mcp__hypertriz__triz_status": 1
+   },
+   "answers_accepted": 6,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 6,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-28",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:39.398Z",
+   "ended_at": "2027-01-01T09:37:48.811Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 12
+   },
+   "output_tokens": 33938,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 5
+   },
+   "answers_accepted": 5,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 5,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-29",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:40.852Z",
+   "ended_at": "2027-01-01T09:34:54.679Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 4
+   },
+   "output_tokens": 46631,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 3,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-30",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 3,
+   "finished": true,
+   "started_at": "2027-01-01T09:28:42.303Z",
+   "ended_at": "2027-01-01T09:37:35.905Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 10
+   },
+   "output_tokens": 37117,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 4,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-31",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:43.654Z",
+   "ended_at": "2027-01-01T09:47:22.640Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 6
+   },
+   "output_tokens": 66569,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 4,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-32",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:45.126Z",
+   "ended_at": "2027-01-01T09:44:20.509Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1514,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-33",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:46.557Z",
+   "ended_at": "2027-01-01T09:44:21.740Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1356,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-34",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:47.981Z",
+   "ended_at": "2027-01-01T09:44:23.251Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1316,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-35",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:49.433Z",
+   "ended_at": "2027-01-01T09:44:24.325Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1529,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-36",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:50.881Z",
+   "ended_at": "2027-01-01T09:44:26.031Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1457,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-37",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:52.305Z",
+   "ended_at": "2027-01-01T09:44:27.508Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1307,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-38",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:53.756Z",
+   "ended_at": "2027-01-01T09:44:28.183Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1247,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-39",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:55.209Z",
+   "ended_at": "2027-01-01T09:44:30.358Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1468,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-40",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 4,
+   "finished": true,
+   "started_at": "2027-01-01T09:39:56.653Z",
+   "ended_at": "2027-01-01T09:44:31.585Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1463,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-41",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:30.540Z",
+   "ended_at": "2027-01-01T09:56:33.467Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 54800,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 4,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-42",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:31.993Z",
+   "ended_at": "2027-01-01T10:03:35.659Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 16
+   },
+   "output_tokens": 67699,
+   "tools": {
+    "mcp__hypertriz__triz_next": 8,
+    "mcp__hypertriz__triz_search_effects": 7,
+    "mcp__hypertriz__triz_submit": 5
+   },
+   "answers_accepted": 4,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-43",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:33.445Z",
+   "ended_at": "2027-01-01T10:00:12.129Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 13
+   },
+   "output_tokens": 53734,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_search_effects": 3,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 3,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-44",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:34.867Z",
+   "ended_at": "2027-01-01T09:58:10.093Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 16
+   },
+   "output_tokens": 17853,
+   "tools": {
+    "mcp__hypertriz__triz_next": 11,
+    "mcp__hypertriz__triz_search_effects": 8,
+    "mcp__hypertriz__triz_submit": 2
+   },
+   "answers_accepted": 4,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-45",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:36.318Z",
+   "ended_at": "2027-01-01T10:00:36.512Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 11
+   },
+   "output_tokens": 65782,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 3,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-46",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:37.768Z",
+   "ended_at": "2027-01-01T09:59:34.721Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 13
+   },
+   "output_tokens": 56465,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_search_effects": 2,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 3,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-47",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:39.194Z",
+   "ended_at": "2027-01-01T10:00:28.766Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 13
+   },
+   "output_tokens": 54848,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 5
+   },
+   "answers_accepted": 3,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-48",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:40.643Z",
+   "ended_at": "2027-01-01T09:55:57.484Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 9
+   },
+   "output_tokens": 44037,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 4,
+    "mcp__hypertriz__triz_search_effects": 3
+   },
+   "answers_accepted": 4,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-49",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:42.119Z",
+   "ended_at": "2027-01-01T09:58:00.457Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 14
+   },
+   "output_tokens": 17641,
+   "tools": {
+    "mcp__hypertriz__triz_next": 10,
+    "mcp__hypertriz__triz_search_effects": 3,
+    "mcp__hypertriz__triz_submit": 2
+   },
+   "answers_accepted": 3,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-50",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 5,
+   "finished": true,
+   "started_at": "2027-01-01T09:47:43.565Z",
+   "ended_at": "2027-01-01T10:00:20.195Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 14
+   },
+   "output_tokens": 48270,
+   "tools": {
+    "mcp__hypertriz__triz_next": 8,
+    "mcp__hypertriz__triz_search_effects": 3,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 3,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  },
+  {
+   "name": "sub-51",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:23.034Z",
+   "ended_at": "2027-01-01T10:39:47.941Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 31271,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 2,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 2,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-52",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:24.488Z",
+   "ended_at": "2027-01-01T10:40:03.611Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 33820,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 2
+   },
+   "answers_accepted": 2,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 2,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-53",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:25.937Z",
+   "ended_at": "2027-01-01T10:41:08.521Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 49620,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 2,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 2,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-54",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:27.358Z",
+   "ended_at": "2027-01-01T10:40:57.237Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 46049,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 1,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-55",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:28.822Z",
+   "ended_at": "2027-01-01T10:41:26.411Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 42358,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 2,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 2,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-56",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:30.284Z",
+   "ended_at": "2027-01-01T10:39:16.564Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 4
+   },
+   "output_tokens": 30126,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-57",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:31.707Z",
+   "ended_at": "2027-01-01T10:40:19.484Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 34703,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 5
+   },
+   "answers_accepted": 3,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 3,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-58",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:33.172Z",
+   "ended_at": "2027-01-01T10:40:02.896Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 9596,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-59",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:34.624Z",
+   "ended_at": "2027-01-01T10:41:40.628Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 21516,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-60",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 6,
+   "finished": true,
+   "started_at": "2027-01-01T10:34:36.055Z",
+   "ended_at": "2027-01-01T10:41:01.000Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 8
+   },
+   "output_tokens": 16251,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  },
+  {
+   "name": "sub-61",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 7,
+   "finished": true,
+   "started_at": "2027-01-01T11:17:57.984Z",
+   "ended_at": "2027-01-01T11:23:27.892Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 31520,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 1,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 997
+  },
+  {
+   "name": "sub-62",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 8,
+   "finished": true,
+   "started_at": "2027-01-01T11:23:37.406Z",
+   "ended_at": "2027-01-01T11:30:44.095Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 4
+   },
+   "output_tokens": 48803,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 997
+  },
+  {
+   "name": "sub-63",
+   "agent_type": "triz-worker-h45-a",
+   "role": "generate",
+   "round": 8,
+   "finished": true,
+   "started_at": "2027-01-01T11:23:38.807Z",
+   "ended_at": "2027-01-01T11:26:38.494Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 3
+   },
+   "output_tokens": 19865,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 1
+   },
+   "answers_accepted": 1,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 1,
+   "memory_index_in_context": true,
+   "memory_index_chars": 997
+  }
+ ],
+ "memory_index": {
+  "helpers_with": 54,
+  "helpers_without": 0,
+  "chars_min": 701,
+  "chars_max": 997
+ },
+ "tools_total": {
+  "mcp__hypertriz__triz_solve": 1,
+  "Agent": 54,
+  "mcp__hypertriz__triz_next": 265,
+  "mcp__hypertriz__triz_submit": 133,
+  "mcp__hypertriz__triz_search_effects": 32,
+  "mcp__hypertriz__triz_status": 1
+ },
+ "output_tokens_total": 1779752,
+ "orders": {
+  "issued": 152,
+  "answered_at_least_once": 152,
+  "accepted": 149,
+  "returned_at_least_once": 29,
+  "failed": 3,
+  "open": 0
+ },
+ "submissions": {
+  "submit_calls": 133,
+  "answers": 245,
+  "by_outcome": {
+   "accepted": 149,
+   "returned": 37,
+   "not_used": 24,
+   "not_recognised": 32,
+   "failed": 3
+  },
+  "confirmed_by": {
+   "reply": 138,
+   "orders still wanted": 4,
+   "later reply": 7
+  },
+  "by_parse": {
+   "strict": 133,
+   "raw_decode": 13,
+   "repaired": 81,
+   "failed": 18
+  }
+ },
+ "other_runs": {},
+ "anomalies": {
+  "answers_not_cleanly_parsed": [
+   {
+    "order_id": "S6~29tn8",
+    "helper": "sub-11",
+    "time": "2027-01-01T09:21:38.486Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S3~1t277",
+    "helper": "sub-17",
+    "time": "2027-01-01T09:25:16.208Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-IFR1-TC1~shm4s",
+    "helper": "sub-28",
+    "time": "2027-01-01T09:30:18.414Z",
+    "outcome": "not_recognised",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-IFR1-TC1~shm4s",
+    "helper": "sub-28",
+    "time": "2027-01-01T09:30:57.306Z",
+    "outcome": "not_recognised",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S3-U1~12pwm",
+    "helper": "sub-41",
+    "time": "2027-01-01T09:53:31.215Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-U1~kqk6s",
+    "helper": "sub-43",
+    "time": "2027-01-01T09:53:52.588Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S8-IFR1-U1~26vqw",
+    "helper": "sub-42",
+    "time": "2027-01-01T09:54:38.309Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S8-IFR1-U1~1cgky",
+    "helper": "sub-42",
+    "time": "2027-01-01T09:56:29.437Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S3-IFR1-U1~hhmi1",
+    "helper": "sub-46",
+    "time": "2027-01-01T09:56:42.927Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-U3~vqppa",
+    "helper": "sub-47",
+    "time": "2027-01-01T09:56:55.529Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-U1~17orp",
+    "helper": "sub-43",
+    "time": "2027-01-01T09:57:09.650Z",
+    "outcome": "accepted",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S8-IFR1-U1~11af4",
+    "helper": "sub-42",
+    "time": "2027-01-01T09:57:57.155Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S3-IFR1-U1~cy7hj",
+    "helper": "sub-46",
+    "time": "2027-01-01T09:59:27.533Z",
+    "outcome": "returned",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-U3~2dscp",
+    "helper": "sub-47",
+    "time": "2027-01-01T09:59:42.110Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-U1~1xcex",
+    "helper": "sub-43",
+    "time": "2027-01-01T10:00:06.461Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-IFR1-U1~cz4qj",
+    "helper": "sub-50",
+    "time": "2027-01-01T10:00:14.995Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-U3~2dscp",
+    "helper": "sub-47",
+    "time": "2027-01-01T10:00:22.812Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S3-U2~mtpfo",
+    "helper": "sub-45",
+    "time": "2027-01-01T10:00:31.202Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S3-IFR1-U1~cy7hj",
+    "helper": "sub-55",
+    "time": "2027-01-01T10:36:08.042Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-IFR1-U1~cz4qj",
+    "helper": "sub-51",
+    "time": "2027-01-01T10:36:50.595Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S6-U1~1cotp",
+    "helper": "sub-57",
+    "time": "2027-01-01T10:37:07.391Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S3-U2~mtpfo",
+    "helper": "sub-54",
+    "time": "2027-01-01T10:37:29.558Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "S1-U1~1xcex",
+    "helper": "sub-52",
+    "time": "2027-01-01T10:37:54.400Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S6-U1~1cotp",
+    "helper": "sub-57",
+    "time": "2027-01-01T10:38:11.432Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-U3~2dscp",
+    "helper": "sub-56",
+    "time": "2027-01-01T10:38:32.722Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S3-U2~mtpfo",
+    "helper": "sub-54",
+    "time": "2027-01-01T10:38:43.590Z",
+    "outcome": "failed",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "Q1~mdn6s",
+    "helper": "sub-57",
+    "time": "2027-01-01T10:39:27.892Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "Q1~mdn6s",
+    "helper": "sub-57",
+    "time": "2027-01-01T10:39:57.060Z",
+    "outcome": "accepted",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "Q1~2m5zl",
+    "helper": "sub-61",
+    "time": "2027-01-01T11:19:13.723Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "Q1~2m5zl",
+    "helper": "sub-61",
+    "time": "2027-01-01T11:20:02.042Z",
+    "outcome": "returned",
+    "parse": "failed",
+    "repair": ""
+   },
+   {
+    "order_id": "Q1~2m5zl",
+    "helper": "sub-61",
+    "time": "2027-01-01T11:20:51.939Z",
+    "outcome": "failed",
+    "parse": "failed",
+    "repair": ""
+   }
+  ],
+  "accepted_answers_without_usable_text": [
+   "Q1~mdn6s",
+   "S1-U1~17orp"
+  ],
+  "accepted_answers_with_two_possible_texts": [],
+  "unconfirmed_answers": [],
+  "submissions_with_count_mismatch": [
+   {
+    "time": "2027-01-01T09:26:11.746Z",
+    "helper": "sub-13",
+    "accepted_by_server": 0,
+    "accepted_here": 7
+   },
+   {
+    "time": "2027-01-01T09:27:14.461Z",
+    "helper": "sub-20",
+    "accepted_by_server": 3,
+    "accepted_here": 6
+   },
+   {
+    "time": "2027-01-01T09:27:16.064Z",
+    "helper": "sub-13",
+    "accepted_by_server": 0,
+    "accepted_here": 7
+   },
+   {
+    "time": "2027-01-01T09:30:18.414Z",
+    "helper": "sub-28",
+    "accepted_by_server": 0,
+    "accepted_here": 3
+   },
+   {
+    "time": "2027-01-01T09:30:48.949Z",
+    "helper": "sub-27",
+    "accepted_by_server": 0,
+    "accepted_here": 3
+   },
+   {
+    "time": "2027-01-01T09:30:57.306Z",
+    "helper": "sub-28",
+    "accepted_by_server": 0,
+    "accepted_here": 2
+   },
+   {
+    "time": "2027-01-01T09:31:18.546Z",
+    "helper": "sub-30",
+    "accepted_by_server": 0,
+    "accepted_here": 3
+   },
+   {
+    "time": "2027-01-01T09:32:06.426Z",
+    "helper": "sub-30",
+    "accepted_by_server": 0,
+    "accepted_here": 3
+   },
+   {
+    "time": "2027-01-01T10:39:57.060Z",
+    "helper": "sub-57",
+    "accepted_by_server": 1,
+    "accepted_here": 2
+   }
+  ],
+  "orders_returned_twice_or_more": {
+   "S7~2n1en": 2,
+   "S3-PC1-SEP-SYSTEM_LEVEL~1i3gn": 2,
+   "S7-TC1~st6f3": 2,
+   "S3-U2~mtpfo": 2,
+   "S1-IFR1-U1~cz4qj": 2,
+   "S1-U3~2dscp": 2,
+   "S3-IFR1-U1~cy7hj": 2,
+   "Q1~2m5zl": 2
+  },
+  "orders_failed": [
+   "S7~2n1en",
+   "S3-U2~mtpfo",
+   "Q1~2m5zl"
+  ],
+  "orders_without_stage_name": [],
+  "finished_helpers_with_zero_accepted_answers": [
+   "sub-12",
+   "sub-15",
+   "sub-16",
+   "sub-19",
+   "sub-32",
+   "sub-33",
+   "sub-34",
+   "sub-35",
+   "sub-36",
+   "sub-37",
+   "sub-38",
+   "sub-39",
+   "sub-40"
+  ],
+  "unreadable_transcript_lines": 0
+ },
+ "notes": [],
+ "folder": "Q-001_A_r2_a1_ht-20270101-091319-2deaf1",
+ "redactions": {}
+}

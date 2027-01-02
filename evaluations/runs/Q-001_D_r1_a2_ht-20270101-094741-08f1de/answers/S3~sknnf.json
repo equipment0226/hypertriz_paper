@@ -1,0 +1,135 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자를 방향 전환하며 원심 가속도 생성",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "원심력에 의해 외측으로 쏠려 불균형한 속도 분포를 형성",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "입자",
+   "type": "PRODUCT",
+   "role": "기류와 함께 이송되며 원심력으로 외측 쏠림",
+   "resource_basis": [
+    "기-고 2상 유동"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "외측 고속 기류와 입자가 충돌하는 표면으로 침식 피해 대상",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "MIXED",
+   "note": "필요한 방향 전환 유지와 원심 가속도 발생으로 속도 불균형 생성이 함께 발생"
+  },
+  {
+   "subject": "기류",
+   "object": "입자",
+   "effect": "MIXED",
+   "note": "필요한 이송 유지와 외측 쏠림으로 인한 불균형 확대가 함께 발생"
+  },
+  {
+   "subject": "기류",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고속 기류가 관벽에 고속 충돌하여 침식 에너지 발생"
+  },
+  {
+   "subject": "입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측으로 쏠린 입자가 관벽과 고속 충돌하여 침식 에너지 가속"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "기류 방향 전환 및 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송 처리량",
+   "problem_link": "곡관을 통과하며 이송 처리량을 유지해야 함",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[원심 가속도][필연] ENV-S1-R10/ENV-S1-R18/ENV-S1-R24: 곡률 반지름 R=0.2m, 속도 V=30m/s에서 a_c=V²/R≈4500 m/s²"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "원심력에 의한 외측 쏠림으로 속도 불균형 생성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "속도 분포 균일성",
+   "problem_link": "외측 고속·내측 저속 불균형이 침식 에너지 증가 초래",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[원심 가속도][필연] ENV-S1-R10/ENV-S1-R18/ENV-S1-R24: 곡률 반지름 R=0.2m, 속도 V=30m/s에서 a_c=V²/R≈4500 m/s²"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "기류",
+   "object": "관벽",
+   "action": "고속 충돌로 침식 에너지 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식",
+   "problem_link": "외측 고속 기류의 관벽 충돌이 국부적 침식 가속",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "입자",
+   "object": "관벽",
+   "action": "고속 충돌로 침식 에너지 가속",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식",
+   "problem_link": "입자 충돌로 침식이 더욱 심화됨",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "기-고 2상 유동"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

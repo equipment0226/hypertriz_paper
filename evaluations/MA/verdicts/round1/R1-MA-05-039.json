@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-039", "verdicts": [
+  {"key": "k1539fb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초음파 음향 유동 작용 일치, 같은 교반반응 분야"},
+  {"key": "k527659", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다점 지지로 응력을 분산하는 작용이 같음"},
+  {"key": "kc84fff", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "노즐 각도·거리 설정은 같으나 불규칙 덩이엔 불성립"},
+  {"key": "k2f5c56", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "순환 버퍼 동일, 내장 기록 장치에 그대로 성립"},
+  {"key": "k291336", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "모세관 급수는 같으나 토성벽엔 물이 붕괴 위험"},
+  {"key": "k593ced", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "고입열은 이미 서랭, 더 늦추면 조직 조대화"},
+  {"key": "k594231", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "압력 역산 고정 동일, 같은 공압이송 제품군"},
+  {"key": "ke13854", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "1~3mm 간극은 경계층 안, Re 선택 효과 불성립"},
+  {"key": "k032b79", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "유량 단계화와 분사각 절환은 작용이 다름"},
+  {"key": "k07b0dc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다경로 안내로 분산 동일, 유산 관람 인접 분야"},
+  {"key": "kee2cb1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "완충 교체 헤드는 같으나 수작업 모래다짐과 조건 다름"},
+  {"key": "kd7e2eb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "교체식 쿠션 패드 동일, 착용 슬리브 제품군"},
+  {"key": "k1b0084", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "시간 분리는 같으나 호텔식 통제가 마을엔 없음"},
+  {"key": "kcdcefc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다단 조정 고정 동일, 하지 착용 재활기구"},
+  {"key": "k2489e3", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "밀폐 보존실 습도제어는 야외 토벽에 불성립"},
+  {"key": "k563365", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "압력 피드백 미세조정 동일, 차량 변속기 인접"},
+  {"key": "k5ce509", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시험 전 GO/NO-GO 선별 게이트 작용이 동일"},
+  {"key": "k2901bc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분할 개별 가압으로 응력 균등화, 그대로 성립"},
+  {"key": "k585e8a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열처리의 흡습 저감이 해법 선택지로 성립"},
+  {"key": "k738451", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "밀집 지도화 후 분산 조치 작용이 같고 적용 가능"}
+]}

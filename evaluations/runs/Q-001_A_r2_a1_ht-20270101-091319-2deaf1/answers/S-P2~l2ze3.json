@@ -1,0 +1,649 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공압 이송 시스템의 곡관 부위",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 공압 이송 시스템",
+   "resource_type": "상위 시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "곡관",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "관벽",
+   "resource_type": "표면",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "석탄 입자",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기-고 2상 유동",
+   "resource_type": "유동",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "곡률 부위",
+   "resource_type": "기하학",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1-1",
+   "parent_id": "R1-1",
+   "depth": 2,
+   "name": "곡률 반경",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1-2",
+   "parent_id": "R1-1",
+   "depth": 2,
+   "name": "곡률 각도",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-2",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "관 단면",
+   "resource_type": "기하학",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-2-1",
+   "parent_id": "R1-2",
+   "depth": 2,
+   "name": "관경",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-2-2",
+   "parent_id": "R1-2",
+   "depth": 2,
+   "name": "관 두께",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "압축 공기 공급부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1-1",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "출구 압력",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1-2",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "공기 유량",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "직관부 배관",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "곡관 앞의 유동 조건 형성 구간"
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "내벽 표면",
+   "resource_type": "표면",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1-1",
+   "parent_id": "R3-1",
+   "depth": 2,
+   "name": "표면 거칠기",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1-2",
+   "parent_id": "R3-1",
+   "depth": 2,
+   "name": "벽 재질 경도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "외벽 표면",
+   "resource_type": "표면",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-2-1",
+   "parent_id": "R3-2",
+   "depth": 2,
+   "name": "외부 구조",
+   "resource_type": "특성",
+   "basis": "conditional",
+   "condition": "외벽 강화 또는 지지 구조 설계 시"
+  },
+  {
+   "resource_id": "R4-1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "침식된 표면 영역",
+   "resource_type": "표면",
+   "basis": "explicit",
+   "condition": "외벽 근처 저속 영역에 침식 집중"
+  },
+  {
+   "resource_id": "R4-1-1",
+   "parent_id": "R4-1",
+   "depth": 2,
+   "name": "침식 깊이",
+   "resource_type": "측정값",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1-2",
+   "parent_id": "R4-1",
+   "depth": 2,
+   "name": "침식 면적",
+   "resource_type": "측정값",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "벽 재질 특성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2-1",
+   "parent_id": "R4-2",
+   "depth": 2,
+   "name": "재질 인성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2-2",
+   "parent_id": "R4-2",
+   "depth": 2,
+   "name": "재질 경도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 크기",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1-1",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "평균 입자 직경",
+   "resource_type": "측정값",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1-2",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "입자 크기 분포",
+   "resource_type": "분포",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "입자 물성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-2-1",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "입자 밀도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-2-2",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "입자 경도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-2-3",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "입자 형태 계수",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "속도 분포",
+   "resource_type": "필드",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1-1",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "벽 근처 저속 영역",
+   "resource_type": "필드값",
+   "basis": "inferred",
+   "condition": "곡관 외벽 근처의 불균일한 속도; 딘 이차 유동에 의해 유도"
+  },
+  {
+   "resource_id": "R6-1-2",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "중심부 고속 영역",
+   "resource_type": "필드값",
+   "basis": "inferred",
+   "condition": "곡관 중심부의 상대적으로 높은 속도"
+  },
+  {
+   "resource_id": "R6-1-3",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "속도 불균일성 지수",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": "속도 분포의 비균일 정도 정량화"
+  },
+  {
+   "resource_id": "R6-2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "압력 분포",
+   "resource_type": "필드",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2-1",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "곡관 입구 압력",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2-2",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "곡관 출구 압력",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2-3",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "압력 강하",
+   "resource_type": "파라미터",
+   "basis": "inferred",
+   "condition": "곡관의 유동 저항으로 인한 에너지 손실"
+  },
+  {
+   "resource_id": "R6-3",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "유동 구조",
+   "resource_type": "필드",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-3-1",
+   "parent_id": "R6-3",
+   "depth": 2,
+   "name": "주 유동 방향",
+   "resource_type": "방향",
+   "basis": "inferred",
+   "condition": "곡관의 곡률에 따른 유동 경로"
+  },
+  {
+   "resource_id": "R6-3-2",
+   "parent_id": "R6-3",
+   "depth": 2,
+   "name": "이차 순환 유동",
+   "resource_type": "필드",
+   "basis": "inferred",
+   "condition": "딘 이차 유동; 곡선 경로에서 원심력과 횡압력 불균형으로 유도되는 와류"
+  },
+  {
+   "resource_id": "R6-4",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "입자 농도",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-4-1",
+   "parent_id": "R6-4",
+   "depth": 2,
+   "name": "질량 농도",
+   "resource_type": "파라미터",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-4-2",
+   "parent_id": "R6-4",
+   "depth": 2,
+   "name": "체적 분율",
+   "resource_type": "파라미터",
+   "basis": "explicit",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "공압 이송 시스템의 곡관 부위",
+   "key_problem": "곡관 막힘",
+   "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 입자를 운반하는 유동의 기능을 유지하면서 입자 침착으로 인한 막힘을 스스로 제거한다. 그때 곡관의 내부는 열려 있고 유동은 계속 앞으로 나아간다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "공압 이송 시스템 전체의 유동 제어",
+     "key_problem": "곡관 앞단의 직관부에서 유동이 완전히 형성되지 않아 곡관 입구에서 불균일한 속도 분포가 시작될 가능성",
+     "ifr": "직관부 배관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 공기와 입자가 흐르는 동안 압력과 유량을 제어하는 기능을 유지하면서 곡관 입구에 도달하기 전 속도 분포가 균일하게 형성되는 것을 스스로 만든다. 그때 입자 흐름은 곡관의 중심을 향해 수렴하고 벽 근처 저속 영역은 제거된다.",
+     "resource_ids": [
+      "R2",
+      "R2-1",
+      "R2-1-1",
+      "R2-1-2",
+      "R2-2",
+      "R6-1",
+      "R6-1-1",
+      "R6-1-2"
+     ],
+     "operative_zone": "곡관 입구 직전의 직관부 구간",
+     "operative_time": {
+      "before": "공기 압축 설정 시점",
+      "during": "유동이 직관부를 거쳐 곡관으로 들어가는 동안",
+      "after": "곡관에 유동이 진입한 직후"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "유동 제어 및 유량 최적화 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "공압 이송 시스템의 곡관 부위",
+     "key_problem": "곡관 막힘",
+     "ifr": "기-고 2상 유동이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 석탄 입자를 운반하는 동안 곡관의 통로 기능을 유지하면서 속도 분포의 불균일로 인한 입자 침착을 스스로 제거한다. 그때 유동은 곡관의 전 단면에서 균일한 속도를 유지하고 저속 영역은 없다.",
+     "resource_ids": [
+      "R1",
+      "R1-1",
+      "R1-1-1",
+      "R1-1-2",
+      "R1-2",
+      "R1-2-1",
+      "R3",
+      "R3-1",
+      "R3-2",
+      "R4",
+      "R4-1",
+      "R5",
+      "R5-1",
+      "R5-2",
+      "R6",
+      "R6-1",
+      "R6-1-1",
+      "R6-1-2",
+      "R6-1-3",
+      "R6-2",
+      "R6-2-1",
+      "R6-2-2",
+      "R6-3",
+      "R6-3-1",
+      "R6-3-2",
+      "R6-4"
+     ],
+     "operative_zone": "곡관의 내부 전체, 특히 외벽 근처 저속 영역",
+     "operative_time": {
+      "before": "입자가 곡관에 들어가기 전, 유동 조건 설정 시점",
+      "during": "석탄 입자가 곡관을 통과하는 시간(수 초~수 십 초 단위)",
+      "after": "입자가 곡관을 빠져나간 후, 침착 입자가 누적되는 시간"
+     },
+     "co_workers": [
+      "기-고 2상 유동 해석 엔지니어",
+      "분체 이송 프로세스 최적화 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "불균일 속도 분포와 입자 침착의 관계",
+     "key_problem": "벽 근처 저속 영역에서 입자가 침착되어 막힘 시작",
+     "ifr": "속도 분포가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류가 흐르는 동안 입자 운반 기능을 유지하면서 벽 근처의 속도 불균일성으로 인한 입자 침착을 스스로 제거한다. 그때 속도 분포는 곡관 단면 전체에서 균일하거나 외벽 근처의 저속 영역 없이 점진적이다.",
+     "resource_ids": [
+      "R6-1",
+      "R6-1-1",
+      "R6-1-2",
+      "R6-1-3",
+      "R5",
+      "R5-1",
+      "R5-2",
+      "R4-1"
+     ],
+     "operative_zone": "곡관 외벽으로부터 관경의 20~30% 범위 내의 벽 근처 저속 영역",
+     "operative_time": {
+      "before": "딘 이차 유동이 형성되기 전",
+      "during": "입자가 곡관을 지나가는 동안, 속도 기울기가 존재하는 시간",
+      "after": "입자가 저속 영역을 빠져나간 후"
+     },
+     "co_workers": [
+      "곡관 유동 및 딘 효과 분석 연구자",
+      "기-고 혼합 흐름 기계 설계자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "곡관 입구에서의 유동 형성",
+   "key_problem": "곡관 입구에서 유동이 완전히 발달되지 않아 불균일 속도 분포가 심화될 가능성",
+   "ifr": "압축 공기 공급부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 공기와 입자를 공급하는 동안 기류의 동역학 기능을 유지하면서 곡관 진입부에서 속도 불균일성을 스스로 제한한다. 그때 유동은 곡관 입구에서 단면 전체에 고르게 분포하고 벽 근처 저속 영역 형성이 억제된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "압축 공기 공급부와 곡관 입구의 경계",
+     "key_problem": "압력·유량 조건이 최적화되지 않아 곡관 내 불균일 속도 분포가 심화될 가능성",
+     "ifr": "압축 공기 공급부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기류를 제공하는 동안 에너지 전달 기능을 유지하면서 곡관 입구 단면에 균일한 속도 프로필을 스스로 형성한다. 그때 유동은 곡관의 중심을 향해 방향 지어지고 모든 유로에서 속도가 거의 같다.",
+     "resource_ids": [
+      "R2-1",
+      "R2-1-1",
+      "R2-1-2",
+      "R6-1",
+      "R6-1-1",
+      "R6-1-2"
+     ],
+     "operative_zone": "압축기 출구에서 곡관 입구 직전까지의 배관 구간",
+     "operative_time": {
+      "before": "공기 압축 시작 전",
+      "during": "공기와 입자가 배관을 통해 곡관으로 흐르는 동안",
+      "after": "유동이 곡관에 진입한 후"
+     },
+     "co_workers": [
+      "공압 시스템 설계 엔지니어",
+      "유량 제어 및 압력 최적화 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "입자와 관벽의 충돌 에너지",
+   "key_problem": "입자의 높은 충돌 에너지로 인해 관벽 침식이 심화되는 것이 마모율 증가의 직접 원인",
+   "ifr": "석탄 입자가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 동안 운반되는 기능을 유지하면서 관벽과의 충돌로 인한 침식 에너지를 스스로 저감한다. 그때 입자의 벽 충돌 속도는 유동 방향과 거의 일치하고 법선 방향 성분은 최소화된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "입자와 관벽의 충돌 경계",
+     "key_problem": "곡관 외벽의 불균일 속도 영역에서 입자가 비틀어져 벽에 고각도로 충돌해 침식 에너지 증가",
+     "ifr": "관벽이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 입자를 운반하는 유동이 흐르는 동안 구조적 기능을 유지하면서 입자 충돌의 법선 방향 성분으로 인한 침식 손실을 스스로 줄인다. 그때 입자는 벽과 만날 때 유동 방향에 거의 평행하게 접촉하고 수직 충격력은 없다.",
+     "resource_ids": [
+      "R5",
+      "R5-2",
+      "R5-2-1",
+      "R5-2-2",
+      "R4",
+      "R4-1",
+      "R4-1-1",
+      "R4-1-2",
+      "R4-2",
+      "R3",
+      "R6-1",
+      "R6-3-2"
+     ],
+     "operative_zone": "곡관 외벽 표면, 특히 저속 영역이 있는 곡률 외측",
+     "operative_time": {
+      "before": "입자가 벽에 접근하기 전",
+      "during": "입자가 벽과 충돌하는 순간",
+      "after": "충돌 후 입자가 계속 운반되는 동안"
+     },
+     "co_workers": [
+      "입자-벽 충돌 역학 연구자",
+      "마모 및 침식 메커니즘 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "곡관 내 이차 순환 유동의 제어",
+   "key_problem": "딘 이차 유동이 외벽으로 입자를 몰아 침착 및 침식을 심화시킬 가능성",
+   "ifr": "이차 순환 유동이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 흐르는 동안 유체 역학적 기능을 유지하면서 외벽 근처로의 입자 집중으로 인한 침착과 침식을 스스로 제한한다. 그때 유동의 순환 강도는 약화되고 입자는 단면 전체에 균등 분포한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "곡관 내 이차 유동과 입자 분포의 관계",
+     "key_problem": "딘 이차 유동이 입자를 외벽으로 쏠려 보내 침착 영역을 확대",
+     "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 입자를 운반하는 기류가 흐르는 동안 통로 역할을 유지하면서 이차 순환 유동이 야기하는 외벽 근처 입자 집중으로 인한 침착을 스스로 제거한다. 그때 유동은 곡관 단면에서 회전 없이 스스로 쭉 펴져 외벽 근처의 저속 영역도 채워진다.",
+     "resource_ids": [
+      "R1",
+      "R1-1",
+      "R6-3-2",
+      "R6-1-1",
+      "R5",
+      "R5-2",
+      "R4-1"
+     ],
+     "operative_zone": "곡관 내부의 전체 단면, 특히 이차 순환 와류가 강하게 형성되는 외벽 근처",
+     "operative_time": {
+      "before": "이차 유동이 형성되기 전",
+      "during": "입자가 곡관을 통과하는 동안, 이차 유동이 작용하는 시간",
+      "after": "입자가 곡관을 빠져나간 후"
+     },
+     "co_workers": [
+      "곡선 관로 유동 해석 엔지니어",
+      "2차 유동 제어 및 완화 기술 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

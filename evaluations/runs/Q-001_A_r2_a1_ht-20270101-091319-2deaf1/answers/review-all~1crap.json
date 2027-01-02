@@ -1,0 +1,118 @@
+{
+ "families": [
+  {
+   "principle": "외벽 침식 에너지를 흡수하는 코팅 또는 완충층",
+   "lead": "E1",
+   "same": [
+    "E5"
+   ],
+   "options": []
+  },
+  {
+   "principle": "기류 속도 저감 또는 동적 제어를 통한 침식 에너지 저감",
+   "lead": "E3",
+   "same": [
+    "E7"
+   ],
+   "options": [
+    "E14"
+   ]
+  },
+  {
+   "principle": "침착 용이 입자를 선별하여 기류 추종성 향상",
+   "lead": "E4",
+   "same": [
+    "E12"
+   ],
+   "options": []
+  },
+  {
+   "principle": "곡관 외벽에 초음파 또는 저주파 진동 인가",
+   "lead": "E6",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "기류의 밀도, 점도, 또는 유동 특성 변경",
+   "lead": "E9",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "곡관 표면에 고경도 코팅·텍스처·재질로 침식 저항성 증가",
+   "lead": "E10",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "직관부·펌프의 길이 또는 기하학으로 기류 구조 최적화",
+   "lead": "E11",
+   "same": [
+    "E19",
+    "E27"
+   ],
+   "options": []
+  },
+  {
+   "principle": "곡관 입구 근처에서 기류 속도 프로필 균일화",
+   "lead": "E20",
+   "same": [
+    "E28"
+   ],
+   "options": [
+    "E23"
+   ]
+  },
+  {
+   "principle": "곡관 내부 구조 삽입으로 이차 순환 유동 약화",
+   "lead": "E18",
+   "same": [
+    "E15"
+   ],
+   "options": []
+  },
+  {
+   "principle": "곡관의 곡률을 단계적으로 변경하여 원심력 제어",
+   "lead": "E2",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "외벽에 비대칭 텍스처 설계로 고각도 충돌 에너지 선택적 흡수",
+   "lead": "E13",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "저속 영역에 국부 기류 또는 역방향 기류 주입으로 침착 억제",
+   "lead": "E17",
+   "same": [
+    "E24"
+   ],
+   "options": [
+    "E22",
+    "E26"
+   ]
+  },
+  {
+   "principle": "센서 피드백으로 기류 또는 제어 요소 동적 조절",
+   "lead": "E16",
+   "same": [
+    "E25"
+   ],
+   "options": []
+  },
+  {
+   "principle": "직관부 내벽에 저마찰 코팅 또는 음향 제어 인가",
+   "lead": "E8",
+   "same": [],
+   "options": []
+  },
+  {
+   "principle": "전기·자기장 또는 강자성 입자 추가로 부유력 보강",
+   "lead": "E21",
+   "same": [],
+   "options": []
+  }
+ ]
+}

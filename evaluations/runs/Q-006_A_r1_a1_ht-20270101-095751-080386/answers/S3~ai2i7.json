@@ -1,0 +1,151 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "교반기(임펠러)",
+   "type": "TOOL",
+   "role": "300 rpm 회전으로 반응 용액에 운동 에너지를 전달하여 유동 생성 및 열 혼합 촉진",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "반응 용액",
+   "type": "PRODUCT",
+   "role": "교반기에 의해 순환되며 열 혼합을 통해 온도 편차 감소 및 균일화를 수행하는 대상",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  },
+  {
+   "name": "임펠러 설계",
+   "type": "TOOL",
+   "role": "날개 형태, 설치 높이 등의 기하학적 특성으로 유동 패턴 결정 및 혼합 효율 좌우",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "반응 용액 유동의 경계면, 교반기 설계와 함께 유동 패턴 및 열 수송 특성 결정",
+   "resource_basis": [
+    "반응기"
+   ]
+  },
+  {
+   "name": "액체 점도",
+   "type": "TOOL",
+   "role": "반응 진행에 따른 겔화로 점도 증가, 교반 효율에 저항하고 열 혼합 악화",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반기(임펠러)",
+   "object": "반응 용액",
+   "effect": "USEFUL",
+   "note": "교반기의 회전이 반응 용액에 운동 에너지를 전달하여 유동을 생성하고 열 혼합 촉진"
+  },
+  {
+   "subject": "임펠러 설계",
+   "object": "반응 용액",
+   "effect": "MIXED",
+   "note": "최적화된 설계는 유동 강도 증가로 혼합 개선, 과도한 설계는 에너지 소비 증가 및 복잡도 증대"
+  },
+  {
+   "subject": "액체 점도",
+   "object": "교반기(임펠러)",
+   "effect": "HARMFUL",
+   "note": "반응 진행에 따른 점도 증가로 교반 저항 증가, 유동 강도 약화, 열 혼합 악화 → 온도 균일성 저하"
+  },
+  {
+   "subject": "반응기 벽",
+   "object": "반응 용액",
+   "effect": "USEFUL",
+   "note": "반응기 벽과 유동의 접촉이 열 수송의 경계 조건 결정"
+  },
+  {
+   "subject": "교반기(임펠러)",
+   "object": "액체 점도",
+   "effect": "HARMFUL",
+   "note": "높은 점도에서 교반기의 회전이 제대로 된 유동을 생성하지 못해 혼합 효율 저하"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "교반기(임펠러)",
+   "object": "반응 용액",
+   "action": "300 rpm 회전으로 반응 용액을 순환시키고 고온역과 저온역 사이의 열 교환을 촉진하여 온도 편차 감소",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "반응 용액의 유동 속도 분포, 열 혼합 효율, 온도 편차",
+   "problem_link": "현재 교반 유동이 국소적이어서 고온역과 저온역 사이의 열 확산·혼합이 불충분 → 특정 부위 국부 과열 → 입도 분포 불균일 (현재 ±5~10°C → 목표 ±2°C)",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R28",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[열 수송][조건부] ENV-S1-R40/ENV-S1-R7/ENV-S1-R22: 열 수송 = 전도 + 대류; 대류 우세 조건은 Pe > 1 (v가 클 때); Pe < 1에서는 열 전도 우세로 혼합 느림; 300 rpm 교반에서 구역별 유동 속도 v가 크게 차이나므로 국부적으로 Pe가 작은 구역 존재"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "임펠러 설계",
+   "object": "반응 용액",
+   "action": "날개 형태, 설치 높이 등의 최적화를 통해 유동 강도 증가 및 혼합 시간 단축으로 온도 균일화 개선",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "유동 강도(혼합 시간), Peclet 수, 온도 균일성",
+   "problem_link": "현재 임펠러 설계가 반응 후기 점도 증가 조건에서 충분한 유동을 생성하지 못해 온도 균일성 목표 ±2°C 달성 불가",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[난류 혼합][조건부] ENV-S1-R28/ENV-S1-R29/ENV-S1-R22: 교반 난류 유동 범위 1000 < Re < 10000; 점도 증가 시 Re 감소 → 난류 강도 약화; 반응 후기 높은 점도에서 Re < 1000이 되면 층류 유동 전환 가능"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "액체 점도",
+   "object": "교반기(임펠러)",
+   "action": "반응 진행에 따른 겔화로 점도가 증가하여 교반기의 회전에 대한 저항 증가 및 유동 강도 약화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "교반 유동 강도, Reynolds 수, 열 혼합 효율",
+   "problem_link": "반응 초기(저점도, t < t₁)에서는 혼합 양호하나 반응 후기(고점도, t > t₁)에서는 교반 난류 약화로 열 혼합 악화 → 온도 균일성 저하",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[점도 변화의 영향][조건부] ENV-S1-R22/ENV-S1-R28: 반응 초기(저점도) t < t₁에서는 혼합 양호, 반응 후기(고점도) t > t₁에서는 혼합 악화; 같은 300 rpm에서도 불균일한 혼합; 점도 변화율과 반응 발열 동시 진행"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "반응기 벽",
+   "object": "반응 용액",
+   "action": "반응기 벽면을 통한 외부 열 입력이 교반 유동의 경계 조건 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "반응 용액의 벽면 근처 온도, 열 전달 경계 조건",
+   "problem_link": "벽면을 통한 열 전달은 정상이나, 교반 유동의 국소성으로 인한 특정 부위 과열이 주요 문제",
+   "resource_basis": [
+    "반응기"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

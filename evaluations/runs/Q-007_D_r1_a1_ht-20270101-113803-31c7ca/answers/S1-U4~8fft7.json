@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U4",
+ "generalized_function": "부품 저온 냉각으로 재료 탄성계수 일시 증가시켜 강도 강화",
+ "cases": [
+  {
+   "leading_area": "제조",
+   "title": "초저온 가공(cryogenic machining)",
+   "transferred_feature": "액체질소로 부품 냉각 → 재료 탄성계수 증가 → 절삭 변형 저항성 향상",
+   "adaptation_note": "냉각 시간 추가(5-10분)로 총 소요 시간 증가. 냉각액 부식 위험 및 비용 증가. 냉각 효과 일시적으로 절삭 시간 길면 부품 복귀",
+   "source": ""
+  },
+  {
+   "leading_area": "항공우주",
+   "title": "저온 강화 기술(low-temperature strengthening)",
+   "transferred_feature": "저온 환경에서 항공우주 합금의 강성/강도 일시 증가",
+   "adaptation_note": "절삭 환경 온도 제어는 기계 부식 위험 증가. 냉각액 교체 비용 및 폐기 절차 복잡성. 냉각-절삭-복귀 사이클 총 시간 증가로 생산성 저하",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm(저온 강성 증가), 부품당 25분 → 30분(냉각/복귀 5분 추가로 시간 증가)",
+ "obstacle": "냉각 시간 추가로 총 소요 시간 증가, 냉각액 부식 위험, 부품 수축 역 변형, 냉각액 비용·폐기 복잡성"
+}

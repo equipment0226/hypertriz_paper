@@ -1,0 +1,120 @@
+{
+ "scope_id": "S8-IFR1",
+ "components": [
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "휠 가압력을 수작업으로 제어하고 연마 방향과 자세를 조절하여 절삭 과정을 주도",
+   "resource_basis": [
+    "ENV-S1-R43",
+    "ENV-S1-R56"
+   ]
+  },
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면에 기계적 접촉으로 절삭을 수행하여 오염물과 표면층을 제거",
+   "resource_basis": [
+    "휴대용 앵글 그라인더 (100메시 휠)"
+   ]
+  },
+  {
+   "name": "교정 롤",
+   "type": "PRODUCT",
+   "role": "연마되어 표면 거칠기가 형성되고 오염물이 제거되는 대상",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "교정 롤 (100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm, 무게 25–157 kg)"
+   ]
+  },
+  {
+   "name": "자동화 가압력 제어 시스템",
+   "type": "TOOL",
+   "role": "[조건부: 수작업 제어 제거 시] 일정한 휠 가압력을 유지하여 절삭 깊이 일관성을 120분 동안 확보",
+   "resource_basis": [
+    "신규 자원 제안: 자동화 가압력 제어 시스템 (전동 액추에이터 또는 기계식 피드백 제어)"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "작업자의 일관된 제어로 휠이 일정한 깊이와 방향으로 절삭을 수행하지만, 120분 연마 중 피로 누적으로 제어 편차가 증가"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "effect": "USEFUL",
+   "note": "일정한 가압력 하에서 절삭은 거칠기를 형성하고 오염물을 제거하며, 절삭 깊이 일관성이 표면 품질 균일성을 결정"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-IFR1-F1",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "휠의 가압력을 일정하게 제어하여 절삭 깊이를 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "휠의 가압력 일관성",
+   "problem_link": "피로 누적으로 인한 제어 편차가 거칠기 불균일을 야기",
+   "resource_basis": [
+    "ENV-S1-R43",
+    "ENV-S1-R54"
+   ],
+   "physics_basis": [
+    "[인적 제어][필연] ENV-S1-R56/ENV-S1-R54: 연마 중 작업자의 자세 피로 ε(t) ↑ → 휠의 가압력 편차 Δf(t) ↑ → 절삭량 편차 Δq(t) ↑ → 거칠기 편차 Δ(Ra) ↑"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F2",
+   "subject": "연마 휠",
+   "object": "교정 롤",
+   "action": "일정한 절삭 깊이로 표면을 연마하여 오염물을 제거하고 거칠기를 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "표면 거칠기 값과 균일성",
+   "problem_link": "휠의 접촉 깊이 일정 유지로 길이 방향 거칠기 편차 제거",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-IFR1-F3",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "120분 연마 중 근육 피로 누적으로 인해 휠의 가압력 제어 편차 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "가압력 편차 확대",
+   "problem_link": "기준 미달 거칠기 및 길이 방향 불균일의 근본 원인",
+   "resource_basis": [
+    "ENV-S1-R56",
+    "ENV-S1-R54"
+   ],
+   "physics_basis": [
+    "[인적 제어][필연] ENV-S1-R56/ENV-S1-R54: 연마 중 작업자의 자세 피로 ε(t) ↑..."
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-IFR1-TR1",
+   "target_component": "작업자",
+   "function_id": "S8-IFR1-F1",
+   "rule": "C",
+   "reason": "자동화 가압력 제어 시스템이 작업자의 휠 가압력 수작업 제어 기능을 수행할 수 있으므로, 수작업 제어를 제거하고 자동화 시스템으로 대체하면 피로 누적으로 인한 편차를 제거하면서도 일관된 절삭 깊이를 120분 동안 유지할 수 있다.",
+   "replacement_component": "자동화 가압력 제어 시스템",
+   "uses_resources": [
+    "신규 자원 제안: 자동화 가압력 제어 시스템 (전동 액추에이터 또는 기계식 피드백 제어)"
+   ]
+  }
+ ]
+}

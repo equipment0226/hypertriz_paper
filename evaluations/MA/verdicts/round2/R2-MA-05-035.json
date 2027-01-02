@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-035", "verdicts": [
+  {"key": "ka8f551", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기체 흡착·탈착 원리를 분말 흡입에 오용"},
+  {"key": "kcffd1c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "슬리브·클립의 탄성 복원력이 고정력 근거"},
+  {"key": "k4f7218", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 계면 감지의 바탕 원리, 방향 맞음"},
+  {"key": "kfc8fa5", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계 설명 그대로, 강성층 선압축은 틀림"},
+  {"key": "kde923b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각액의 열 제거 설명이며 방향 맞음"},
+  {"key": "ke8707c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용사 피막 원리는 웨이브 솔더링과 무관"},
+  {"key": "k55384d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임계값 색상 경보는 일반 관행이며 핵심"},
+  {"key": "kda1105", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "건식 입자 부착·마모에 젖음성 기대 부적합"},
+  {"key": "ke0ce7d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "부재 주기에 공사를 몰아 넣는 관행 적용"},
+  {"key": "k2b77ad", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "구속 응력 원리인데 자유팽창 메움을 기대"},
+  {"key": "k944d9a", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계를 콤바인 사례로 적음, 단계 가속 부정확"},
+  {"key": "ka568c7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "진동 다짐 미사용, 색 가시화는 못 하는 일"},
+  {"key": "k86155d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계면활성제의 젖음·분산 보조 쓰임이 맞음"},
+  {"key": "k79d545", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 흡착층 설계에 이름을 붙인 것"},
+  {"key": "kfe536c", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "지지 조합 확인 없이 단계 임계값으로 제거"},
+  {"key": "k787d87", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "갭·가이드 설계를 공항 사례로 적은 것"},
+  {"key": "k5de313", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다층 순차 흡수 원리 맞음, 수치 오류는 지엽"},
+  {"key": "k3e524f", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "경쟁기업 협력 구조는 설명에 필수 아님"},
+  {"key": "k7798de", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "Ni·Mo 첨가로 경화 억제 기대는 방향 반대"},
+  {"key": "ka994f4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "신호 복원은 상태 머신 구조와 무관"},
+  {"key": "k0645c2", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고정 경사판 해법에 없는 회전 디스크 장치"}
+]}

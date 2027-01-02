@@ -1,0 +1,191 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "절삭 입자로 롤 표면을 미세하게 절삭하고 거칠기를 제어",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "[ENV-S1-R41][연마학][명시] 연마 휠(100메시)의 절삭 입자 크기, 경도, 마모 특성; 최종 거칠기(Ra)에 직접 영향"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 휠의 절삭으로 거칠기가 제어되는 대상",
+   "resource_basis": [
+    "ENV-S1-R39",
+    "[ENV-S1-R39][표면학][명시] 롤 표면(100Cr6 강); 거칠기 편차의 직접 대상"
+   ]
+  },
+  {
+   "name": "달라붙은 오염물",
+   "type": "TOOL",
+   "role": "연마 휠과 롤 표면 사이에 개입하여 국소적 절삭 저항을 증가시키고 불균일한 절삭 야기",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "[ENV-S1-R40][재료학][명시] 달라붙은 오염물(금속 입자, 미세 부스러기); 거칠기 편차 원인"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "연마 휠의 접촉 압력과 연마 방향을 수작업으로 제어",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R5",
+    "[ENV-S1-R44][공정제어][명시] 작업자의 기술 및 경험(5년 이상); 연마 휠과 롤의 접촉 방식(압력, 속도, 방향) 조절 능력"
+   ]
+  },
+  {
+   "name": "자동 압력 제어 시스템",
+   "type": "TOOL",
+   "role": "센서로 접촉 압력을 감지하고 유압을 자동 조정하여 설정 압력 유지",
+   "resource_basis": [
+    "신규 자원 제안: 센서·유압 제어 자동화 시스템"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 거칠기 제어(USEFUL)와 과도한 절삭 및 표면 손상(HARMFUL) 작용이 함께 발생하며, 접촉 압력에 의해 두 작용의 정도가 결정된다"
+  },
+  {
+   "subject": "달라붙은 오염물",
+   "object": "연마 휠",
+   "effect": "HARMFUL",
+   "note": "오염물이 연마 휠과 롤 표면 사이에 개입하여 국소적 절삭 저항을 증가시키고 휠의 절삭 효율을 저하시킨다"
+  },
+  {
+   "subject": "달라붙은 오염물",
+   "object": "롤 표면",
+   "effect": "HARMFUL",
+   "note": "오염물이 롤 표면에 남아 거칠기의 국소적 불균일을 야기하고, 연마 휠의 접촉을 방해하여 연마 깊이 편차를 증가시킨다"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "작업자가 접촉 압력과 방향을 제어하지만, 수작업의 특성상 롤 길이 방향 전체에서 일정한 압력을 유지하기 어려워 거칠기 편차가 발생한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "표면을 절삭하여 거칠기를 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "거칠기 (Ra 값)",
+   "problem_link": "표면 거칠기 불합격 (현재 Ra 0.73–1.23 μm > 기준 0.6 μm)",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마학][필연] ENV-S1-R41: 연마는 휠의 절삭 입자가 롤 표면을 미세하게 절삭하는 작용; 절삭 깊이와 간격이 최종 거칠기(Ra)를 결정; 휠 마모로 절삭 특성 점진적 변화",
+    "[표면학][필연] ENV-S1-R39: Ra(산술 평균 거칠기)는 표면의 미세한 봉우리와 계곡의 산술 평균 높이; 절삭 입자 크기, 간격, 접촉 압력에 의해 결정됨"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "표면을 과도하게 절삭하여 손상",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "롤 표면의 물질 제거량과 손상 정도",
+   "problem_link": "표면 손상 및 과도한 재료 제거 금지 제약",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "달라붙은 오염물",
+   "object": "연마 휠",
+   "action": "연마 휠의 절삭 저항 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "휠의 절삭 효율과 절삭 일관성",
+   "problem_link": "거칠기 편차 야기 및 거칠기 기준 달성 어려움",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": [
+    "[재료학][추론] ENV-S1-R40: 롤 표면의 오염물은 연마 휠과 표면 사이에 개입하여 국소적 저항 증가; 불균일한 절삭 야기; 오염물 증가→거칠기 편차 증가"
+   ]
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "달라붙은 오염물",
+   "object": "롤 표면",
+   "action": "거칠기 편차 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기의 길이 방향 균일성",
+   "problem_link": "거칠기 편차 발생",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[재료학][추론] ENV-S1-R40: 롤 표면의 오염물은 연마 휠과 표면 사이에 개입하여 국소적 저항 증가; 불균일한 절삭 야기; 오염물 증가→거칠기 편차 증가"
+   ]
+  },
+  {
+   "function_id": "S7-F5",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "접촉 압력과 연마 방향을 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "연마 휠의 접촉 압력과 방향 일관성",
+   "problem_link": "거칠기 편차 제어 불완전 (수작업 편차)",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": [
+    "[공정제어][필연] ENV-S1-R44: 작업자의 수작업으로 일정한 접촉 압력을 롤 길이 방향 전체에 유지하기 어려움; 압력 편차→절삭 깊이 편차→거칠기 편차"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S7-TR1",
+   "target_component": "달라붙은 오염물",
+   "function_id": "S7-F3",
+   "rule": "A",
+   "reason": "연마 전 사전 세척(초음파 또는 에어젯)으로 달라붙은 오염물을 제거하면 오염물로 인한 절삭 저항 증가(F3)와 거칠기 편차(F4)가 없어지고, 기본 거칠기 제어 기능(F1)은 유지되며 과도 절삭 위험(F2)도 감소한다.",
+   "replacement_component": "",
+   "uses_resources": [
+    "신규 자원 제안: 초음파 세척 또는 고압 에어젯 부스러기 제거 시스템"
+   ]
+  },
+  {
+   "candidate_id": "S7-TR2",
+   "target_component": "작업자",
+   "function_id": "S7-F5",
+   "rule": "C",
+   "reason": "자동 압력 제어 시스템이 센서로 압력을 감지하고 유압을 자동 조정하여 설정된 압력을 일관되게 유지하므로, 수작업의 압력 편차를 제거하고 거칠기 편차를 크게 줄일 수 있으며 기본 거칠기 제어 기능(F1)을 더 효율적으로 수행한다.",
+   "replacement_component": "자동 압력 제어 시스템",
+   "uses_resources": [
+    "신규 자원 제안: 센서·유압 제어 자동화 시스템"
+   ]
+  }
+ ]
+}

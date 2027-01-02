@@ -1,0 +1,124 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "외부 히터 요소",
+   "type": "TOOL",
+   "role": "반응기 벽의 외표면에 열 에너지를 입력하되, 비균등한 출력 분포를 가짐",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "[ENV-S1-R16][열전달][추론] 히터 요소의 접촉 부위와 히터 길이 방향 열 출력 분포"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "외부 히터에서 받은 열을 내표면으로 전달하며, 열용량으로 인해 외표면의 비균등 불균등을 시간에 따라 완화",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "[ENV-S1-R12][열전달][필연] 반응기 벽의 외표면 기하학적 형태와 열전도 특성"
+   ]
+  },
+  {
+   "name": "온도 제어 모듈",
+   "type": "TOOL",
+   "role": "온도 센서의 피드백을 기반으로 외부 히터의 출력을 조절하는 제어 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "내부 혼합물",
+   "type": "SUPERSYSTEM",
+   "role": "반응기 벽의 내표면을 통해 가열되는 환경; 벽의 열 전달 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "외부 히터 요소",
+   "object": "반응기 벽",
+   "effect": "MIXED",
+   "note": "필요한 열 에너지 입력과 동시에 비균등한 출력 분포로 인한 벽의 국부 과열이 함께 발생"
+  },
+  {
+   "subject": "반응기 벽",
+   "object": "내부 혼합물",
+   "effect": "USEFUL",
+   "note": "외표면의 비균등 열 입력을 내표면으로 균등하게 전달; 열용량이 불균등을 시간에 따라 약화"
+  },
+  {
+   "subject": "온도 제어 모듈",
+   "object": "외부 히터 요소",
+   "effect": "USEFUL",
+   "note": "제어 신호로 히터 출력 조절하여 벽의 외표면 온도 프로필 제어"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "온도 제어 모듈",
+   "object": "외부 히터 요소",
+   "action": "제어 신호로 히터 출력을 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "히터 출력 (또는 벽의 외표면 온도)",
+   "problem_link": "벽의 열용량과 제어 응답 시간의 부조화를 외부 히터 제어로 부분 보정",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "반응기 벽",
+   "object": "내부 혼합물",
+   "action": "외표면의 비균등한 열 입력을 내표면으로 열 확산 및 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "내부 혼합물의 온도",
+   "problem_link": "벽이 내표면의 온도를 점진적으로 균등하게 상승시켜 열 전달 기능 수행",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[제어][조건부] 벽의 열용량이 크면 온도 변화가 느려 제어기의 응답 시간 동안 불균등이 부분 완화될 가능성"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F3",
+   "subject": "반응기 벽",
+   "object": "내부 혼합물",
+   "action": "벽의 열용량과 열전도로 인해 외표면의 국부 고온 영역을 시간에 따라 약화시키고 내표면의 불균등을 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "내표면 온도의 균등도 (시간 함수로 점진적 개선)",
+   "problem_link": "초기 국부 과열의 급격함을 벽의 열 저장 및 확산 기능으로 스스로 완화",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[제어][조건부] 벽의 열용량이 크면 온도 변화가 느려 제어기의 응답 시간 동안 불균등이 부분 완화될 가능성; 벽의 시상수와 제어 시상수 비율에 의존"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F4",
+   "subject": "외부 히터 요소",
+   "object": "반응기 벽",
+   "action": "비균등한 열 출력 분포로 벽의 특정 부위에 국부 고온 영역 형성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "벽의 외표면 온도 불균등 (또는 내표면 온도 불균등)",
+   "problem_link": "벽의 열용량과 제어 응답 시간 부조화로 초기 국부 과열이 급격할 가능성",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

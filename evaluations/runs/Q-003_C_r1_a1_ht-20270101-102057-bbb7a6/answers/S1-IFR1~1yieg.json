@@ -1,0 +1,133 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "거칠기 검사 기준",
+   "type": "TOOL",
+   "role": "Ra ≤ 0.6 μm 기준을 명확히 제시하여 작업자의 판정 기준 제공",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "거칠기 검사 기준에 따라 롤 표면의 합격/불합격 판정을 수행",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "육안 검사 판단",
+   "type": "TOOL",
+   "role": "육안으로 롤 표면의 거칠기를 평가하여 작업자의 판정 근거 제공",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "자동 거칠기 측정 설비",
+   "type": "TOOL",
+   "role": "[조건부] 객관적으로 Ra 값을 측정하고 기준과 자동 비교하여 판정 수행(현재 부재)",
+   "resource_basis": [
+    "[거칠기 제어][조건부] ENV-S1-R36: 현재 육안 판정만으로는 거칠기 기준의 객관성 명확화에 한계 존재; 자동 측정 설비 부재 시 판정 기준 객관화 제약"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "거칠기 검사 판정의 직접 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "거칠기 검사 기준",
+   "object": "작업자",
+   "effect": "MIXED",
+   "note": "기준이 명확하고 객관적일수록 판정 일관성이 높아지고 오류가 줄어들지만, 기준이 모호하면 주관적 판정 증가로 인한 합격/불합격 오류 초래"
+  },
+  {
+   "subject": "작업자",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "작업자의 판정으로 롤 표면이 기준 충족 여부를 판정함"
+  },
+  {
+   "subject": "육안 검사 판단",
+   "object": "작업자",
+   "effect": "HARMFUL",
+   "note": "육안 판단의 주관성으로 인해 판정 오류 및 불필요한 재작업 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "거칠기 검사 기준",
+   "object": "작업자",
+   "action": "거칠기 판정 기준 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "판정 기준의 명확성과 객관성",
+   "problem_link": "거칠기 검사 기준의 주관성으로 인한 판정 오류",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[거칠기 제어][조건부] ENV-S1-R36/ENV-S1-R5: 거칠기 검사 기준이 명확하고 객관적일수록 판정 일관성↑ 및 판정 오류 확률↓; 기준 모호 시 판정 오류 확률↑"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "작업자",
+   "object": "롤 표면",
+   "action": "거칠기 합격/불합격 판정 수행",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "판정 일관성 및 판정 오류율",
+   "problem_link": "기준 불일치로 인한 재작업 및 판정 오류 발생",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[거칠기 제어][조건부] ENV-S1-R36/ENV-S1-R5: 거칠기 검사 기준이 명확하고 객관적일수록 판정 일관성↑ 및 판정 오류 확률↓; 기준 모호 시 판정 오류 확률↑ → 재작업 필요"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "육안 검사 판단",
+   "object": "작업자",
+   "action": "주관적 판정 근거 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "판정 오류율",
+   "problem_link": "기준 모호함과 주관적 판단으로 인한 합격/불합격 오류",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[거칠기 제어][조건부] ENV-S1-R36/ENV-S1-R5: 기준 모호 시 판정 오류 확률↑ → 재작업 필요"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-IFR1-TR1",
+   "target_component": "육안 검사 판단",
+   "function_id": "S1-IFR1-F3",
+   "rule": "D",
+   "reason": "자동 거칠기 측정 설비가 객관적으로 Ra 값을 측정하고 기준(Ra ≤ 0.6 μm)과 자동 비교하여 판정할 수 있다면, 주관적인 육안 검사 판단을 제거해도 거칠기 판정 기능을 객관적으로 유지할 수 있으며, 동시에 판정 오류가 제거되고 기준 불일치로 인한 불필요한 재작업이 스스로 제거된다.",
+   "replacement_component": "자동 거칠기 측정 설비",
+   "uses_resources": [
+    "[거칠기 제어][조건부] ENV-S1-R36: 자동 측정 설비 부재 시 판정 기준 객관화 제약"
+   ]
+  }
+ ]
+}

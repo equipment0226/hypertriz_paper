@@ -1,0 +1,13 @@
+{
+ "pc_id": "S4-PC1",
+ "selections": [
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    35,
+    28
+   ],
+   "reason": "교반 프로펠러의 기하학적 설계 또는 히터 배치를 최적화하여 300 rpm의 유동으로도 벽-중앙 온도 구배를 효과적으로 완화하면서 초기 설정된 에너지 예산을 유지한다."
+  }
+ ]
+}

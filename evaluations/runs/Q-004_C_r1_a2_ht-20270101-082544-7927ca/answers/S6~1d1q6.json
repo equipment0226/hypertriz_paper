@@ -1,0 +1,170 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "부하 변동이 기동되며 출력 속도 제어 대상",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "로터리 부하 센싱부",
+   "type": "TOOL",
+   "role": "로터리 부하 변동 신호 수집 및 변속 제어 시스템 전달",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][농업 기계][추론] 로터리 부하 변동은 밭의 토양 저항(경도, 습도, 깊이)에 의해 발생하며 주로 1-3초 주기로 변동하고 급격한 변동(돌·뿌리 충돌)은 수십 ms 내에 발생 가능"
+   ]
+  },
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "부하에 대응하여 회전수가 변함",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][동역학][필연] 로터리 부하 증가 시 엔진 회전수 저하; 부하-회전수 선형 근사 범위에서 부하 ±25% 변동은 엔진 회전수 약 ±3-5% 변동 초래"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 센싱 정보에 기반하여 최적 기어비 결정 및 제어 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][추론] 변속 제어 시스템; 조건: 클러치 결합·분리를 제어하는 필수 요소"
+   ]
+  },
+  {
+   "name": "변속기(클러치)",
+   "type": "TOOL",
+   "role": "기어비 물리적 변경으로 변속기 출력 속도 제어",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "[ENV-S1-R6~R7][제어 신뢰성][필연] 클러치 결합·분리 시간(통상 200-500ms)은 로터리 부하 변동 주기(1-3초)의 20-50%에 해당"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "엔진",
+   "effect": "MIXED",
+   "note": "부하 변동 ±25%는 필연적으로 엔진 회전수를 ±3-5% 변화시키며, 동일 기어비 하에서 출력 속도 변동을 초래하지만 변속 제어의 기초 신호로 필요함"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "변속기(클러치)",
+   "effect": "USEFUL",
+   "note": "기어비 조정 명령 신호 전달로 엔진 회전수 변화를 보상하여 출력 속도 제어"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "로터리 부하 센싱부",
+   "object": "로터리",
+   "action": "부하 변동 신호 수집 및 변속 제어 시스템 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "센싱 신호 정확성, 센싱 지연시간",
+   "problem_link": "부하 변동 감지 지연으로 인한 제어 응답 지연",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][농업 기계][추론] 로터리 부하 변동은 밭의 토양 저항(경도, 습도, 깊이)에 의해 발생하며 주로 1-3초 주기로 변동하고 급격한 변동(돌·뿌리 충돌)은 수십 ms 내에 발생 가능"
+   ],
+   "physics_basis": [
+    "[물질전달·동역학][필연] ENV-S1-R13/ENV-S1-R11/ENV-S1-R18: 로터리 부하 변동 ±25% 범위에서 엔진 회전수가 변하면, 동일 기어비 하에서 투과 유속(출력 속도)는 엔진 회전수 변화와 같은 방향으로 변함; 부하↑→회전수↓→출력 속도↓"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "변속 제어 시스템",
+   "object": "로터리",
+   "action": "부하 변동에 맞춰 최적 기어비 결정으로 출력 속도 ±5% 이내 제한",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "출력 속도 변동 폭 (현재 ±10-15%, 목표 ±5% 미달성)",
+   "problem_link": "기어비 최적화 부족으로 인한 출력 속도 변동 과다",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][추론] 변속 제어 시스템; 조건: 클러치 결합·분리를 제어하는 필수 요소"
+   ],
+   "physics_basis": [
+    "[제어 기전][필연] ENV-S1-R8/ENV-S1-R11/ENV-S1-R18: 출력 속도 변동을 ±5% 이내로 제한하려면 기어비(또는 기어 선택)를 조정해 투입 동력과 기어비의 곱을 일정하게 유지해야 함; 기어비↓ 필요(낮은 기어)"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "변속기(클러치)",
+   "object": "로터리",
+   "action": "클러치 결합·분리로 기어비 절환하여 출력 속도 조정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기어비의 물리적 구현 속도",
+   "problem_link": "클러치 동작 지연으로 인한 기어비 조정 지연",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R6",
+    "ENV-S1-R7"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F4",
+   "subject": "변속기(클러치)",
+   "object": "엔진",
+   "action": "클러치 슬립 중 에너지 소산으로 동력 손실 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "투입 동력 vs. 출력 동력 비율 (손실 5-10%)",
+   "problem_link": "기어비 조정 횟수 증가에 따른 누적 동력 손실로 주행 동력 침식",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7",
+    "ENV-S1-R17",
+    "[ENV-S1-R6~R7][동력 손실·제어][조건부] 변속기 기어비 조정은 클러치 결합·분리를 필요로 하며 각 동작 시 5-10% 동력 손실 발생; 로터리가 80% 소비하는 상황에서 남은 20% 주행 동력의 5-10% 손실은 주행 속도에 ±0.5-1% 영향"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S6-TR1",
+   "target_component": "로터리 부하 센싱부의 불필요한 신호 처리 단계",
+   "function_id": "S6-F1",
+   "rule": "C",
+   "reason": "변속 제어 시스템이 엔진 회전수 변화(이미 변속 제어 피드백에 포함)로부터 로터리 부하 변동을 직접 추론할 수 있다면, 별도의 부하 센싱 신호 처리 지연을 제거하고 피드백 기반 제어만으로도 기어비 최적화 가능",
+   "replacement_component": "변속 제어 시스템의 엔진 회전수 변화 기반 피드백",
+   "uses_resources": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][동역학][필연] 로터리 부하 증가 시 엔진 회전수 저하; 부하-회전수 선형 근사 범위에서 부하 ±25% 변동은 엔진 회전수 약 ±3-5% 변동 초래"
+   ]
+  },
+  {
+   "candidate_id": "S6-TR2",
+   "target_component": "과도한 기어비 조정으로 인한 과다 클러치 동작",
+   "function_id": "S6-F3",
+   "rule": "A",
+   "reason": "모든 부하 변동을 즉각 추종하지 않고 주요 변동(예: 저주파 성분)만 선택적으로 추종한다면 기어비 조정 횟수와 동력 손실 감소 가능; 다만 출력 속도 ±5% 요구는 완화될 수 있고 필수 기능(작업 속도 일정성)은 부분적으로만 유지됨",
+   "replacement_component": "",
+   "uses_resources": []
+  },
+  {
+   "candidate_id": "S6-TR3",
+   "target_component": "로터리 부하 센싱부",
+   "function_id": "S6-F1",
+   "rule": "D",
+   "reason": "밭 조건 정보(GPS 밭 지도, 토양 타입, 토양 습도)를 외부 정보원으로부터 사전에 획득하거나 운전자 입력으로 받는다면, 실시간 센싱 지연 없이 로터리 부하 특성을 사전에 인식 가능; 변속 제어 시스템이 피드포워드 제어로 부하 변동을 선제적으로 대응",
+   "replacement_component": "GPS 기반 밭 지도 정보 또는 사용자 선입력 밭 조건 정보",
+   "uses_resources": [
+    "신규 자원 제안: GPS 밭 지도 정보 또는 사용자 선입력 밭 토양 타입·습도·깊이 등"
+   ]
+  }
+ ]
+}

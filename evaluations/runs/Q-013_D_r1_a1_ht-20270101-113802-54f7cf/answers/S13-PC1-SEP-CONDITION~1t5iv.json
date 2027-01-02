@@ -1,0 +1,34 @@
+{
+ "pc_id": "S13-PC1-SEP-CONDITION",
+ "ideas": [
+  {
+   "inventive_principle": "3, 국부적 품질",
+   "interpretation": "구조를 불균일로 바꿔 각 부분 최적 기능을 갖게 한다",
+   "idea": "GPS 칩 수신 설정을 국부적 불균일화로 주차 vs 도난 운영별 다른 기능 부여한다. 주차 모드에서 Fast track 처리로 20-30m 정확도 배터리 절감하고, 도난 감지 후 Full tracking으로 10m 정확도 달성하면 동일 칩이 두 조건에서 최적 특성을 제공한다.",
+   "uses_resources": [
+    "ENV-S1-R37"
+   ],
+   "self_rebuttal": "주차 운영 Fast track만으로 20-30m 정확도 일관 달성 가능한지 검증 필수"
+  },
+  {
+   "inventive_principle": "17, 차원 변경",
+   "interpretation": "1차원 배치를 다차원으로 확대한다",
+   "idea": "단일 GPS 1차원에서 다차원 위치 추정으로 확대한다. 주차 중 저가 보조 센서와 GPS 느슨한 융합으로 20-30m 정확도 유지하고, 도난 감지 후 GPS 고주기와 센서 고밀도 융합으로 10m 정확도 달성하면 운영 조건별 최적 설정이 가능해진다.",
+   "uses_resources": [
+    "ENV-S1-R37",
+    "ENV-S1-R39"
+   ],
+   "self_rebuttal": "다중 센서 융합 알고리즘 복잡도와 비용 증가로 저가형 원가 제약 내 실현 가능성 검토 필수"
+  },
+  {
+   "inventive_principle": "40, 복합 재료",
+   "interpretation": "균질 재료를 복합 재료로 바꾼다",
+   "idea": "GPS 칩 내부 신호 처리를 기능 구배 설계로 개선하여 저에너지와 고에너지 영역을 물리적 분리 구현한다. 주차 모드의 Fast track 회로와 도난 감지 Full tracking 회로를 칩 설계에서 분리하고 펌웨어가 운영 모드별 회로를 동적 선택하면 동일 칩이 두 조건에서 최적 특성을 제공한다.",
+   "uses_resources": [
+    "ENV-S1-R37",
+    "ENV-S1-R39"
+   ],
+   "self_rebuttal": "GPS 칩 기능 구배 설계는 기존 저가 칩셋에 없는 맞춤형이므로 NRE 비용 증가로 원가 제약 내 실현 가능성 검토 필수"
+  }
+ ]
+}

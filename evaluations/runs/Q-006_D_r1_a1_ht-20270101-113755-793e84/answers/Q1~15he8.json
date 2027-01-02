@@ -1,0 +1,96 @@
+{
+ "parts": [],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S5-U1-C2",
+   "closest": "S5-U1-C1",
+   "verdict": "stay",
+   "difference": "슬루율 제한을 저역 필터와 함께 적용하면 단계 전환 시 신호 변화를 더 부드럽게 제어하여 과도 현상 억제에 유리함."
+  },
+  {
+   "child_id": "S5-U1-C3",
+   "closest": "S5-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C4",
+   "closest": "S5-U1-C1",
+   "verdict": "stay",
+   "difference": "온도 편차에 따라 비례 게인을 연속 적응시키면 설정점 근처에서 더 정밀한 제어 가능."
+  },
+  {
+   "child_id": "S5-U1-C5",
+   "closest": "S5-U1-C1",
+   "verdict": "stay",
+   "difference": "선행 예측 제어는 PID의 피드백 방식과 다르며, 제어 지연을 선제적으로 보정하여 응답 속도 향상 가능."
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "점도 함수 기반 동적 조절은 고정 속도 강화보다 반응 조건에 따른 적응적 제어로 에너지 절감 효율 향상 가능."
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C2",
+   "closest": "S2-U2-C1",
+   "verdict": "move",
+   "difference": "히터 저항값을 구간별로 차등 설계하면 물리적 분할 없이 출력을 구간별 제어하는 S2-U2-C1과 유사한 효과 달성. 복잡도 증가 최소화 필요 시 선택."
+  },
+  {
+   "child_id": "S2-U1-C3",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "마운팅 인터페이스 구조 최적화(예: 나선형 또는 계단형 구조)는 TIM 삽입과 다른 물리적 개선 수단으로, 접촉 저항 감소를 다르게 구현."
+  },
+  {
+   "child_id": "S2-U1-C4",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "다층 물질(예: 열 페이스트 + 열 패드) 구성은 TIM 단일층 삽입과 다르며, 두께 및 열저항 조절을 섬세하게 가능."
+  },
+  {
+   "child_id": "S2-U1-C5",
+   "closest": "S4-U2-C1",
+   "verdict": "move",
+   "difference": "복수 히터 요소의 계단식·나선형 배치는 열입력 불균일성을 줄이는 수단으로, S4-U2-C1의 다중 히터 분산과 유사한 목적."
+  },
+  {
+   "child_id": "S2-U1-C6",
+   "closest": "S2-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C7",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "접촉 저항의 병목 부위(예: 히터 끝부분 또는 특정 높이)를 우선 개선하는 국소적 방식은 전체 계면 TIM 도포와 다른 접근."
+  },
+  {
+   "child_id": "S1-U2-C2",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "초기 저감 후 복원 프로파일은 3단계 선형 감소(S1-U2-C1)와 반대 방향이며, 반응 발열 피크 타이밍 차이에서 유리할 가능성."
+  },
+  {
+   "child_id": "S1-U2-C3",
+   "closest": "S1-U2-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C4",
+   "closest": "S1-U2-C1",
+   "verdict": "stay",
+   "difference": "온도 구간별 단계 출력은 선형 프로파일(S1-U2-C1)보다 구간별 최적값 설정에 유리하나, 단계 수가 많으면 제어기 복잡도 증가."
+  }
+ ]
+}

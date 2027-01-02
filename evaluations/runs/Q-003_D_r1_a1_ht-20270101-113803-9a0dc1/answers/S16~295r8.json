@@ -1,0 +1,78 @@
+{
+ "scope_id": "S16",
+ "components": [
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "오염물이 부착되어 있고 제거될 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "달라붙은 오염물",
+   "type": "PRODUCT",
+   "role": "정전기, 반데르발스 힘, 기계적 포획으로 인해 부착되어 있으며 제거되어야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "환기 및 분진 제어 시스템",
+   "type": "TOOL",
+   "role": "기류를 통해 달라붙은 오염물에 항력을 제공하여 제거력 생성",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "환기 및 분진 제어 시스템",
+   "object": "달라붙은 오염물",
+   "effect": "USEFUL",
+   "note": "기류 속도가 일정 임계값 이상일 때 기류에 의한 항력이 부착력(정전기, 반데르발스 힘, 기계적 포획)을 상회하여 오염물이 제거된다"
+  },
+  {
+   "subject": "환기 및 분진 제어 시스템",
+   "object": "롤 표면",
+   "effect": "HARMFUL",
+   "note": "기류 속도가 너무 강하거나 제어되지 않으면 롤 표면에 미소 응력을 주어 거칠기 악화, 스크래치, 변형 등의 손상 위험 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S16-F1",
+   "subject": "환기 및 분진 제어 시스템",
+   "object": "달라붙은 오염물",
+   "action": "기류를 통한 항력 제공으로 오염물 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거율",
+   "problem_link": "연마 전 롤 표면에서 달라붙은 오염물을 완전히 제거하여 후속 연마 단계 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S16-F2",
+   "subject": "환기 및 분진 제어 시스템",
+   "object": "롤 표면",
+   "action": "기류에 의한 표면 손상(미끄럼, 변형, 스크래치)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기 편차, 표면 손상",
+   "problem_link": "완전 제거를 위해 기류 강도를 높이려 할 때 표면 손상 임계값 초과의 위험",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,11 @@
+{
+ "tc_id": "S3-TC1",
+ "improve_parameter": {
+  "parameter_number": 3,
+  "parameter_name": "Length of moving object"
+ },
+ "worsen_parameter": {
+  "parameter_number": 10,
+  "parameter_name": "Force"
+ }
+}

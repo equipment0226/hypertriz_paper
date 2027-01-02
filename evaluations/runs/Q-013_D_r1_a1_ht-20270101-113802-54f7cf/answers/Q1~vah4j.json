@@ -1,0 +1,153 @@
+{
+ "parts": [
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "절단부 강철 심(AISI 1045, 항복강도 450-550 MPa)과 부착부 알루미늘 외피(6061-T6) 결합",
+    "초음파 용접 또는 M2 나사/핀 고착",
+    "열팽창 보정(어닐링 또는 저온 소성 완화)",
+    "갈바닉 부식 방지(에폭시 코팅 또는 절연층)"
+   ]
+  },
+  {
+   "child_id": "S13-U1-C1",
+   "has": [
+    "GPS 신호 분석 알고리즘(위치 패턴+신호 강도+운동 상태)",
+    "초기 학습 단계(DBSCAN 클러스터링)",
+    "판별 단계(3가지 검사, alarm_count ≥ 2)",
+    "거짓 양성 필터(신호 음영, 습관 변화)",
+    "도난 감지 시 GPS 주기 동적 조절(6시간→1분)"
+   ]
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "has": [
+    "탐퍼 센서(3축 MEMS 가속도계)",
+    "비교기 IC(LM339, 임계값 2g)",
+    "MCU 외부 인터럽트 라인",
+    "MCU 저전력 Sleep 모드",
+    "하드웨어 debounce(30-50ms)"
+   ]
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "has": [
+    "저가 GPS 칩(u-blox MAX-7)",
+    "칼만 필터 알고리즘(Q, R 동적 조정)",
+    "신호 강도 기반 R 동적 조정(HDOP)",
+    "주차/도난 모드 동적 전환",
+    "NMEA 문장 3-5개 수신 평균화"
+   ]
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "has": [
+    "슈퍼캐패시터(10-50F, 3.3V, ESR<1Ω)",
+    "저전력 LDO 레귤레이터",
+    "PWM 스위칭 제어 레귤레이터(MCU 제어)",
+    "배터리 전압 ADC 모니터링",
+    "저전력·활성 모드 동적 전환 로직"
+   ]
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "has": [
+    "공진 탐퍼 센서(스프링-질량, f=100Hz)",
+    "밴드패스 필터(50-200Hz, -40dB)",
+    "타이머 IC(TLC555) 또는 MCU 타이머",
+    "3축 신호 검증(상관도 ≥0.85)",
+    "30-50ms debounce"
+   ]
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "has": [
+    "블루투스 LE(nRF52833, 30-100m)",
+    "LTE 모듈(Quectel EC21)",
+    "RSSI 기반 채널 선택(<-70dBm)",
+    "MCU 내부 1KB 저장소",
+    "스마트폰 앱(BroadcastReceiver)"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S13-U1-C1",
+   "shared": "GPS 수신 주기의 동적 조절",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "부품 선택 및 원가 배분",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U4-C1",
+   "closest": "S1-U2-C1",
+   "shared": "MCU·GPS·센서 동적 전력 관리",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U2-C1",
+   "closest": "S1-U5-C1",
+   "shared": "탐퍼 센서 신호→MCU→즉시 알림",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S3-U1-C1",
+   "shared": "칼만 필터를 이용한 GPS 정확도 개선",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "기계 구조(방수·내구성)",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-U2-C1",
+   "closest": "S1-U3-C1",
+   "shared": "3축 센서로 비정상 운동 감지",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "기계 잠금 기구 설계",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S12-U1-C1",
+   "closest": "S1-U2-C1",
+   "shared": "저전력 설계 원칙",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "closest": "S2-U1-C1",
+   "shared": "무선 알림 전송 지연 단축",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S1-U3-C1",
+   "shared": "탐퍼 센서→MCU 인터럽트→2초 응답",
+   "relation": "same",
+   "difference": "S1-U3은 음향 에너지 중심(50-200Hz) 거짓 양성 제거에 유리"
+  }
+ ],
+ "versions": []
+}

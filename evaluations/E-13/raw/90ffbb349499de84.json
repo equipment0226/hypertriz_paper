@@ -1,0 +1,315 @@
+{
+ "doi": "10.1016/j.marpolbul.2017.07.015",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.marpolbul.2017.07.015",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0025326X17305969"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-13T02:05:59Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180712143732000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-13T02:05:59Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-07-14T17:45:21Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:48:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       14
+      ]
+     ],
+     "date-time": "2026-11-14T22:20:09Z",
+     "timestamp": 1794694809741,
+     "version": "4.9.1"
+    },
+    "reference-count": 94,
+    "publisher": "Elsevier BV",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2017-11-01T00:00:00Z",
+       "timestamp": 1509494400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100008257",
+      "name": "Tarbiat Modares University",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "93-01-02-009"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "93-01-02-009"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100008257",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Marine Pollution Bulletin"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2017,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.marpolbul.2017.07.015",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       7,
+       14
+      ]
+     ],
+     "date-time": "2017-07-14T13:45:18Z",
+     "timestamp": 1500039918000
+    },
+    "page": "155-170",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 38,
+    "title": [
+     "Characterization and ecological risk of polycyclic aromatic hydrocarbons (PAHs) and n -alkanes in sediments of Shadegan international wetland, the Persian Gulf"
+    ],
+    "prefix": "10.1016",
+    "volume": "124",
+    "author": [
+     {
+      "given": "Akram",
+      "family": "Bemanikharanagh",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alireza Riyahi",
+      "family": "Bakhtiari",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jahangard",
+      "family": "Mohammadi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ruhollah",
+      "family": "Taghizadeh-Mehrjardi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Marine Pollution Bulletin"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0025326X17305969?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0025326X17305969?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       8,
+       30
+      ]
+     ],
+     "date-time": "2018-08-30T02:56:07Z",
+     "timestamp": 1535597767000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0025326X17305969"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       11
+      ]
+     ]
+    },
+    "references-count": 94,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        11
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0025326X17305969"
+    ],
+    "URL": "https://doi.org/10.1016/j.marpolbul.2017.07.015",
+    "relation": {},
+    "ISSN": [
+     "0025-326X"
+    ],
+    "issn-type": [
+     {
+      "value": "0025-326X",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Characterization and ecological risk of polycyclic aromatic hydrocarbons (PAHs) and n-alkanes in sediments of Shadegan international wetland, the Persian Gulf",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Marine Pollution Bulletin",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.marpolbul.2017.07.015",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

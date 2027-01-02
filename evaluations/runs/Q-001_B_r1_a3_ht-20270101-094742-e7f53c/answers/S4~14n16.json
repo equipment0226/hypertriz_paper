@@ -1,0 +1,88 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "공기 압력과 유량으로 입자를 부유·운반시키는 유체 매체",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "공기에 의해 부유되어 곡관으로 이송되는 목표 물질",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "피더",
+   "type": "TOOL",
+   "role": "입자를 로드하고 기류에 초기 분산 상태로 배출하는 공급원",
+   "resource_basis": [
+    "기존 공압 이송 시스템"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "SUPERSYSTEM",
+   "role": "입자가 진입하고 이송되는 최종 목표 경로",
+   "resource_basis": [
+    "곡관"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류의 부유 작용은 필요하지만, 공기 압력과 유량이 부유 밀도를 감당하기에 불충분하여 입자의 불균등 분포 발생"
+  },
+  {
+   "subject": "피더",
+   "object": "석탄 입자",
+   "effect": "NEUTRAL",
+   "note": "피더의 로딩 방식과 출구 형상이 초기 입자 분산 상태를 결정하며, 불균등한 초기 분산이 기류 부유 효율을 구간별로 다르게 만든다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "부유 운반",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부유 밀도 및 분포 균등성",
+   "problem_link": "입자가 공기로부터 충분히 부유되지 않아 불균형한 분포로 곡관 입구에 도달",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "피더",
+   "object": "석탄 입자",
+   "action": "초기 분산 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "피더 출구에서의 입자 분산 균등성",
+   "problem_link": "피더 출구의 불균등한 초기 분산이 기류의 부유 효율을 구간별로 다르게 만들어 전체 부유 불충분을 악화",
+   "resource_basis": [
+    "기존 공압 이송 시스템",
+    "[조건부: 산업 사양 제약 없음] 피더 특성(로딩 방식, 출구 형상, 초기 분산)이 불균형하면 출구 속도와 분포가 비균등하여 기류 부유 효과가 구간별로 다를 수 있음"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

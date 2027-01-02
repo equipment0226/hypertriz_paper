@@ -1,0 +1,151 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "로터리 부하 변동을 감지해서 습식 클러치 제어로 최종감속기 출력 토크와 속도를 조절",
+   "resource_basis": [
+    "ENV-S1-R3"
+   ]
+  },
+  {
+   "name": "습식 클러치 두 세트",
+   "type": "TOOL",
+   "role": "파워시프트 변속기의 제어 신호를 받아 토크 전달율 조절",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R76",
+    "ENV-S1-R77"
+   ]
+  },
+  {
+   "name": "최종감속기",
+   "type": "TOOL",
+   "role": "변속기 출력 토크를 증폭해서 로터리에 전달",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "토양 저항에 따라 변동하는 토크 요구를 받으며 파워시프트 변속기의 제어 대상",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "로터리 칼",
+   "type": "TOOL",
+   "role": "토양과 접촉해 저항력을 받으면서 부하 변동의 원천 제공",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R79"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 칼과 접촉해 불균등한 저항력을 제공하여 부하 변동 유발",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "ENV-S1-R71"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "로터리 부하 변동을 감지해서 토크 출력을 조절(유용)하지만, 제어 응답 지연(50~150ms)으로 인해 200ms 미만의 부하 변동에는 완전히 대응 불가능(유해)"
+  },
+  {
+   "subject": "로터리 칼",
+   "object": "토양",
+   "effect": "HARMFUL",
+   "note": "토양의 불균등한 저항으로 로터리 토크 요구가 계속 변동하며, 이것이 파워시프트 변속기 제어 부담의 주요 원인"
+  },
+  {
+   "subject": "습식 클러치 두 세트",
+   "object": "최종감속기",
+   "effect": "MIXED",
+   "note": "클러치 제어로 토크 전달이 즉시 가능(유용)하지만, 클러치 작동 중 마찰 에너지 손실로 유압 오일 온도 상승(유해)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리",
+   "action": "로터리 부하 변동을 감지해서 습식 클러치 제어로 토크 출력 안정화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "최종감속기 출력 토크와 속도",
+   "problem_link": "로터리 부하 변동으로 작업 평활성 악화; 제어 응답 지연으로 인한 완전한 보정 불가능",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R92",
+    "ENV-S1-R70"
+   ],
+   "physics_basis": [
+    "[부하변동][명시] ENV-S1-R71/ENV-S1-R92: 로터리 칼과 토양 접촉 저항력은 접촉 면적 × 토양 강도(경도, 습도 함수)로 결정; 토양 특성이나 접촉 깊이 변동 -> 저항력 변동 -> 로터리 토크 요구 즉시 변함",
+    "[습식 클러치 토크전달][필연] ENV-S1-R55/ENV-S1-R49: 습식 클러치 토크 = 마찰계수 × 접촉 면적 × 유압력; 유압 제어 신호로 유압력 변화 -> 클러치 토크 출력 변화 -> 최종감속기 출력 토크 변화",
+    "[유압 제어 지연][추론] ENV-S1-R28/ENV-S1-R91: 제어 신호에서 클러치 실린더 작동까지의 시간 = 제어밸브 개폐 시간 + 유압 배관 압축 지연; 지연 시간 동안 부하 계속 변동 -> 제어와 부하 사이 위상 차(lag) 발생 -> 완전한 토크 보정 불가능"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "습식 클러치 두 세트",
+   "object": "최종감속기",
+   "action": "유압 제어 신호에 따라 토크 전달율 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "토크 전달율",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R49"
+   ],
+   "physics_basis": [
+    "[습식 클러치 토크전달][필연] ENV-S1-R55/ENV-S1-R49: 습식 클러치 토크 = 마찰계수 × 접촉 면적 × 유압력; 유압 제어 신호로 유압력 변화 -> 클러치 토크 출력 변화 -> 최종감속기 출력 토크 변화"
+   ]
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "최종감속기",
+   "object": "로터리",
+   "action": "입력 토크를 증폭해서 로터리에 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "로터리 구동 토크",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F4",
+   "subject": "습식 클러치 두 세트",
+   "object": "최종감속기",
+   "action": "클러치 작동 중 마찰으로 에너지 손실(열 발생)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실 및 유압 오일 온도",
+   "problem_link": "제어 응답 속도와 동력 손실 간의 기술적 모순; 클러치 작동 빈도 증가로 마찰열 누적",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ],
+   "physics_basis": [
+    "[마찰 에너지 손실][필연] ENV-S1-R30/ENV-S1-R31: 습식 클러치의 마찰 에너지 = (마찰계수 × 노말력) × (입출력 회전속도 차) × 슬립 거리; 클러치 작동 빈도 증가 -> 누적 슬립 거리 증가 -> 마찰열 누적으로 유압 오일 온도 상승"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

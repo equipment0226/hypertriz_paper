@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-043", "verdicts": [
+  {"key": "k4099d7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연질 완충재로 접촉압을 낮추는 설명에 필요"},
+  {"key": "k42f10b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "프레임 반복 평균으로 잡음을 줄이는 용도"},
+  {"key": "kd459f6", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "개방입도 교체로 진동 대폭 감소 기대는 무리"},
+  {"key": "k8f0020", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "미세 입도로 입자당 하중 감소, 방향 맞음"},
+  {"key": "k718c77", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "위치 오차를 재어 액추에이터로 보정"},
+  {"key": "k57ea0a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "순환 버퍼 이동평균 판정의 근거"},
+  {"key": "k219ac3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "마찰 향상 설명에 젖음성 조절은 안 쓰임"},
+  {"key": "k8b117d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "순차 교육과 지식·수행 분리가 해법에 없음"},
+  {"key": "k0b82a2", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 수치 그대로이며 가옥 간격 전용은 무리"},
+  {"key": "k679825", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "혼잡 측정 후 경로 추천은 피드백에 해당"},
+  {"key": "k64f738", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법의 평가·차등 지원 설계를 다시 적음"},
+  {"key": "kfb639b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "마찰력 확보가 목적이라 진동 감쇠와 무관"},
+  {"key": "kcf407f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "초발수는 물 부착용이라 공기 천이 조절 못함"},
+  {"key": "k7b05a7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "센서 피드백으로 체결력 편차를 제어"},
+  {"key": "k3c4ad7", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "맵 갱신 주기를 바꾸는 할 일을 적음"},
+  {"key": "k98ef49", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 포장 띠 설계를 이름 붙여 적음"},
+  {"key": "kb3b9db", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "조건부 활성화가 듀티 사이클 절전 그대로"},
+  {"key": "k15323a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "온도차 줄여 팽창 불일치 응력 완화, 방향 맞음"},
+  {"key": "ke73172", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수동 스프링 댐퍼라 피드백 루프가 없음"},
+  {"key": "kde0db7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "침하 감시와 단계적 대응을 그대로 활용"},
+  {"key": "k6e1a01", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "너트 나사가 남아 마모 없음 주장은 틀림"}
+]}

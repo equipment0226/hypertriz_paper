@@ -1,0 +1,90 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "잠금 줄",
+   "type": "TOOL",
+   "role": "가닥·링크 단면이 날의 전단력을 받는다",
+   "resource_basis": [
+    "ENV-S1-R17",
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "줄에 묶이는 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "절단 공구",
+   "type": "SUPERSYSTEM",
+   "role": "줄 단면에 전단력을 가한다",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절단 공구",
+   "object": "잠금 줄",
+   "effect": "HARMFUL",
+   "note": "수 초 절단 가능성"
+  },
+  {
+   "subject": "잠금 줄",
+   "object": "자전거",
+   "effect": "USEFUL",
+   "note": "묶는 주기능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "잠금 줄",
+   "object": "자전거",
+   "action": "묶어 둔다",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "체결 유지",
+   "problem_link": "감아 묶는 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "잠금 줄",
+   "object": "절단 공구",
+   "action": "절단에 버틴다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "절단에 걸리는 시간",
+   "problem_link": "경보 뒤 개입 여유 부족",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-IFR1-F3",
+   "subject": "절단 공구",
+   "object": "잠금 줄",
+   "action": "전단해 끊는다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "줄 단면",
+   "problem_link": "순식간의 절단",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

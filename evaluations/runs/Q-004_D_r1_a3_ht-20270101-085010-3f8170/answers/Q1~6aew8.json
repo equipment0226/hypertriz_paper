@@ -1,0 +1,104 @@
+{
+ "parts": [],
+ "pairs": [
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S2-U2-C1",
+   "shared": "슬립 발생 시 열 관리 강화로 연속 제어 가능성 확대",
+   "relation": "part",
+   "difference": "S2-U2-C1의 냉각 여유 내 포함 가능하여 독립 검토 불필요"
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "closest": "S3-U1-C1",
+   "shared": "센서 응답 속도, ADC 샘플링 주기, 액추에이터 응답 시간 단축",
+   "relation": "part",
+   "difference": "S3-U1-C1의 이중 필터 알고리즘 구현에 필수 하드웨어 기초. S1-U1-C1 단독으로는 필터 없이 부족하나, 함께할 때 필요"
+  },
+  {
+   "child_id": "S3-IFR1-U1-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 토크 감지하여 동력 분배 동적 조절",
+   "relation": "part",
+   "difference": "초기 기동 구간 특화 제어로, S3-U2-C1의 일반 부하 변동 제어에 포함 가능. 구현 복잡도 낮음"
+  },
+  {
+   "child_id": "S3-U3-C1",
+   "closest": "S6-U1-C1",
+   "shared": "변속기 구조 근본 변경으로 동력전달 독립 최적화",
+   "relation": "same",
+   "difference": "S3-U3-C1은 2개 변속기로 물리 분리, S6-U1-C1은 타입 변경(파워시프트→CVT). 구현 방식과 비용 차이 크므로 두 안 모두 검토 가치, 토지 여건(밭 크기·형태)에 따라 선택 가능"
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S2-U2-C1",
+   "shared": "슬립을 통한 토크 연속 제어로 속도 안정성 및 부하 대응",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U2-C1",
+   "closest": "S6-U1-C1",
+   "shared": "변속기 기계식 자동 기어비 조정으로 제어 부하 제거 및 신뢰성 향상",
+   "relation": "same",
+   "difference": "S6-U2-C1은 기존 파워시프트 기어만 토로이드식으로 개조(비용 저), S6-U1-C1은 완전 교체 필요(비용 고). S6-U2-C1이 기술 리스크 낮으나 토로이드 기어 공급 확보 필요"
+  },
+  {
+   "child_id": "S4-U1-C1",
+   "closest": "S3-U1-C1",
+   "shared": "센서 신호 필터링 및 검증으로 제어 신뢰성 및 응답 정확도 향상",
+   "relation": "part",
+   "difference": "다중 센서 신호 일관성 검증은 S3-U1-C1의 필터 설계 단계에 신호 검증 기능으로 포함 가능"
+  },
+  {
+   "child_id": "S2-U3-C1",
+   "closest": "",
+   "shared": "부하 변동으로 인한 엔진 회전수 급변 속도 완화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S2-U2-C1",
+   "shared": "습식 클러치 부분 슬립으로 토크 연속 제어",
+   "relation": "part",
+   "difference": "S2-U2-C1의 구체적 구현 방식. 2세트 중 1세트만 선택 제어는 부분 슬립 제어의 에너지 효율 최적화 방안"
+  },
+  {
+   "child_id": "S2-U4-C1",
+   "closest": "S1-U2-C1",
+   "shared": "센서 신호를 핵심 피드백으로 제어 명령 실시간 생성",
+   "relation": "other",
+   "difference": "토크 센서 vs 엔진 회전수 센서 선택에서 기본 피드백 신호 타입 완전 다름. 응답 경로 단축도 다름 (엔진 회전수는 1경로, GPS+토크는 2경로)"
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "closest": "S3-U1-C1",
+   "shared": "제어 응답 단계 최적화로 빠른 초기 감지와 신뢰성 검증 양립",
+   "relation": "same",
+   "difference": "S7-U1-C1은 시간 기반 2단계(감지 <50ms / 검증 100-300ms), S3-U1-C1은 주파수 기반 2분리(저주파 느린 제어 / 고주파 빠른 제어). 목적 동일하나 구현 원리 다름. 두 안 병합 또는 비교 검토 가치"
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S1-U2-C1",
+   "shared": "부하 변동 패턴 기반 선행 제어 명령으로 응답 지연 단축",
+   "relation": "same",
+   "difference": "S1-U2-C1은 GPS 기반 동적 예측(실시간 계산), S1-U6-C1은 LUT 기반 정적 검색(사전 저장). 구현 복잡도 차이 큼(GPS는 고가, 칼리브레이션 복잡 / LUT는 간단하나 일반 부하 시나리오만 커버). 토지 특성과 부하 패턴 변동성에 따라 선택"
+  },
+  {
+   "child_id": "S3-U4-C1",
+   "closest": "S1-U2-C1",
+   "shared": "제어 액추에이터 응답 속도와 알고리즘 연산 속도 향상",
+   "relation": "other",
+   "difference": "내용이 일반적이고 구체적 구현 방식 부족하여 여러 연구한 해법에 부분적으로 포함 가능하나, 독립적 기술 혁신 제시 부족"
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "closest": "S1-U2-C1",
+   "shared": "토크 센서 신호 피드백으로 변속 제어 명령 생성",
+   "relation": "same",
+   "difference": "센서 설치 위치 차이(입력 단 vs 출력 단). S1-U7-C1은 변속 후 실제 전달 토크 측정으로 제어 검증 가능(일부 피드백 루프), S1-U2-C1은 로터리 부하 토크 직접 감지(선행 피드포워드). 동시 적용으로 시너지 가능"
+  }
+ ],
+ "versions": []
+}

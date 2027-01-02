@@ -1,0 +1,363 @@
+{
+ "doi": "10.1016/j.conbuildmat.2016.08.012",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:54Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.conbuildmat.2016.08.012",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816312752"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-09T10:30:09Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101405314300000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-15T21:20:59Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-08-08T17:51:47Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-29T18:47:30Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:55Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       11
+      ]
+     ],
+     "date-time": "2026-09-11T18:51:16Z",
+     "timestamp": 1789152676830,
+     "version": "build-2803163510"
+    },
+    "reference-count": 24,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2016-10-01T00:00:00Z",
+       "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2016-10-01T00:00:00Z",
+       "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51509078"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51509078"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2016B06014"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2016B06014"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100012226",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100004608",
+      "name": "Natural Science Foundation of Jiangsu Province",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "BK20150820"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "BK20150820"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100004608",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Construction and Building Materials"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.conbuildmat.2016.08.012",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       8,
+       8
+      ]
+     ],
+     "date-time": "2016-08-08T13:51:43Z",
+     "timestamp": 1470664303000
+    },
+    "page": "746-754",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 51,
+    "special_numbering": "C",
+    "title": [
+     "Effect of strain rate on post-peak cyclic behavior of concrete in direct tension"
+    ],
+    "prefix": "10.1016",
+    "volume": "124",
+    "author": [
+     {
+      "given": "Xudong",
+      "family": "Chen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jingwu",
+      "family": "Bu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Lingyu",
+      "family": "Xu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Construction and Building Materials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816312752?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816312752?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2025-10-15T21:21:03Z",
+     "timestamp": 1760563263000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816312752"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "references-count": 24,
+    "alternative-id": [
+     "S0950061816312752"
+    ],
+    "URL": "https://doi.org/10.1016/j.conbuildmat.2016.08.012",
+    "relation": {},
+    "ISSN": [
+     "0950-0618"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-0618",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Effect of strain rate on post-peak cyclic behavior of concrete in direct tension",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Construction and Building Materials",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.conbuildmat.2016.08.012",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

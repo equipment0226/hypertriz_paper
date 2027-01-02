@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-043", "verdicts": [
+  {"key": "kd1c547", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "400~600μm 공극으로는 10~100μm 입자 못 거름"},
+  {"key": "k428220", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "휴지 복원 설명과 무관, 비가역 누적과 상충"},
+  {"key": "k9a063c", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "곡선부 감시 설계를 이름만 붙여 적음"},
+  {"key": "k37de57", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉점 증가로 국부압 감소, 방향 맞음"},
+  {"key": "kc38214", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "센서 피드백으로 체결력 편차를 보정"},
+  {"key": "ke51279", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "새 무늬·돌기는 최소개입에 반함, 인용 규정 과장"},
+  {"key": "k5bd6a7", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "수초 뒤엔 마르텐사이트 미형성, 뜨임 불가"},
+  {"key": "kd8b324", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "누설 추정은 로드 변위 기반, 압력 판독 아님"},
+  {"key": "k968218", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "휠 입도·압력 선정의 바탕인 연삭 작용"},
+  {"key": "k482d22", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "사용자 평가로 학습, 예측 표지 재사용 없음"},
+  {"key": "k803b5f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "다공 표층 교체로 진동 30~40% 감소는 과대 기대"},
+  {"key": "k4c8034", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "포집 기능 유지를 설명하는 여과 원리"},
+  {"key": "k9bbb2b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "μ 0.5에 5~12° 경사면 양초가 안 미끄러짐"},
+  {"key": "kf0dab9", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "마찰·압력 설명에 젖음성은 없어도 됨"},
+  {"key": "k400282", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "필요할 때만 고감도 센서를 켜는 절전"},
+  {"key": "k548d81", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "흡착력 증가는 로봇 관절 토크를 못 줄임"},
+  {"key": "k44d189", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "클램핑력·갭을 하나씩 바꾸는 반복 보정"},
+  {"key": "k19a85f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "팽창 불일치 응력을 위험 원인으로 바르게 씀"},
+  {"key": "ke19556", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "조기 규제 상담은 확립된 관행, 쓰임 맞음"},
+  {"key": "k7a65fb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "다공 완충층 작동에 중력 침강은 안 쓰임"},
+  {"key": "k1f70ff", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "직렬 체크밸브는 감압 역류를 막아 상충"}
+]}

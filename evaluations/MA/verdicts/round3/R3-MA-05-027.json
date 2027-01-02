@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-027", "verdicts": [
+{"key": "kd98aee", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "절연 에폭시층 설계에 쓰이고 원리도 맞음"},
+{"key": "kbcb486", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "FXLMS 적응 제어의 오차 되먹임에 해당"},
+{"key": "k4a964b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "조건부 센서 활성화가 곧 듀티 사이클 절전"},
+{"key": "kb94d01", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "조립에서 세립 방향은 모세관 장벽이 안 생김"},
+{"key": "k36f60b", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 센서 보정 설계에 이름만 붙임"},
+{"key": "k5f5acd", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 고장 감지 설계를 이름 붙여 적음"},
+{"key": "k9d047f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 마찰 슬립·탄성 댐핑, 붕괴 흡수 없음"},
+{"key": "k9fa252", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "유리 강화는 강재 곡관 냉각 설명과 무관"},
+{"key": "kf33a59", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "저장수 수분활성은 조절 안 됨, 수치도 모순"},
+{"key": "kb9d4c7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PID 적응 제어와 dT/dt 감시에 해당"},
+{"key": "k776ddf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "속도 정합 없이 경사판 중력 이송을 씀"},
+{"key": "k128e3c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "사용자 평가를 쓸 뿐 예측 표지 재사용 없음"},
+{"key": "k1b06e0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "메시 위 진동에 의한 흙 분리·통과에 필요"},
+{"key": "k67aa06", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "증발 잠열의 열 흡수를 방향대로 사용"},
+{"key": "k4b45aa", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "원리가 아니라 차폐 시공 방법을 적은 것"},
+{"key": "k05e91a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 의뢰 개수 결정 절차를 그대로 옮김"},
+{"key": "kdafa4e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가이드 안내에 로봇 의도추론·음성명령 없음"},
+{"key": "kfc4db0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 공극 필터의 입자 포집 설명에 필요"},
+{"key": "k55f080", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 박리 저감·벤투리, 확산 감속 없음"},
+{"key": "kdf5b56", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "Re별 경계층 천이 차이 설명의 바탕"},
+{"key": "k8995ef", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "게이트 심사 관행을 착수 판정에 맞게 적용"}
+]}

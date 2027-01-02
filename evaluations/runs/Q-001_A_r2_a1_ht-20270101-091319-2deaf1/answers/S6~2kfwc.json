@@ -1,0 +1,154 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "압축 공기 공급부",
+   "type": "TOOL",
+   "role": "기류를 생성하여 에너지를 전달하는 동력원",
+   "resource_basis": [
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "직관부 배관",
+   "type": "TOOL",
+   "role": "기류가 흐르며 마찰 손실을 유발하는 유동 채널",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "[ENV-S1-R27][유동역학][필연] 직관부 배관의 물리적 길이: 입구에서 완전히 발달한 속도 프로필 형성까지의 필요 수력 직경의 배수(난류 Re>4000 기준 약 0.05Re·D)"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "압축기에서 생성되어 곡관으로 흐르며 입자를 운반하는 유동",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "[ENV-S1-R20][에너지][추론] 기류 속도의 최소 필요값: 석탄 입자(밀도 1200~1500 kg/m³, 크기 0.1~10mm) 침착 방지를 위한 v_min 기준",
+    "ENV-S1-R41",
+    "[ENV-S1-R41][에너지][추론] 출구 압력의 운영 윈도우: 최소 기류 속도 30m/s 유지를 위한 최저 압력과 설계 최대 압력 사이의 조절 범위",
+    "ENV-S1-R42",
+    "[ENV-S1-R42][유량제어][필연] 공기 유량과 출구 압력의 연계 특성: 일정 용량 압축기에서 스로틀·백프레셔 조절 시 유량·압력·속도의 비독립적 관계"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "압축 공기에 의해 운반되는 이송 대상으로 속도 저하 시 침착 위험 노출",
+   "resource_basis": [
+    "ENV-S1-R63"
+   ]
+  },
+  {
+   "name": "속도 분포",
+   "type": "TOOL",
+   "role": "곡관 입구 단면에서의 유동 프로필로 불균일성이 저속 영역 형성 및 입자 침착을 유도",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][필연] 속도 분포의 비균등성을 나타내는 속도 불균일성 지수(ENV-S1-R57): 단면 최대·최소 속도 비로 원심력 강도를 반영"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "SUPERSYSTEM",
+   "role": "기류와 입자가 진입하는 하위 시스템",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "압축 공기 공급부",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "출구 압력과 유량을 통해 기류를 생성하고 에너지 전달"
+  },
+  {
+   "subject": "직관부 배관",
+   "object": "기류",
+   "effect": "HARMFUL",
+   "note": "마찰 손실로 인한 기류 속도 저하 (Darcy-Weisbach: ΔP = f·(L/D)·(ρ·v²/2))"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "필요한 입자 이송 기능과 불균일 속도 분포로 인한 침착 위험이 함께 발생"
+  },
+  {
+   "subject": "기류",
+   "object": "속도 분포",
+   "effect": "NEUTRAL",
+   "note": "기류가 속도 분포 자체를 형성"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "압축 공기 공급부",
+   "object": "기류",
+   "action": "출구 압력·유량 조절을 통해 에너지 전달하여 기류 생성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "곡관 입구 기류의 절대 속도",
+   "problem_link": "곡관 입구에서의 유동 조건 형성을 위한 필수 주기능",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R41",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": [
+    "[유동역학][필연] 기류 에너지 보존으로 출구 압력·공기 유량·기류 속도 연계: 같은 일량에 대해 세 변수를 독립적으로 조절 불가능"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "직관부 배관",
+   "object": "기류",
+   "action": "마찰 손실로 인한 속도 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 입구 도달 기류의 절대 속도",
+   "problem_link": "마찰 손실로 인한 기류 속도 저하 및 입자 침착 위험 증가",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[마찰손실][필연] Darcy-Weisbach 방정식 ΔP_friction = f·(L/D)·(ρ·v²/2): 직관부 길이 L↑ → 손실 항 증가 → 속도 저하"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관 입구로 입자 운반",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "곡관 입구 단면의 속도 균일성과 입자 운반력",
+   "problem_link": "곡관 입구 불균일 속도 분포로 인한 저속 영역 형성 및 입자 침착 방지 필요",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[입자거동][추론] 기류 속도 변화 시 입자의 항력-중력 평형; 침착 없는 부유 조건 v ≥ v_min"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S6-TR1",
+   "target_component": "직관부 배관",
+   "function_id": "S6-F2",
+   "rule": "D",
+   "reason": "곡관 초기 구간이 유동 발달 구간을 제공하여 유동이 완전히 발달한 속도 프로필을 형성할 수 있다면, 직관부 배관을 제거해도 마찰 손실 기능을 제거하면서 기류가 곡관에 직접 진입하여 곡관 내 유동 발달을 수행할 수 있다.",
+   "replacement_component": "곡관",
+   "uses_resources": [
+    "ENV-S1-R27"
+   ]
+  }
+ ]
+}

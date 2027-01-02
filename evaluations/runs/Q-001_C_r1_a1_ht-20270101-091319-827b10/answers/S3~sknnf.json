@@ -1,0 +1,129 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류의 방향을 전환하고 원심 가속도를 부여",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "석탄 입자를 운반하며 원심 가속도에 의해 속도 분포 불균형 발생",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되는 이송 대상",
+   "resource_basis": [
+    "석탄 입자"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "곡관의 경계면, 기류와 입자 충돌 대상",
+   "resource_basis": [
+    "관벽"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "HARMFUL",
+   "note": "곡관의 곡률에 의한 원심력이 기류에 속도 분포 불균형(외측 고속, 내측 저속)을 유발"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 석탄 입자를 곡관 내에서 운반하고 이송 처리량 유지"
+  },
+  {
+   "subject": "기류",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고속 기류가 관벽과 충돌하여 침식 에너지 증가"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "외측 고속 흐름의 입자가 관벽과 충돌하여 침식 가속"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "이송 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "운반 속도, 처리량",
+   "problem_link": "곡관을 지나는 동안 이송 처리량을 유지",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "곡관",
+   "object": "기류",
+   "action": "방향 전환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "흐름 방향",
+   "problem_link": "이송 기능의 보조",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "기류",
+   "object": "관벽",
+   "action": "외측 고속 흐름에 의한 충돌",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식율",
+   "problem_link": "외측 고속 기류와 입자가 관벽에 충돌하여 침식 가속됨",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[원심 가속도][필연] ENV-S1-R10/ENV-S1-R18/ENV-S1-R24: 곡률 반지름 R=0.2m, 속도 V=30m/s에서 a_c=V²/R≈4500 m/s²; 외측 유선은 내측보다 30% 이상 긴 경로를 유지하여 외측 속도가 내측보다 1.5배 이상 높음"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "석탄 입자",
+   "object": "관벽",
+   "action": "고속 흐름의 입자 충돌",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식율",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

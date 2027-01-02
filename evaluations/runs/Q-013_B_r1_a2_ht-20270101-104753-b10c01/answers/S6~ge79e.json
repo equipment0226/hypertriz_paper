@@ -1,0 +1,150 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "도난 시도 신호 감지",
+   "resource_basis": [
+    "ENV-S1-R67"
+   ]
+  },
+  {
+   "name": "MCU",
+   "type": "TOOL",
+   "role": "센서 신호 수신 및 인터럽트 우선순위로 로컬 경보와 서버 전송 경로 분리 관리",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "[ENV-S1-R82][신호처리][추론] 마이크로컨트롤러의 비동기 처리 능력: 센서 인터럽트 기반 로컬 경보(동기, 높은 우선순위, 수십ms)와 GPS/통신 태스크(비동기, 낮은 우선순위)를 MCU 스케줄러로 독립 관리 가능"
+   ]
+  },
+  {
+   "name": "신호 처리 알고리즘",
+   "type": "TOOL",
+   "role": "센서 신호를 2초 이내에 판정하는 로직 구현",
+   "resource_basis": [
+    "ENV-S1-R96",
+    "[ENV-S1-R96][신호처리][필연] 신호 처리 알고리즘: 센서 신호 입수부터 경보 판정까지 수십ms 내 완료 가능(2초 내 충분한 여유)"
+   ]
+  },
+  {
+   "name": "로컬 경보",
+   "type": "TOOL",
+   "role": "GPIO 신호로 스피커/진동을 제어하여 2초 이내 즉시 경보 발생, 무선 통신 상태와 무관하게 작동",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][신호처리][필연] 스피커 또는 부저: MCU GPIO 신호로 직접 제어되므로 무선 통신 상태와 무관하게 작동"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "GPS 좌표와 타임스탐프를 비동기로 수집 후 서버로 전송",
+   "resource_basis": [
+    "ENV-S1-R66",
+    "[ENV-S1-R66][통신][조건부] 무선 통신 모듈: 로컬 경보와 서버 전송을 비동기화하면 로컬 경보는 통신 모듈 활성화 없이 GPIO 제어만으로 작동 가능"
+   ]
+  },
+  {
+   "name": "서버 백엔드",
+   "type": "SUPERSYSTEM",
+   "role": "GPS 좌표 및 타임스탐프 저장, 네트워크 두절 시 기기의 로컬 메모리에 경보 이벤트 저장 기능 제공",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][통신][조건부] 클라우드 서버 및 데이터 저장: 네트워크 두절 시 기기의 로컬 메모리에 경보 이벤트 저장 후 복구 시 재전송으로 누락 방지"
+   ]
+  },
+  {
+   "name": "모바일 앱",
+   "type": "SUPERSYSTEM",
+   "role": "사용자에게 실시간 알림 전달 및 자전거 위치 확인 기능 제공",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "탐퍼 센서",
+   "object": "MCU",
+   "effect": "USEFUL",
+   "note": "도난 신호 감지 및 즉시 전달로 경보 발생 기능 시작"
+  },
+  {
+   "subject": "MCU",
+   "object": "로컬 경보",
+   "effect": "USEFUL",
+   "note": "GPIO 신호 제어로 스피커/진동 즉시 작동, 네트워크 지연과 무관"
+  },
+  {
+   "subject": "MCU",
+   "object": "무선 통신 모듈",
+   "effect": "MIXED",
+   "note": "GPS 좌표 수집 및 전송 필요하지만 네트워크 지연 불가피, 로컬 경보와 비동기 처리로 분리"
+  },
+  {
+   "subject": "로컬 경보",
+   "object": "무선 통신 모듈",
+   "effect": "NEUTRAL",
+   "note": "두 경로는 MCU 스케줄러의 우선순위 체계로 독립적으로 관리되어 서로 영향 없음"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "MCU",
+   "object": "로컬 경보",
+   "action": "센서 신호를 판정 알고리즘으로 처리 후 GPIO 신호로 스피커/진동 즉시 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경보 발생 지연 시간 (수십ms)",
+   "problem_link": "도난 감지 후 2초 이내에 반드시 로컬 경보 발생",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "ENV-S1-R96",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[신호처리][필연] 로컬 경보 판정 로직의 소요시간은 MCU 클록 속도와 알고리즘 복잡도에 종속되며 수십ms으로 완료 가능"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "MCU",
+   "object": "무선 통신 모듈",
+   "action": "GPS 좌표와 타임스탐프를 비동기 백그라운드 태스크로 수집 후 서버 전송 명령 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "서버로의 알림 전달 및 위치 정보 도착 지연",
+   "problem_link": "도난 감지 후 동시에 서버로 GPS 좌표 및 타임스탐프 전송해야 함 (네트워크 지연으로 2초 내 완료 불가)",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "ENV-S1-R66"
+   ],
+   "physics_basis": [
+    "[통신][조건부] GPS 모듈 상시 활성화는 배터리 소비 증가로 30일 수명 제약과 충돌하므로 주기적 백그라운드 갱신 또는 도난 감지 시에만 즉시 수집 방식 필요"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "무선 통신 모듈",
+   "object": "서버 백엔드",
+   "action": "GPS 좌표와 타임스탐프를 서버로 전송",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "서버 알림 수신 및 앱에서의 위치 정보 제공 지연",
+   "problem_link": "네트워크 지연이나 신호 두절 상황에서도 알림 누락 방지하고 서버와 앱에서 실시간 알림 제공",
+   "resource_basis": [
+    "ENV-S1-R66",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[네트워크][조건부] 네트워크 두절 시 앱 알림은 지연되지만, 기기 로컬 경보(스피커/진동)는 MCU GPIO만으로 작동. 복구 후 타임스탐프 기반 재전송으로 앱에 누락된 알림 전달 가능"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

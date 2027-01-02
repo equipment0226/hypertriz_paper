@@ -1,0 +1,291 @@
+{
+ "doi": "10.1016/j.fuel.2013.05.074",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:38Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.fuel.2013.05.074",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0016236113004869"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-15T12:26:53Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20150317132507000"
+     },
+     "ttl": 86400,
+     "timestamp": "2015-03-23T10:21:13Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-03-23T10:21:13Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:38Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2026-10-24T20:13:08Z",
+     "timestamp": 1792872788924,
+     "version": "4.5.0"
+    },
+    "reference-count": 19,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2013,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2013-11-01T00:00:00Z",
+       "timestamp": 1383264000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Fuel"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.fuel.2013.05.074",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       6,
+       7
+      ]
+     ],
+     "date-time": "2013-06-07T03:00:55Z",
+     "timestamp": 1370574055000
+    },
+    "page": "77-85",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 101,
+    "special_numbering": "C",
+    "title": [
+     "Coke graphitization and degradation across the tuyere regions in a blast furnace"
+    ],
+    "prefix": "10.1016",
+    "volume": "113",
+    "author": [
+     {
+      "given": "Sushil",
+      "family": "Gupta",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "ZhuoZhu",
+      "family": "Ye",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Riku",
+      "family": "Kanniala",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Olavi",
+      "family": "Kerkkonen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Veena",
+      "family": "Sahajwalla",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Fuel"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0016236113004869?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0016236113004869?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2018-10-15T08:26:53Z",
+     "timestamp": 1539592013000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0016236113004869"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "references-count": 19,
+    "alternative-id": [
+     "S0016236113004869"
+    ],
+    "URL": "https://doi.org/10.1016/j.fuel.2013.05.074",
+    "relation": {},
+    "ISSN": [
+     "0016-2361"
+    ],
+    "issn-type": [
+     {
+      "value": "0016-2361",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Coke graphitization and degradation across the tuyere regions in a blast furnace",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Fuel",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.fuel.2013.05.074",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2013 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U9",
+ "generalized_function": "국부 고온 영역의 열을 동적으로 완충하고 인접 영역으로 확산",
+ "cases": [
+  {
+   "leading_area": "반도체 냉각",
+   "title": "CPU 히트싱크 알루미늄 핀 구조",
+   "transferred_feature": "고열전도율 판(구리 200 W/m·K)으로 국부 열을 수평 확산",
+   "adaptation_note": "유연한 열전도 판(1-2mm)으로 벽에 동적 부착; 열전도율 3-5 W/m·K 이상 선택",
+   "source": ""
+  },
+  {
+   "leading_area": "전기차 배터리",
+   "title": "리튬 셀 간 열 스프레더",
+   "transferred_feature": "얇은 금속판(1-3mm)으로 핫스팟 열을 주변으로 분산",
+   "adaptation_note": "판 설치 면적을 벽 표면의 20-30%로 제한; 설치 후 교반 토크 변화 5% 이내 제한",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(국부 고온 완충으로 온도 구배 3-4°C 수준 완화, 에너지 절감 미미)",
+ "obstacle": "판의 열전도율 부족 또는 위치 오류로 열 완충 효과 약할 우려"
+}

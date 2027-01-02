@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-023", "verdicts": [
+  {"key": "k85caea", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 비교기로 깨우는 구조가 같고 성립"},
+  {"key": "kae4e83", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "습도 보상 증량은 같으나 액상 플럭스엔 안 맞음"},
+  {"key": "kd1b3ce", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "오버센터 래치 원리를 안 쓰고 자석·버튼식"},
+  {"key": "k72068b", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "압력 피드백은 같으나 조절 방향·대상이 어긋남"},
+  {"key": "ka4f35b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "간섭 채널 측정·회피가 같음, 스마트홈 분야"},
+  {"key": "k89e81d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "분기 균등화는 같으나 공압에선 길이 영향 미미"},
+  {"key": "k21bc40", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "등급 분류는 같으나 기판 불량은 대기로 악화 안 됨"},
+  {"key": "kc69f8f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초음파 감지와 PID 위치 제어가 그대로 쓰임"},
+  {"key": "k7ae4cb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 모니터링 고용·도착 분산이 같음, 유산관광"},
+  {"key": "k3c747c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "로프 경계·식생 복원이 같고 현장 적용 가능"},
+  {"key": "kee88a2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "조사·센서로 용량 기준 갱신, 같은 유산 분야"},
+  {"key": "k0eb535", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "방풍림 풍식 저감이 해법에 쓰이고 황토 조건 일치"},
+  {"key": "k4ff153", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필수·선택 처리 분리가 같고 성립함"},
+  {"key": "kedd1b9", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "사례는 순차 제어, 해법은 고정된 공간 분리"},
+  {"key": "ka92345", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "가격·정원 통제를 안 쓰고 목적만 비슷"},
+  {"key": "k036edb", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "제전 작용은 같으나 미세분말은 다른 부착력 지배"},
+  {"key": "kb2d5e8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "함침 윤활은 같으나 간헐 수동 조립은 조건 다름"},
+  {"key": "k0c0798", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "풍화 선택성은 같으나 유산 성벽 침식 방치 부적합"},
+  {"key": "k756537", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저전력 상시 감시와 촉발 고속 샘플링이 동일"},
+  {"key": "k15ebc1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초음파 검사 후 조건 피드백 동일, 용접 공정"},
+  {"key": "k27e375", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "정한 기준과 사전 검토가 같음, 역사지구 보존"}
+]}

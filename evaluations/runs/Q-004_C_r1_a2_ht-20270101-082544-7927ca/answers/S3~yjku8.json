@@ -1,0 +1,175 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "300마력의 동력 원 제공",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "분배받은 동력으로 경운 작업 수행",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "주행 시스템",
+   "type": "PRODUCT",
+   "role": "분배받은 동력으로 주행 유지",
+   "resource_basis": [
+    "[암묵적]"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "엔진의 동력을 로터리·주행 시스템에 분배 및 제어",
+   "resource_basis": [
+    "[암묵적]"
+   ]
+  },
+  {
+   "name": "부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 경운 작업의 외부 부하 변화 요인",
+   "resource_basis": [
+    "[암묵적]"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진",
+   "object": "로터리",
+   "effect": "USEFUL",
+   "note": "엔진이 로터리에 동력을 전달하여 경운 작업 수행 가능"
+  },
+  {
+   "subject": "엔진",
+   "object": "주행 시스템",
+   "effect": "USEFUL",
+   "note": "엔진이 주행 시스템에 남은 동력을 전달하여 주행 유지"
+  },
+  {
+   "subject": "로터리",
+   "object": "주행 시스템",
+   "effect": "HARMFUL",
+   "note": "로터리의 부하 변동으로 인한 필요 동력 변화가 주행 동력 부족 초래"
+  },
+  {
+   "subject": "부하 변동",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "경운 작업 중 부하 변동(±25%)이 로터리의 필요 동력 변화 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "파워시프트 변속기",
+   "object": "엔진의 동력",
+   "action": "300마력을 로터리와 주행 시스템에 분배",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "동력 분배 비율 (로터리 70-80%, 주행 20-30%)",
+   "problem_link": "동력 분배 구조에 의한 주행 동력 제약",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[동력][필연] ENV-S1-R10/ENV-S1-R12: 동력 분배에서 P_total = P_rotary + P_drive이고, P_rotary ≈ 70-80% × P_total, P_drive ≈ 20-30% × P_total을 만족한다"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "로터리",
+   "object": "쟁기",
+   "action": "분배받은 70-80%의 동력으로 경운 작업 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "경운 깊이 및 속도",
+   "problem_link": "로터리의 주기능 수행",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "주행 시스템",
+   "object": "트랙터",
+   "action": "분배받은 20-30%의 동력으로 주행 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "주행 속도",
+   "problem_link": "로터리 부하 변동으로 인한 주행 동력 부족 가능성",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[동력][조건부] ENV-S1-R10/ENV-S1-R12: 로터리 소비 동력 비율이 70-80%로 일정하면, 주행 동력 비율은 20-30%로 일정하고, 절대값은 300마력에 비례한다"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "부하 변동",
+   "object": "로터리",
+   "action": "경운 작업의 부하를 ±25% 변화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 필요 동력",
+   "problem_link": "부하 변동으로 인한 동력 수요 변화",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "[동력][조건부] ENV-S1-R12: 로터리 소비 동력 70-80%는 평균값이고, 부하 변동에 따라 최대/최소 소비 동력은 이 범위를 벗어날 수 있다"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F5",
+   "subject": "로터리",
+   "object": "주행 시스템",
+   "action": "부하 변동 시 필요 동력 증가로 주행 동력 감소 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "주행 동력 및 주행 속도",
+   "problem_link": "로터리 부하 변동이 주행 속도 안정성에 미치는 부정적 영향",
+   "resource_basis": [
+    "ENV-S1-R12",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[동력전달][조건부] ENV-S1-R18/ENV-S1-R12/ENV-S1-R10: 로터리 부하가 ±25% 변동하면, 로터리 회전수 일정 조건에서 필요 동력도 변동한다"
+   ]
+  },
+  {
+   "function_id": "S3-F6",
+   "subject": "주행 시스템",
+   "object": "부하 변동",
+   "action": "로터리 부하 변동에도 불구하고 주행 속도를 안정적으로 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "주행 속도 변동률",
+   "problem_link": "로터리 부하 변동으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R12",
+    "[동력전달][조건부] ENV-S1-R18/ENV-S1-R12/ENV-S1-R10: 로터리 동력 변동으로 인한 주행 동력 변동이 주행 속도 변동을 초래"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

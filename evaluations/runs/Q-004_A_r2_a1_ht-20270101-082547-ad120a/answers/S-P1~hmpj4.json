@@ -1,0 +1,627 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기를 통한 트랙터 동력전달계",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력급 트랙터 엔진",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "트랙터 엔진",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "로터리",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "쟁기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "동력 전달축",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "습식 클러치 두 세트",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "변속 제어 시스템",
+   "resource_type": "시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "유압 시스템",
+   "resource_type": "시스템",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: 파워시프트 변속기의 필수 구성 요소"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "엔진 출력 특성",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "엔진 제어 시스템",
+   "resource_type": "시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터리 구동 기구",
+   "resource_type": "기구",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터리 부하 특성",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "밭의 토양 특성과 경운 깊이에 따라 변동"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "쟁기 구동 기구",
+   "resource_type": "기구",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "쟁기 저항력",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "밭의 토양 특성과 작업 깊이에 따라 변동"
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R11",
+   "depth": 2,
+   "name": "클러치 디스크",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R11",
+   "depth": 2,
+   "name": "클러치 냉각유",
+   "resource_type": "유체",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "부하 센서 및 신호",
+   "resource_type": "신호",
+   "basis": "conditional",
+   "condition": "부하 기반 변속 제어 시 필요; 간접 토크 추정으로 대체 가능"
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "변속 제어 알고리즘",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "선제적 부하 감지 기능",
+   "resource_type": "기능",
+   "basis": "conditional",
+   "condition": "선진형 제어 시스템의 경우"
+  },
+  {
+   "resource_id": "R25",
+   "parent_id": "R13",
+   "depth": 2,
+   "name": "유압 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R26",
+   "parent_id": "R13",
+   "depth": 2,
+   "name": "고압 유압 부품",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: 파워시프트 변속기 동작 원리상 필수"
+  },
+  {
+   "resource_id": "R27",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "토크 특성곡선",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R28",
+   "parent_id": "R14",
+   "depth": 2,
+   "name": "최대 파워 및 RPM 특성",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R29",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "엔진 부하 제어 신호",
+   "resource_type": "신호",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R30",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "RPM 제어",
+   "resource_type": "제어",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R31",
+   "parent_id": "R16",
+   "depth": 2,
+   "name": "로터리 깊이 제어",
+   "resource_type": "제어",
+   "basis": "conditional",
+   "condition": "자동 깊이 제어 장치가 있는 경우"
+  },
+  {
+   "resource_id": "R32",
+   "parent_id": "R16",
+   "depth": 2,
+   "name": "로터리 회전 속도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R33",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "토양 저항력 변동",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": "작업 환경 특성"
+  },
+  {
+   "resource_id": "R34",
+   "parent_id": "R17",
+   "depth": 2,
+   "name": "로터리 동력 소비량",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "전체 동력의 70~80% 소비"
+  },
+  {
+   "resource_id": "R35",
+   "parent_id": "R18",
+   "depth": 2,
+   "name": "쟁기 깊이 제어",
+   "resource_type": "제어",
+   "basis": "conditional",
+   "condition": "자동 깊이 제어 장치가 있는 경우"
+  },
+  {
+   "resource_id": "R36",
+   "parent_id": "R18",
+   "depth": 2,
+   "name": "쟁기 작업 속도",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R37",
+   "parent_id": "R19",
+   "depth": 2,
+   "name": "쟁기 토양 저항력",
+   "resource_type": "특성",
+   "basis": "inferred",
+   "condition": "작업 환경 특성"
+  },
+  {
+   "resource_id": "R38",
+   "parent_id": "R19",
+   "depth": 2,
+   "name": "작업 속도 변동",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "부하 변동으로 인해 발생"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "파워시프트 변속기를 통한 트랙터 동력전달계",
+   "key_problem": "파워시프트 변속기의 습식 클러치 빈번한 결합·분리로 인한 동력 손실 및 신뢰성 저하",
+   "ifr": "파워시프트 변속기를 통한 동력전달계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 쟁기의 부하가 변하는 동안 트랙터의 작업 속도를 유지하면서 습식 클러치 빈번한 결합·분리로 인한 신뢰성 저하를 스스로 없앤다. 그때 클러치는 필요한 순간에만 부드럽게 결합되고, 동력 손실은 최소화된다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "트랙터 엔진과 파워시프트 변속기",
+     "key_problem": "로터리와 쟁기 부하 변동으로 인한 엔진 부하 급변화가 변속 요구를 자주 발생시킬 가능성",
+     "ifr": "트랙터 엔진이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 쟁기의 부하가 변하는 동안 변속기의 토크 요구를 충족하면서 부하 급변화로 인한 변속 요구를 스스로 줄인다. 그때 엔진의 토크 출력은 변속 요구를 최소화하는 방향으로 특성이 유지된다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R6",
+      "R7",
+      "R14",
+      "R27",
+      "R28",
+      "R29",
+      "R30",
+      "R33",
+      "R34",
+      "R37",
+      "R38"
+     ],
+     "operative_zone": "엔진 출력 특성과 변속기 입력 인터페이스",
+     "operative_time": {
+      "before": "부하 변동 전 안정 상태",
+      "during": "로터리나 쟁기가 새로운 토양 저항을 만나는 순간~변속 완료 전",
+      "after": "변속이 안정화된 후"
+     },
+     "co_workers": [
+      "디젤 엔진 토크 특성 설계자",
+      "농업용 동력전달 시스템 제어 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "파워시프트 변속기",
+     "key_problem": "파워시프트 변속기의 습식 클러치 빈번한 결합·분리로 인한 동력 손실 및 신뢰성 저하",
+     "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동이 일어나는 동안 트랙터의 작업 속도를 유지하면서 습식 클러치 빈번한 결합·분리로 인한 동력 손실과 신뢰성 저하를 스스로 없앤다. 그때 클러치는 필요한 순간에만 부드럽게 결합되고, 각 변속은 동력 손실 없이 이루어진다.",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R6",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26"
+     ],
+     "operative_zone": "습식 클러치 디스크와 변속 제어 시스템",
+     "operative_time": {
+      "before": "부하 변동 감지 전",
+      "during": "부하 변동으로 변속이 일어나는 동안",
+      "after": "변속이 안정화된 후"
+     },
+     "co_workers": [
+      "파워시프트 변속기 설계 엔지니어",
+      "습식 클러치 동작 특성 연구자",
+      "변속 제어 알고리즘 개발자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "습식 클러치 디스크와 냉각유 시스템",
+     "key_problem": "클러치 결합·분리 빈도가 높아 열 누적과 마찰 특성 저하 가능성",
+     "ifr": "습식 클러치 냉각유가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 클러치가 반복 동작하는 동안 동력 전달 기능을 유지하면서 빈번한 결합·분리로 인한 열 누적을 스스로 제거한다. 그때 냉각유는 매번 충분히 냉각되고, 클러치 마찰 계수는 일정하게 유지된다.",
+     "resource_ids": [
+      "R11",
+      "R20",
+      "R21"
+     ],
+     "operative_zone": "클러치 디스크 표면과 냉각유가 순환하는 영역",
+     "operative_time": {
+      "before": "클러치 동작 전 냉각유 온도 안정",
+      "during": "클러치가 반복적으로 결합·분리되는 동안",
+      "after": "클러치 온도가 안정화된 후"
+     },
+     "co_workers": [
+      "습식 클러치 열 관리 전문가",
+      "냉각유 유동 특성 연구자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "로터리 부하 변동과 변속 제어 알고리즘",
+     "key_problem": "로터리가 70~80% 동력을 소비하고 부하가 자주 변하므로 변속 명령이 자주 발생할 가능성",
+     "ifr": "변속 제어 알고리즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 부하 변동하는 동안 트랙터의 주행 속도를 유지하면서 부하 변동으로 인한 변속 명령 빈도를 스스로 줄인다. 그때 로터리는 일정한 깊이와 속도로 작동하고, 변속기는 필요한 순간에만 변속한다.",
+     "resource_ids": [
+      "R4",
+      "R16",
+      "R17",
+      "R33",
+      "R34",
+      "R12",
+      "R23",
+      "R24"
+     ],
+     "operative_zone": "로터리 부하 감지와 변속 제어 알고리즘 실행 구간",
+     "operative_time": {
+      "before": "로터리가 새로운 토양 깊이/특성을 만나기 전",
+      "during": "로터리 부하가 변동하는 동안",
+      "after": "로터리가 안정된 깊이에서 작동하는 후"
+     },
+     "co_workers": [
+      "로터리 토양 저항력 특성 연구자",
+      "변속 제어 알고리즘 개발자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "쟁기 부하 변동과 작업 속도 유지",
+     "key_problem": "쟁기 부하 변동으로 인한 작업 속도 불균일이 변속을 유발할 가능성",
+     "ifr": "쟁기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 토양 저항력이 변하는 동안 작업 속도를 유지하면서 부하 변동으로 인한 변속 요구를 스스로 줄인다. 그때 쟁기의 작업 속도는 일정하게 유지되고, 속도 변동은 최소화된다.",
+     "resource_ids": [
+      "R5",
+      "R18",
+      "R19",
+      "R37",
+      "R38"
+     ],
+     "operative_zone": "쟁기 저항력 감지 및 작업 속도 제어 구간",
+     "operative_time": {
+      "before": "쟁기가 새로운 토양 구간을 만나기 전",
+      "during": "쟁기 저항력이 변하는 동안",
+      "after": "쟁기 저항이 안정화된 후"
+     },
+     "co_workers": [
+      "쟁기 토양 저항력 특성 연구자",
+      "작업 속도 제어 시스템 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리 부하 제어 경계",
+   "key_problem": "로터리 70~80% 동력 소비와 부하 변동이 메인 변속기의 부하 요동을 주요하게 일으킬 가능성",
+   "ifr": "로터리 독립 구동 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 작동하는 동안 메인 변속기의 주행 기능을 독립적으로 유지하면서 로터리 부하 변동이 메인 변속기에 미치는 영향을 스스로 격리한다. 그때 로터리는 독립적으로 제어되고, 메인 변속기는 로터리 부하 변동에 덜 영향을 받는다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "엔진의 동력 분배",
+     "key_problem": "엔진이 제공해야 할 동력이 로터리(70~80%)와 주행(20~30%)으로 나뉘면서 변속 요구가 복잡해질 가능성",
+     "ifr": "엔진의 동력 분배 제어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 주행이 동시에 일어나는 동안 각각의 동력 요구를 충족하면서 로터리 부하 변동이 주행 속도에 미치는 영향을 스스로 줄인다. 그때 엔진의 동력은 로터리와 주행에 적절히 분배되고, 각 기능은 독립적으로 유지된다.",
+     "resource_ids": [
+      "R3",
+      "R14",
+      "R27",
+      "R28",
+      "R29",
+      "R30",
+      "R6",
+      "R8",
+      "R16",
+      "R32",
+      "R34"
+     ],
+     "operative_zone": "엔진 출력점에서 로터리 PTO와 메인 변속기 입력 분배점",
+     "operative_time": {
+      "before": "로터리 작동을 시작하기 전",
+      "during": "로터리와 주행이 동시에 일어나는 동안",
+      "after": "작업이 완료되고 동력 분배가 변경된 후"
+     },
+     "co_workers": [
+      "엔진 PTO 설계 엔지니어",
+      "동력 분배 제어 시스템 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리와 로터리 구동 시스템",
+     "key_problem": "로터리 부하 변동이 메인 변속기의 입력 토크를 급변화시킬 가능성",
+     "ifr": "로터리 독립 구동 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 작동하는 동안 주행 속도를 유지하면서 로터리 부하 변동이 주행에 미치는 간섭을 스스로 격리한다. 그때 로터리 부하가 변해도 주행 토크 요구는 일정하게 유지된다.",
+     "resource_ids": [
+      "R4",
+      "R16",
+      "R17",
+      "R31",
+      "R32",
+      "R33",
+      "R34"
+     ],
+     "operative_zone": "로터리 PTO 입력과 로터리 부하 특성 영역",
+     "operative_time": {
+      "before": "로터리가 새로운 토양을 만나기 전",
+      "during": "로터리 깊이/저항이 변하는 동안",
+      "after": "로터리가 안정된 상태로 돌아간 후"
+     },
+     "co_workers": [
+      "로터리 독립 PTO 설계 엔지니어",
+      "로터리 깊이 자동 제어 시스템 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "부하 감지 및 선제적 변속 제어 경계",
+   "key_problem": "부하 변동을 미리 감지하지 못해 반응형 변속만 가능하고 클러치 빈번 동작이 불가피할 가능성",
+   "ifr": "부하 감지 및 선제적 변속 제어 알고리즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동이 일어나는 동안 작업 속도를 유지하면서 반응형 변속으로 인한 클러치 빈번 동작을 스스로 줄인다. 그때 변속 제어는 선제적으로 작동하고, 클러치 동작은 최소한으로 줄어든다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "부하 감지 및 변속 제어 알고리즘",
+     "key_problem": "부하 변동을 미리 감지하고 선제적으로 변속하지 못해 클러치 동작 빈도가 높을 가능성",
+     "ifr": "부하 감지 및 선제적 변속 제어 알고리즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동이 시작되는 동안 작업 속도를 유지하면서 반응형 변속으로 인한 클러치 빈도를 스스로 줄인다. 그때 변속 제어는 부하 변동을 미리 감지하고 선제적으로 변속하며, 클러치는 부드럽게 결합된다.",
+     "resource_ids": [
+      "R12",
+      "R22",
+      "R23",
+      "R24"
+     ],
+     "operative_zone": "부하 센서/토크 추정기와 변속 제어 알고리즘 실행 영역",
+     "operative_time": {
+      "before": "부하 변동이 시작되기 직전 예측 가능한 구간",
+      "during": "부하 변동이 일어나는 동안",
+      "after": "변속이 완료되고 새로운 상태가 안정화된 후"
+     },
+     "co_workers": [
+      "로터리 및 쟁기 부하 특성 예측 모델링 전문가",
+      "변속 제어 알고리즘 개발자",
+      "토크 센서 및 추정 기술 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "동력 분배 및 로터리 속도 제어 경계",
+   "key_problem": "로터리와 주행을 위한 동력이 동일한 변속기를 통해 전달되면서 부하 특성 간섭이 클 가능성",
+   "ifr": "로터리 PTO와 메인 변속기의 동력 분배 제어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 주행이 동시에 일어나는 동안 각각의 작업 속도를 독립적으로 유지하면서 로터리 부하 변동이 주행 속도에 미치는 영향을 스스로 격리한다. 그때 로터리와 주행은 각각의 부하 변동에 독립적으로 대응하고, 전체 시스템의 평활성이 향상된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리 PTO와 메인 변속기의 동력 분배",
+     "key_problem": "로터리 부하가 변해도 주행 속도는 영향을 덜 받도록 동력 분배 제어 필요",
+     "ifr": "로터리 PTO와 메인 변속기의 독립 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 주행이 동시에 일어나는 동안 각각의 작업 속도를 유지하면서 부하 특성 간섭을 스스로 격리한다. 그때 로터리 부하 변동이 있어도 메인 변속기의 입력 토크는 일정하게 유지되고, 주행 속도 변동은 최소화된다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R6",
+      "R7",
+      "R14",
+      "R27",
+      "R28",
+      "R8",
+      "R16",
+      "R32",
+      "R34",
+      "R4",
+      "R17",
+      "R33"
+     ],
+     "operative_zone": "엔진 동력 출력점에서 로터리 PTO와 메인 변속기 입력 분배점",
+     "operative_time": {
+      "before": "로터리 작동을 시작하기 전",
+      "during": "로터리와 주행이 동시에 일어나는 동안",
+      "after": "작업이 완료되고 동력 분배가 변경된 후"
+     },
+     "co_workers": [
+      "로터리 및 쟁기 동시 작업 특성 연구자",
+      "엔진 PTO 및 변속기 통합 설계 엔지니어"
+     ]
+    }
+   ]
+  }
+ ]
+}

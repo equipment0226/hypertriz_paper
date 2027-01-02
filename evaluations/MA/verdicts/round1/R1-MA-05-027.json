@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-027", "verdicts": [
+  {"key": "k2ad42a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지붕 하중 분산에 망 흐름 정리는 쓰이지 않음"},
+  {"key": "k7f0a31", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조립 BOM 추적은 성곽 환경 감시와 무관"},
+  {"key": "k42ad18", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이동평균 단계의 잡음 저감을 설명함"},
+  {"key": "kb3101d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "염 첨가의 미셀 성장이 거품 거동에 영향"},
+  {"key": "kbe1c20", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "마찰각 조건을 경사 가이드 흐름에 적용"},
+  {"key": "k4883af", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "복원 스프링의 중립 복귀를 설명함"},
+  {"key": "kc100c4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "SHM이 측정과 등급 판정 방식의 핵심"},
+  {"key": "k581936", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "용접 열은 역제곱 관계가 아니며 제목도 모순"},
+  {"key": "kf595ec", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "꼬임 쌍선이 작동 방식에 직접 쓰임"},
+  {"key": "k2f6d98", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단면 2차 모멘트 보존이 절삭 순서의 근거"},
+  {"key": "k1c0ff8", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기록 설계 할 일이며 수익 배분 설명에 불필요"},
+  {"key": "k212e4d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "외경 변화율 보정에 쓰이는 차분 추정"},
+  {"key": "k9d7b54", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "건식 분말·화학 흡착에 젖음성 효과를 과대 기대"},
+  {"key": "kd7018f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 정책 설계에 이름을 붙인 것"},
+  {"key": "k9b24f2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "복원력에 맞서는 기계 구동은 해법에 없음"},
+  {"key": "k7acbbb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "경도 차등 패드의 압력 분포를 설명함"},
+  {"key": "kc331ae", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "신호 조절 회로 설명에 연선은 부수적 배선"},
+  {"key": "ked8e2f", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "피로 균열은 해법 설명에 쓰이지 않음"},
+  {"key": "k082a0b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "DGPS 차등보정은 기준열 동기와 다른 원리"},
+  {"key": "k1b5320", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "면적 확대로 마찰 증가를 기대한 점이 어긋남"},
+  {"key": "kc7b0e2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 저감에 따른 누유 감소를 바르게 씀"}
+]}

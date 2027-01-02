@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-009", "verdicts": [
+  {"key": "k2bcff1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "부분안전계수는 일반 설계법, 해법이 적용"},
+  {"key": "k0711b5", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수중 응집 원리, 수분 유지 기작과 무관"},
+  {"key": "k51c415", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 모니터링 할 일을 이름 붙인 것"},
+  {"key": "k8c0b9f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "위임 효과인데 해법에 권한 위임이 없음"},
+  {"key": "kf3e4af", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "통신 동기는 압력 선행 명령 설명에 불필요"},
+  {"key": "kb2a7a0", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "오류 정정 공시와 방향은 맞으나 핵심 아님"},
+  {"key": "k6a99d4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "천연섬유 임시 차폐는 확립 공법, 해법에 포함"},
+  {"key": "kcc2471", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "1~10Pa 음압으로는 입자 부양 불가"},
+  {"key": "k609e11", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "3차원 경계층에 2차원 역전달을 잘못 적용"},
+  {"key": "k1a6f2d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 대전 저감, 전기장 집진은 안 씀"},
+  {"key": "k6d5532", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법 설계 서술 자체, 국소 가열 방향은 맞음"},
+  {"key": "kec21b0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 접촉의 압력 분산, 해법 작동에 해당"},
+  {"key": "kd17cd9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "평균에 의한 잡음 감소, 이동평균에 맞음"},
+  {"key": "k773c76", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 서술, 160~180도로는 솔더 용융 불가"},
+  {"key": "k45a752", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 측량 할 일을 그대로 적은 것"},
+  {"key": "k56255a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표면장력 저하로 모세관력 약화, 방향 맞음"},
+  {"key": "k4c0937", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "차분으로 변화율 추정, 해법이 그대로 사용"},
+  {"key": "k5235f1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "다현장 감사 관행, 허가 기준 설명에 불필요"},
+  {"key": "kb24776", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "브랜드 비난 반응 연구, 대상이 다름"},
+  {"key": "k4deb99", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기본 예약 배정과 알림이 해법에 없음"},
+  {"key": "kfa0cdd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "모듈 표준화의 비용 절감 원리, 방향 맞음"}
+]}

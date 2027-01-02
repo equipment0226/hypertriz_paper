@@ -1,0 +1,248 @@
+{
+ "doi": "10.1088/0022-3727/36/13/201",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:26Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1088/0022-3727/36/13/201",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://iopscience.iop.org/article/10.1088/0022-3727/36/13/201"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-04-11T07:16:56Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20040109041304"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-03-07T12:56:59Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1088",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-04-11T07:16:56Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:59:27Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T16:41:08Z",
+     "timestamp": 1798735268942,
+     "version": "4.11.3"
+    },
+    "reference-count": 148,
+    "publisher": "IOP Publishing",
+    "issue": "13",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "J. Phys. D: Appl. Phys."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2003,
+       7,
+       7
+      ]
+     ]
+    },
+    "DOI": "10.1088/0022-3727/36/13/201",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2004,
+       1,
+       8
+      ]
+     ],
+     "date-time": "2004-01-08T23:15:02Z",
+     "timestamp": 1073603702000
+    },
+    "page": "R167-R181",
+    "source": "Crossref",
+    "is-referenced-by-count": 5645,
+    "title": [
+     "Applications of magnetic nanoparticles in biomedicine"
+    ],
+    "prefix": "10.1088",
+    "volume": "36",
+    "author": [
+     {
+      "given": "Q A",
+      "family": "Pankhurst",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J",
+      "family": "Connolly",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S K",
+      "family": "Jones",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J",
+      "family": "Dobson",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "266",
+    "published-online": {
+     "date-parts": [
+      [
+       2003,
+       6,
+       19
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Physics D: Applied Physics"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://stacks.iop.org/0022-3727/36/i=13/a=201/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       11
+      ]
+     ],
+     "date-time": "2024-01-11T16:49:55Z",
+     "timestamp": 1704991795000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://iopscience.iop.org/article/10.1088/0022-3727/36/13/201"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2003,
+       6,
+       19
+      ]
+     ]
+    },
+    "references-count": 148,
+    "journal-issue": {
+     "issue": "13",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        7,
+        7
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0022-3727(03)40035-1"
+    ],
+    "URL": "https://doi.org/10.1088/0022-3727/36/13/201",
+    "relation": {},
+    "ISSN": [
+     "0022-3727",
+     "1361-6463"
+    ],
+    "issn-type": [
+     {
+      "value": "0022-3727",
+      "type": "print"
+     },
+     {
+      "value": "1361-6463",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       6,
+       19
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

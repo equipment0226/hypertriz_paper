@@ -1,0 +1,160 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "연마 프로세스",
+   "type": "TOOL",
+   "role": "연마 휠과 롤 표면의 접촉을 통해 오염물 제거와 거칠기 개선을 수행하는 작업",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "회전 운동으로 롤 표면의 오염물을 제거하고 거칠기를 조정",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 작업의 직접 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "달라붙은 오염물",
+   "type": "PRODUCT",
+   "role": "연마 휠에 의해 제거되어야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "작업자의 기술",
+   "type": "TOOL",
+   "role": "접촉 압력과 휠 속도, 접촉 각도 제어로 제거율과 표면 품질을 결정",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "자동 연마 설비",
+   "type": "TOOL",
+   "role": "[조건부] 접촉 압력과 휠 속도를 자동으로 제어하여 일정한 연마 파라미터 유지(현재 부재)",
+   "resource_basis": [
+    "[거칠기 기준][명시] ENV-S1-R39: 목표 거칠기 Ra ≤ 0.6 μm은 초기 거칠기(Ra 0.73-1.23 μm)보다 낮으므로, 최종 단계에서 섬세한 압력과 속도 제어가 필수적"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "적절한 접촉 압력으로 오염물 제거 및 거칠기 개선, 과도한 압력으로 표면 손상 및 거칠기 편차 초래"
+  },
+  {
+   "subject": "작업자의 기술",
+   "object": "연마 프로세스",
+   "effect": "USEFUL",
+   "note": "작업자의 기술이 접촉 압력과 속도를 제어하여 제거율과 표면 품질을 결정"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "effect": "USEFUL",
+   "note": "연마 휠의 회전 및 접촉으로 오염물이 롤 표면에서 제거됨"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "연마 휠",
+   "object": "달라붙은 오염물",
+   "action": "오염물 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거 완전성",
+   "problem_link": "롤당 연마 시간 초과로 월 처리량 부족 - 오염물 제거 불완전 또는 시간 과다",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[연마 기전][필연] ENV-S1-R41/ENV-S1-R39/ENV-S1-R40: 연마 제거율은 R=f(P, v) 형태이며, 접촉 압력 P와 휠 속도 v가 증가하면 제거율이 증가한다. P↑→제거율↑→연마 시간↓"
+   ]
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "거칠기 개선 및 표면 정밀도 달성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra)",
+   "problem_link": "롤당 연마 시간 초과로 월 처리량 부족 - 거칠기 기준 미달 또는 시간 부족",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마 기전][필연] ENV-S1-R41/ENV-S1-R39: P↑→제거율↑→연마 시간↓, 하지만 P↑→표면 손상(스크래칭, 버닝)↑→거칠기 편차 또는 불합격"
+   ]
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "작업자의 기술",
+   "object": "연마 프로세스",
+   "action": "접촉 압력 및 속도 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제거율 일관성 및 거칠기 편차",
+   "problem_link": "수작업으로 인한 일정한 파라미터 유지 불가 - 거칠기 편차 발생",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[거칠기 편차][필연] ENV-S1-R41/ENV-S1-R39/ENV-S1-R44: 수작업 연마에서 작업자가 일정한 접촉 압력을 유지하지 못하면, 접촉 부위와 비접촉 부위의 연마 깊이 차이로 거칠기 편차가 발생한다. 불균일 압력→불균일 깊이→Ra 편차↑"
+   ]
+  },
+  {
+   "function_id": "S13-F4",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "불균일 거칠기 및 표면 손상 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기 편차 및 표면 손상율",
+   "problem_link": "과도한 접촉 압력으로 표면 손상 및 거칠기 기준 미달 초래",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[연마 기전][필연] ENV-S1-R41/ENV-S1-R39/ENV-S1-R40: P↑→표면 손상(스크래칭, 버닝)↑→거칠기 편차 또는 불합격. 100Cr6 강의 HRC 60-65 경도에서 과도한 압력은 버닝 위험↑"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S13-TR1",
+   "target_component": "작업자의 기술",
+   "function_id": "S13-F3",
+   "rule": "D",
+   "reason": "자동 연마 설비가 일정한 접촉 압력과 휠 속도를 자동으로 제어할 수 있다면, 수작업 기술을 제거해도 거칠기 편차 제어 기능을 유지할 수 있으며, 동시에 롤당 연마 시간을 120분 이내로 단축하고 월 처리량을 증대할 수 있다.",
+   "replacement_component": "자동 연마 설비",
+   "uses_resources": [
+    "[물질 특성][명시] ENV-S1-R39: 100Cr6 강의 경도는 HRC 60-65이므로, 효과적 연마를 위해서는 자동 설비의 압력과 속도 제어가 필수적이다(현재 수작업 제어)"
+   ]
+  }
+ ]
+}

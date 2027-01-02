@@ -1,0 +1,272 @@
+{
+ "parts": [
+  {
+   "child_id": "S5-U2-C1",
+   "has": [
+    "소레노이드 비례 제어 밸브가 ECU 신호로 클러치 유압을 1-3ms로 제어한다",
+    "ECU가 부하 센서 신호로 5ms 주기 LQR 피드백 제어를 수행한다",
+    "부하 센서가 파워시프트 변속기의 부하 변동을 5ms 이내로 감지한다",
+    "밸브 포지션 피드백 센서가 폐루프 제어를 확보한다",
+    "주파수 필터와 부하 급변 감지 점진적 제어 전환을 수행한다",
+    "냉각 시스템이 소레노이드 코일을 80°C 이하로 유지한다"
+   ]
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "has": [
+    "RPM 센서가 10ms 샘플 간격으로 부하 변동을 감지한다",
+    "제어 프로그램이 RPM 강하 속도로 Before/During/After 3단계를 판정한다",
+    "3단계 기울기(0.5/5/2 bar/10ms)를 동적으로 선택하여 슬로프 제어를 수행한다",
+    "하이스테리시스(±3rpm/ms)와 2차 미분 제한이 단계 전환 불안정을 방지한다",
+    "피드백 루프가 목표 RPM 오차(±3%)를 기준으로 기울기를 강화한다",
+    "포화 제한(100bar)과 피크 필터가 유압 과도를 방지한다"
+   ]
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "has": [
+    "냉각 펌프(20~30 L/min, 2~3 MPa)가 윤활유를 흡입·가압한다",
+    "라디에이터(30~50 kW)가 열을 외부로 소산한다",
+    "배관·필터·저수소·냉각 라인 입구 필터가 안정적 순환을 유지한다",
+    "DC 모터(1.4~2 kW)가 PWM 신호로 냉각 펌프 유량을 제어한다",
+    "RTD 또는 NTC 온도 센서가 슬립 구간 유로에서 온도를 모니터링한다",
+    "PI 제어 로직(비례 1.0, 적분 0.1~0.5)이 온도를 50°C로 유지한다"
+   ]
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "has": [
+    "카본 메탈릭 마찬가질 판(3-3.5mm, μ=0.14-0.16)이 기존 판(4mm, μ=0.10-0.12)보다 30% 높은 토크를 전달한다",
+    "판 수를 4~6장에서 8~10장으로 증가·드럼 외경을 ±5% 확대하여 토크 1.3배 증대한다",
+    "스프링 강성을 1200 N/m에서 1400~1500 N/m으로 재설계하여 응답 시간 ±5~10ms를 유지한다",
+    "냉각기 용량을 15 kW에서 20~25 kW로, 펌프를 30 L/min에서 45 L/min으로 증대한다",
+    "윤활유를 점도 7~12 cSt(40°C), 산화 안정성 개선제 포함으로 최적화한다",
+    "마모 검사 주기를 1000시간에서 500시간으로 단축·판 두께 3.0mm 기준 유지한다"
+   ]
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "has": [
+    "토크 센서(±300 Nm)가 로터리 구동축에 부착되어 부하 변동을 감지한다",
+    "PLC(S7-1200 또는 CompactLogix)가 50ms 주기로 칼만 필터·동적 이득 계산·깊이 명령을 수행한다",
+    "유압 실린더 2개(스트로크 30cm, 최대 210 bar)가 기준 깊이 ±1.5cm 범위를 제어한다",
+    "유압 비례 제어 밸브(50 L/min, 210 bar)가 PLC 신호로 액추에이터 유량을 조절한다",
+    "변화율 제한(|Δd_cmd| ≤ 0.15cm → 최대 3cm/sec)이 급격한 깊이 변화를 방지한다",
+    "상태 정합이 모드 전환 시 불연속을 제거하여 안정적 제어를 확보한다"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S5-U3-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 급증을 감지하여 제어 신호를 선제적으로 생성",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S9-IFR1-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호로 피드백 제어 및 선제 제어 수행",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S9-IFR1-U2-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호의 필터링을 통한 노이즈 제거",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호로 제어 프로그램이 부하 변동을 미리 감지하여 제어 신호 타이밍 조절",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "closest": "S1-U2-C1",
+   "shared": "유압 시스템의 온도·점도 특성을 제어하여 제어 응답 및 토크 전달 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 토크 변동을 완화하여 구동축 부하 급변 완화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 급증 시 슬립 에너지 손실 감소로 동력 손실 최소화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-IFR1-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호의 시간 특성 분석을 통한 예측 제어 수행",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-IFR1-U1-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 깊이를 토양 저항에 따라 자동 조절하여 부하 변동 완화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U2-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 급증 시 클러치 액추에이터에 빠른 유압 공급으로 제어 응답성 향상",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 변동 환경에서 클러치 토크 제어 특성 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "closest": "S5-U2-C1",
+   "shared": "소레노이드 비례 제어 밸브를 사용한 동적 토크 제어",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U4-C1",
+   "closest": "S5-U2-C1",
+   "shared": "센서 신호 기반 피드백 제어로 동력 손실 최소화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U3-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 토크 부하 변동 완화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S9-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "목표: 부하 급증 환경에서 동력 손실 최소화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-IFR1-U2-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 깊이 제어의 펄스 주기를 부하 변동 주기와 정합하여 제어 효율 향상",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U8-C1",
+   "closest": "S5-U2-C1",
+   "shared": "센서 신호 피드백을 통한 변속 제어",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U9-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호의 미분값을 계산하여 부하 변동 속도 기반 선제 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U3-C1",
+   "closest": "S5-U2-C1",
+   "shared": "제어 응답성을 부하에 따라 동적으로 조절",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "유압 시스템의 부위별 점도를 차등 제어하여 특성 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호로 피드백 제어 수행",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U10-C1",
+   "closest": "S5-U2-C1",
+   "shared": "ECU 제어 프로그램에 의한 작업 조건별 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U5-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 급증 시 엔진과 클러치 제어를 동시에 수행",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U3-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 신호 시스템을 부하 변동 레벨에 따라 동적으로 활성화/비활성화",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-IFR1-U4-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 레벨 분류를 통한 제어 민감도 조정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U4-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 깊이를 여러 구간으로 나누어 토양 변동 대응",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U5-C1",
+   "closest": "S3-U2-C1",
+   "shared": "로터리 토크 부하 변동 완화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "closest": "S5-U3-C1",
+   "shared": "부하 센서 신호로 엔진 스로틀을 선제적으로 조정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "closest": "S5-U2-C1",
+   "shared": "부하 센서 기반 선제적 유압 제어",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S1-U7-C1",
+   "shared": "냉각 시스템을 강화하여 윤활유 온도 제어 및 슬립 열 소산",
+   "relation": "part",
+   "difference": ""
+  }
+ ],
+ "versions": []
+}

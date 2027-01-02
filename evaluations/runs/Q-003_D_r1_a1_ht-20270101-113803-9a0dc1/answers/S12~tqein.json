@@ -1,0 +1,158 @@
+{
+ "scope_id": "S12",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "접촉과 마찰으로 롤 표면의 오염물 제거",
+   "resource_basis": [
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "오염물이 제거되고 거칠기 기준이 유지되어야 하는 대상",
+   "resource_basis": [
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "연마 휠의 접촉 압력과 이동 속도 제어",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "모터",
+   "type": "TOOL",
+   "role": "연마 휠의 회전 속도 제공",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "환기·분진 제거 설비",
+   "type": "SUPERSYSTEM",
+   "role": "연마 중 발생한 부스러기의 제거 및 롤 표면 거칠기 편차 억제",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "연마 휠이 오염물을 제거하는 유용한 작용을 하나 동시에 접촉 압력과 발열로 인해 표면 경화층 손상과 거칠기 악화를 일으킬 수 있음"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "작업자가 연마 휠의 접촉 압력과 이동을 제어하여 오염물 제거를 수행"
+  },
+  {
+   "subject": "모터",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "모터가 연마 휠의 회전을 제공하여 제거 효율을 결정"
+  },
+  {
+   "subject": "환기·분진 제거 설비",
+   "object": "롤 표면",
+   "effect": "USEFUL",
+   "note": "환기 설비가 연마 중 발생한 부스러기를 제거하여 거칠기 편차 억제에 기여"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉과 마찰로 달라붙은 금속 입자와 미세 부스러기 제거",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "오염물 제거량 및 제거 속도",
+   "problem_link": "현재 연마 방식으로 오염물 완전 제거에 시간 소요",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R39",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[연마 공정][추론] 접촉 압력-제거 효율: 같은 휠 상태에서 접촉 압력 P↑ → 연마량 ∝ P·v·t ↑ → 오염물 제거 속도↑·필요 시간↓; 동시에 P↑ → 접촉면 발열↑ → 표면 경화층 손상·거칠기 악화 위험↑"
+   ]
+  },
+  {
+   "function_id": "S12-F2",
+   "subject": "작업자",
+   "object": "연마 휠",
+   "action": "수작업으로 연마 휠의 접촉 압력 제어 및 롤 표면 이동",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "접촉 압력 일관성",
+   "problem_link": "부분별 접촉 압력 변동으로 거칠기 편차 야기",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F3",
+   "subject": "모터",
+   "object": "연마 휠",
+   "action": "고정된 회전 속도 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "연마 휠 선속도",
+   "problem_link": "고정 속도 설정으로 제거 효율과 거칠기 기준 불일치",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R46: 연마 부스러기 제거 필요] [연마 공정][추론] 연마 휠 속도-제거 효율: 모터 회전 속도 n↑ → 휠 선속도 v ∝ n ↑ → 제거 효율↑; 동시에 v↑ → 접촉면 발열↑ → 표면 변형·경화층 손상 가능"
+   ]
+  },
+  {
+   "function_id": "S12-F4",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉 압력과 발열로 표면 경화층 손상 및 거칠기 악화 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "거칠기 (Ra 악화)",
+   "problem_link": "높은 접촉 압력으로 표면 손상 및 Ra 기준 초과",
+   "resource_basis": [
+    "ENV-S1-R27",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F5",
+   "subject": "환기·분진 제거 설비",
+   "object": "롤 표면",
+   "action": "환기와 분진 제거로 롤 표면 부착 부스러기 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "연마 부스러기 롤 표면 부착량",
+   "problem_link": "환기 효율 향상으로 거칠기 편차 억제",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-037", "verdicts": [
+  {"key": "k67445c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "센서는 흐름 제어 대상 아님, ACK 방향도 반대"},
+  {"key": "k8b77fe", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "유도형 센서는 비금속 양초를 감지 못함"},
+  {"key": "k391566", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발판으로 하중을 분산해 압력 저감, 방향 맞음"},
+  {"key": "k731c6f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "규제 사전 협의 관행, 병렬 착수 근거로 맞음"},
+  {"key": "k60efca", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "상태 머신 설계에 신호 재구성은 안 쓰임"},
+  {"key": "k8abb89", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "목재 건조 일정을 야외 토벽 계절 조절에 오용"},
+  {"key": "k882777", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "병렬 분기는 지름 차로 압력이 차등되지 않음"},
+  {"key": "k72ed34", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수분 유지로 발아 유도, 원리와 일치"},
+  {"key": "k433452", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 완충재의 충격 완화 설명에 해당"},
+  {"key": "k0a23c8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "보수력 증대로 건조 지연, 방향 맞음"},
+  {"key": "k2117ba", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "클러치 압 상승은 엔진 부하를 더 키움"},
+  {"key": "k549329", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "경사판 모듈은 반경비 속도 전달과 무관"},
+  {"key": "ke3e17b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "타이머 단계 압박이라 오차 되먹임 미사용"},
+  {"key": "k6da2df", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PTO 속도 PID와 미분 선제 판단에 쓰임"},
+  {"key": "k7d7d16", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로컬 셀 DB 캐시의 재사용·갱신과 일치"},
+  {"key": "k75e607", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "온도 측정 후 가열·속도 보정, 방향 맞음"},
+  {"key": "k7a6768", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계 서술, 각도 고정은 모멘트를 못 줄임"},
+  {"key": "k6d5dcd", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "급경사 중력 슈트는 가속, 간격 균등화 못함"},
+  {"key": "k1e4335", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "해법 할 일 서술, 수하물 1mm 갭은 사실 아님"},
+  {"key": "k87ee75", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계면활성제의 습윤·분산 보조로 맞게 씀"},
+  {"key": "k354a3d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "설계 서술, 뻣뻣한 외층 선압축은 틀림"}
+]}

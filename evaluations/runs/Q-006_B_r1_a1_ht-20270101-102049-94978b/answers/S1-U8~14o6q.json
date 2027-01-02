@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U8",
+ "generalized_function": "히터 출력의 저주파 펄스 변조(PWM)로 벽 온도에 주기적 진동을 유도하여 액체 국부 고온 영역 이동",
+ "cases": [
+  {
+   "leading_area": "파워 일렉트로닉스",
+   "title": "고출력 MOSFET 저주파 펄스 냉각(MOSFET Pulsed Cooling)",
+   "transferred_feature": "고출력 MOSFET은 스위칭 손실로 급격한 열 발생(초 단위 수백 W) → 저주파 PWM(1~10 Hz)로 방열판 온도 주기적 제어, 첨두 온도 20~30% 저감",
+   "adaptation_note": "히터 출력을 0.5 Hz (2초 주기) PWM으로 변조, 펄스 폭 80% 설정. 벽 온도에 ±2°C 주기 진동 유도로 액체의 국부 고온 영역 이동 방지. 2초 주기는 반응 시상수 20~30초보다 단주기 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "반도체 제조",
+   "title": "웨이퍼 급속 열처리 챔버 펄스 가열(Rapid Thermal Annealing)",
+   "transferred_feature": "웨이퍼 RTA는 급속 승온/냉각 필요(100°C/s 이상) → 펄스 히터(pulse-on/off)로 온도 프로필 정밀 제어, 웨이퍼 열응력 30~40% 저감",
+   "adaptation_note": "히터 PWM 주파수를 저주파(0.5 Hz)로 유지하되, 펄스 폭 및 시점을 동적 조절하여 액체 국부 과열 방지. 반응 발열 피크(5~10분) 타이밍 예측으로 PWM 주기 동기화 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "온도 표준편차 3.9°C → 1.5°C 이상 저감 기대(벽 온도 주기 진동으로 액체 국부 고온 누적 방지)",
+ "obstacle": "반응 발열 피크(5~10분)와 PWM 2초 주기의 동기화 및 과열 증폭 가능성 예측"
+}

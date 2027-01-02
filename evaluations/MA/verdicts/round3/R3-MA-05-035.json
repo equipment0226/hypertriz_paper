@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-035", "verdicts": [
+  {"key": "kc5bf6d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "TiN 피닝을 기전에 씀. 같은 강재 야금 분야"},
+  {"key": "k1bc398", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천연섬유 임시 덮개의 가역 보호가 동일"},
+  {"key": "k4611dd", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필수·선택 처리 분리 동일. 같은 IoT 분야"},
+  {"key": "k26870f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저부착 라이닝으로 분체 고착 억제가 동일"},
+  {"key": "k7d764f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "집수·침강·저수 동일. 같은 황토 취락 급수"},
+  {"key": "k6e205c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "pH 감응 방출과 효소 보호는 다른 작용"},
+  {"key": "k55d8e2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단열·역류방지 밸브의 응축 방지를 씀"},
+  {"key": "kdb662d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "셀룰러·관성 센서의 칼만 융합이 동일"},
+  {"key": "k897aa3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간대별 급수 분할이 동일. 급수관리 분야"},
+  {"key": "k9386ae", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "홈 표면 주파수 선택은 같으나 kHz 조건 상이"},
+  {"key": "k06a31d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경로 차별화 분산 동일. 문화관람 인접 분야"},
+  {"key": "k1e9272", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡률반경 확대로 와류·침식 저감이 동일"},
+  {"key": "kb6ff29", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "플럭스 산화물로 조직 제어. 같은 용접 분야"},
+  {"key": "k0e44a2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공통 압력원 분기 경로 균등화가 동일"},
+  {"key": "k05020a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "캐비테이션 붕괴와 공기 완충은 다른 작용"},
+  {"key": "kcbb184", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 모니터링·도착 분산 동일. 유산관광"},
+  {"key": "ke9461c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "선형화는 같으나 순환 필수 조건과 어긋남"},
+  {"key": "k6cc6b1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "외관 고정·외부 상업공간 분리가 동일"},
+  {"key": "kbd5798", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기준 명시·표본검사·등급 판로가 동일"},
+  {"key": "kbb81e7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "제작자와 판매 담당의 역할 분리가 동일"}
+]}

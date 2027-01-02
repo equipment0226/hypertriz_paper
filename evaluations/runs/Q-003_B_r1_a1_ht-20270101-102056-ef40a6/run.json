@@ -1,0 +1,151 @@
+{
+ "question": "Q-003",
+ "condition": "B",
+ "repeat": 1,
+ "attempt": 1,
+ "run_id": "ht-20270101-102056-ef40a6",
+ "depth_profile": "standard",
+ "question_text": "알루미늄 스트립 생산 라인의 교정 롤(100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm, 무게 약 25–157 kg)은 스트립과 직접 접촉하면서 금속 입자와 미세 부스러기가 표면에 달라붙어 주기적으로 연마해야 합니다. 현재는 5년 이상 경력의 작업자가 앉은 자세에서 100메시 휠을 단 휴대용 앵글 그라인더로 수작업 연마하고 육안으로 종료 시점을 판단합니다. 이 방식은 롤 1개당 약 120분이 걸려 월 약 55개밖에 처리하지 못합니다. 연마 후 표면 거칠기도 Ra 0.73–1.23 μm로 작업장 합격 기준(Ra ≤ 0.6 μm)을 넘고, 롤 길이 방향과 롤 간 편차도 큽니다. 달라붙은 오염물의 확실한 제거, 롤 표면 품질 기준 충족과 균일성 확보, 롤당 처리 시간 단축과 월 처리량 증대를 모두 달성해야 합니다. 이를 위한 해결 방안을 제시해 주세요.",
+ "constraints_text": "표면 거칠기 합격 기준(Ra ≤ 0.6 μm) 미달\n롤 표면의 과도한 재료 제거 또는 표면 손상",
+ "started_at": "2027-01-01T10:21:02.650Z",
+ "ended_at": "2027-01-01T10:39:06.727Z",
+ "completion": {
+  "server_completion_response": false,
+  "closing_line": null,
+  "orders_not_settled": {
+   "S1-TC1~1yim7": "not_answered",
+   "S12-TC1~218zq": "not_answered",
+   "S14-TC1~20s3j": "not_answered",
+   "S15-TC1~cdrxd": "not_answered",
+   "S15-TC2~ggqjh": "not_answered",
+   "S19-TC1~q7lcm": "not_answered",
+   "S4-TC1~tg3oo": "not_answered",
+   "S4-TC2~2apw7": "not_answered",
+   "S4-TC3~161td": "not_answered",
+   "S6-TC1~1aq77": "not_answered",
+   "S6-TC2~sjgmh": "not_answered",
+   "S7-TC1~2rqns": "not_answered",
+   "S8-TC1~10idg": "not_answered"
+  },
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": false,
+  "why_not": [
+   "no completion response from the server",
+   "13 orders not settled"
+  ]
+ },
+ "looks_complete": false,
+ "models": {
+  "expected": "claude-haiku-4-5-20251001",
+  "all_messages_by_model": {
+   "claude-haiku-4-5-20251001": 9,
+   "claude-sonnet-5-6": 17
+  },
+  "only_expected_model": false,
+  "rule_by_role": "violation"
+ },
+ "lead": {
+  "messages_by_model": {
+   "claude-haiku-4-5-20251001": 9
+  },
+  "output_tokens": 5287,
+  "tools": {
+   "Read": 1,
+   "ToolSearch": 1,
+   "mcp__hypertriz__triz_solve": 1,
+   "Agent": 1,
+   "Bash": 2
+  },
+  "memory_index_chars": 861
+ },
+ "helper_count": 1,
+ "spawn_rounds": [
+  {
+   "round": 1,
+   "time": "2027-01-01T10:21:09.400Z",
+   "helpers": 1
+  }
+ ],
+ "helpers": [
+  {
+   "name": "sub-1",
+   "agent_type": "triz-replay-q003-b",
+   "role": "replay",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T10:21:09.427Z",
+   "ended_at": "2027-01-01T10:26:27.384Z",
+   "messages_by_model": {
+    "claude-sonnet-5-6": 17
+   },
+   "output_tokens": 55749,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 15
+   },
+   "answers_accepted": 15,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 15,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 861
+  }
+ ],
+ "memory_index": {
+  "helpers_with": 1,
+  "helpers_without": 0,
+  "chars_min": 861,
+  "chars_max": 861
+ },
+ "tools_total": {
+  "Read": 1,
+  "ToolSearch": 1,
+  "mcp__hypertriz__triz_solve": 1,
+  "Agent": 1,
+  "Bash": 2,
+  "mcp__hypertriz__triz_next": 1,
+  "mcp__hypertriz__triz_submit": 15
+ },
+ "output_tokens_total": 61036,
+ "orders": {
+  "issued": 28,
+  "answered_at_least_once": 15,
+  "accepted": 15,
+  "returned_at_least_once": 0,
+  "failed": 0,
+  "open": 13
+ },
+ "submissions": {
+  "submit_calls": 15,
+  "answers": 15,
+  "by_outcome": {
+   "accepted": 15
+  },
+  "confirmed_by": {
+   "reply": 15
+  },
+  "by_parse": {
+   "strict": 14,
+   "raw_decode": 0,
+   "repaired": 1,
+   "failed": 0
+  }
+ },
+ "other_runs": {},
+ "anomalies": {
+  "answers_not_cleanly_parsed": [],
+  "accepted_answers_without_usable_text": [],
+  "accepted_answers_with_two_possible_texts": [],
+  "unconfirmed_answers": [],
+  "submissions_with_count_mismatch": [],
+  "orders_returned_twice_or_more": {},
+  "orders_failed": [],
+  "orders_without_stage_name": [],
+  "finished_helpers_with_zero_accepted_answers": [],
+  "unreadable_transcript_lines": 0
+ },
+ "notes": [],
+ "folder": "Q-003_B_r1_a1_ht-20270101-102056-ef40a6",
+ "redactions": {}
+}

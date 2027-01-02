@@ -1,0 +1,161 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "교반 프로펠러",
+   "type": "TOOL",
+   "role": "300 rpm 회전으로 혼합물에 유동을 생성하고 벽-중앙 온도 구배 완화를 위한 흐름 강도를 제공",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "혼합물",
+   "type": "PRODUCT",
+   "role": "교반에 의해 유동이 생성되고 벽-중앙 온도 구배가 완화되는 대상",
+   "resource_basis": [
+    "ENV-S1-R22"
+   ]
+  },
+  {
+   "name": "교반 축",
+   "type": "TOOL",
+   "role": "교반 프로펠러를 회전시켜 구동 에너지 전달",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "SUPERSYSTEM",
+   "role": "외부 히터로부터 열을 받아 경계층을 통해 혼합물에 열 전달",
+   "resource_basis": [
+    "[열전달][필연] 불균일한 벽면 열입력과 유동 강도의 차이가 함께 작용할 때 벽 근처와 중앙의 온도 구배가 유지된다"
+   ]
+  },
+  {
+   "name": "외부 히터",
+   "type": "SUPERSYSTEM",
+   "role": "반응기 벽을 통해 혼합물에 열을 공급하는 에너지원",
+   "resource_basis": []
+  },
+  {
+   "name": "수용매의 열용량",
+   "type": "TOOL",
+   "role": "혼합물의 열 흡수·방출 특성과 열 확산도를 결정",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "effect": "MIXED",
+   "note": "필요한 유동 생성(벽-중앙 온도 구배 완화 지원)과 함께 프로펠러 근처에서 국부 과도한 전단 속도 및 중앙부에서 약한 유동이 함께 발생하여 열 균일화가 불완전"
+  },
+  {
+   "subject": "반응기 벽",
+   "object": "혼합물",
+   "effect": "MIXED",
+   "note": "벽에서 공급되는 열과 유동의 불균일성이 함께 작용하여 벽 근처(뜨거운 부분)와 중앙(차가운 부분) 사이의 온도 구배가 유지되고 완화 속도가 300 rpm에서 부족"
+  },
+  {
+   "subject": "혼합물",
+   "object": "혼합물",
+   "effect": "HARMFUL",
+   "note": "혼합물의 높은 점도(ENV-S1-R22)가 유동 저항을 증가시켜 300 rpm에서 생성되는 실제 유동 강도를 감소시키고 열 균일화를 지연"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "action": "회전으로 유동 생성 및 혼합",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "혼합물의 유동 강도 및 혼합 시간",
+   "problem_link": "벽-중앙 온도 구배 완화를 위한 필수 유동 유지",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[유동 혼합][조건부] ENV-S1-R13/ENV-S1-R22: 교반 프로펠러가 만드는 전단 속도는 회전 속도와 프로펠러 반경에 비례한다. 혼합물의 점도가 높을수록 같은 회전 속도에서 유동 저항이 커지고 실제 유동 강도는 낮아진다"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "action": "국부 과도한 전단 속도 생성 및 중앙부 약한 유동 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "혼합물 내 유동의 공간적 불균일성",
+   "problem_link": "교반 강도의 불균일 분포가 열 균일화 부족으로 귀결",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[유동 혼합][조건부] ENV-S1-R13/ENV-S1-R14: 프로펠러의 유동 생성 능력은 프로펠러 기하학(날개 면적, 각도)과 회전 속도의 함수다. 같은 회전 속도에서 프로펠러 설계에 따라 혼합 효율이 달라진다"
+   ]
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "반응기 벽",
+   "object": "혼합물",
+   "action": "벽-중앙 온도 구배 완화 및 열 균일화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "온도 구배의 크기 및 완화 속도",
+   "problem_link": "300 rpm의 유동으로 인한 벽-중앙 온도 구배 완화가 2시간 유지 구간에서 목표 균일성에 미달",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R21",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[열전달][필연] ENV-S1-R21/ENV-S1-R12/ENV-S1-R13: 불균일한 벽면 열입력과 유동 강도의 차이가 함께 작용할 때 벽 근처와 중앙의 온도 구배가 유지된다. 유동이 강해질수록 구배 완화 속도가 빨라진다"
+   ]
+  },
+  {
+   "function_id": "S4-F4",
+   "subject": "수용매의 열용량",
+   "object": "혼합물",
+   "action": "열 확산도 감소로 인한 벽-중앙 온도 구배 완화 시간 연장",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "열 구배 완화 속도",
+   "problem_link": "수용매의 큰 열용량이 같은 열입력량에서 온도 상승속도를 느리게 하고 열 균일화 시간을 연장",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ],
+   "physics_basis": [
+    "[열전달][조건부] ENV-S1-R21/ENV-S1-R12: 열 확산도 κ=k/(ρc)가 작을수록 열 구배 완화에 더 긴 시간이 필요하다. 수용매의 열용량이 크면 같은 열입력량으로 온도 상승속도가 느려진다"
+   ]
+  },
+  {
+   "function_id": "S4-F5",
+   "subject": "교반 축",
+   "object": "교반 프로펠러",
+   "action": "회전 에너지 전달 및 구동",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "프로펠러 회전속도의 안정성",
+   "problem_link": "300 rpm의 일정한 회전 속도 유지를 위한 필수 요소",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

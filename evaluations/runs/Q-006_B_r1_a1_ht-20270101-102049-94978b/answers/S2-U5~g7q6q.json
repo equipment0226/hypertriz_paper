@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U5",
+ "generalized_function": "운전 단계(승온/등온 유지)에 따라 제어 파라미터(P, I 이득)를 동적으로 변경",
+ "cases": [
+  {
+   "leading_area": "제약/생명공학",
+   "title": "동결건조 프로세스 단계별 온도·압력 제어(Lyophilization)",
+   "transferred_feature": "동결건조는 냉동(영하 30°C) → 일차 건조(0~30°C) → 이차 건조(40~80°C)의 3단계 → 각 단계마다 온도/압력 설정값 변경, 수분 제거 효율 95% 이상 달성",
+   "adaptation_note": "반응기의 승온 단계(25→40°C)에서 P 이득 강화(2~3배) 빠른 승온, 35°C 유지 단계에서 I 이득 강화로 진동 폭 저감. 구간 경계 판정(예: 온도 37°C)에서 제어 모드 부드러운 전환 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "식품 가공",
+   "title": "저온 살균 온도 프로필 제어(Low Temperature Long Time Pasteurization)",
+   "transferred_feature": "LTLT 살균은 저온 유지(63°C, 30분) → 승온 → 냉각의 단계별 온도 프로필 필수 → 단계별 제어로 에너지 소비 15~25% 절감, 제품 품질 편차 <3%",
+   "adaptation_note": "각 운전 단계에서 제어 파라미터를 동적 조절하여, 에너지 소비 최소화(3.6 kJ/g → 2.8 kJ/g 이상) 및 온도 안정성 동시 달성. 구간 전환 시 과도 응답 방지 위해 상태 정합(state bumpless transfer) 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "에너지 소비 3.6 kJ/g → 2.8 kJ/g 이상 저감 기대(단계별 제어 최적화로 히터 불필요한 출력 제거)",
+ "obstacle": "승온/등온 단계 경계 판정 기준 불명확 및 제어 모드 전환 시 일시적 온도 진동·오버슈트 발생 위험"
+}

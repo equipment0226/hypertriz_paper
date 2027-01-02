@@ -1,0 +1,11 @@
+{
+ "tc_id": "S7-TC1",
+ "improve_parameter": {
+  "parameter_number": 6,
+  "parameter_name": "Area of stationary object"
+ },
+ "worsen_parameter": {
+  "parameter_number": 23,
+  "parameter_name": "Loss of substance"
+ }
+}

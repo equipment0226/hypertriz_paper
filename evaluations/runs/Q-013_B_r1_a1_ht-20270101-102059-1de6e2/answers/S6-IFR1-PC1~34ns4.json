@@ -1,0 +1,29 @@
+{
+ "pc_id": "S6-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    19
+   ],
+   "reason": "닫힘과 함께 자전거가 주차 상태(정지와 주인 전화의 이탈)일 때만 감시가 켜지고 주인이 곁에서 옮길 때는 켜지지 않게 대상 관계로 나눈다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    10
+   ],
+   "reason": "닫은 직후 짧은 정지 확인 시간을 두고 그 뒤에 켜면 운반 중 닫힘과 주차가 시점으로 나뉜다."
+  },
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    2,
+    3
+   ],
+   "reason": "거치대나 프레임을 감싼 닫힘 위치와 보관용으로 접어 닫는 위치를 다르게 두면 위치로 감시 여부가 갈린다."
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "doi": "10.1016/j.rser.2015.07.029",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:28Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.rser.2015.07.029",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1364032115006760"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-08-22T05:54:42Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180822054221000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-08-22T05:54:42Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-07-28T13:47:45Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:50:29Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       7
+      ]
+     ],
+     "date-time": "2026-12-07T20:24:55Z",
+     "timestamp": 1796675095667,
+     "version": "4.11.3"
+    },
+    "reference-count": 58,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2015-11-01T00:00:00Z",
+       "timestamp": 1446336000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "name": "LIFE financial instrument of the European Community",
+      "award": [
+       "LIFE09/ENV/GR/294"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "LIFE09/ENV/GR/294"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.rser.2015.07.029",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       28
+      ]
+     ],
+     "date-time": "2015-07-28T13:44:25Z",
+     "timestamp": 1438091065000
+    },
+    "page": "1205-1222",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 83,
+    "special_numbering": "C",
+    "title": [
+     "Municipal solid waste management and energy production: Consideration of external cost through multi-objective optimization and its effect on waste-to-energy solutions"
+    ],
+    "prefix": "10.1016",
+    "volume": "51",
+    "author": [
+     {
+      "given": "George",
+      "family": "Mavrotas",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Nikos",
+      "family": "Gakis",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sotiria",
+      "family": "Skoulaxinou",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Vassilis",
+      "family": "Katsouros",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Elena",
+      "family": "Georgopoulou",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Renewable and Sustainable Energy Reviews"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1364032115006760?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1364032115006760?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       5,
+       19
+      ]
+     ],
+     "date-time": "2022-05-19T09:00:53Z",
+     "timestamp": 1652950853000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1364032115006760"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "references-count": 58,
+    "alternative-id": [
+     "S1364032115006760"
+    ],
+    "URL": "https://doi.org/10.1016/j.rser.2015.07.029",
+    "relation": {},
+    "ISSN": [
+     "1364-0321"
+    ],
+    "issn-type": [
+     {
+      "value": "1364-0321",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Municipal solid waste management and energy production: Consideration of external cost through multi-objective optimization and its effect on waste-to-energy solutions",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Renewable and Sustainable Energy Reviews",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.rser.2015.07.029",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

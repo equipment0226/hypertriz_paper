@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-047", "verdicts": [
+  {"key": "k019cf9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연마 입자의 재료 제거가 연마 헤드의 핵심 작용"},
+  {"key": "kacfdf2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "도포액 평탄화가 피막 표면 거칠기에 직결"},
+  {"key": "ke13b22", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지각 혼잡 완화는 경로 분산 작동과 무관"},
+  {"key": "k1e828d", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "타이머식 단계 압박이라 피드백 설명은 불필요"},
+  {"key": "k5e1599", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이 해법의 리미터·거버너 조합에 이름 붙임"},
+  {"key": "k6d69f2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "문자열 압축은 공정 시간 반복성과 무관"},
+  {"key": "k098a31", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발열 되먹임이 과열·오버슈트 위험을 설명"},
+  {"key": "k41fd9c", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "협의 주기 설명에 순차 교육 감사는 불필요"},
+  {"key": "ka5e00f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PID와 dT/dt 제동이 오차 피드백 그대로임"},
+  {"key": "k9de30d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 다채널 공개 할 일을 그대로 적음"},
+  {"key": "kc0056f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 의뢰 개수 결정 절차에 이름 붙임"},
+  {"key": "kd1d3b0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "차단 FET 하나뿐이라 상호 배타 대상 없음"},
+  {"key": "kf7893b", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 비교표 작성 할 일 그대로임"},
+  {"key": "k7b0b49", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고정 분업이라 교차훈련·재배치 규칙과 어긋남"},
+  {"key": "kbda0a7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "현장 피드백·반복 감사가 준수 유지 방식과 일치"},
+  {"key": "k8319e3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표준 기호로 경로·금지 구간을 알리는 데 사용"},
+  {"key": "k325e9f", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 단계적 투자·인력 계획에 이름 붙임"},
+  {"key": "k9cf628", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "복원 스프링의 중립 복귀를 설명함"},
+  {"key": "kf4f132", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "메시 체 분리이며 유체 중 침강 분리가 아님"},
+  {"key": "k7a59e5", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "100Hz 샘플링으로 2-5kHz 파형 분석은 불가"},
+  {"key": "k6a502d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "침하 추이·임계값 단계 대응을 그대로 사용"}
+]}

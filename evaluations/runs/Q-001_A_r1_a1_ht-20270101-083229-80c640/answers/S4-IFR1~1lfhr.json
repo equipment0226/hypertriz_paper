@@ -1,0 +1,49 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 부유되면서 동시에 자신의 밀도로 인해 스토크스 침강을 겪는 운반 대상",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R19"
+   ]
+  },
+  {
+   "name": "공기",
+   "type": "SUPERSYSTEM",
+   "role": "입자의 물리적 특성으로 인한 스토크스 침강을 극복할 부유력을 제공",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "공기",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "공기의 부유력이 입자 자체의 스토크스 침강과 상충하여 부유 완성도가 결정됨"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "공기",
+   "object": "석탄 입자",
+   "action": "입자를 기류 속도로 부유시킴",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부유율, 침강 억제도",
+   "problem_link": "입자의 물리적 특성으로 인한 부유 불완전성으로 인한 곡관 입구에서의 불균형한 분포",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "[입자 침강][필연] ENV-S1-R18: 침강 속도 v_s = (ρ_p - ρ_air)·g·d²/(18μ)(구형 입자), 입자 밀도↑ 또는 크기↑ → v_s↑ → 기류 속도 < v_s이면 침강 불가피"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

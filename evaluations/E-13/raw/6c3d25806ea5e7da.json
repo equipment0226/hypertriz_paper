@@ -1,0 +1,283 @@
+{
+ "doi": "10.1371/journal.pone.0320131",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:46Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1371/journal.pone.0320131",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://dx.plos.org/10.1371/journal.pone.0320131"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-04-24T17:30:41Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "202504241030380000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-04-24T17:30:41Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1371",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2025-04-24T17:30:41Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:47Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       20
+      ]
+     ],
+     "date-time": "2026-11-20T04:28:13Z",
+     "timestamp": 1795148893170,
+     "version": "4.10.3"
+    },
+    "reference-count": 61,
+    "publisher": "Public Library of Science (PLoS)",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2025,
+         4,
+         24
+        ]
+       ],
+       "date-time": "2025-04-24T00:00:00Z",
+       "timestamp": 1745452800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100006636",
+      "name": "Forskningsrådet om Hälsa, Arbetsliv och Välfärd",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "STYA-2018/0004"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "STYA-2018/0004"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100006636",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "www.plosone.org"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "PLoS ONE"
+    ],
+    "DOI": "10.1371/journal.pone.0320131",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       24
+      ]
+     ],
+     "date-time": "2025-04-24T17:30:41Z",
+     "timestamp": 1745515841000
+    },
+    "page": "e0320131",
+    "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+     "Recognizing employees’ contribution to effectiveness and values: A randomized waitlist-controlled trial of operant-based leadership training"
+    ],
+    "prefix": "10.1371",
+    "volume": "20",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0001-6185-9992",
+      "authenticated-orcid": true,
+      "given": "Martin",
+      "family": "Grill",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "340",
+    "published-online": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       24
+      ]
+     ]
+    },
+    "container-title": [
+     "PLOS One"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0320131",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       24
+      ]
+     ],
+     "date-time": "2025-04-24T17:30:52Z",
+     "timestamp": 1745515852000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0320131"
+     }
+    },
+    "subtitle": [],
+    "editor": [
+     {
+      "given": "Bo",
+      "family": "Pu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     }
+    ],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       24
+      ]
+     ]
+    },
+    "references-count": 61,
+    "journal-issue": {
+     "issue": "4",
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        4,
+        24
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1371/journal.pone.0320131",
+    "relation": {
+     "has-part": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0320131.g001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0320131.t001",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0320131.t002",
+       "asserted-by": "subject"
+      },
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1371/journal.pone.0320131.t003",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "1932-6203"
+    ],
+    "issn-type": [
+     {
+      "value": "1932-6203",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       24
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

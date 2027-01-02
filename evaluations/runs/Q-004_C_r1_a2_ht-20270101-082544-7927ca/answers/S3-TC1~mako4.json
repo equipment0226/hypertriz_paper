@@ -1,0 +1,11 @@
+{
+ "tc_id": "S3-TC1",
+ "improve_parameter": {
+  "parameter_number": 21,
+  "parameter_name": "Power"
+ },
+ "worsen_parameter": {
+  "parameter_number": 39,
+  "parameter_name": "Productivity"
+ }
+}

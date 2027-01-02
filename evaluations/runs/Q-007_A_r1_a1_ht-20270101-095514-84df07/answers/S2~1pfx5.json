@@ -1,0 +1,131 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "소재 제거의 대상이자 절삭력·진동의 영향 대상",
+   "resource_basis": [
+    "5052 알루미늘 합금 부품"
+   ]
+  },
+  {
+   "name": "절삭 공구",
+   "type": "TOOL",
+   "role": "소재를 제거하며 절삭력과 진동 발생",
+   "resource_basis": [
+    "5축 머시닝센터의 절삭 공구"
+   ]
+  },
+  {
+   "name": "고정구",
+   "type": "TOOL",
+   "role": "절삭 중 부품을 고정하고 절삭 진동 전달",
+   "resource_basis": [
+    "기존 범용 고정구(바이스, 조)"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭 공구",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "소재를 제거하지만 절삭력으로 인해 부품 변형 야기"
+  },
+  {
+   "subject": "절삭 공구",
+   "object": "고정구",
+   "effect": "USEFUL",
+   "note": "절삭 과정에서 진동 발생하여 고정구를 통해 부품에 전달"
+  },
+  {
+   "subject": "고정구",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "절삭 중 부품을 고정하여 절삭 안정성 제공"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "소재 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "소재 제거량",
+   "problem_link": "소재 제거를 유지하면서 절삭력과 진동으로 인한 부품 변형 제한",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[절삭력 계산][필연] 절삭 면적 = 두께 t × 이송 f. 절삭력 = k × t × f. 5052 알루미늘에서 k ≈ 1500-2000 N/mm². 변형량 = 절삭력 / (탄성계수 × 단면적)"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "탄성 변형 발생 (절삭력)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 치수 정확도",
+   "problem_link": "절삭력으로 인한 박벽 부품 변형",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[절삭력 계산][필연] 절삭력 = k × t × f에서 절삭 속도(RPM/이송)↑ → 절삭 면적↑ → 절삭력↑ → 부품 변형↑"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "절삭 공구",
+   "object": "고정구",
+   "action": "절삭 진동 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "시스템 진동 진폭",
+   "problem_link": "절삭 진동으로 인한 부품 변형 및 공진",
+   "resource_basis": [],
+   "physics_basis": [
+    "[공진 메커니즘][필연] 절삭 진동 주파수 f_cut과 고정구-부품 시스템의 자연 주파수 f_natural이 일치하면 공진 발생. 공진 조건에서 변위 진폭 X_max = F_cut / (2 × m × ω × ζ). 감쇠 비율이 작으면 X_max가 급격히 증가"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "고정구",
+   "object": "부품",
+   "action": "절삭 중 부품 고정 및 진동 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정 강성",
+   "problem_link": "절삭 안정성 제공 및 진동 전달 제어",
+   "resource_basis": [],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F5",
+   "subject": "절삭 공구",
+   "object": "부품",
+   "action": "절삭 속도 증가로 인한 열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "부품 온도 및 치수 안정성",
+   "problem_link": "절삭열로 인한 부품 치수 불안정성",
+   "resource_basis": [
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[열팽창 효과][조건부] 절삭열로 인한 부품 온도 상승 ΔT는 절삭 속도에 비례. 박벽 부품(낮은 열용량)은 ΔT가 크고, 열팽창에 의한 치수 변화 Δl = 23.6 × 10⁻⁶ × l × ΔT"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-034", "verdicts": [
+  {"key": "k767e3e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미립화는 같으나 기판 위 액막엔 표면적 효과 없음"},
+  {"key": "k850d5c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "내열 섬유지 물성은 주조에도 성립, 로는 이웃"},
+  {"key": "k10957f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "적응필터는 같으나 토양 광역 진동 상쇄 어려움"},
+  {"key": "k43b4a4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필렛 반경의 응력집중 완화는 강재에도 성립"},
+  {"key": "ke9bb88", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 감지 후 보정 원리는 납땜 공정에 적용 가능"},
+  {"key": "kd95c1a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "무뎌진 절삭날 주기 복원은 휠에도 성립"},
+  {"key": "ka0fcee", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "부하 감지 토크제어 가능, 차량 동력계는 이웃"},
+  {"key": "k7c17f0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 예고 표지는 마을 진입 안내에도 성립"},
+  {"key": "k442098", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성패드 충격흡수를 꼬투리 보호에 활용"},
+  {"key": "k4e5220", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "급랭 분사는 같으나 대전·부착 저감 근거 약함"},
+  {"key": "k077cd4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "최소보장·우선순위 배분은 마을에도 적용 가능"},
+  {"key": "k4494a7", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "결함 차분 검출은 서브미크론 Ra 판정에 안 맞음"},
+  {"key": "k7e9c4d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "클릭 체결 확인 원리는 가구 조립에도 성립"},
+  {"key": "k175557", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층별 다짐 강도 차등은 주형사에도 성립"},
+  {"key": "kd723d9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "조작력으로 아동 차단, 같은 웨어러블 제품군"},
+  {"key": "ke46a97", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "한계값 초과 시 단계 대응은 성벽 감시에 성립"},
+  {"key": "k25cfcf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "이중 센서 비교 고장진단은 연마에도 성립"},
+  {"key": "kf84041", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "셔틀 대체 성립, 관광지 방문객 관리로 같은 분야"},
+  {"key": "k14cf25", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "저주파 보행하중엔 국소 감쇠 안 됨, 토목은 이웃"},
+  {"key": "kd1817f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "캐비테이션 붕괴는 충격을 키워 완충과 어긋남"}
+]}

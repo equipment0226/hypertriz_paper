@@ -1,0 +1,11 @@
+{
+ "tc_id": "S8-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": 24,
+  "parameter_name": "Loss of information"
+ },
+ "worsen_parameter": {
+  "parameter_number": 19,
+  "parameter_name": "Use of energy by moving object"
+ }
+}

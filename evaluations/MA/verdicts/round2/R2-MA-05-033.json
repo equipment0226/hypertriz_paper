@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-033", "verdicts": [
+  {"key": "k257046", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다층 필터 배수로 함수 조절, 흙 기초에도 성립"},
+  {"key": "k442dfb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "셔틀로 개인차량 대체, 관광지 방문관리 분야"},
+  {"key": "kb13d20", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "사례는 순차 이동 제어, 해법은 고정 공간 분리"},
+  {"key": "k2ff18d", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "구간 제어는 유사하나 TiN은 저온역서 안 생김"},
+  {"key": "kfed835", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "축방향 분할 압박과 개별 가압 구조가 일치"},
+  {"key": "k85c61a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 설정으로 센서 없이 압력 안정화 원리 공유"},
+  {"key": "kff1df1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주행 모드별 플랩 각 조절, 레이놀즈수대 유사"},
+  {"key": "k17823b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 임계값 단계 제어와 고장 시 대비 일치"},
+  {"key": "k7d9ead", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "짧은 라벨과 사진 전략 일치, 유산 해설 분야"},
+  {"key": "kda30cf", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "가격 차등·패키지로 수요 이동, 관광업 사례"},
+  {"key": "k0d4a49", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "오염 측정 후 연마 조건 선정 작용이 같음"},
+  {"key": "ke795f7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "현업자 기록과 정기 집계 감시 구조가 같음"},
+  {"key": "k51dca3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "로컬 필터·차동 전송 동일, 차량 전장 이웃 분야"},
+  {"key": "k33b943", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "거품 측정 병행 배합 최적화, 세제업 사례"},
+  {"key": "k3ec75f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "익명 집계 비교로 자기 위치 파악 작용이 같음"},
+  {"key": "k82b222", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계절별 상한과 경로 분산, 같은 유산관광 분야"},
+  {"key": "k0cea06", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "푸시 잠금 클립과 래칫 단계 조절은 원리 다름"},
+  {"key": "k3a72d7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "생산과 판매·교육 역할 분리 작용이 같음"},
+  {"key": "ked3e87", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "완충은 유사하나 미끄럼 삽입·방사선에 불리"},
+  {"key": "kfeef52", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "과도 고과부하에선 진동수 역산 성립 어려움"},
+  {"key": "kf0e4c6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외부 단열로 벽 열손실 편차 줄이는 작용 동일"}
+]}

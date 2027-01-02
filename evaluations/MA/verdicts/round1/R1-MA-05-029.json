@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-029", "verdicts": [
+  {"key": "k186f67", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "개장 전 점검·단계 활성화가 같고 이식 가능"},
+  {"key": "kfcb29b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "형상 맞물림 위치결정, 기계가공 고정 분야"},
+  {"key": "kbafd26", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "1회용 밀폐계라 반복 공압 셀 조건과 어긋남"},
+  {"key": "k2d43df", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "신호 기반 PID 조정 동일, 반응기 제어와 인접"},
+  {"key": "kbda7c0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "용접은 단계별 온도 이력 독립 제어가 어려움"},
+  {"key": "ka6e43e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "두께·재료 비대칭의 무게중심 보정이 동일"},
+  {"key": "k737d0c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "1/4파장 정합은 입자 충돌에 성립 안 함"},
+  {"key": "k4caf33", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "황토 절토면 계절 안정화로 재료·공정 인접"},
+  {"key": "k54cad1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "절삭 하중과 재장착 오차에 압전 보정 부적합"},
+  {"key": "k599a0f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필터별 Kp 테이블 전환이 권취에도 성립"},
+  {"key": "k7e38a5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 공표한 우선순위 단계 배분이 동일"},
+  {"key": "k669a26", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기준·표본검증·우대 판로 방식이 이식 가능"},
+  {"key": "kb00a16", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "주기 배수 정렬이 MCU에도 그대로 성립"},
+  {"key": "kce685a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 착용형 IMU 고정 분야의 동일 구조"},
+  {"key": "k3a2007", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "감시 후 가이드 추가, 컨베이어와 같은 분야"},
+  {"key": "k3ae4f1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "난류 경계층 리블렛 효과는 공기에서도 가능"},
+  {"key": "k77b3af", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "속도·목적별 흐름 분리는 보행에도 성립"},
+  {"key": "k73faa2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 유산 관리의 경로 순환 방식"},
+  {"key": "kde5030", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "황토 기초를 포화시키면 붕괴·습윤 피해 위험"},
+  {"key": "k9f48c0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역류 탈진 동일, 집진 필터는 같은 제품군"}
+]}

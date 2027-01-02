@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-025", "verdicts": [
+  {"key": "k5fdfbd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "하중 방향에만 살을 두는 원리가 같음"},
+  {"key": "kcca924", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "접착 고정 사례, 해법은 슬라이드 패널"},
+  {"key": "k5bb4fe", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "촉매 분해는 같으나 수처리 생물막 조건 불일치"},
+  {"key": "kd10532", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "모세관 수분 균등화를 정치 단계에 활용"},
+  {"key": "kbbbc65", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "토양 혼입용 SAP는 판축 성벽 표면에 부적합"},
+  {"key": "k7b4585", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가열로 여분 휘발분을 미리 날리는 작용 같음"},
+  {"key": "k579d2d", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "핵심인 패턴 학습·예측이 해법에 없음"},
+  {"key": "k99d762", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "공기막 분사는 같으나 좁은 틈 조건이 없음"},
+  {"key": "kc3d82c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열용량 차 보정용 존 연장·체류 조정 동일"},
+  {"key": "kfec023", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "바닥 띠 경계 신호 동일, 같은 유산 분야"},
+  {"key": "kf7f406", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간 연구와 작업 재설계를 수리에 적용"},
+  {"key": "ke56989", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 배분 계획·공시 협의 작용이 같음"},
+  {"key": "k7a9621", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "스타 접지로 기준전위를 분리하는 작용 동일"},
+  {"key": "kfea23a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "건조 황토지대 단계적 급수 감축을 적용"},
+  {"key": "k8294a1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "착용 전 길이 조정 후 마찰 고정 방식 동일"},
+  {"key": "kf67414", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "하중 피드백 압력제어 활용, 같은 연삭 공정"},
+  {"key": "k2935d9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "DoE·공정능력 기반 선택권이 가공에도 성립"},
+  {"key": "k42408a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "세라믹 봉지로 극소화하는 작용이 쓰임"},
+  {"key": "kebb767", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "직관 사전 가속 동일, 화학 공정 분체 이송"},
+  {"key": "k1d5b7a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "비대칭 전극 밀도 조절 활용, 이웃 플라즈마"},
+  {"key": "ka02a75", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "함수율 측정 기반 회전속도 조정 작용 동일"}
+]}

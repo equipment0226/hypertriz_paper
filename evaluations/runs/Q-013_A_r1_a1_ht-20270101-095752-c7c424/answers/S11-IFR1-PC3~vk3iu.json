@@ -1,0 +1,20 @@
+{
+ "pc_id": "S11-IFR1-PC3",
+ "selections": [
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    12
+   ],
+   "reason": "MCU는 슬립 상태(1-10μA)로 유지하고 저전력 센서만 항상 활성화(1-2mA)하여 GPIO 인터럽트로 즉시 웨이크업함으로써 2초 응답(항상 깨어있음)과 30일 배터리 수명(거의 꺼짐)을 동시에 달성한다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "도난이 없는 평상시(99%)는 센서 저전력 웨이크업 모드, 도난 시도 직후(1%)는 즉시 MCU 웨이크업으로 2초 경보를 완료하여 두 필수 요구(응답 속도와 배터리 수명)를 시점별로 만족한다."
+  }
+ ]
+}

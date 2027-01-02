@@ -1,0 +1,283 @@
+{
+ "doi": "10.3389/fphar.2024.1373642",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:33Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3389/fphar.2024.1373642",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.frontiersin.org/articles/10.3389/fphar.2024.1373642/full"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-07-16T04:52:10Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20240716045120"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-07-16T04:52:10Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3389",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-07-16T04:52:10Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:34Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T07:04:02Z",
+     "timestamp": 1798700642289,
+     "version": "4.11.3"
+    },
+    "reference-count": 62,
+    "publisher": "Frontiers Media SA",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         7,
+         16
+        ]
+       ],
+       "date-time": "2024-07-16T00:00:00Z",
+       "timestamp": 1721088000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "frontiersin.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Front. Pharmacol."
+    ],
+    "DOI": "10.3389/fphar.2024.1373642",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       16
+      ]
+     ],
+     "date-time": "2024-07-16T04:52:05Z",
+     "timestamp": 1721105525000
+    },
+    "update-policy": "https://doi.org/10.3389/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 50,
+    "title": [
+     "Management of drug supply chain information based on “artificial intelligence + vendor managed inventory” in China: perspective based on a case study"
+    ],
+    "prefix": "10.3389",
+    "volume": "15",
+    "author": [
+     {
+      "given": "Jianwen",
+      "family": "Shen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Fengjiao",
+      "family": "Bu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zhengqiang",
+      "family": "Ye",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Min",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Qin",
+      "family": "Ma",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jingchao",
+      "family": "Yan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Taomin",
+      "family": "Huang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1965",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       16
+      ]
+     ]
+    },
+    "container-title": [
+     "Frontiers in Pharmacology"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fphar.2024.1373642/full",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       16
+      ]
+     ],
+     "date-time": "2024-07-16T04:52:17Z",
+     "timestamp": 1721105537000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fphar.2024.1373642/full"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       16
+      ]
+     ]
+    },
+    "references-count": 62,
+    "alternative-id": [
+     "10.3389/fphar.2024.1373642"
+    ],
+    "URL": "https://doi.org/10.3389/fphar.2024.1373642",
+    "relation": {
+     "has-part": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.3389/fphar.2024.1373642.s001",
+       "asserted-by": "subject"
+      }
+     ]
+    },
+    "ISSN": [
+     "1663-9812"
+    ],
+    "issn-type": [
+     {
+      "value": "1663-9812",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       16
+      ]
+     ]
+    },
+    "article-number": "1373642"
+   }
+  }
+ }
+}

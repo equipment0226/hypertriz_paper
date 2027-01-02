@@ -1,0 +1,199 @@
+{
+ "scope_id": "S6-IFR1",
+ "components": [
+  {
+   "name": "MCU",
+   "type": "TOOL",
+   "role": "센서 인터럽트 기반 로컬 경보를 동기/높은 우선순위로 처리하고, GPS/통신을 비동기/낮은 우선순위로 백그라운드에서 처리",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "[ENV-S1-R82][신호처리][추론] 마이크로컨트롤러의 비동기 처리 능력: 센서 인터럽트 기반 로컬 경보(동기, 높은 우선순위, 수십ms)와 GPS/통신 태스크(비동기, 낮은 우선순위)를 MCU 스케줄러로 독립 관리 가능"
+   ]
+  },
+  {
+   "name": "센서",
+   "type": "PRODUCT",
+   "role": "도난 시도의 진동/충격 신호를 감지하여 MCU에 전달",
+   "resource_basis": [
+    "도난 감지 신호",
+    "[ENV-S1-R96][신호처리][필연] 신호 처리 알고리즘: 센서 신호 입수부터 경보 판정까지 수십ms 내 완료 가능(2초 내 충분한 여유)"
+   ]
+  },
+  {
+   "name": "로컬 경보기",
+   "type": "TOOL",
+   "role": "MCU의 GPIO 신호를 수신하여 스피커/부저로 음성 또는 진동 경보 발생",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][신호처리][필연] 스피커 또는 부저: MCU GPIO 신호로 직접 제어되므로 무선 통신 상태와 무관하게 작동"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "GPS 좌표와 타임스탐프를 서버로 비동기 전송",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R55",
+    "ENV-S1-R66",
+    "[ENV-S1-R66][통신][조건부] 무선 통신 모듈: 로컬 경보와 서버 전송을 비동기화하면 로컬 경보는 통신 모듈 활성화 없이 GPIO 제어만으로 작동 가능"
+   ]
+  },
+  {
+   "name": "GPS 모듈",
+   "type": "TOOL",
+   "role": "기기의 위치 좌표를 주기적으로 수집 (백그라운드 비동기 태스크)",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "[조건부: ENV-S1-R54: 저전력, 근거리 통신용 RM215 원가 제약 내 가능성 확인 필요; ENV-S1-R55: 원거리 추적용, 통신료 고려 필요] [통신][조건부] ENV-S1-R66/R74: GPS 모듈 상시 활성화는 배터리 소비 증가로 30일 수명 제약과 충돌. GPS는 주기적 백그라운드 갱신(예: 1분 주기) 또는 도난 감지 시에만 즉시 수집 방식 필요 → 저가형 설계에서 정확도와 배터리의 트레이드오프"
+   ]
+  },
+  {
+   "name": "신호 처리 로직",
+   "type": "TOOL",
+   "role": "센서 신호 입수부터 경보 판정까지 처리하여 2초 이내에 완료",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "ENV-S1-R96"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "MCU",
+   "object": "센서",
+   "effect": "USEFUL",
+   "note": "MCU가 센서 신호를 인터럽트로 즉시 수신하여 로컬 경보 핸들러 호출"
+  },
+  {
+   "subject": "MCU",
+   "object": "로컬 경보기",
+   "effect": "USEFUL",
+   "note": "MCU의 GPIO 신호로 스피커/부저가 2초 이내에 음성 또는 진동 경보 발생"
+  },
+  {
+   "subject": "MCU",
+   "object": "무선 통신 모듈",
+   "effect": "USEFUL",
+   "note": "MCU가 무선 통신 모듈을 통해 타임스탐프 및 GPS 좌표를 서버로 비동기 전송"
+  },
+  {
+   "subject": "MCU",
+   "object": "GPS 모듈",
+   "effect": "USEFUL",
+   "note": "MCU가 GPS 모듈을 주기적으로 활성화하여 기기 좌표를 수집"
+  },
+  {
+   "subject": "로컬 경보",
+   "object": "GPS/통신",
+   "effect": "MIXED",
+   "note": "순차 처리 시 GPS/통신의 지연이 로컬 경보를 지연시킬 수 있으므로, 비동기 분리가 필수"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-IFR1-F1",
+   "subject": "MCU",
+   "object": "센서",
+   "action": "도난 신호를 인터럽트로 즉시 수신하여 로컬 경보 핸들러 호출",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "신호 감지 속도",
+   "problem_link": "로컬 경보 2초 이내 요구의 기초",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "[신호처리][추론] ENV-S1-R82/R96: 비동기 처리 아키텍처: 센서 인터럽트 → 로컬 경보 핸들러(동기, 우선순위 최고, 수십ms) 즉시 실행"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F2",
+   "subject": "MCU",
+   "object": "로컬 경보기",
+   "action": "GPIO 신호로 스피커/부저 구동하여 음성 또는 진동 경보 발생",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경보 응답 시간",
+   "problem_link": "도난 감지 후 2초 이내에 로컬 경보 발생 필수",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "[신호처리][필연] ENV-S1-R46: 스피커 또는 부저: MCU GPIO 신호로 직접 제어되므로 무선 통신 상태와 무관하게 작동"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F3",
+   "subject": "MCU",
+   "object": "GPS 모듈",
+   "action": "GPS 모듈을 주기적으로 활성화하여 기기 좌표를 수집",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "GPS 좌표의 최신성 및 수집 지연",
+   "problem_link": "서버 전송용 위치 정보 수집 (로컬 경보와 비동기 분리)",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "[네트워크][조건부] ENV-S1-R28/R104: 네트워크 두절 시 앱 알림은 지연되지만, 기기 로컬 경보(스피커/진동)는 MCU GPIO만으로 작동. 복구 후 타임스탐프 기반 재전송으로 앱에 누락된 알림 전달 가능."
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F4",
+   "subject": "MCU",
+   "object": "무선 통신 모듈",
+   "action": "타임스탐프 및 GPS 좌표를 무선 통신 모듈을 통해 서버로 비동기 전송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "서버 기록의 완전성",
+   "problem_link": "로컬 경보와 독립적으로 서버 전송 수행",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R55",
+    "ENV-S1-R66",
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "[신호처리][추론] ENV-S1-R82/R96: 비동기 처리 아키텍처: 동시에 GPS 수집 및 통신은 백그라운드 태스크(비동기, 우선순위 낮음)로 분리 실행 가능하며, MCU 스케줄러가 두 태스크 간 컨텍스트 전환 관리"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F5",
+   "subject": "MCU",
+   "object": "로컬 경보기",
+   "action": "순차 처리로 인해 로컬 경보를 지연",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "경보 응답 시간",
+   "problem_link": "MCU의 순차 처리로 인한 로컬 경보 지연 가능성",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-IFR1-F6",
+   "subject": "MCU",
+   "object": "무선 통신 모듈",
+   "action": "순차 처리로 인해 서버 전송을 누락",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "서버 전송 완전성",
+   "problem_link": "MCU의 순차 처리로 인한 서버 전송 누락 가능성",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

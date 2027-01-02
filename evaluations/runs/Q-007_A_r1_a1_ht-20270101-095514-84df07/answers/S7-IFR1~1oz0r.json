@@ -1,0 +1,144 @@
+{
+ "scope_id": "S7-IFR1",
+ "components": [
+  {
+   "name": "부품 (불규칙 형상)",
+   "type": "PRODUCT",
+   "role": "기하학적 특징점(코너, 모서리, 곡률 변화점)을 제공하여 참조면 결정과 좌표 설정의 기준이 됨",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "비전/접촉식 센서",
+   "type": "TOOL",
+   "role": "부품 표면의 기하학적 특징점을 자동으로 인식하고 3D 좌표로 변환하여 CAM 소프트웨어에 제공",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "CAM 소프트웨어 (자동 참조면 결정)",
+   "type": "TOOL",
+   "role": "센서가 인식한 특징점 좌표(3점 이상)로부터 기하학적 기준면을 동적으로 선정하고 부품의 6자유도(X, Y, Z, Rx, Ry, Rz) 좌표계를 자동으로 결정",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "좌표 설정 자동화 시스템",
+   "type": "TOOL",
+   "role": "CAM 소프트웨어에서 동적으로 결정된 참조면을 기반으로 절삭 좌표계를 기계 좌표계에 자동으로 정렬하고 기입",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부품 (불규칙 형상)",
+   "object": "비전/접촉식 센서",
+   "effect": "MIXED",
+   "note": "불규칙 형상의 특징점이 불명확하거나 불대칭이면 센서 인식 오류 가능성 증가(5~10%)하지만, 특징점 명확도와 센서 해상도가 충분하면 자동 인식 가능(±0.05~0.1mm)"
+  },
+  {
+   "subject": "비전/접촉식 센서",
+   "object": "CAM 소프트웨어 (자동 참조면 결정)",
+   "effect": "USEFUL",
+   "note": "센서가 3점 이상의 특징점을 명확히 인식하고 제공하면 CAM 소프트웨어가 기하학적 기준면을 동적으로 결정할 수 있음"
+  },
+  {
+   "subject": "CAM 소프트웨어 (자동 참조면 결정)",
+   "object": "좌표 설정 자동화 시스템",
+   "effect": "USEFUL",
+   "note": "자동 결정된 참조면이 명확하고 정확하면 좌표 설정 자동화 기능이 정상 작동하여 수작업 좌표 설정 완전 제거 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-IFR1-F1",
+   "subject": "비전/접촉식 센서",
+   "object": "부품 (불규칙 형상)",
+   "action": "부품의 기하학적 특징점(코너, 모서리, 곡률 변화점)을 자동으로 인식하여 3D 좌표로 추출",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "인식된 특징점의 정확도(±0.05~0.1mm) 및 인식 점수(3점 이상 확보)",
+   "problem_link": "불규칙 형상으로 인한 참조면 불명확로 인해 좌표 설정 자동화가 불가능하거나 오류 가능성 증가",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "ENV-S1-R11/R30: 불규칙 형상의 기하학적 특징점(코너, 모서리, 곡률 변화점)을 소프트웨어 또는 비전 센서로 자동 인식하여 3D 좌표 추출 가능"
+   ]
+  },
+  {
+   "function_id": "S7-IFR1-F2",
+   "subject": "CAM 소프트웨어 (자동 참조면 결정)",
+   "object": "비전/접촉식 센서",
+   "action": "센서가 인식한 3점 이상의 특징점 좌표로부터 기하학적 기준면(3점 기반 평면, 원통면 등)을 동적으로 선정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "참조면의 일관성과 동적 결정 정확도(부품마다 ±0.1mm 유지)",
+   "problem_link": "불규칙 형상 부품이 명확한 참조면을 갖지 않으므로 센서 인식 특징점으로부터 참조면을 동적으로 결정",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "ENV-S1-R11/R30/R45: 부품의 기하학적 특징점을 3점 이상 인식하면 3D 공간에서 강체의 자세(pose)가 6자유도로 완전히 결정되며, 이를 통해 좌표계 설정에 필요한 계산을 자동으로 수행할 수 있음"
+   ]
+  },
+  {
+   "function_id": "S7-IFR1-F3",
+   "subject": "좌표 설정 자동화 시스템",
+   "object": "CAM 소프트웨어 (자동 참조면 결정)",
+   "action": "동적으로 결정된 참조면을 기반으로 절삭 좌표계를 기계 좌표계에 자동으로 정렬",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "좌표 설정 소요 시간(수동 15분 → 자동 1-2분) 및 설정 정확도(±0.1mm 유지)",
+   "problem_link": "수작업 좌표 설정 시간 제거를 통한 총 설정 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R45",
+    "ENV-S1-R41"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-IFR1-F4",
+   "subject": "비전/접촉식 센서",
+   "object": "부품 (불규칙 형상)",
+   "action": "불규칙 형상의 불명확한 특징점 또는 센서 해상도 부족으로 인한 특징점 오식별 또는 반복성 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "특징점 인식 오류율(5~10% 추정), 센서 반복성(±0.05~0.2mm)",
+   "problem_link": "불규칙 형상과 특징점 불명확로 인한 자동 참조면 결정 실패 또는 오류",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "ENV-S1-R11/R30: 비전 센서의 자동 인식 정확도는 부품 표면의 반사율, 기하학의 특징점 명확도, 센서의 광학 해상도에 의존; 매우 불규칙하거나 대칭성이 높은 형상의 경우 특징점 오식별 확률 증가 (5~10% 추정)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S7-IFR1-TR1",
+   "target_component": "비전/접촉식 센서",
+   "function_id": "S7-IFR1-F1",
+   "rule": "D",
+   "reason": "고정밀 접촉식 센서(probe) 기반 특징점 인식은 부품 표면 특성에 무관한 기계적 정확도와 환경 의존성 최소화(반사율, 조명 무관)를 통해 특징점 인식 정확도를 ±0.05mm 이상으로 확보할 수 있어, 불규칙 형상으로 인한 인식 오류율(5~10%)을 최소화하고 비전 센서의 환경 의존성을 제거한다. 조건: 접촉식 센서 프로빙 시간(약 2-3분) 추가 필요, CAM 소프트웨어와의 프로브 데이터 자동 수집 및 기준면 계산 연동 필수.",
+   "replacement_component": "고정밀 접촉식 센서",
+   "uses_resources": [
+    "ENV-S1-R11",
+    "ENV-S1-R30"
+   ]
+  }
+ ]
+}

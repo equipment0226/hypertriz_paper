@@ -1,0 +1,320 @@
+{
+ "doi": "10.1016/j.conbuildmat.2018.09.015",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:01Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.conbuildmat.2018.09.015",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0950061818321925"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-14T17:27:07Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101405314300000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-15T22:08:57Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-14T17:27:07Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-01-07T07:41:42Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:02Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       29
+      ]
+     ],
+     "date-time": "2026-09-29T18:11:22Z",
+     "timestamp": 1790705482789,
+     "version": "4.1.0"
+    },
+    "reference-count": 19,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2018-11-01T00:00:00Z",
+       "timestamp": 1541030400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2018-11-01T00:00:00Z",
+       "timestamp": 1541030400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100002322",
+      "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100002322",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Construction and Building Materials"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.conbuildmat.2018.09.015",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       14
+      ]
+     ],
+     "date-time": "2018-09-14T13:27:04Z",
+     "timestamp": 1536931624000
+    },
+    "page": "594-600",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "special_numbering": "C",
+    "title": [
+     "From dry pressing to plastic forming of ceramics: Assessing the workability window"
+    ],
+    "prefix": "10.1016",
+    "volume": "189",
+    "author": [
+     {
+      "given": "Lícia S.A.",
+      "family": "Schiavo",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Pedro Q.",
+      "family": "Mantas",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ana M.",
+      "family": "Segadães",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Robinson C.D.",
+      "family": "Cruz",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Construction and Building Materials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061818321925?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061818321925?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2025-10-15T22:09:00Z",
+     "timestamp": 1760566140000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950061818321925"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       11
+      ]
+     ]
+    },
+    "references-count": 19,
+    "alternative-id": [
+     "S0950061818321925"
+    ],
+    "URL": "https://doi.org/10.1016/j.conbuildmat.2018.09.015",
+    "relation": {},
+    "ISSN": [
+     "0950-0618"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-0618",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "From dry pressing to plastic forming of ceramics: Assessing the workability window",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Construction and Building Materials",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.conbuildmat.2018.09.015",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

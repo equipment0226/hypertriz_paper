@@ -1,0 +1,151 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "변속 제어 밸브",
+   "type": "TOOL",
+   "role": "부하 변동 신호를 수신하여 유압 제어를 통해 습식 클러치의 토크 변화 명령을 내림",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "습식 클러치 두 세트",
+   "type": "TOOL",
+   "role": "제어 밸브의 유압 명령에 따라 토크를 변조하여 부하 변동에 대응하는 동력 전달 수행",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "클러치 접촉 디스크",
+   "type": "TOOL",
+   "role": "마찰을 통해 슬립 토크를 생성하고 토크 변조 수행",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "클러치 작동 유체",
+   "type": "TOOL",
+   "role": "유압 제어 신호를 토크 변화로 전달하는 매개체이며 슬립 에너지의 흡수와 윤활 제공",
+   "resource_basis": [
+    "[온도-특성 변화 제약][조건부] ENV-S1-R41/R42: 유체 온도가 목표 범위(예: 40~60°C)를 벗어나면 유체 점도 변화로 인한 유압 응답 특성 저하 및 마찰계수 변화로 인한 슬립 토크 변동이 발생"
+   ]
+  },
+  {
+   "name": "부하(로터리 및 쟁기)",
+   "type": "SUPERSYSTEM",
+   "role": "변동하는 저항 토크를 제시하여 변속 필요성 야기하고 동력계의 작동 환경 구성",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "트랙터 엔진",
+   "type": "SUPERSYSTEM",
+   "role": "원동력을 공급하여 변속기 입력으로 제공",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "변속 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "effect": "MIXED",
+   "note": "필요한 토크 변화 명령을 제공하지만 동시에 응답 속도 제한으로 인한 부하 변동 추적 지연 발생"
+  },
+  {
+   "subject": "습식 클러치 두 세트",
+   "object": "클러치 접촉 디스크",
+   "effect": "USEFUL",
+   "note": "슬립을 통해 토크 변조 및 스무드한 변속 구현"
+  },
+  {
+   "subject": "부하",
+   "object": "변속 제어 밸브",
+   "effect": "USEFUL",
+   "note": "변동하는 부하가 제어 신호 변화를 야기하여 제어 피드백 제공"
+  },
+  {
+   "subject": "습식 클러치 두 세트",
+   "object": "클러치 작동 유체",
+   "effect": "HARMFUL",
+   "note": "슬립 에너지로 인한 열 발생이 클러치 작동 유체의 온도 상승을 야기"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "변속 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "action": "부하 변동 신호에 따라 유압 제어로 토크 변화를 명령",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "토크 변화 속도",
+   "problem_link": "부하 변동을 즉시 추적하여 동력 연속성 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R33",
+    "ENV-S1-R44"
+   ],
+   "physics_basis": [
+    "제어 밸브의 단계 응답은 자연 진동 주파수 f_n과 감쇠비 ζ에 의해 특성화되며, 부하 변동 주파수 f_load에 대해 f_n >> f_load 조건이 추적 가능성을 결정함"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "변속 제어 밸브",
+   "object": "습식 클러치 두 세트",
+   "action": "응답 지연으로 인한 부하 변동 미추적",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "작업 속도 안정성",
+   "problem_link": "클러치 결합·분리 속도가 부하 변동 속도를 따라가지 못함",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "[유압 제어 한계][필연] ENV-S1-R44: 제어 밸브의 최대 응답 속도는 밸브 스풀의 물리적 질량과 솔레노이드 구동 특성에 의해 제약되며, 현재 설계에서 이 한계를 근본적으로 개선하려면 밸브 교체가 필수"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "습식 클러치 두 세트",
+   "object": "클러치 접촉 디스크",
+   "action": "슬립을 통한 토크 변조 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "토크 변조 비율",
+   "problem_link": "부하 변동에 스무드한 동력 전달 필요",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "클러치 접촉 디스크",
+   "object": "클러치 작동 유체",
+   "action": "슬립 에너지에 의한 열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "유체 온도",
+   "problem_link": "슬립 에너지 누적으로 인한 유체 온도 상승이 유압 응답 특성을 저하시킴",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "[슬립 에너지][필연] ENV-S1-R28/R42/R41: 클러치 슬립 중 열 생성량 Q는 슬립 토크 T_slip, 슬립 속도 ω_slip, 슬립 시간 Δt의 적분으로 결정됨"
+   ],
+   "physics_basis": [
+    "클러치 슬립 중 열 생성량 Q = ∫T_slip·ω_slip·dt. 발생한 열이 유체 냉각량을 초과하면 온도 상승이 누적되고, 유체 점도 변화에 따른 유압 응답 특성 저하 및 마찰계수 변화로 인한 슬립 특성 악화 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

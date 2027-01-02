@@ -1,0 +1,11 @@
+{
+ "tc_id": "S5-TC1",
+ "improve_parameter": {
+  "parameter_number": 17,
+  "parameter_name": "Temperature"
+ },
+ "worsen_parameter": {
+  "parameter_number": 27,
+  "parameter_name": "Reliability"
+ }
+}

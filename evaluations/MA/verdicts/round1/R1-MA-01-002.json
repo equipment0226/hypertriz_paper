@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-01-002", "verdicts": [
+  {"key": "k1c2957", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "목표·고정조건 유지, 적체·비용·면적 모두 담음"},
+  {"key": "k54abaf", "goal_kept": 1, "fixed_kept": 0, "no_added": 1, "coverage": 2, "note": "과도한이 빠져 증가 전면 금지로 뜻이 바뀜"},
+  {"key": "ka95814", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "원문의 목표와 해로운 일을 모두 담음"},
+  {"key": "k18b67b", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "다구역 활용·장착 인터페이스 문제 빠짐"},
+  {"key": "k5c6574", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "작업시간·정비비용 부담이 문제에서 빠짐"},
+  {"key": "k4285f8", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "고정조건 세 가지와 요구 충돌 모두 담음"},
+  {"key": "kfd62db", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "석탄 입자 파손이 문제 목록에서 빠짐"},
+  {"key": "k5020d5", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "네 결함과 저비용 조건을 모두 담음"},
+  {"key": "ke9346e", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "착용 불량의 해와 고정조건 모두 담음"},
+  {"key": "kf79d11", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "부품별 좌표설정·정렬 25분 손실 빠짐"},
+  {"key": "kd16cc0", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "온도 불균일과 결과 지표 모두 담음"},
+  {"key": "k816f8a", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "오염물 부착 문제가 문제 목록에서 빠짐"},
+  {"key": "k47617c", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "덩어리 형성·탈토 불충분과 조건 유지"},
+  {"key": "kd263c0", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "시판품 COP·소음 수치를 필수 조건으로 더함"},
+  {"key": "k0945c5", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "치수 불안정·재밍과 네 고정조건 담음"},
+  {"key": "kfaa385", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "원문에 없는 공장·고객 품질 조건을 더함"},
+  {"key": "k491c2b", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "수치 목표·일정·고정조건 모두 유지"},
+  {"key": "k8bfeb9", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 2, "note": "예열 없음을 예열 금지 조건으로 더함"},
+  {"key": "k7364f2", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 1, "note": "조립에 드는 사용자 힘 부담이 빠짐"},
+  {"key": "k9500e7", "goal_kept": 1, "fixed_kept": 1, "no_added": 1, "coverage": 2, "note": "클러치·CVT·부하 변동의 해 모두 담음"},
+  {"key": "k7488a6", "goal_kept": 1, "fixed_kept": 1, "no_added": 0, "coverage": 1, "note": "마진 조건 추가, 감시·회수 부재 누락"}
+]}

@@ -1,0 +1,11 @@
+{
+ "tc_id": "S10-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": 24,
+  "parameter_name": "Loss of information"
+ },
+ "worsen_parameter": {
+  "parameter_number": 27,
+  "parameter_name": "Reliability"
+ }
+}

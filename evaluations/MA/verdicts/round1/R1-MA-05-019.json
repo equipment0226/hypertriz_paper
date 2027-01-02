@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-019", "verdicts": [
+{"key": "ke02cee", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 적립·배분 설계에 이름을 붙인 것"},
+{"key": "ke65a30", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "쿠션 변형으로 접촉면 확대·압력 분산 설명"},
+{"key": "k3e4eb2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택 보조안이며 자석은 강자성 입자를 당김"},
+{"key": "k12d830", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지각 혼잡만 낮추는 효과, 경로 분산과 무관"},
+{"key": "k46b5dc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉점 증가로 응력 분산 설명, 방향 맞음"},
+{"key": "k15c6b3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반사판의 빛 재분배로 균일 조사를 설명"},
+{"key": "k891539", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 경고 설계 자체에 이름을 붙인 것"},
+{"key": "kb06053", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법은 복원 작용이 아닌 충격 완화를 씀"},
+{"key": "k872ff4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표층 건조 뒤 모세관 보충 설명에 필요"},
+{"key": "ke10a80", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택 보조안, 1~10Pa로는 부양력 미미"},
+{"key": "kc3e635", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "잔류응력 완화로 작용응력은 줄지 않음"},
+{"key": "k01ce14", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "PSM 간헐 활성 절전을 설명, 방향 맞음"},
+{"key": "k74c7ad", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 흡입·순환 강화 설명에 해당"},
+{"key": "k5fef4e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "능동 공압 제어라 원심 구동을 쓰지 않음"},
+{"key": "kc5b45e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "보정 질량으로 불평형을 줄이는 쓰임이 맞음"},
+{"key": "k685443", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "슬리브·클립의 탄성 복원력이 고정 원리"},
+{"key": "kc45a55", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이 해법의 원가 모델 운용 절차를 적은 것"},
+{"key": "k0229b8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 전환 때 과도 저감, 방향 맞음"},
+{"key": "ke77638", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "블래더 공압 순응·접촉압의 핵심 원리"},
+{"key": "k1a9734", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "센서 2개 비교로는 고장 쪽 특정 불가"},
+{"key": "kf8f727", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "FXLMS 역위상 제어의 오차 보정 원리"}
+]}

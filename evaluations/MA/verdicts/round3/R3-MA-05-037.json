@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-037", "verdicts": [
+{"key": "k3264ad", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "내부 모형이 없어 스미스 보상은 쓰이지 않음"},
+{"key": "ke83684", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "공기 유동에서 벤젤 젖음은 거칠기를 못 바꿈"},
+{"key": "k0d187b", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가 절차를 이름 붙여 적은 것"},
+{"key": "k61c312", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "압력 분산은 마찰 고정을 설명하지 않음"},
+{"key": "kb97c97", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고온 성형 해법이라 가공 경화는 안 쓰임"},
+{"key": "kb08507", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "수원 없이 모세관 자급을 기대, 원리 과장"},
+{"key": "kd04b14", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "안티와인드업 원리를 그대로 적용"},
+{"key": "ke26ae9", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "작업기억 부하 증가가 돕는다는 주장은 틀림"},
+{"key": "k7563de", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "건강도 측정과 등급화가 해법의 핵심"},
+{"key": "ka898d8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "간격 오차를 되먹여 보정하는 쓰임이 맞음"},
+{"key": "kd3b9e8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "패드의 압박감과 고정 설계에 직접 관련"},
+{"key": "kb744b0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연마 단계와 과연마 방지 설명에 해당"},
+{"key": "kb9bfd0", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "거리 위상차로는 도착 간격이 안 바뀜"},
+{"key": "kb2e30e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "액체 항력 저감을 기체-고체 유동에 붙임"},
+{"key": "k769330", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "받음각 변화로 다운포스 조절, 방향 일치"},
+{"key": "kdc6b48", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "저주파 격리는 위치 구속·진동 측정과 충돌"},
+{"key": "k5e0cf9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지연 보정일 뿐 기준열 통신 동기가 아님"},
+{"key": "k96b23f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "쿠션으로 접촉면 확대·압력 분산이 맞음"},
+{"key": "kc2607c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "오차 되먹임과 미분 제동을 그대로 사용"},
+{"key": "k330761", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "추천 주체 효과는 해법 작동에 안 쓰임"},
+{"key": "k6669fc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "필터 포집 기능 유지를 설명함"}
+]}

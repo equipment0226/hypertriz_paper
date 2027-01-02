@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-003", "verdicts": [
+  {"key": "k42e974", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "정전 포집은 같으나 강풍 야외의 약전기장은 불성립"},
+  {"key": "kf8f5d0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "배합비 RSM 다목적 최적화가 그대로 통함"},
+  {"key": "k9cae27", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "음향력은 같으나 액체 미세유로와 기체 조건 불일치"},
+  {"key": "ka999bd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "장력 감지 후 속도 조절 원리가 권취에 통함"},
+  {"key": "kf8a131", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 황토 지역 마을의 집수·침강·저류 방식"},
+  {"key": "kddbc6b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다공 금속 열분산 원리 동일, 같은 반응기 분야"},
+  {"key": "k64d4bb", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "무센서 PWM은 같으나 발열반응 정밀제어에 부적합"},
+  {"key": "kc84d01", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "혼잡 감지·안내로 분산하는 작용이 옮겨짐"},
+  {"key": "k09392a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가이드 정렬·완충 패드 작용이 해법에 쓰임"},
+  {"key": "kcc183f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 힘 조절로 박벽 변형을 줄이는 원리"},
+  {"key": "ka7faf9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "사례와 달리 교반만 하고 온도 평형은 없음"},
+  {"key": "k44b267", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘·각도 피드백 연마 제어가 그대로 옮겨짐"},
+  {"key": "k72f152", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "체크리스트·피드백 교육 동일, 같은 관광업"},
+  {"key": "ka76864", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡면 중력 자동정렬 원리가 벨트에도 성립"},
+  {"key": "kde2c20", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "혼잡 시 보호 강화 동일, 같은 유산 관람 분야"},
+  {"key": "k28a8ee", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "입열 단계조절은 유사하나 아크 열원 규모 불일치"},
+  {"key": "k5fe64e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "건식 이송에서는 액체 모세관 유지가 불성립"},
+  {"key": "k5e90a0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "필터 경계 진동 탈진 동일, 같은 배기 여과"},
+  {"key": "k5300f4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "층별 탄성 배치 동일, 같은 착용 보조구 계열"},
+  {"key": "kf6e0dc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공진 회피로 손상을 줄이는 원리가 성립"}
+]}

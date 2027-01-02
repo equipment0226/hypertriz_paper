@@ -1,0 +1,21 @@
+{
+ "pc_id": "S10-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    31
+   ],
+   "reason": "침항성이 높은 입자와 낮은 입자를 구분하여, 각각에 대해 서로 다른 부유 밀도를 적용하면 침착층 형성 억제와 운송 효율을 동시에 유지할 수 있다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "전체 기류의 평균 부유 밀도는 높게 유지하면서, 내측 저속 구간에서만 부유 밀도를 낮게 하거나 여러 채널로 분할하여 각 채널의 부유 밀도를 독립적으로 제어하면, 막힘 방지와 이송 효율 목표를 양립할 수 있다."
+  }
+ ]
+}

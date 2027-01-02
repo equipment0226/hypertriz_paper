@@ -1,0 +1,398 @@
+{
+ "doi": "10.1016/j.applthermaleng.2021.117654",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:42Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.applthermaleng.2021.117654",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1359431121010796"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-10-09T11:57:00Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102304313600000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-23T09:19:33Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-10-09T11:57:00Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-10-09T11:57:00Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:43Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       18
+      ]
+     ],
+     "date-time": "2026-10-18T11:54:11Z",
+     "timestamp": 1792324451786,
+     "version": "4.4.0"
+    },
+    "reference-count": 55,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2022-01-01T00:00:00Z",
+       "timestamp": 1640995200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Applied Thermal Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2022,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.applthermaleng.2021.117654",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       10,
+       9
+      ]
+     ],
+     "date-time": "2021-10-09T07:56:59Z",
+     "timestamp": 1633766219000
+    },
+    "page": "117654",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 37,
+    "special_numbering": "C",
+    "title": [
+     "Parametric investigation of a large marine two-stroke diesel engine equipped with exhaust gas recirculation and turbocharger cut out systems"
+    ],
+    "prefix": "10.1016",
+    "volume": "200",
+    "author": [
+     {
+      "given": "Daoyi",
+      "family": "Lu",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Gerasimos",
+      "family": "Theotokatos",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jundong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hong",
+      "family": "Zeng",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Keying",
+      "family": "Cui",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Applied Thermal Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359431121010796?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1359431121010796?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2025-10-23T09:19:45Z",
+     "timestamp": 1761211185000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359431121010796"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       1
+      ]
+     ]
+    },
+    "references-count": 55,
+    "alternative-id": [
+     "S1359431121010796"
+    ],
+    "URL": "https://doi.org/10.1016/j.applthermaleng.2021.117654",
+    "relation": {},
+    "ISSN": [
+     "1359-4311"
+    ],
+    "issn-type": [
+     {
+      "value": "1359-4311",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Parametric investigation of a large marine two-stroke diesel engine equipped with exhaust gas recirculation and turbocharger cut out systems",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Applied Thermal Engineering",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.applthermaleng.2021.117654",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2021 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "117654"
+   }
+  }
+ }
+}

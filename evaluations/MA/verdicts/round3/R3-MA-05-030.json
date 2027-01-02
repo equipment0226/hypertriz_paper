@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-030", "verdicts": [
+{"key": "k8f2167", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "대입열·저탄소강은 서랭이라 급랭 조건 불성립"},
+{"key": "k8b7068", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 평균으로 측정 반복성 확보, 쓰임 맞음"},
+{"key": "kae8d3d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "차분으로 함수율 변화율 판정, 쓰임 맞음"},
+{"key": "kb19f72", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "치밀한 GFRP 복합재에 다공성 흡음을 기대"},
+{"key": "k6199a2", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "생형 밖 클램프는 거의 안 데워져 팽창 보정 불가"},
+{"key": "k924def", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "팽창 시 장력이 준다는 설명이 탄성과 반대"},
+{"key": "kcfe820", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표준 기호로 경로·금지 안내, 방향 맞음"},
+{"key": "k6dc012", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "브랜드 비난 연구라 대상 상이, 설명에 불필요"},
+{"key": "kefe691", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "기체 흡착 재생은 분말 흡입 제거와 무관"},
+{"key": "k68ec24", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "방풍림의 풍속·풍식 저감 원리는 타당"},
+{"key": "k1dd85c", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 재진술이며 음압 역제곱 주장은 틀림"},
+{"key": "k836aee", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "센서·공압 능동 제어라 원심력 구동 안 씀"},
+{"key": "kbef59d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 포장 설계를 효과처럼 적음"},
+{"key": "k9bde7d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 공개 방법을 이름 붙여 적은 것"},
+{"key": "kdaa1b9", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "시험 슬롯 예약이라는 할 일, 반복 주기에 필요"},
+{"key": "k46a456", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "분산제 흡착으로 캡슐 안정화, 원리 맞음"},
+{"key": "k6b3953", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "연질 개스킷의 접촉 분산, 해법과 일치"},
+{"key": "kd1f391", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "톱니·슬라이더 형상 걸림이 고정의 핵심"},
+{"key": "kd28c48", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고염 세제에서 전하 반발로 침전 방지는 불가"},
+{"key": "k420ec2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전 전류 제어와 무관한 충격 감지 효과"},
+{"key": "k94faa3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "기류 항력이 입자 이송·분산 설명의 바탕"}
+]}

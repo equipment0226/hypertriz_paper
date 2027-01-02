@@ -1,0 +1,87 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "석탄 입자를 부유하고 곡관을 통해 운반",
+   "resource_basis": [
+    "ENV-S1-R65"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기-고 2상 유동의 산적 수송 대상",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류-입자 혼합체의 통로이자 침식 피대상",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "곡관 외벽",
+   "type": "TOOL",
+   "role": "기류에 포함된 고속 입자의 충돌 수용면",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 마찰력으로 입자를 부유하고 원심력으로 외측 편향 유도"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관 외벽",
+   "effect": "HARMFUL",
+   "note": "높은 운동 에너지를 갖춘 입자의 충돌로 인한 침식 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "기류가 입자를 부유하고 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "운반량, 이송 기능",
+   "problem_link": "곡관을 통한 이송 기능 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "석탄 입자",
+   "object": "곡관 외벽",
+   "action": "높은 속도로 벽에 충돌하여 운동 에너지 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "벽의 침식, 두께 감소",
+   "problem_link": "곡관 부위의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R5",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

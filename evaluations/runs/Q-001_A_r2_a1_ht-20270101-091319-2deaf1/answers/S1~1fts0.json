@@ -1,0 +1,121 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡관 내를 30m/s로 흐르면서 입자를 가속 및 이송하고 원심력 생성",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 가속되어 외벽으로 편향되는 이송 대상",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R22"
+   ]
+  },
+  {
+   "name": "외측 관벽",
+   "type": "TOOL",
+   "role": "입자 충돌로 침식 발생 부위, 벽 재질 경도로 침식 저항성 결정",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "SUPERSYSTEM",
+   "role": "곡률 반지름으로 원심력 강도(ρv²/R) 결정",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "기류가 입자를 가속하여 이송하면서 동시에 원심력과 딘 이차 유동으로 외벽 방향 쏠림 유도"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "effect": "HARMFUL",
+   "note": "고속 입자의 고각도 충돌(α>30°)로 침식 에너지 증가(E∝m·v^n, n=2~3)"
+  },
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "곡률로 필연적 원심력 생성하여 이송 기능 구현"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관을 통해 입자를 가속하여 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "입자 속도, 질량 이송률",
+   "problem_link": "곡관의 마모·막힘을 저감하고 이송 효율을 향상시키기 위한 기본 기능",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R5",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[역학][추론] ENV-S1-R22/ENV-S1-R5/ENV-S1-R13: 입자의 완전한 기류 추종 여부는 Stokes 수에 의존"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "원심력과 딘 이차 유동으로 외벽 방향 쏠림 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 편향도, 외벽 쏠림 강도",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R62",
+    "ENV-S1-R55"
+   ],
+   "physics_basis": [
+    "[유체역학][필연] ENV-S1-R8/ENV-S1-R15/ENV-S1-R13: 곡관에서 원심력은 ρv²/R의 크기로 외속도 > 내속도 차이 확대",
+    "[유체역학][필연] ENV-S1-R62/ENV-S1-R55/ENV-S1-R8: 딘 수가 커질수록 이차 순환 유동 강도↑, 외벽 방향 횡유동으로 입자 유도"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "action": "고각도 충돌로 관벽에 침식 에너지 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식 깊이, 누적 침식량",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R18",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[역학][추론] ENV-S1-R18/ENV-S1-R5/ENV-S1-R22: 침식량 E_erosion ∝ m·v^n (n=2~3 범위). 충돌 각도 α에 따라 침식 변함: α=90도 최대, 30도 이상에서 유의미한 침식 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

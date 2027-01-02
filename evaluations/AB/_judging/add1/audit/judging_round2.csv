@@ -1,0 +1,17 @@
+﻿role,agent,batch,agent_type,models,tools,reads,writes,handback_chars,finished,flags
+judge,judge-001,J2d941acf,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j2d941acf.md,j2d941acf.json,12,1,
+judge,judge-002,Jb36aca70,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,jb36aca70.md,jb36aca70.json,12,1,
+judge,judge-003,J00fdcc83,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j00fdcc83.md,j00fdcc83.json,12,1,
+judge,judge-004,Jf26a1037,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,jf26a1037.md,jf26a1037.json,12,1,
+judge,judge-005,Jc8e2c91b,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,jc8e2c91b.md,jc8e2c91b.json,12,1,
+judge,judge-006,J9115efec,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j9115efec.md,j9115efec.json,12,1,
+judge,judge-007,J158ed100,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:2,j158ed100.md,j158ed100.json j158ed100.json,12,1,
+judge,judge-008,J5a1b2b1f,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j5a1b2b1f.md,j5a1b2b1f.json,12,1,
+judge,judge-009,Jb7fcca71,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,jb7fcca71.md,jb7fcca71.json,12,1,
+judge,judge-010,Jd182ef83,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,jd182ef83.md,jd182ef83.json,12,1,
+judge,judge-011,J5958dc94,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j5958dc94.md,j5958dc94.json,12,1,
+judge,judge-012,J7a558b83,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j7a558b83.md,j7a558b83.json,12,1,
+judge,judge-013,J6cc6eaac,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j6cc6eaac.md,j6cc6eaac.json,12,1,
+judge,judge-014,J982c17fc,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j982c17fc.md,j982c17fc.json,12,1,
+judge,judge-015,J473a3c79,ab-judge-s56,claude-sonnet-5-6,Read:1 SubagentHandback:1 Write:1,j473a3c79.md,j473a3c79.json,12,1,
+leader,main,,,claude-sonnet-5-6,Agent:15 Bash:4 Read:1 update_plan:2 wrap_up:1,,,,1,to look at: Bash

@@ -1,0 +1,11 @@
+{
+ "tc_id": "S5-TC3",
+ "improve_parameter": {
+  "parameter_number": 28,
+  "parameter_name": "Measurement accuracy"
+ },
+ "worsen_parameter": {
+  "parameter_number": 17,
+  "parameter_name": "Temperature"
+ }
+}

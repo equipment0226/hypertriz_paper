@@ -1,0 +1,130 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "PRODUCT",
+   "role": "방향 전환을 유지하며 기류와 입자 통로 제공",
+   "resource_basis": [
+    "ENV-S1-R70"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "입자를 운반하며 속도 분포 형성",
+   "resource_basis": [
+    "ENV-S1-R73"
+   ]
+  },
+  {
+   "name": "입자",
+   "type": "SUPERSYSTEM",
+   "role": "곡관을 통과하며 침강 특성에 따라 분포 결정",
+   "resource_basis": [
+    "ENV-S1-R63"
+   ]
+  },
+  {
+   "name": "곡관 내측 저속 구간",
+   "type": "TOOL",
+   "role": "속도 분포 불균일로 인해 형성되는 저속 흐름 영역",
+   "resource_basis": [
+    "ENV-S1-R76"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "곡관",
+   "effect": "USEFUL",
+   "note": "기류가 곡관 내에서 방향 전환을 유지하며 입자 운반"
+  },
+  {
+   "subject": "곡관 내측 저속 구간",
+   "object": "입자",
+   "effect": "HARMFUL",
+   "note": "저속 구간에서 기류 속도가 침강 속도보다 낮아 입자가 침전"
+  },
+  {
+   "subject": "기류",
+   "object": "입자",
+   "effect": "HARMFUL",
+   "note": "외측 고속 구간의 원심력으로 인한 입자 운동 에너지 증가 및 외벽 침식"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "기류",
+   "object": "입자",
+   "action": "운반 속도를 제공하며 침강을 억제",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "입자 침강 속도 대비 기류 속도",
+   "problem_link": "속도 분포 불균일로 인한 내측 저속 구간에서의 침전 방지",
+   "resource_basis": [
+    "ENV-S1-R73",
+    "ENV-S1-R63",
+    "ENV-S1-R76"
+   ],
+   "physics_basis": [
+    "[유동역학][필연] 곡관 원심 가속도 a_c = v²/R에서 기류 속도 또는 곡률 변화로 원심력 결정",
+    "[입자 동역학][필연] 내측 저속 구간 기류 속도 < 입자 침강 속도일 때 입자 침전"
+   ]
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "곡관 내측 저속 구간",
+   "object": "입자",
+   "action": "침강 환경 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 침전율",
+   "problem_link": "곡관 막힘 유발",
+   "resource_basis": [
+    "ENV-S1-R76",
+    "ENV-S1-R63",
+    "ENV-S1-R73"
+   ],
+   "physics_basis": [
+    "[속도 분포 제한][조건부] 곡률 반지름 1D 설계에서 기류 속도 30m/s일 때도 내측 저속 구간 완전 제거 불가"
+   ]
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "기류",
+   "object": "입자",
+   "action": "외측 고속 구간에서 원심력으로 입자 운동 에너지를 증대",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 운동 에너지 및 외벽 침식 강도",
+   "problem_link": "기류 속도 증가 시 침식 강도 증가로 인한 외벽 손상",
+   "resource_basis": [
+    "ENV-S1-R73",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "[원심력과 침식][추론] 외측 고속 구간에서 기류 속도 증가 시 입자의 운동 에너지(Ek = ½mv²) 증가 및 침식 강도 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S10-TR1",
+   "target_component": "곡관 내측 저속 구간",
+   "function_id": "S10-F2",
+   "rule": "A",
+   "reason": "곡관 기하를 최적화하여 속도 분포를 균일화하면, 내측 저속 구간 자체를 제거하여 입자 침전(F2)을 방지하면서 방향 전환 기능(F1)을 유지할 수 있다.",
+   "replacement_component": "",
+   "uses_resources": [
+    "ENV-S1-R70",
+    "[환경][추론] 곡률 반지름과 기류 속도의 상호작용으로 원심력 결정"
+   ]
+  }
+ ]
+}

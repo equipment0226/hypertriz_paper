@@ -1,0 +1,311 @@
+{
+ "doi": "10.1016/j.catena.2019.104387",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:59Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.catena.2019.104387",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0341816219305296"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-13T04:39:13Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025100516355500000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-06T05:28:08Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-13T04:39:13Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-12-13T04:39:13Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:00Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       14
+      ]
+     ],
+     "date-time": "2026-07-14T12:49:18Z",
+     "timestamp": 1784033358981,
+     "version": "3.55.0"
+    },
+    "reference-count": 87,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         4,
+         1
+        ]
+       ],
+       "date-time": "2020-04-01T00:00:00Z",
+       "timestamp": 1585699200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         4,
+         1
+        ]
+       ],
+       "date-time": "2020-04-01T00:00:00Z",
+       "timestamp": 1585699200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100007807",
+      "name": "Japan Science Society",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "17K05678"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "17K05678"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100007807",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "CATENA"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       4
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.catena.2019.104387",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       12,
+       12
+      ]
+     ],
+     "date-time": "2019-12-12T23:39:11Z",
+     "timestamp": 1576193951000
+    },
+    "page": "104387",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 10,
+    "special_numbering": "C",
+    "title": [
+     "Vertical and horizontal distribution of sedimentary facies and hydromorphic paleosols around paleo-lake in the Pliocene sediments in southwest Japan"
+    ],
+    "prefix": "10.1016",
+    "volume": "187",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-3435-5515",
+      "authenticated-orcid": false,
+      "given": "Nozomi",
+      "family": "Hatano",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kohki",
+      "family": "Yoshida",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "CATENA"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0341816219305296?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0341816219305296?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       6
+      ]
+     ],
+     "date-time": "2025-10-06T05:28:18Z",
+     "timestamp": 1759728498000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0341816219305296"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       4
+      ]
+     ]
+    },
+    "references-count": 87,
+    "alternative-id": [
+     "S0341816219305296"
+    ],
+    "URL": "https://doi.org/10.1016/j.catena.2019.104387",
+    "relation": {},
+    "ISSN": [
+     "0341-8162"
+    ],
+    "issn-type": [
+     {
+      "value": "0341-8162",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       4
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Vertical and horizontal distribution of sedimentary facies and hydromorphic paleosols around paleo-lake in the Pliocene sediments in southwest Japan",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "CATENA",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.catena.2019.104387",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2019 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "104387"
+   }
+  }
+ }
+}

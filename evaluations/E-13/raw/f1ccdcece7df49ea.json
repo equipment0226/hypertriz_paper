@@ -1,0 +1,317 @@
+{
+ "doi": "10.1016/j.oceaneng.2015.07.038",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:52Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.oceaneng.2015.07.038",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0029801815003510"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-03T20:56:52Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180703072247000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-03T20:56:52Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-08-24T20:42:38Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:52Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       8
+      ]
+     ],
+     "date-time": "2026-07-08T14:51:48Z",
+     "timestamp": 1783522308621,
+     "version": "3.55.0"
+    },
+    "reference-count": 15,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2015-11-01T00:00:00Z",
+       "timestamp": 1446336000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100011102",
+      "name": "European Union 7th Framework Programme",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "233896"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "233896"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100011102",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Ocean Engineering"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.oceaneng.2015.07.038",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2015-08-24T20:42:11Z",
+     "timestamp": 1440448931000
+    },
+    "page": "181-190",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "special_numbering": "C",
+    "title": [
+     "An improved wake description by higher order velocity statistical moments for single screw vessel"
+    ],
+    "prefix": "10.1016",
+    "volume": "108",
+    "author": [
+     {
+      "given": "Andrea",
+      "family": "Pecoraro",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6290-0264",
+      "authenticated-orcid": false,
+      "given": "Fabio",
+      "family": "Di Felice",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mario",
+      "family": "Felli",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Francesco",
+      "family": "Salvatore",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Michele",
+      "family": "Viviani",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Ocean Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0029801815003510?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0029801815003510?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       5,
+       20
+      ]
+     ],
+     "date-time": "2022-05-20T21:44:03Z",
+     "timestamp": 1653083043000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0029801815003510"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "references-count": 15,
+    "alternative-id": [
+     "S0029801815003510"
+    ],
+    "URL": "https://doi.org/10.1016/j.oceaneng.2015.07.038",
+    "relation": {},
+    "ISSN": [
+     "0029-8018"
+    ],
+    "issn-type": [
+     {
+      "value": "0029-8018",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "An improved wake description by higher order velocity statistical moments for single screw vessel",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Ocean Engineering",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.oceaneng.2015.07.038",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

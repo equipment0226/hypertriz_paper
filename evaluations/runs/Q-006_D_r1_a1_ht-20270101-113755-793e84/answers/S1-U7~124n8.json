@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-U7",
+ "generalized_function": "온도 구배를 의도적으로 형성하여 부력 구동 자연 대류 유도",
+ "cases": [
+  {
+   "leading_area": "결정 성장 과학",
+   "title": "Bridgman 방법 수직 단결정 성장",
+   "transferred_feature": "선형 온도 구배로 부력 혼합 유도로 단결정 형성",
+   "adaptation_note": "반응기 내 온도 구배를 5-10°C/cm 범위로 설정하여 자연 대류 유도; 히터 초기 출력 프로파일을 선형화하여 구배 형성",
+   "source": ""
+  },
+  {
+   "leading_area": "양조 발효 공학",
+   "title": "온도 구배 제어 효모 배양",
+   "transferred_feature": "상층 저온-하층 고온으로 미생물 활동도 차등 제어",
+   "adaptation_note": "부력 상향 방향 확인; 초기 히터 출력으로 구배 형성 속도 조절하여 과열 억제",
+   "source": ""
+  }
+ ],
+ "goal_change": "최대 온도차 6.5°C → 3-4°C(자연 대류로 일부 균일화, 기계 교반 부담 감소)",
+ "obstacle": "의도적 온도 구배가 초기 국부 과열을 악화시켜 불균일 심화 우려"
+}

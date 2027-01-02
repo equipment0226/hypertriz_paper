@@ -1,0 +1,103 @@
+{
+ "scope_id": "S19",
+ "components": [
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "스트립과의 접촉 특성을 유지하며 스트립 입자 부착 방지 필수",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "[ENV-S1-R82][명시] 롤의 스트립 접촉 표면; 조건: 길이 2500–4000 mm, 직경 40–80 mm 범위에서 스트립과 접촉"
+   ]
+  },
+  {
+   "name": "윤활층",
+   "type": "TOOL",
+   "role": "스트립 입자를 들어올려 롤 거칠기에서의 기계적 부착을 차단하지만 동시에 교정 기능에 필요한 거칠기 노출도 감소",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "[ENV-S1-R82][표면 특성][조건부] 롤 표면에 형성 가능한 윤활층의 두께 범위(수십 nm ~ 수십 μm), 윤활유의 동점도, 스트립 입자의 최대 크기"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "윤활층",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "윤활층이 입자 부착을 방지하지만 동시에 교정 기능에 필요한 거칠기 피크를 차폐"
+  },
+  {
+   "subject": "윤활층",
+   "object": "스트립",
+   "effect": "USEFUL",
+   "note": "윤활층이 스트립 입자를 떠받혀 흐름 방향으로 운반"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S19-F1",
+   "subject": "윤활층",
+   "object": "스트립 입자",
+   "action": "입자를 물리적으로 분리하고 유동으로 운반하여 롤 거칠기로의 부착 차단",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "입자 부착 방지 효율",
+   "problem_link": "롤 표면이 스트립 입자에 쉽게 오염되는 특성 개선",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "ENV-S1-R67"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R82][표면 특성][조건부] 윤활층의 두께 h와 스트립 입자 크기 d의 상대적 크기가 입자 부착을 결정한다; h > d일 때 입자가 유막 위에서 흐르고, h ≤ d일 때 입자가 거칠기에 파고들 수 있다"
+   ]
+  },
+  {
+   "function_id": "S19-F2",
+   "subject": "윤활층",
+   "object": "롤 표면",
+   "action": "롤의 표면 거칠기 피크를 차폐하여 교정 기능에 필요한 거칠기 노출도 감소",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기 피크 차폐 정도",
+   "problem_link": "윤활층 두께가 커지면 교정 기능에 필요한 거칠기가 덮여 손상",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R82][표면 특성][필연] 윤활층의 두께가 롤의 표면 거칠기 피크(Ra 0.73–1.23 μm ≈ 730–1,230 nm)에 근접하거나 그 이상이 되면, 롤의 교정 기능에 필요한 거칠기 기여도가 감소"
+   ]
+  },
+  {
+   "function_id": "S19-F3",
+   "subject": "롤 표면",
+   "object": "스트립",
+   "action": "스트립 기하 교정 및 교정 기능 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "교정 기능 (스트립 기하)",
+   "problem_link": "스트립 생산 라인의 필수 교정 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S19-TR1",
+   "target_component": "윤활층",
+   "function_id": "S19-F1",
+   "rule": "B",
+   "reason": "윤활층의 두께가 스트립 입자 부착 방지(필요 두께 > 최대 입자 크기)와 교정 기능 유지(필요 두께 < 롤 거칠기 피크)를 동시에 만족하는 양립성이 명시된 스트립 입자 크기 정보 부재로 확인되지 않으므로, 롤 표면 자체가 스트립 입자 부착을 방지할 수 있는 특성(예: 초소수성 코팅, 항착성 표면)을 갖도록 개선하면 윤활층을 제거해도 필요한 입자 부착 방지와 교정 기능을 동시에 유지할 수 있다.",
+   "replacement_component": "롤 표면",
+   "uses_resources": [
+    "ENV-S1-R82",
+    "신규 자원 제안: 초소수성 또는 항착성(anti-adhesion) 롤 표면 코팅"
+   ]
+  }
+ ]
+}

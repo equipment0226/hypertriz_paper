@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-051", "verdicts": [
+  {"key": "k3c5c06", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "충전율은 풍식 차단·근계 기작에 불필요"},
+  {"key": "kdb063b", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵심은 필터·증폭, 꼬임선 없이도 설명 동일"},
+  {"key": "kc24913", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 저속 주입 설계를 효과로 이름 붙임"},
+  {"key": "k9a4bb9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로터리 고정 기어 경로의 속도비 전달 원리"},
+  {"key": "k98c503", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "작은 입자가 더 큰 가속도를 받는다는 것은 오류"},
+  {"key": "k377815", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과가 아니라 해법의 명도·침식 점검 계획"},
+  {"key": "k515dcb", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과가 아니라 해법의 용수 배분 계획"},
+  {"key": "kf5590a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "FXLMS 역위상 계산의 전달특성 보상에 필요"},
+  {"key": "ka34b9b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 공극 필터의 포집 원리와 일치"},
+  {"key": "kf8a48e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "톱니·슬라이더 고정의 핵심 원리"},
+  {"key": "k276cc5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "0.5°C 상태 전이 검출이 문턱 교차에 해당"},
+  {"key": "k9a7b96", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "추천 주체 효과는 옵션 제시 작동에 불필요"},
+  {"key": "k5c5b12", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기 측정 후 압력 보정 피드백과 일치"},
+  {"key": "kef1ea8", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "전력가격 재배차 이름에 해법 할 일을 적음"},
+  {"key": "k0422b3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 접촉 패드·롤러 압박, 비접촉 지지 없음"},
+  {"key": "ke32d8b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러가 유체에 일을 가해 혼합을 키움"},
+  {"key": "k7cfb30", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "주문·일정 확약은 배합 병렬 시험과 무관"},
+  {"key": "kce4f81", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "토양 메니스커스·침투 경로 설명에 필요"},
+  {"key": "ka71784", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "DGPS 위치 보정은 기준열 동기와 대상이 다름"},
+  {"key": "kf48579", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세립분 층의 모세관 흡인과 균열 한계 설명"},
+  {"key": "k3c64de", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "감쇠 작용은 겔 윤활·마모 저감에 불필요"}
+]}

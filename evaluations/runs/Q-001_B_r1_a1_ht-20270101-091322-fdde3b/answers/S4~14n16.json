@@ -1,0 +1,98 @@
+{
+ "scope_id": "S4",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "입자를 피더 출구에서 곡관 입구로 운반하고 분산시킴",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되는 대상",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "피더 출구",
+   "type": "TOOL",
+   "role": "불균형한 초기 분포로 입자를 출사하여 기류 부유 효과의 구간별 편차 야기",
+   "resource_basis": [
+    "[조건부: 산업 사양 제약 없음] 피더 특성(로딩 방식, 출구 형상, 초기 분산)이 불균형하면 출구 속도와 분포가 비균등하여 기류 부유 효과가 구간별로 다를 수 있음"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "MIXED",
+   "note": "필요한 입자 운반 및 부유를 제공하지만 초기 분포 불균형으로 인해 불균형하게 분산됨"
+  },
+  {
+   "subject": "피더 출구",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "불균형한 초기 분포 제공으로 기류 부유 효과가 구간별로 다르게 작용"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "입자 운반 및 부유",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부유율 및 분포 균등성",
+   "problem_link": "입자가 공기로부터 충분히 부유되지 않아 불균형한 분포로 곡관 입구에 도달",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[기류 운반력][필연] ENV-S1-R25/ENV-S1-R26: 기류 속도 v = √(2·ΔP/ρ_air), 기류의 부유 능력 ∝ ρ_air·v·수직 속도 성분; 압력↑ 또는 유량↑ → 기류 속도↑ → 부유 능력↑",
+    "[부유 요구 불균형][필연] ENV-S1-R28: 부유 밀도↑ → 단위 기류의 운반 질량↑ → 기류의 수직 속도 성분↑ 필요; 같은 송풍기 출력에서 기류 속도 또는 기류량 제약 존재"
+   ]
+  },
+  {
+   "function_id": "S4-F2",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "운동 저항 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "송풍기 에너지 소비",
+   "problem_link": "공기 압력↑으로 송풍기 동력 소비 증가로 인한 에너지 효율성 저하",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-F3",
+   "subject": "피더 출구",
+   "object": "석탄 입자",
+   "action": "초기 분포 불균형 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 초기 속도 및 분포의 균등성",
+   "problem_link": "피더 특성의 불균형으로 인한 입자 초기 분포 불균형이 기류 부유 효과의 구간별 편차 야기",
+   "resource_basis": [
+    "[조건부: 산업 사양 제약 없음] 피더 특성(로딩 방식, 출구 형상, 초기 분산)이 불균형하면 출구 속도와 분포가 비균등하여 기류 부유 효과가 구간별로 다를 수 있음"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

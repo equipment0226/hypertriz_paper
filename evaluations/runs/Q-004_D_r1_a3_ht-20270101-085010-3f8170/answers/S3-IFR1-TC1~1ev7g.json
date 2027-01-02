@@ -1,0 +1,11 @@
+{
+ "tc_id": "S3-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": 10,
+  "parameter_name": "Force"
+ },
+ "worsen_parameter": {
+  "parameter_number": 9,
+  "parameter_name": "Speed"
+ }
+}

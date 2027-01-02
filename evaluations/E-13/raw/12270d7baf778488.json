@@ -1,0 +1,325 @@
+{
+ "doi": "10.1016/j.ultsonch.2019.05.023",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:33Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.ultsonch.2019.05.023",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1350417719306753"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-05-20T15:58:26Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2026100520541400000"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-10-05T20:55:32Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-05-20T15:58:26Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-05-20T15:58:26Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:34Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T21:51:23Z",
+     "timestamp": 1791237083500,
+     "version": "4.1.0"
+    },
+    "reference-count": 37,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2019-10-01T00:00:00Z",
+       "timestamp": 1569888000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2019-10-01T00:00:00Z",
+       "timestamp": 1569888000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         2,
+         9
+        ]
+       ],
+       "date-time": "2024-02-09T00:00:00Z",
+       "timestamp": 1707436800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 1592,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001332",
+      "name": "Council for Scientific and Industrial Research, South Africa",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001332",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Ultrasonics Sonochemistry"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.ultsonch.2019.05.023",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       20
+      ]
+     ],
+     "date-time": "2019-05-20T11:58:25Z",
+     "timestamp": 1558353505000
+    },
+    "page": "166-171",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 44,
+    "special_numbering": "C",
+    "title": [
+     "The unique Pd@Pt/C core-shell nanoparticles as methanol-tolerant catalysts using sonochemical synthesis"
+    ],
+    "prefix": "10.1016",
+    "volume": "57",
+    "author": [
+     {
+      "given": "Haitao",
+      "family": "Zheng",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mphoma S.",
+      "family": "Matseke",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tshimangadzo S.",
+      "family": "Munonde",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Ultrasonics Sonochemistry"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1350417719306753?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1350417719306753?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2026-10-05T20:55:38Z",
+     "timestamp": 1791233738000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1350417719306753"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "references-count": 37,
+    "alternative-id": [
+     "S1350417719306753"
+    ],
+    "URL": "https://doi.org/10.1016/j.ultsonch.2019.05.023",
+    "relation": {},
+    "ISSN": [
+     "1350-4177"
+    ],
+    "issn-type": [
+     {
+      "value": "1350-4177",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "The unique Pd@Pt/C core-shell nanoparticles as methanol-tolerant catalysts using sonochemical synthesis",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Ultrasonics Sonochemistry",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.ultsonch.2019.05.023",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2019 Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "pc_id": "S11-IFR1-PC2",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "도난이 없는 평상시(99%)는 GPS 2시간 주기 수신(저전력, 30일 수명 우선), 도난 감지 후 2시간 동안(1%)은 GPS 5분 주기 수신(정확도 우선)하여 에너지 소비와 정확도 요구를 시점별로 분리한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    31
+   ],
+   "reason": "신호 우수 지역(실외 + GDOP <4)에서는 1시간 주기로 정확도 우선, 신호 약한 지역(도시 협곡 GDOP >10)에서는 칼만 필터 기반 30분 주기로 보정 수신하여 환경에 따라 GPS 정확도 10m를 동적으로 유지한다."
+  }
+ ]
+}

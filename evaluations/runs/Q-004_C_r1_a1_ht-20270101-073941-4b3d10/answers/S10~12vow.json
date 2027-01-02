@@ -1,0 +1,147 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "변화하는 저항력을 로터리 깃에 제공",
+   "resource_basis": []
+  },
+  {
+   "name": "로터리 깃",
+   "type": "TOOL",
+   "role": "토양에 접촉하여 저항력을 받으며 로터리 토크 변동 유발",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "깃을 통해 토양과 상호작용하며 작업 수행",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "로터리 축",
+   "type": "TOOL",
+   "role": "로터리 토크를 수신하여 드라이브라인에 전달하며 토크 변동을 비틀림으로 부분 흡수",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "로터리 기어박스",
+   "type": "TOOL",
+   "role": "로터리 토크를 변환하여 드라이브라인에 전달",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "동력전달축",
+   "type": "TOOL",
+   "role": "엔진에서 변속기로 토크를 전달",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "토양",
+   "object": "로터리 깃",
+   "effect": "HARMFUL",
+   "note": "토양 특성 변화로 인한 저항력 ±20% 변동이 로터리 토크 변동 유발"
+  },
+  {
+   "subject": "로터리 깃",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "필요한 작업 토크 전달과 토양 저항 변동으로 인한 토크 변동이 함께 발생"
+  },
+  {
+   "subject": "로터리",
+   "object": "로터리 축",
+   "effect": "MIXED",
+   "note": "토크 전달과 함께 변동하는 부하가 축에 비틀림 응력 부여"
+  },
+  {
+   "subject": "로터리 축",
+   "object": "로터리 기어박스",
+   "effect": "MIXED",
+   "note": "토크 전달과 부하 변동이 함께 드라이브라인에 전파"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "로터리",
+   "object": "토양",
+   "action": "깃을 통해 토양을 파내고 회전시킴",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경운 깊이 및 품질",
+   "problem_link": "작업 목표 달성",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R19"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "로터리 축",
+   "object": "로터리 기어박스",
+   "action": "로터리 토크 변동을 비틀림으로 부분 흡수하며 드라이브라인 전달 토크 변동 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "토크 변동 완화 정도",
+   "problem_link": "로터리 부하 변동으로 인한 토크 변동 (완전 제거 불가능)",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ],
+   "physics_basis": [
+    "[축강성][필연] 로터리 축의 강성(K_ax)이 유한하면 갑작스러운 부하 변동(ΔT)으로 축 비틀림각(θ=ΔT/K_ax)과 에너지 흡수(E_twist ≈ ΔT²/(2K_ax)) 발생. 에너지 손실률 ≈ 비틀림 에너지의 5~15%"
+   ]
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "로터리 깃",
+   "object": "로터리",
+   "action": "토양 저항 변동으로 인한 토크 변동 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 토크 변동",
+   "problem_link": "로터리 부하 변동으로 인한 전체 동력전달계의 토크 변동",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[토양저항][명시] 로터리 부하 = 토양 저항력 × 로터리 깃 길이 × 작업 깊이. 토양 경도·수분·깊이 변화 → 저항력 ±20% 변동"
+   ]
+  },
+  {
+   "function_id": "S10-F4",
+   "subject": "로터리 축",
+   "object": "동력전달축",
+   "action": "부하 변동을 드라이브라인에 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "드라이브라인 토크 변동",
+   "problem_link": "로터리 부하 변동으로 인한 전체 동력전달계의 토크 변동 및 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R23"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

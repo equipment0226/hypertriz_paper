@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-039", "verdicts": [
+  {"key": "kea3b22", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분산 접수와 실시간 현황 안내가 분산 주차에 대응"},
+  {"key": "k248c65", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "칼만 필터 센서 보정이 같고 GPS 융합에 성립"},
+  {"key": "k9d90a9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단열·역류밸브 결로 방지를 해법이 그대로 씀"},
+  {"key": "k3cab53", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역할 분담 협의체 동일, 마을 만들기는 같은 분야"},
+  {"key": "k6c48c6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "반월 웅덩이 집수를 반건조 황토에 그대로 적용"},
+  {"key": "k0a9426", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "힌지 모멘트 자동 조절이 고정축 해법에 없음"},
+  {"key": "k6886a6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "범위·고착 감지와 기록이 동일, 같은 산업 자동화"},
+  {"key": "k03ff32", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "홈의 경계층 교란은 같으나 혈류와 조건 상이"},
+  {"key": "k1543e6", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "노천 건조·강풍에선 모세관 습윤 유지 어려움"},
+  {"key": "k3ff902", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "급수 작용은 같으나 황토 판축벽 급수는 붕괴 위험"},
+  {"key": "k701005", "relevant": 0, "transfer_ok": 1, "cross_field": 0, "note": "정보 차등화는 핵심 작용 아님, 해석 배치는 연결"},
+  {"key": "k227340", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공 탄성체의 압축 복원을 슬리브에 활용"},
+  {"key": "k8f9b20", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "개구부 결합으로 비산 차단·호스 연결이 같음"},
+  {"key": "k87e0a3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "성과 기록 공개와 정기회의 환류가 동일"},
+  {"key": "k8a4ac4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "2단 필터 작용을 해법이 그대로 사용"},
+  {"key": "k2b02bb", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "직선·제동이 같은 속도라 하중 선택 변형 어려움"},
+  {"key": "kbb8669", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 측면 가이드 각도 보정이 같음"},
+  {"key": "kfe9429", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "로프·식생·점검 동일, 방문객 관리는 이웃 분야"},
+  {"key": "k019195", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단백질 결합제 토벽 강화 동일, 같은 토벽 분야"},
+  {"key": "k6fc3af", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "회전 교반과 정지 블레이드는 작용·조건이 다름"}
+]}

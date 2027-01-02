@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-039", "verdicts": [
+  {"key": "kcc26d1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 임계값별 LED 단계 제어와 고장 대비가 같음"},
+  {"key": "kef4ccc", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "인구 적고 시간 분리된 마을은 흐름 신호 약함"},
+  {"key": "k4c63b5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "가격 차등·패키지 수요 이동, 같은 관광업"},
+  {"key": "kfafdf3", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "개립도 공극은 풍사에 막히고 진동 저감도 약함"},
+  {"key": "keceffd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "수분 균등화가 다공질 주형에도 가능"},
+  {"key": "kc3d1a6", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "핵심인 사용 패턴 학습·예측을 해법이 안 씀"},
+  {"key": "k71cfb3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘 센서 되먹임으로 작업자 편차 제거"},
+  {"key": "k23457f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 파지력 제한 원리를 클램핑에 적용"},
+  {"key": "ke48929", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 운영·동선 분산이 같고 같은 마을관광"},
+  {"key": "k53e07e", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "해법에 센서 감시·자동 배분 제어가 없음"},
+  {"key": "k43db9f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저표면에너지 부착 저감은 분체에도 성립 가능"},
+  {"key": "k66c8b0", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "푸시락 클립과 래칫 장력조절은 목적만 유사"},
+  {"key": "ke8aaeb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "형상 기준 위치결정 동일, 공작 고정구 분야"},
+  {"key": "k44753c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "대상별 차등 날 설계로 연한 쪽 손상 억제"},
+  {"key": "kd118b8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 형상 전이로 응력 집중 분산"},
+  {"key": "kb50bc0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "테이퍼 핀 정렬과 고장력 볼트가 그대로 쓰임"},
+  {"key": "kf89551", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "응력 합산 후 최소 치수 역산이 벨트에도 가능"},
+  {"key": "ke55acb", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "경화는 탄성 변형을 못 줄임, 인접 금속가공"},
+  {"key": "k5bf037", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 국소 MCU 구조, 차량 계열로 인접"},
+  {"key": "k46e357", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가열 증발로 편차 완화, 주형 표면건조 가능"}
+]}

@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-024", "verdicts": [
+  {"key": "k28b854", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "사례 핵심은 자력 정렬인데 해법엔 자석 없음"},
+  {"key": "ke26e25", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "실시간 혼잡 안내로 분산, 같은 관광 운영"},
+  {"key": "k3988c4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "24시간 대응·주간 미팅·월간 보고 일치"},
+  {"key": "k0a6b9a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "소공 분산 접촉은 조별 감압과 다른 작용"},
+  {"key": "kba62fc", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "고정 프레임 아닌 말단 장착이라 효과 없음"},
+  {"key": "k0d20c9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열 분산은 같으나 상시 전달 클러치엔 부적합"},
+  {"key": "kb45f0d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "배치 조합별 무게중심 사전 계산이 같음"},
+  {"key": "k263d06", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "진동 응력완화는 하중 응력을 못 낮춤"},
+  {"key": "k9d68c6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "광석과 초미분 조건 차, 에폭시가 PTFE 덮음"},
+  {"key": "k886176", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "금속관 탄성 복원은 단계 완화로 안 풀림"},
+  {"key": "k761d49", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "셀·관성·GPS 칼만 융합 원리가 통함"},
+  {"key": "k671a9e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "절삭 하중·재장착 오차로 저장값 재현 불가"},
+  {"key": "kd74e04", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "토출·경로 동기화와 압력 감시가 같음"},
+  {"key": "kc4a491", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "유연층은 같으나 삽입 마찰·방사선에 불리"},
+  {"key": "kbaf820", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "직선·제동 동압이 같아 선택 변형 어려움"},
+  {"key": "k7ac1ac", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "부하 감지 압력 조절 동일, 이웃 중장비"},
+  {"key": "k0d13fc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다자 위원회·결정 기록 공개 방식이 같음"},
+  {"key": "kef0166", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "고정 윙렛이라 탭의 공력 자동조정 안 씀"},
+  {"key": "k27d987", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "압력·간격 피드백은 같으나 하중·속도 차"},
+  {"key": "k86cab6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "탄성 현가·편심 진동 동일, 같은 수확기계"}
+]}

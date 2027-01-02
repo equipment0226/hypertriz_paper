@@ -1,0 +1,14 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    3,
+    7,
+    4
+   ],
+   "reason": "침식이 심한 외측 구간에는 강화 재질을 국부적으로 적용하고, 침식이 덜한 내측 및 내층은 기본 재질을 유지하여 두께와 강도 요구를 공간적으로 분리한다."
+  }
+ ]
+}

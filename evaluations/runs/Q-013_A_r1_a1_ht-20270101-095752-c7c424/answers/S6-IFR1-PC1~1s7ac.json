@@ -1,0 +1,22 @@
+{
+ "pc_id": "S6-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "로컬 경보는 동기/높은 우선순위로 즉시 MCU GPIO 제어(~50ms), 서버 전송은 비동기/낮은 우선순위로 백그라운드 실행(GPS 수집+통신, 수초)하여 로컬 경보를 2초 내 완료하고 서버 전송을 병렬로 진행한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5,
+    23
+   ],
+   "reason": "MCU의 GPIO 제어(로컬 경보)와 무선 모듈의 서버 전송(원격 알림)을 비동기 태스크로 독립 관리하여 피드백 루프를 병렬화하고 네트워크 지연이 로컬 경보를 방해하지 않도록 한다."
+  }
+ ]
+}

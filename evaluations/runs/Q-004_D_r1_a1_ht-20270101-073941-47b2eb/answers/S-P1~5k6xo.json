@@ -1,0 +1,374 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력급 트랙터의 동력전달계",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력급 트랙터",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "습식 클러치",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기계-유압식 CVT",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "밭의 흙과 작업 환경",
+   "resource_type": "상위시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "동력 입력부",
+   "resource_type": "부분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "동력 출력부 및 최종 감속",
+   "resource_type": "부분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "제어 및 유압 시스템",
+   "resource_type": "부분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "엔진",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "주행계",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "행성 기어열",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "유압 제어 밸브",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "마찰판(프릭션 플레이트)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "드럼",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "변배량 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "모터 또는 액튜에이터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "로터리 틸(회전칼날)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "로터리 동력 입력부",
+   "resource_type": "부분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "쟁기체",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "쟁기 동력 입력부",
+   "resource_type": "부분",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "300마력급 트랙터의 동력전달계",
+   "key_problem": "부하 변동으로 기존 파워시프트 변속기의 신뢰성이 저하되고, 기계-유압식 CVT는 토크 용량과 효율에 한계가 있어 모든 작업 조건에서 안정적인 동력 전달이 어려움",
+   "ifr": "동력전달계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하가 변동하는 동안 모든 작업 조건에서 충분한 토크를 전달하면서 변속 신뢰성 저하와 동력 손실을 스스로 없앤다. 그때 동력 전달은 안정적이고 변속은 신뢰할 수 있다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "트랙터 전체와 작업 기구(로터리, 쟁기) 및 작업 환경의 상호작용",
+     "key_problem": "로터리와 쟁기의 부하 변동으로 동력전달계에 과도하고 급격한 토크 요구가 발생",
+     "ifr": "로터리와 쟁기의 부하가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 작업 중 트랙터의 주행과 작업 속도를 유지하면서 동력전달계에 과도하고 급격한 부하를 주는 것을 스스로 없앤다. 그때 로터리와 쟁기의 부하는 동력전달계 용량 범위 내에서 점진적으로 변동한다.",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R21",
+      "R23"
+     ],
+     "operative_zone": "로터리/쟁기와 동력전달계의 연결 부분 및 작업 기구와 흙의 경계",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "로터리나 쟁기가 작동하면서 부하가 변동하는 동안",
+      "after": "작업을 마친 뒤"
+     },
+     "co_workers": [
+      "농업용 기계 시스템 설계자",
+      "작업 부하 특성 분석 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "300마력급 트랙터의 동력전달계",
+     "key_problem": "부하 변동으로 기존 파워시프트 변속기의 신뢰성이 저하되고, 기계-유압식 CVT는 토크 용량과 효율에 한계가 있어 모든 작업 조건에서 안정적인 동력 전달이 어려움",
+     "ifr": "동력전달계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하가 변동하는 동안 모든 작업 조건에서 충분한 토크를 전달하면서 변속 신뢰성 저하와 동력 손실을 스스로 없앤다. 그때 동력 전달은 안정적이고 변속은 신뢰할 수 있다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R9",
+      "R10",
+      "R11",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19"
+     ],
+     "operative_zone": "동력전달계 내부(변속기, 제어 시스템, 토크 전달 경로)",
+     "operative_time": {
+      "before": "작업을 시작하기 전 동력전달계 준비 단계",
+      "during": "로터리나 쟁기 작업 중 부하가 변동하는 동안",
+      "after": "작업을 마친 뒤 동력전달계 정지"
+     },
+     "co_workers": [
+      "농업용 동력전달계 설계 엔지니어",
+      "변속기 신뢰성 평가 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "파워시프트 변속기의 습식 클러치와 행성 기어 간의 동력 전달",
+     "key_problem": "부하 변동으로 습식 클러치의 결합·분리가 빈번해지면서 동력 손실과 신뢰성 저하",
+     "ifr": "습식 클러치 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동으로 변속이 자주 필요한 동안 파워시프트 변속기의 변속 기능을 유지하면서 클러치 결합·분리의 빈번함으로 인한 동력 손실과 신뢰성 저하를 스스로 없앤다. 그때 클러치는 부하 변동에 즉각 반응하면서도 내구성을 유지한다.",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R14",
+      "R15",
+      "R16",
+      "R17"
+     ],
+     "operative_zone": "파워시프트 변속기 내부(습식 클러치, 행성 기어열)",
+     "operative_time": {
+      "before": "변속이 필요하기 전",
+      "during": "변속 중 습식 클러치의 결합·분리가 일어나는 동안",
+      "after": "변속이 완료된 뒤"
+     },
+     "co_workers": [
+      "습식 클러치 설계 및 내구성 전문가",
+      "변속 제어 알고리즘 개발자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리/쟁기로부터 동력전달계로 전달되는 부하의 동특성",
+   "key_problem": "로터리/쟁기의 부하 변동이 동력전달계에 급격한 토크 스파이크를 야기하여 신뢰성 저하",
+   "ifr": "동력 입력부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리/쟁기의 부하가 변동하는 동안 트랙터의 주행을 유지하면서 급격한 토크 스파이크가 변속기로 전달되는 것을 스스로 완화한다. 그때 부하는 동력전달계가 부드럽게 처리할 수 있는 수준으로 평탄화되고 토크는 연속적으로 전달된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리/쟁기로부터 동력전달계로 들어오는 부하 신호의 특성",
+     "key_problem": "로터리/쟁기의 부하 변동이 동력전달계에 급격한 토크 스파이크를 야기하여 신뢰성 저하",
+     "ifr": "동력 입력부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리/쟁기의 부하가 변동하는 동안 트랙터의 주행을 유지하면서 급격한 토크 스파이크가 변속기로 전달되는 것을 스스로 완화한다. 그때 부하는 동력전달계가 부드럽게 처리할 수 있는 수준으로 평탄화되고 토크는 연속적으로 전달된다.",
+     "resource_ids": [
+      "R1",
+      "R6",
+      "R7",
+      "R9",
+      "R21",
+      "R23",
+      "R8"
+     ],
+     "operative_zone": "로터리/쟁기의 동력 입력부와 동력전달계의 입력부(동력 입력부) 사이",
+     "operative_time": {
+      "before": "작업이 시작되기 전",
+      "during": "로터리/쟁기 작업 중 부하가 변동하는 동안",
+      "after": "작업을 마친 뒤"
+     },
+     "co_workers": [
+      "농업용 기계 부하 분석 전문가",
+      "토크 완충 시스템 설계자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "변속 제어 시스템의 출력 연속성",
+   "key_problem": "변속 과정에서 동력 출력이 불연속이 되어 작업 속도 변동 및 신뢰성 저하",
+   "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속이 일어나는 동안 로터리/쟁기로의 동력 전달 수준을 유지하면서 동력 단절이나 급격한 출력 변화를 스스로 없앤다. 그때 로터리와 쟁기로의 동력은 변속 중에도 연속적으로 전달되고 작업 속도는 일정하게 유지된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "변속 제어 시스템과 동력 출력의 연속성",
+     "key_problem": "변속 과정에서 동력 출력이 불연속이 되어 작업 속도 변동 및 신뢰성 저하",
+     "ifr": "변속 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속이 일어나는 동안 로터리/쟁기로의 동력 전달 수준을 유지하면서 동력 단절이나 급격한 출력 변화를 스스로 없앤다. 그때 로터리와 쟁기로의 동력은 변속 중에도 연속적으로 전달되고 작업 속도는 일정하게 유지된다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R5",
+      "R10",
+      "R11",
+      "R6",
+      "R7"
+     ],
+     "operative_zone": "변속 제어 시스템과 동력 출력부(로터리/쟁기로의 출력)",
+     "operative_time": {
+      "before": "변속이 필요하기 전",
+      "during": "변속이 일어나는 동안",
+      "after": "변속이 완료된 뒤"
+     },
+     "co_workers": [
+      "변속 제어 알고리즘 개발자",
+      "농업용 동력 계통 설계자"
+     ]
+    }
+   ]
+  }
+ ]
+}

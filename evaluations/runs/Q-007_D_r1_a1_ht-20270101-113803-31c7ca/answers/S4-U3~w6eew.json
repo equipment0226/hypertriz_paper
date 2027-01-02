@@ -1,0 +1,22 @@
+{
+ "unique_id": "S4-U3",
+ "generalized_function": "초기 안전 수준 설정 후 센서 피드백으로 최적 수준으로 수렴",
+ "cases": [
+  {
+   "leading_area": "의료",
+   "title": "약물 투여 용량 단계적 감소(step-down drug dosing)",
+   "transferred_feature": "초기 치료 목표 달성용 고용량 투여 후 피드백(환자 반응)에 따라 유지 용량으로 단계 감소",
+   "adaptation_note": "모든 부품에 항복점 안전 수준의 클램핑력 초기 설정. 절삭 중 변형 센서 피드백으로 필요 수준으로 단계적 감소. 5052 항복점(165-220 MPa) 안전 계수 설정",
+   "source": ""
+  },
+  {
+   "leading_area": "항공우주",
+   "title": "구조 설계 최적화(structural design optimization)",
+   "transferred_feature": "안전 기준으로 초기 설계 후 응력 시뮬레이션 피드백으로 단계적 경량화",
+   "adaptation_note": "클램핑력 초기 설정 시 항복점 하한으로 안전 확보. 절삭 단계별 모니터링 피드백으로 최적 수준 수렴. 실시간 변형 센서 정확도 ±0.1mm 이상 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm, 부품당 25분 → 22분(안전 설정으로 재설정 제거, 3분 단축)",
+ "obstacle": "5052 항복점 안전 계수 설정, 실시간 변형 센서 정확도, 제어 시스템 응답 지연시간 확보"
+}

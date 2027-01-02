@@ -1,0 +1,388 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "알루미늄 스트립 생산 라인의 교정 롤 연마 공정",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "알루미늄 스트립 생산 라인",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "교정 롤(100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm, 무게 25–157 kg)",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "휴대용 앵글 그라인더(100메시 휠)",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "작업자(5년 이상 경력)",
+   "resource_type": "사람",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "작업 환경",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "연마 프로세스 및 작업",
+   "resource_type": "작업",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "품질 검사 단계(거칠기 측정, 합격 판정)",
+   "resource_type": "작업",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "스트립 공급 및 이송 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "교정 롤 설치 및 구동 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "롤 표면(100Cr6 강)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "달라붙은 오염물(금속 입자, 미세 부스러기)",
+   "resource_type": "부산물",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "연마 휠(100메시)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "앵글 그라인더 모터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "그립 및 제어부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "작업자의 기술 및 경험",
+   "resource_type": "능력",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "작업자의 육안 판단 능력",
+   "resource_type": "능력",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "환기 및 분진 제어",
+   "resource_type": "장치",
+   "basis": "conditional",
+   "condition": "연마 부스러기 제거 필요"
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "전원 및 에너지 공급",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "모터 구동"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "교정 롤 연마 공정",
+   "key_problem": "수작업 연마로 인한 롤당 120분 초과 및 표면 거칠기 기준 미달(Ra 0.73–1.23 μm > 0.6 μm)",
+   "ifr": "교정 롤 연마 공정은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중에 오염물을 완전히 제거하고 표면 거칠기를 기준 이내(Ra ≤ 0.6 μm)로 달성하면서 롤당 처리 시간을 단축하고 월 처리량을 증대한다. 그때 롤 표면은 균일하게 연마되고 오염물은 완전히 제거되며 거칠기 기준을 만족한다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "알루미늄 스트립 생산 라인과 교정 롤 연마 공정의 관계",
+     "key_problem": "월 처리량 부족(55개)으로 인한 생산 라인 효율 저하",
+     "ifr": "알루미늄 스트립 생산 라인은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 교정 롤 연마 공정 중에 롤당 처리 시간을 단축하면서 월 처리량을 증대한다. 그때 교정 롤 처리량은 월 기준을 초과한다.",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R7",
+      "R9",
+      "R10"
+     ],
+     "operative_zone": "알루미늄 스트립 생산 라인의 연마 공정 영역",
+     "operative_time": {
+      "before": "연마 계획 및 자원 확보",
+      "during": "연마 수행",
+      "after": "검사 및 다음 공정"
+     },
+     "co_workers": [
+      "알루미늄 냉간 압연 공정 엔지니어",
+      "금속 가공 라인 생산성 관리자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "교정 롤 연마 공정",
+     "key_problem": "수작업 연마의 비효율성으로 인한 시간 초과 및 품질 편차",
+     "ifr": "교정 롤 연마 공정은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중에 오염물을 완전히 제거하고 표면 거칠기를 기준 이내(Ra ≤ 0.6 μm)로 달성하면서 롤당 처리 시간을 단축(120분 이하)한다. 그때 롤 표면은 균일하고 깨끗하며 기준을 만족한다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R4",
+      "R5",
+      "R7",
+      "R8",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17"
+     ],
+     "operative_zone": "교정 롤 표면(직경 40–80 mm, 길이 2500–4000 mm)",
+     "operative_time": {
+      "before": "연마 준비 및 휠 확인",
+      "during": "연마 수행(약 120분)",
+      "after": "표면 거칠기 검사 및 합격/불합격 판정"
+     },
+     "co_workers": [
+      "금속 표면 연마 공정 엔지니어",
+      "표면 거칠기 측정 및 품질 검사 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "연마 휠과 롤 표면의 상호작용",
+     "key_problem": "오염물로 인한 연마 효율 저하 및 불균일한 표면 완성도",
+     "ifr": "연마 휠은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 롤 표면과의 접촉 중에 오염물을 제거하고 표면 거칠기를 균일하게 달성하면서 연마 효율을 높인다. 그때 휠과 롤의 접촉 부위에서는 오염물이 제거되고 표면이 균일하게 연마된다.",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R11",
+      "R12",
+      "R13",
+      "R14"
+     ],
+     "operative_zone": "연마 휠과 교정 롤 표면의 접촉 부위",
+     "operative_time": {
+      "before": "휠 선택 및 연마 조건 설정",
+      "during": "연마 수행",
+      "after": "휠 마모도 확인 및 교체 판정"
+     },
+     "co_workers": [
+      "연마 휠 및 연마재료 선택 전문가",
+      "금속 연마 공정 최적화 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "오염물 제거 단계",
+   "key_problem": "연마 전 달라붙은 오염물의 불완전한 제거로 인한 연마 시간 초과",
+   "ifr": "오염물 제거 단계는 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 단계 전에 롤 표면의 달라붙은 오염물을 완전히 제거하면서 연마 공정의 효율성을 높인다. 그때 롤 표면은 깨끗하고 오염물이 남지 않으며 연마 시간이 단축된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "오염물 제거 단계(연마 전 사전 처리)",
+     "key_problem": "연마 전 오염물 제거 불충분으로 연마 시간 연장 및 효율 저하",
+     "ifr": "사전 오염물 제거 프로세스는 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 단계 전에 롤 표면에서 달라붙은 오염물을 완전히 제거하면서 후속 연마 단계의 시간을 단축한다. 그때 롤 표면은 깨끗하고 오염물이 제거되어 있다.",
+     "resource_ids": [
+      "R3",
+      "R11",
+      "R12",
+      "R18"
+     ],
+     "operative_zone": "교정 롤 표면의 오염물이 달라붙은 부위",
+     "operative_time": {
+      "before": "오염물 제거 방법 선택 및 준비",
+      "during": "사전 제거 작업 수행",
+      "after": "연마 단계 진행"
+     },
+     "co_workers": [
+      "금속 표면 세척 및 전처리 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "연마 중 발생 부스러기의 즉시 제거",
+     "key_problem": "연마 중 발생한 새로운 부스러기가 표면에 남아 추가 연마 시간 필요할 가능성",
+     "ifr": "환기 및 분진 제어 시스템은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중에 발생한 부스러기를 즉시 제거하면서 표면 재오염을 방지한다. 그때 연마 영역의 부스러기는 방출되고 표면은 깨끗하게 유지된다.",
+     "resource_ids": [
+      "R6",
+      "R7",
+      "R12",
+      "R13",
+      "R18"
+     ],
+     "operative_zone": "연마 휠과 롤 표면 근처의 공기",
+     "operative_time": {
+      "before": "환기 시스템 점검 및 설정",
+      "during": "연마 작업 중 지속적 환기",
+      "after": "작업 종료 후 환기 유지"
+     },
+     "co_workers": [
+      "산업 환기 및 분진 제어 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "자동 연마 설비 도입",
+   "key_problem": "수작업 연마의 처리량 한계(월 55개)로 인한 생산량 제약",
+   "ifr": "자동 연마 설비는 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 교정 롤을 자동으로 연마하면서 처리량을 증대하고 표면 거칠기를 기준 이내(Ra ≤ 0.6 μm)로 달성한다. 그때 자동 설비는 수작업을 대체하여 롤당 처리 시간을 단축하고 월 처리량을 목표 이상으로 제공한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "자동 연마 설비의 도입 및 운영",
+     "key_problem": "수작업 연마의 처리량 한계로 인한 생산 제약",
+     "ifr": "자동 연마 설비는 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 교정 롤을 자동으로 연마하면서 롤당 처리 시간을 단축(120분 이하)하고 월 처리량을 목표 이상으로 달성한다. 그때 자동 설비는 일정한 속도로 롤을 처리하고 표면 품질을 기준 이내로 유지한다.",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R7",
+      "R8",
+      "R10",
+      "R11",
+      "R13",
+      "R14"
+     ],
+     "operative_zone": "자동 연마 설비가 설치될 프로덕션 라인 영역",
+     "operative_time": {
+      "before": "설비 도입 계획 및 설계, 설치",
+      "during": "자동 연마 수행",
+      "after": "검사, 유지보수 및 운영"
+     },
+     "co_workers": [
+      "자동화 설비 설계 및 시스템 통합 엔지니어",
+      "로봇 및 CNC 공정 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "연마 조건(휠, 속도, 압력, 각도) 최적화",
+   "key_problem": "비효율적인 연마 파라미터로 인한 시간 낭비 및 표면 거칠기 불균일",
+   "ifr": "연마 조건(휠 선택, 회전 속도, 접촉 압력, 접촉각도, 연마 시간)은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 최적화된 파라미터에서 표면 거칠기를 기준 이내(Ra ≤ 0.6 μm)로 달성하면서 롤당 처리 시간을 단축한다. 그때 연마된 표면은 기준을 만족하고 롤 간 편차는 최소화된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "연마 파라미터의 최적화 및 검증",
+     "key_problem": "비효율적인 수작업 연마 조건(휠, 속도, 압력)의 편의성 선택으로 인한 시간 낭비 및 품질 편차",
+     "ifr": "최적화된 연마 조건은 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 최적 휠 속도, 압력, 접촉각도, 연마 시간에서 표면 거칠기를 기준 이내로 달성하면서 롤당 처리 시간을 단축한다. 그때 모든 롤이 균일한 표면 품질을 갖추고 기준을 만족한다.",
+     "resource_ids": [
+      "R1",
+      "R3",
+      "R4",
+      "R7",
+      "R11",
+      "R13",
+      "R14",
+      "R16"
+     ],
+     "operative_zone": "연마 휠과 롤 표면의 접촉 부위 및 연마 조건 설정 영역",
+     "operative_time": {
+      "before": "최적 조건 도출 및 설정, 작업자 교육",
+      "during": "최적화된 조건으로 연마 수행",
+      "after": "결과 측정 및 검증"
+     },
+     "co_workers": [
+      "금속 연마 공정 최적화 및 파라미터 튜닝 전문가",
+      "표면 특성 측정 및 품질 분석 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

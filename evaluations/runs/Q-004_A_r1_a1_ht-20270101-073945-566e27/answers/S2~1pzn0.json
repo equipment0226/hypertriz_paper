@@ -1,0 +1,153 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "엔진 출력축",
+   "type": "SUPERSYSTEM",
+   "role": "변속 중 일정한 RPM을 제공하여 동력을 변속기에 전달",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "엔진 출력축과 변속기 입력축의 속도 차이를 흡수하며 토크를 선택적으로 전달",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "변속기 입력축",
+   "type": "PRODUCT",
+   "role": "습식 클러치로부터 토크를 받아 새로운 기어비로 동력을 전달",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "유압 제어 신호에 따라 클러치 접촉 력을 조절하여 슬립 구간을 제어",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "출력 RPM 안정성",
+   "type": "TOOL",
+   "role": "엔진 스로틀 응답 지연 중에도 RPM 변동을 최소화하여 동기화 완료 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진 출력축",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "필요한 동력과 토크 제공으로 동기화 프로세스 개시"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "변속기 입력축",
+   "effect": "MIXED",
+   "note": "필요한 토크 전달과 함께 슬립으로 인한 에너지 손실 및 열 발생"
+  },
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "유압 신호로 판 접촉 력을 제어하여 슬립 구간의 길이 결정"
+  },
+  {
+   "subject": "출력 RPM 안정성",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "엔진 RPM 변동 억제로 동기화 시간 단축 및 슬립 구간 최소화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "습식 클러치",
+   "object": "변속기 입력축",
+   "action": "엔진과 변속기 입력축의 속도를 동기화하며 토크 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "속도 불일치 ΔN, 토크 전달력",
+   "problem_link": "동기화 프로세스 중 필수 기능으로, 클러치 슬립 최소화의 핵심",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R10",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "ENV-S1-R10/R6/R28: 엔진 출력축과 변속기 입력축의 속도 차이 ΔN이 존재하는 동안 습식 클러치는 슬립 구간 S = ∫ΔN dt 를 만들며, 동기화 완료 시간이 길수록 누적 슬립 에너지 손실이 증가한다"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "습식 클러치",
+   "object": "변속기 입력축",
+   "action": "슬립 구간에서 속도 차이를 열 에너지로 변환하여 손실 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실량, 유체 온도",
+   "problem_link": "클러치 슬립으로 인한 동력 손실 및 신뢰성 저하",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R28",
+    "ENV-S1-R23"
+   ],
+   "physics_basis": [
+    "ENV-S1-R10/R6/R28: 슬립 에너지는 열로 변환되어 유압유와 클러치 마찰판에 누적된다"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "action": "유압 신호로 판 접촉 력 조절하여 동기화 완료 시간 결정",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "밸브 응답 시간, 판 접촉 력",
+   "problem_link": "고정된 밸브 응답 시간(~100-300ms)이 부하 급변에 완전히 대응하기 어려움",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "ENV-S1-R44/R28: 유압 제어 밸브의 응답 특성으로 인해 클러치 유압 제어 신호 변화에서 실제 클러치 접촉 력 변화까지 지연 시간 t_response (보통 100~300ms)가 발생하고, 이것이 동기화 완료 시간을 결정한다"
+   ]
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "출력 RPM 안정성",
+   "object": "습식 클러치",
+   "action": "엔진 RPM 변동 최소화하여 동기화 시간 단축",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "RPM 변동폭, 동기화 완료 시간",
+   "problem_link": "스로틀 응답 지연(200-500ms)에 의한 RPM 저하로 동기화가 지연될 가능성",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R24",
+    "ENV-S1-R46",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "ENV-S1-R23/R46/R47: 부하가 변동할 때 엔진의 토크 제어가 즉각 반응하지 못하고 스로틀 응답 지연 Δt_throttle만큼 지체되며, 그 동안 엔진 RPM은 (부하 변동 토크 / 엔진 관성)×Δt_throttle 만큼 저하된다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

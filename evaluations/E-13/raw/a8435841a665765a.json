@@ -1,0 +1,422 @@
+{
+ "doi": "10.1186/s41235-023-00529-3",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:16Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1186/s41235-023-00529-3",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-023-00529-3"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-01-08T00:12:40Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20240108010146156"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-01-08T00:12:40Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1186",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-01-08T00:12:40Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:17Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T16:44:36Z",
+     "timestamp": 1798735476465,
+     "version": "4.11.3"
+    },
+    "reference-count": 54,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         1,
+         7
+        ]
+       ],
+       "date-time": "2024-01-07T00:00:00Z",
+       "timestamp": 1704585600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         1,
+         7
+        ]
+       ],
+       "date-time": "2024-01-07T00:00:00Z",
+       "timestamp": 1704585600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100004837",
+      "name": "Ministerio de Ciencia e Innovación",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "PID2021-126320NB-I00/MCIN/AEI/10.13039/501100011033/ERDF"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "PID2021-126320NB-I00/MCIN/AEI/10.13039/501100011033/ERDF"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100004837",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100004837",
+      "name": "Ministerio de Ciencia e Innovación",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "EU"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "EU"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100004837",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003086",
+      "name": "Eusko Jaurlaritza",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "IT1696-22"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "IT1696-22"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100003086",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Cogn. Research"
+    ],
+    "DOI": "10.1186/s41235-023-00529-3",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       7
+      ]
+     ],
+     "date-time": "2024-01-07T19:02:08Z",
+     "timestamp": 1704654128000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 83,
+    "title": [
+     "The impact of AI errors in a human-in-the-loop process"
+    ],
+    "prefix": "10.1186",
+    "volume": "9",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-5992-6743",
+      "authenticated-orcid": false,
+      "given": "Ujué",
+      "family": "Agudo",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Karlos G.",
+      "family": "Liberal",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Miren",
+      "family": "Arrese",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-7221-1366",
+      "authenticated-orcid": false,
+      "given": "Helena",
+      "family": "Matute",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       7
+      ]
+     ]
+    },
+    "container-title": [
+     "Cognitive Research: Principles and Implications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s41235-023-00529-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1186/s41235-023-00529-3/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s41235-023-00529-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       7
+      ]
+     ],
+     "date-time": "2024-01-07T19:12:54Z",
+     "timestamp": 1704654774000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-023-00529-3"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       7
+      ]
+     ]
+    },
+    "references-count": 54,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "529"
+    ],
+    "URL": "https://doi.org/10.1186/s41235-023-00529-3",
+    "relation": {},
+    "ISSN": [
+     "2365-7464"
+    ],
+    "issn-type": [
+     {
+      "value": "2365-7464",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       7
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "10 April 2023",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "12 December 2023",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "7 January 2024",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The Ethics Review Board of the University of Deusto approved the procedure for this experiment. Participation was anonymous, and participants submitted their responses voluntarily. No personal information was collected.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Ethics approval and consent to participate"
+      }
+     },
+     {
+      "value": "The authors authorize CR:PI to publish this research.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Consent for publication"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "1"
+   }
+  }
+ }
+}

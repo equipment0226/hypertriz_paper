@@ -1,0 +1,323 @@
+{
+ "doi": "10.1016/j.copbio.2011.01.005",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:02Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.copbio.2011.01.005",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S095816691100019X"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-12-04T15:20:33Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101608225900000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-17T08:42:05Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-12-04T15:20:33Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-17T08:42:05Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:03Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T06:08:15Z",
+     "timestamp": 1798697295015,
+     "version": "4.11.3"
+    },
+    "reference-count": 62,
+    "publisher": "Elsevier BV",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2011-06-01T00:00:00Z",
+       "timestamp": 1306886400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2011-06-01T00:00:00Z",
+       "timestamp": 1306886400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "bmn.com",
+      "clinicalkey.com",
+      "clinicalkey.com.au",
+      "clinicalkey.es",
+      "clinicalkey.fr",
+      "clinicalkey.jp",
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Current Opinion in Biotechnology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2011,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.copbio.2011.01.005",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       2,
+       24
+      ]
+     ],
+     "date-time": "2011-02-24T09:17:56Z",
+     "timestamp": 1298539076000
+    },
+    "page": "320-325",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 193,
+    "title": [
+     "Fermentative production of ethanol from carbon monoxide"
+    ],
+    "prefix": "10.1016",
+    "volume": "22",
+    "author": [
+     {
+      "given": "Michael",
+      "family": "Köpke",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christophe",
+      "family": "Mihalcea",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jason C",
+      "family": "Bromley",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Séan D",
+      "family": "Simpson",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Current Opinion in Biotechnology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S095816691100019X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S095816691100019X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       17
+      ]
+     ],
+     "date-time": "2025-10-17T08:42:13Z",
+     "timestamp": 1760690533000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S095816691100019X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       6
+      ]
+     ]
+    },
+    "references-count": 62,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S095816691100019X"
+    ],
+    "URL": "https://doi.org/10.1016/j.copbio.2011.01.005",
+    "relation": {},
+    "ISSN": [
+     "0958-1669"
+    ],
+    "issn-type": [
+     {
+      "value": "0958-1669",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       6
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Fermentative production of ethanol from carbon monoxide",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Current Opinion in Biotechnology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.copbio.2011.01.005",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2011 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

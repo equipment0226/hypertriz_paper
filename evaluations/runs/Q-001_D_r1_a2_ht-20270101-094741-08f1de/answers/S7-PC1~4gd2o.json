@@ -1,0 +1,24 @@
+{
+ "pc_id": "S7-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    1,
+    3,
+    4,
+    17
+   ],
+   "reason": "내측(막힘 부위)의 기류 속도는 높게, 외측(침식 부위)의 속도는 제어하여 두 요구를 부위별로 분리한다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    9,
+    10
+   ],
+   "reason": "초기에는 고속 운전으로 처리량과 막힘 방지를 확보하고, 안정 단계에서는 속도를 제어하거나 외측 에너지를 분산시켜 침식을 제어한다."
+  }
+ ]
+}

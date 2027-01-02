@@ -1,0 +1,22 @@
+{
+ "pc_id": "S7-PC2",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    10,
+    11
+   ],
+   "reason": "연마 초기에는 노이즈 제거를 위해 강한 필터를 적용하고, 목표 거칠기에 접근하는 후기에는 민감도를 높인 약한 필터로 전환하여 종료 시점을 정확하게 감지한다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    23,
+    35
+   ],
+   "reason": "적응형 필터링 알고리즘으로 신호 특성을 실시간 분석하여 노이즈는 제거하고 유효한 거칠기 변화 신호만 통과시키므로, 두 요구를 동시에 충족한다."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤의 표면을 깎아 거칠기를 제거",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "롤",
+   "type": "PRODUCT",
+   "role": "연마 및 처리되는 주요 대상",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "자동 가압력 제어 장치",
+   "type": "TOOL",
+   "role": "연마 휠의 접촉 깊이를 자동으로 일정하게 유지",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "[ENV-S1-R54][자동화][추론] 자동 가압력 제어 장치"
+   ]
+  },
+  {
+   "name": "거칠기 측정 센서",
+   "type": "TOOL",
+   "role": "롤 표면의 거칠기를 실시간으로 측정하여 목표값 도달 판정",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "[ENV-S1-R46][센싱][추론] 거칠기 자동 측정 센서"
+   ]
+  },
+  {
+   "name": "휠 마모 감지 시스템",
+   "type": "TOOL",
+   "role": "연마 진행 중 휠 특성 변화를 감시하고 깍이는 깊이 편차 보정",
+   "resource_basis": [
+    "ENV-S1-R52",
+    "[ENV-S1-R52][모니터링][추론] 휠 마모 자동 감지 및 보정 시스템"
+   ]
+  },
+  {
+   "name": "연마 제어 프로그램",
+   "type": "TOOL",
+   "role": "롤 치수와 거칠기 목표에 맞춘 연마 파라미터 자동 조정",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][프로그래밍][추론] 연마 스케줄의 자동화 및 최적화"
+   ]
+  },
+  {
+   "name": "자동 셋업·하역 시스템",
+   "type": "TOOL",
+   "role": "롤 로딩·언로딩 및 검사 시간 단축으로 총 처리 시간 감소",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "[ENV-S1-R20][자동화][추론] 자동 셋업·하역 시스템"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤",
+   "effect": "MIXED",
+   "note": "필요한 거칠기 제거(USEFUL)와 함께 휠 마모로 인한 깊이 편차 발생(HARMFUL)"
+  },
+  {
+   "subject": "자동 가압력 제어 장치",
+   "object": "연마 휠",
+   "effect": "USEFUL",
+   "note": "일정한 접촉 깊이 유지로 거칠기 편차 최소화"
+  },
+  {
+   "subject": "거칠기 측정 센서",
+   "object": "롤",
+   "effect": "USEFUL",
+   "note": "거칠기 목표값 도달 정확하게 판정하여 연마 종료 기준 제공"
+  },
+  {
+   "subject": "휠 마모 감지 시스템",
+   "object": "거칠기 측정 센서",
+   "effect": "USEFUL",
+   "note": "휠 마모로 인한 깊이 감소를 감지하고 가압력 또는 연마 시간 자동 보정"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "연마 휠",
+   "object": "롤",
+   "action": "거칠기를 목표값까지 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기(Ra 값)",
+   "problem_link": "수작업 연마의 비효율성과 일관성 부족으로 인한 저조한 처리량",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[연마 기전][필연] 연마 깊이 = f(가압력, 접촉 시간, 휠 입자 크기, 휠 경도)"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "연마 휠",
+   "object": "롤",
+   "action": "마모로 인한 깍이는 깊이 감소",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "연마 효율",
+   "problem_link": "휠 마모로 인한 거칠기 편차 발생",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[휠 마모][추론] 휠 마모: 연마 진행에 따라 휠 입자 탈락→유효 입자 감소→단위 시간당 깍이는 깊이 감소"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "자동 가압력 제어 장치",
+   "object": "연마 휠",
+   "action": "일정한 접촉 깊이 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "가압력 편차",
+   "problem_link": "거칠기 편차 제어 및 기계적 모순 완화",
+   "resource_basis": [
+    "ENV-S1-R54"
+   ],
+   "physics_basis": [
+    "[연마 기전][필연] 연마 깊이 = f(가압력, 접촉 시간, 휠 입자 크기, 휠 경도)"
+   ]
+  },
+  {
+   "function_id": "S6-F4",
+   "subject": "거칠기 측정 센서",
+   "object": "롤",
+   "action": "거칠기를 실시간 측정하여 목표값 도달 판정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "거칠기 확인 정확도",
+   "problem_link": "목표값(Ra ≤ 0.6 μm) 달성 확인 및 연마 종료 기준",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "[표면 측정][필연] Ra 값 = 프로필의 산술 평균 거칠기"
+   ]
+  },
+  {
+   "function_id": "S6-F5",
+   "subject": "휠 마모 감지 시스템",
+   "object": "자동 가압력 제어 장치",
+   "action": "휠 마모로 인한 깊이 감소를 감지하고 가압력 또는 연마 시간 자동 보정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "연마 깊이 편차",
+   "problem_link": "거칠기 편차 제어 및 길이 방향 균일성 확보",
+   "resource_basis": [
+    "ENV-S1-R52",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[휠 마모][추론] 휠 마모로 인한 깊이 편차"
+   ]
+  },
+  {
+   "function_id": "S6-F6",
+   "subject": "연마 제어 프로그램",
+   "object": "자동 가압력 제어 장치",
+   "action": "롤 치수와 거칠기 목표에 맞춘 연마 파라미터 자동 조정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "파라미터 최적화 정도",
+   "problem_link": "롤 간 편차 제어 및 길이 방향 거칠기 편차 최소화",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R47",
+    "ENV-S1-R48"
+   ],
+   "physics_basis": [
+    "[물질 제거율][추론] 거칠기 편차 = f(가압력 편차, 접촉 깊이 편차, 휠 마모 편차)"
+   ]
+  },
+  {
+   "function_id": "S6-F7",
+   "subject": "자동 셋업·하역 시스템",
+   "object": "롤",
+   "action": "로딩·언로딩 및 검사 시간 단축",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부가 처리 시간",
+   "problem_link": "롤당 처리 시간 단축(120분→60분) 및 월 처리량 증대(55개→110개 이상)",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": [
+    "[처리량 계산][필연] 월 처리량 = 월 순 운영 시간 / (롤당 연마 시간 + 셋업 시간 + 검사 시간)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

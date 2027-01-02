@@ -1,0 +1,13 @@
+{
+ "pc_id": "S2-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    3,
+    7
+   ],
+   "reason": "히터 길이 방향에서 벽의 기하학적 형태에 맞춰 접촉 부위를 선택적으로 배치하되, 접촉 저항을 길이 방향 전체에서 균일하게 유지하여 열속 균등성을 달성한다."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "doi": "10.1136/bjsports-2013-093173",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:28Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1136/bjsports-2013-093173",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2013-093173"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-09-26T07:34:24Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2024051404511594000"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-05-14T12:45:46Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1136",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-09-26T07:34:24Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:29Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2026-11-06T04:07:00Z",
+     "timestamp": 1793938020837,
+     "version": "4.8.0"
+    },
+    "reference-count": 38,
+    "publisher": "BMJ",
+    "issue": "3",
+    "content-domain": {
+     "domain": [
+      "bmj.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Br J Sports Med"
+    ],
+    "accepted": {
+     "date-parts": [
+      [
+       2013,
+       11,
+       1
+      ]
+     ]
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2014,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1136/bjsports-2013-093173",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       12,
+       6
+      ]
+     ],
+     "date-time": "2013-12-06T04:46:48Z",
+     "timestamp": 1386305208000
+    },
+    "page": "178-181",
+    "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 116,
+    "title": [
+     "Clinical use of objective measures of physical activity"
+    ],
+    "prefix": "10.1136",
+    "volume": "48",
+    "author": [
+     {
+      "given": "Stewart G",
+      "family": "Trost",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Margaret",
+      "family": "O'Neil",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "239",
+    "published-online": {
+     "date-parts": [
+      [
+       2013,
+       12,
+       5
+      ]
+     ]
+    },
+    "container-title": [
+     "British Journal of Sports Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/bjsports-2013-093173",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       14
+      ]
+     ],
+     "date-time": "2024-05-14T12:45:52Z",
+     "timestamp": 1715690752000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2013-093173"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2013,
+       12,
+       5
+      ]
+     ]
+    },
+    "references-count": 38,
+    "journal-issue": {
+     "issue": "3",
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        1,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        2
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1136/bjsports-2013-093173"
+    ],
+    "URL": "https://doi.org/10.1136/bjsports-2013-093173",
+    "relation": {},
+    "ISSN": [
+     "0306-3674",
+     "1473-0480"
+    ],
+    "issn-type": [
+     {
+      "value": "0306-3674",
+      "type": "print"
+     },
+     {
+      "value": "1473-0480",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2013,
+       12,
+       5
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

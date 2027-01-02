@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-013", "verdicts": [
+  {"key": "k2dca78", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다단 커프 고정 작용 동일, 다리 착용 보조기로 인접"},
+  {"key": "k9f66fe", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "작업 전환으로 피로 차단하는 작용 공유"},
+  {"key": "kc9c433", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "계절별 표지 전환 동일, 같은 관광 관리"},
+  {"key": "k000ea4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "전용 라인이라 기판별 복잡도 차등이 성립 안 됨"},
+  {"key": "k2faf1a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다중 동선 안내 동일, 문화유산 관람 인접"},
+  {"key": "ka6c30c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "댄서롤러 장력 감지가 권취에도 성립"},
+  {"key": "k7863a3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초음파 감지와 피드백 위치제어 동일"},
+  {"key": "k99ec7e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "중력 흐름과 선택 개폐 공유, 댐 운영은 타분야"},
+  {"key": "k11c26b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층상 발포 압력분산이 착용 계면에도 성립"},
+  {"key": "k63ba58", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "황토 절토면 안정화와 재료·공정이 같음"},
+  {"key": "k6cb215", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "토크 감지 압력 피드백 동일, 차량 변속기 인접"},
+  {"key": "ka59d14", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "잔류응력 완화로는 하중응력이 줄지 않음"},
+  {"key": "k50f34b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "백라이트 결함검출은 금속 거칠기 판정에 안 맞음"},
+  {"key": "kd3783c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "발열 반응의 정밀 유지에 무센서 제어 부적합"},
+  {"key": "k235dd4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "LDO는 220V 교류 히터 전원에 쓸 수 없음"},
+  {"key": "k28a6a2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "착용 전 길이 고정 클립 작용이 동일"},
+  {"key": "k5daf25", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "가이드와이어 복원력으로 고과부하 고정 불가"},
+  {"key": "kad5cd8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "PAM은 응집제이고 습윤 흙덩이는 분산액과 다름"},
+  {"key": "k386287", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "간섭 채널 회피 동일, 같은 스마트홈 IoT"},
+  {"key": "k839304", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "유압 병렬 유량 추가로는 토크가 늘지 않음"}
+]}

@@ -1,0 +1,291 @@
+{
+ "doi": "10.1016/j.catena.2017.09.025",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:54Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.catena.2017.09.025",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0341816217303119"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-20T22:19:15Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180905230746000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-05T23:21:50Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-10-11T08:45:51Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:56Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       27
+      ]
+     ],
+     "date-time": "2026-12-27T11:56:06Z",
+     "timestamp": 1798372566163,
+     "version": "4.11.3"
+    },
+    "reference-count": 81,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2018-01-01T00:00:00Z",
+       "timestamp": 1514764800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "CATENA"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.catena.2017.09.025",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       10,
+       11
+      ]
+     ],
+     "date-time": "2017-10-11T08:45:51Z",
+     "timestamp": 1507711551000
+    },
+    "page": "261-274",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 153,
+    "special_numbering": "C",
+    "title": [
+     "The role of human activities on sediment connectivity of shallow landslides"
+    ],
+    "prefix": "10.1016",
+    "volume": "160",
+    "author": [
+     {
+      "given": "Maria Giuseppina",
+      "family": "Persichillo",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Massimiliano",
+      "family": "Bordoni",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Marco",
+      "family": "Cavalli",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stefano",
+      "family": "Crema",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Claudia",
+      "family": "Meisina",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "CATENA"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0341816217303119?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0341816217303119?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       27
+      ]
+     ],
+     "date-time": "2024-06-27T17:28:01Z",
+     "timestamp": 1719509281000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0341816217303119"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       1
+      ]
+     ]
+    },
+    "references-count": 81,
+    "alternative-id": [
+     "S0341816217303119"
+    ],
+    "URL": "https://doi.org/10.1016/j.catena.2017.09.025",
+    "relation": {},
+    "ISSN": [
+     "0341-8162"
+    ],
+    "issn-type": [
+     {
+      "value": "0341-8162",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "The role of human activities on sediment connectivity of shallow landslides",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "CATENA",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.catena.2017.09.025",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

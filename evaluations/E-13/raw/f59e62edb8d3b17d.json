@@ -1,0 +1,330 @@
+{
+ "doi": "10.1016/j.ijmachtools.2018.01.003",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:06Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.ijmachtools.2018.01.003",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0890695518300233"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-08-24T14:50:07Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180611073343000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-11T09:47:14Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-01-31T18:30:18Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:07Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       12
+      ]
+     ],
+     "date-time": "2026-12-12T06:42:50Z",
+     "timestamp": 1797057770884,
+     "version": "4.11.3"
+    },
+    "reference-count": 126,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2018-05-01T00:00:00Z",
+       "timestamp": 1525132800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001602",
+      "name": "Science Foundation Ireland (SFI) through the Advanced Materials and BioEngineering Research (AMBER) centre",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100001602",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "DePuy Synthes"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "International Journal of Machine Tools and Manufacture"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.ijmachtools.2018.01.003",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       1,
+       31
+      ]
+     ],
+     "date-time": "2018-01-31T13:30:07Z",
+     "timestamp": 1517405407000
+    },
+    "page": "1-20",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 606,
+    "special_numbering": "C",
+    "title": [
+     "Optimisation of process parameters to address fundamental challenges during selective laser melting of Ti-6Al-4V: A review"
+    ],
+    "prefix": "10.1016",
+    "volume": "128",
+    "author": [
+     {
+      "given": "H.",
+      "family": "Shipley",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "McDonnell",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "M.",
+      "family": "Culleton",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Coull",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Lupoi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "O'Donnell",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "D.",
+      "family": "Trimble",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "International Journal of Machine Tools and Manufacture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0890695518300233?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0890695518300233?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2018-08-24T10:50:07Z",
+     "timestamp": 1535107807000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0890695518300233"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       5
+      ]
+     ]
+    },
+    "references-count": 126,
+    "alternative-id": [
+     "S0890695518300233"
+    ],
+    "URL": "https://doi.org/10.1016/j.ijmachtools.2018.01.003",
+    "relation": {},
+    "ISSN": [
+     "0890-6955"
+    ],
+    "issn-type": [
+     {
+      "value": "0890-6955",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Optimisation of process parameters to address fundamental challenges during selective laser melting of Ti-6Al-4V: A review",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "International Journal of Machine Tools and Manufacture",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.ijmachtools.2018.01.003",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

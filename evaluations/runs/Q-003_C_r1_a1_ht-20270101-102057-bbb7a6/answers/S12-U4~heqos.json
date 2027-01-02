@@ -1,0 +1,22 @@
+{
+ "unique_id": "S12-U4",
+ "generalized_function": "단계별 도구 교체로 공정 특성 최적화",
+ "cases": [
+  {
+   "leading_area": "CNC 머신 센터",
+   "title": "CNC 머신의 ATC(자동 도구 교환) 시스템",
+   "transferred_feature": "프로그래밍된 절차에 따라 rough 휠에서 fine 휠로 자동 교체, 수작업 편차 제거",
+   "adaptation_note": "rough 휠(예: 80메시)과 fine 휠(예: 150메시 이상) 자동 교환. 교체 시간 2-3분 포함한 총 처리 시간 재검증. 두 휠의 연마 특성 호환성 확인",
+   "source": ""
+  },
+  {
+   "leading_area": "치과 CAD/CAM 밀링",
+   "title": "치과용 디지털 밀링 기계의 다단계 버 교환",
+   "transferred_feature": "거친 버에서 미세 버로 자동 교체하여 치아 보철의 표면 정밀도 확보",
+   "adaptation_note": "휠 교체 절차 자동화의 신뢰성. 각 단계별 목표 거칠기 범위(초기 1-1.2 μm, 중기 0.7-0.8 μm) 설정 및 검증",
+   "source": ""
+  }
+ ],
+ "goal_change": "거칠기 편차 제거(휠 교체 시간 5분 포함 고려)",
+ "obstacle": "휠 교체 시간이 단축 효과를 상쇄할 수 있음, 2단계 간 롤 위치 정렬 정확도 및 휠 간 연마 특성 호환성"
+}

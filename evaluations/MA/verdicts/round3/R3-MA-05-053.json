@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-053", "verdicts": [
+  {"key": "k50ef43", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "설계 수치를 이름 붙인 것, 압축 원리는 맞음"},
+  {"key": "k857a7f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "나사 리드로 조의 전진을 설명, 용법 맞음"},
+  {"key": "kb69191", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "해법 절차의 이름, 과습·과건조 조정 방향이 뒤바뀜"},
+  {"key": "kb30389", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저속 주입의 동압 감소, 방향 맞고 기전에 필요"},
+  {"key": "k06174d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "통신 동기 원리는 DGPS 위치 보정과 다름"},
+  {"key": "kcf99c6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "멘토링 점검 관행은 가이드 안내 기전에 안 쓰임"},
+  {"key": "k510ad1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "상부 적외선 히터 가열을 설명하는 복사 원리"},
+  {"key": "k980ff6", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "결정립 미세화는 해법의 물성 개선 경로"},
+  {"key": "kee6dee", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "중력 침강 분리는 완충층 기전에 쓰이지 않음"},
+  {"key": "kfa8192", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "병렬 필터 구조에 기준 경로 차분이 없음"},
+  {"key": "k79ad65", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "혼잡도 측정과 경로 추천의 되먹임을 설명"},
+  {"key": "k74cc7b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "벨트 구동·고정 가이드에선 힘 균형 조건 불일치"},
+  {"key": "kafc0bd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "진동 감쇠는 측방 이탈 억제 기전과 무관"},
+  {"key": "k7e2425", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "압력 비례 누유 원리, 감소 방향 맞음"},
+  {"key": "kae47c9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표면에너지를 낮춰 부착 감소, 기전의 핵심"},
+  {"key": "k7f467a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 거칠기 마찰이며 젖음 제어를 안 씀"},
+  {"key": "k1d3ac0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수위 단계 경보는 널리 쓰는 관행이며 핵심 기전"},
+  {"key": "k9bcdf7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고정 기어 경로의 속도비와 동력 전달 설명"},
+  {"key": "k15b42c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기 측정값 되먹임으로 연마 종료를 판정"},
+  {"key": "k6038b3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "박리 경로 제어는 해법 작동 설명에 안 쓰임"},
+  {"key": "k246d84", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "장력 측정 되먹임과 변화율 감속이 핵심 기전"}
+]}

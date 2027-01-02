@@ -1,0 +1,124 @@
+{
+ "scope_id": "S11",
+ "components": [
+  {
+   "name": "불규칙 형상 부품",
+   "type": "PRODUCT",
+   "role": "기준점 설정이 필요한 가공 대상",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "참조면 표준화 절차",
+   "type": "TOOL",
+   "role": "부품에 일관된 기준면(Primary/Secondary/Tertiary)을 명시하여 참조면 표준화",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "좌표 설정 절차",
+   "type": "TOOL",
+   "role": "표준화된 참조면을 기준으로 WCS(Working Coordinate System)를 설정하고 부품을 정확히 정위",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R45"
+   ]
+  },
+  {
+   "name": "CAM 자동화 시스템",
+   "type": "TOOL",
+   "role": "명확한 참조면을 기반으로 좌표를 자동 계산하고 설정 절차를 표준화",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "참조면 표준화 절차",
+   "object": "불규칙 형상 부품",
+   "effect": "USEFUL",
+   "note": "기준면을 명시하여 설정 기준 명확화로 부품 설정 시 기준점 선택이 일관되고 설정 오류 제거"
+  },
+  {
+   "subject": "좌표 설정 절차",
+   "object": "불규칙 형상 부품",
+   "effect": "USEFUL",
+   "note": "표준화된 기준면을 기반으로 정확한 좌표 계산 및 정위를 수행하여 설정 일관성 유지"
+  },
+  {
+   "subject": "불규칙 형상 부품",
+   "object": "좌표 설정 절차",
+   "effect": "HARMFUL",
+   "note": "참조면이 불명확하면 설정 기준의 모호함으로 인해 설정 오류 및 재설정 필요 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-F1",
+   "subject": "참조면 표준화 절차",
+   "object": "불규칙 형상 부품",
+   "action": "기준면을 표준화하여 부품 설정 기준 명확화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기준점 명확성",
+   "problem_link": "참조면이 불명확하여 부품마다 설정 기준이 달라지고, 설정 오류 및 재설정 필요",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[기하공차][필연] 참조면이 표준화되면 기하공차(위치공차, 형상공차 등)도 명확해지고, 부품 설정 시 기준면 선택 시간이 거의 '0'에 가까워짐"
+   ]
+  },
+  {
+   "function_id": "S11-F2",
+   "subject": "좌표 설정 절차",
+   "object": "불규칙 형상 부품",
+   "action": "표준화된 기준면에 따라 WCS를 설정하고 부품을 정확히 정위",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "정위 정확도 및 설정 시간",
+   "problem_link": "설정 기준의 일관성 유지 및 설정 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R45"
+   ],
+   "physics_basis": [
+    "[설정 자동화][필연] 명확한 참조면을 갖춘 부품은 CAM 시스템의 좌표 자동 설정 알고리즘에 입력되면, 부품마다 다시 프로그래밍할 필요 없이 일관된 설정이 반복됨"
+   ]
+  },
+  {
+   "function_id": "S11-F3",
+   "subject": "불규칙 형상 부품",
+   "object": "좌표 설정 절차",
+   "action": "참조면 불명확로 인한 설정 기준 모호로 설정 오류 및 재설정 필요 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "설정 오류율 및 설정 시간",
+   "problem_link": "참조면이 불명확하여 부품마다 설정 기준이 달라지고, 설정 오류 및 재설정 필요",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S11-TR1",
+   "target_component": "좌표 설정 절차",
+   "function_id": "S11-F2",
+   "rule": "C",
+   "reason": "참조면 표준화 절차로 참조면이 명확해지면, CAM 자동화 시스템의 자동화 기능이 좌표 설정(F2)을 자동 계산하여 부품 설정 절차의 수동 단계를 제거하고 설정 시간을 단축할 수 있다. 필요한 정위 기능은 CAM 자동화 시스템으로 유지된다.",
+   "replacement_component": "CAM 자동화 시스템",
+   "uses_resources": [
+    "ENV-S1-R40"
+   ]
+  }
+ ]
+}

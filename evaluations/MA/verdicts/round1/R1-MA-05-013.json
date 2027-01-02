@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-013", "verdicts": [
+  {"key": "k5cbd9e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "물리적 슬라이드와 슬라이딩 모드 제어를 혼동"},
+  {"key": "k0eab13", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 시간대별 운영 절차에 이름만 붙임"},
+  {"key": "k12252a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 함수율 보정 설계에 이름만 붙임"},
+  {"key": "ka213cf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "임계값 표 제어라 LQR은 전혀 쓰이지 않음"},
+  {"key": "k5a5f54", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 모니터링 할 일에 이름만 붙임"},
+  {"key": "k2eae0a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "점탄성층의 진동 소산에 방향 맞게 씀"},
+  {"key": "k01e06f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "누설은 로드 변위로 추정, 압력 수지는 안 씀"},
+  {"key": "k463fbf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "데이터 매칭 해법에 품질원가 판단은 없음"},
+  {"key": "kdc533e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 50ms 지연 목표를 이름 붙여 적음"},
+  {"key": "k3c1958", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "땅속의 5~10mm 망은 황토 세립자를 못 거름"},
+  {"key": "k44298b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전·무게중심 설명에 진동 절연은 안 쓰임"},
+  {"key": "k66e0a2", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "관광 시간 분할은 절전과 무관한 비유"},
+  {"key": "k340cea", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세정 배합 작동의 바탕이 되는 계면활성 원리"},
+  {"key": "k076737", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "1~5분 표본에 50점 평균은 조건이 어긋남"},
+  {"key": "ke0a245", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "제너 압력식에 입자 체적분율이 빠져 틀림"},
+  {"key": "kf750e6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "전력가격 재배차 기법은 해법에 안 쓰임"},
+  {"key": "k303245", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 연삭의 접촉력·발열 저감과 맞음"},
+  {"key": "k20eecb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "덩어리 고정·운반이 정지 마찰에 의존함"},
+  {"key": "k87dd71", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 고장 감시 설계에 이름만 붙임"},
+  {"key": "k00012e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "허가 기준 수립에 다현장 감사는 안 쓰임"},
+  {"key": "kee2a0c", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "리플로우 예시, 2°C에 출력 15~25%는 틀림"}
+]}

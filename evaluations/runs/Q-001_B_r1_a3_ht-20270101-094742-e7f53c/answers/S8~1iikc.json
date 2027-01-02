@@ -1,0 +1,123 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "석탄 입자를 운반하고 이송 방향을 유도하며, 내부 표면이 충돌 침식을 받음",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "항침식 코팅",
+   "type": "TOOL",
+   "role": "[조건부] 곡관 내부 표면을 보호하고 충돌 에너지를 탄성·소성 변형으로 흡수하여 침식 완화",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][재료][추론] 항침식 코팅의 탄성 계수(Young's modulus)와 두께; 에너지 흡수 계수 = ½ × (재료 강도)² / (탄성 계수)",
+    "[ENV-S1-R37][코팅][조건부] 코팅과 기질의 접착력(adhesion strength); 접착력이 약하면 코팅이 조기에 벗겨질 가능성",
+    "[ENV-S1-R37][코팅][조건부] 코팅의 내구성(수명); 코팅 종류와 운전 조건에 따라 결정(예: 경질 코팅은 3-5년 수명)"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "SUPERSYSTEM",
+   "role": "곡관을 통과하며 운동 에너지로 내부 표면과 충돌하는 운반 대상",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R47"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "곡관",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "곡관이 석탄 입자를 운반하고 기하학적으로 이송 방향을 유도한다"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "석탄 입자의 운동 에너지(Ek = ½mv²)가 곡관 내부 표면과 충돌하여 침식을 일으킨다"
+  },
+  {
+   "subject": "항침식 코팅",
+   "object": "곡관",
+   "effect": "USEFUL",
+   "note": "항침식 코팅이 충돌 에너지를 탄성·소성 변형으로 흡수하여 기질에 전달되는 침식 에너지를 감소시킨다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "곡관",
+   "object": "석탄 입자",
+   "action": "이송 및 방향 유도",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송 속도, 방향 정확도",
+   "problem_link": "곡관을 통과하는 동안 이송 기능을 유지해야 함 (원래 IFR)",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "action": "운동 에너지로 내부 표면 타격",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 침식 깊이, 침식 속도",
+   "problem_link": "곡관 벽의 재질 강도가 약하거나 항침식 코팅이 없어 입자 충돌로 쉽게 침식됨",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R4",
+    "ENV-S1-R47",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "항침식 코팅",
+   "object": "곡관",
+   "action": "충돌 에너지를 탄성·소성 변형으로 흡수하여 기질 침식 저감",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "기질에 전달되는 침식 에너지, 침식 속도",
+   "problem_link": "S8-F2의 유해 기능(침식)을 완화하여 침식으로 인한 마모 저감",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R6",
+    "ENV-S1-R4",
+    "ENV-S1-R47"
+   ],
+   "physics_basis": [
+    "[재료][필연] 코팅된 표면의 에너지 흡수: 입자 충돌 에너지의 일부는 코팅에 의해 탄성·소성 변형으로 흡수되고, 나머지만 기질로 전달된다(조건: 코팅이 완전하고 기질과 접착력 우수); 흡수율 = 1 - (E_transmit / E_impact)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-TR1",
+   "target_component": "항침식 코팅",
+   "function_id": "S8-F3",
+   "rule": "B",
+   "reason": "곡관의 기질 재료 강도와 [ENV-S1-R15][표면][필연] 초기 표면 거칠기(부드러운 표면 Ra < 1.6μm)를 최적화하면 기질 자체가 충돌 에너지를 부분적으로 흡수·산란시켜 침식을 저감할 수 있으므로, 항침식 코팅을 제거해도 침식 저감 기능을 곡관이 수행할 수 있다.",
+   "replacement_component": "곡관",
+   "uses_resources": [
+    "ENV-S1-R4",
+    "[ENV-S1-R15][표면][필연] 코팅된 표면의 초기 거칠기; 부드러운 표면(Ra < 1.6μm)일수록 침식 초기 단계 완화"
+   ]
+  }
+ ]
+}

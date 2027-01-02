@@ -1,0 +1,21 @@
+{
+ "pc_id": "S12-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    15
+   ],
+   "reason": "연마 과정의 초기 단계에서 높은 접촉 압력으로 오염물을 완전히 제거하고, 최후 단계에서 낮은 압력으로 표면 손상을 방지하여 거칠기 기준을 동시에 달성한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "전체 연마 프로세스는 거칠기 기준 달성(낮은 파괴성)을 유지하면서, 초기 거친 오염물 제거 단계와 최후 미세 거칠기 조정 단계로 분할하여 접촉 압력의 상반된 요구를 구별한다."
+  }
+ ]
+}

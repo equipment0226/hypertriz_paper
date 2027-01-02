@@ -1,0 +1,14 @@
+{
+ "pc_id": "S7-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    11,
+    10,
+    9
+   ],
+   "reason": "외벽 표면의 초기 침식 깊이가 거칠기 악순환의 출발점이므로, 운전 초기 단계에서 침식 깊이 최소화(Prevention/Preparation)를 우선하여 긍정 피드백이 강화되기 전에 제어하고, 이후 단계에서는 누적된 거칠기에 대한 산란 강도를 관리하는 시점별 요구를 분리한다."
+  }
+ ]
+}

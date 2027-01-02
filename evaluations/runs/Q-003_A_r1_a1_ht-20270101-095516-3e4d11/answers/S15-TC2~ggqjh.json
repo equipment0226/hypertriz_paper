@@ -1,0 +1,11 @@
+{
+ "tc_id": "S15-TC2",
+ "improve_parameter": {
+  "parameter_number": 39,
+  "parameter_name": "Productivity"
+ },
+ "worsen_parameter": {
+  "parameter_number": 16,
+  "parameter_name": "Duration of action of stationary object"
+ }
+}

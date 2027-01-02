@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-010", "verdicts": [
+{"key": "k437914", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "자이핏 집수·침투 작용 동일, 건조지 조건 성립"},
+{"key": "ka6bd9e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 감지 후 자동 조치 동일, 대체절차로 성립"},
+{"key": "k4eb844", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "익명 집단평균 비교 작용 동일, 소규모 조직에도 성립"},
+{"key": "k2c0a8a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "클래딩 단면감소와 소재 교체는 작용 다름, 목적만 유사"},
+{"key": "k7074bb", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "세포막 투과와 kLa 향상은 작용 다름, 규모도 불일치"},
+{"key": "k4d394a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "양압·HEPA 작용 동일, 오염원이 공정 내부라 조건 불일치"},
+{"key": "ke79433", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "자극 반응 다층 붕괴는 유사, 고계면활성제 환경서 불성립"},
+{"key": "k548a84", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "진동 마찰저감 작용 동일, 주파수·진폭 범위 성립"},
+{"key": "kf2875e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "환기 증발 작용 동일, 건조 강풍 조건 성립, 건축 동일분야"},
+{"key": "k71dc8e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 버퍼링 후 즉시 송신 동일, 캐시 갱신으로 성립"},
+{"key": "k06875d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "OECD301 병렬 선별 동일, 같은 계면활성제 분야"},
+{"key": "kdfadc2", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "사례는 고정 프레임 클램프, 해법은 로봇 장착이라 불일치"},
+{"key": "k177556", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "대체 동선·주민 운영 동일, 같은 유산관광 분야"},
+{"key": "k8a83f2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분산 가속도계로 무게중심 복원 동일, 강체 근사 성립"},
+{"key": "k323f86", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "단계 기공 흡수 동일, 탄도 충격과 침식 마모는 조건 다름"},
+{"key": "kc03abc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "구간 순환 휴지 작용 동일, 유산 관리 이웃분야"},
+{"key": "kb65322", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "사례는 서스펜션 기준 연동, 해법은 프레임 고정이라 다름"},
+{"key": "k92680f", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "온도 반응 거칠기 변화 동일, 타이어 열원 없어 불성립"},
+{"key": "k6c8268", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "극저온 재경화와 드레싱은 작용 다름, 같은 공구 분야"},
+{"key": "k3c3620", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 체결력 상승 동일, 박벽 변형 방지에 성립"}
+]}

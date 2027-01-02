@@ -1,0 +1,262 @@
+{
+ "doi": "10.1021/acs.chemrev.5b00046",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:53:31Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1021/acs.chemrev.5b00046",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://pubs.acs.org/doi/10.1021/acs.chemrev.5b00046"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-21T22:24:29Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023041807135800878"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-04-23T06:42:11Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1021",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-21T22:24:29Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:53:33Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       29
+      ]
+     ],
+     "date-time": "2026-12-29T15:16:39Z",
+     "timestamp": 1798557399123,
+     "version": "4.11.3"
+    },
+    "reference-count": 430,
+    "publisher": "American Chemical Society (ACS)",
+    "issue": "19",
+    "funder": [
+     {
+      "DOI": "10.13039/100000054",
+      "name": "National Cancer Institute",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "5U54CA151881"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "5U54CA151881"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100000054",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Chem. Rev."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       10,
+       14
+      ]
+     ]
+    },
+    "DOI": "10.1021/acs.chemrev.5b00046",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       26
+      ]
+     ],
+     "date-time": "2015-05-26T16:51:07Z",
+     "timestamp": 1432659067000
+    },
+    "page": "10938-10966",
+    "source": "Crossref",
+    "is-referenced-by-count": 1527,
+    "title": [
+     "New Developments in Liposomal Drug Delivery"
+    ],
+    "prefix": "10.1021",
+    "volume": "115",
+    "author": [
+     {
+      "given": "Bhushan S.",
+      "family": "Pattni",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Vladimir V.",
+      "family": "Chupin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Vladimir P.",
+      "family": "Torchilin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "316",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       26
+      ]
+     ]
+    },
+    "container-title": [
+     "Chemical Reviews"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemrev.5b00046",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       27
+      ]
+     ],
+     "date-time": "2025-05-27T23:23:33Z",
+     "timestamp": 1748388213000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://pubs.acs.org/doi/10.1021/acs.chemrev.5b00046"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       26
+      ]
+     ]
+    },
+    "references-count": 430,
+    "journal-issue": {
+     "issue": "19",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        14
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1021/acs.chemrev.5b00046"
+    ],
+    "URL": "https://doi.org/10.1021/acs.chemrev.5b00046",
+    "relation": {},
+    "ISSN": [
+     "0009-2665",
+     "1520-6890"
+    ],
+    "issn-type": [
+     {
+      "value": "0009-2665",
+      "type": "print"
+     },
+     {
+      "value": "1520-6890",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       26
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

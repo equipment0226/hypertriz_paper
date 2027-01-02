@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-010", "verdicts": [
+{"key": "kc7e9a6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘을 단계로 올려 쥐는 작용이 같음"},
+{"key": "ka7dda8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "우회 경계와 주민 판매가 같고 같은 유산 분야"},
+{"key": "k6ff93a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "판 간 냉각이 같은 작용, 같은 습식 클러치류"},
+{"key": "k42f273", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 융기로 천이를 제어, 생체 사례"},
+{"key": "k5e1d09", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "펄스와 흡입 결합이 동일, 같은 필터 세정"},
+{"key": "kd7f3ab", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 사업 성과를 정책 근거로, 같은 지역 활성화"},
+{"key": "kd58625", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계값 사전 조치 규칙은 행정에도 성립"},
+{"key": "k2bf4c0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상태 판정 뒤 임계값 맵 선택이 동일"},
+{"key": "kf59adf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "계절별 통행 제한과 점검이 같은 작용"},
+{"key": "k325701", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열 접합 원리라 금속 탄성 복원은 못 막음"},
+{"key": "k3a10ab", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "취약도별 구역 차등이 동일, 유적 관리 분야"},
+{"key": "k9e6da3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "색 분류로 즉시 알맞은 대응 선택"},
+{"key": "k6f960b", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "LAS가 SLES보다 잘 분해된다는 전제가 틀림"},
+{"key": "k28fb67", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "치수별 밴드가 동일, 같은 착용 센서 제품군"},
+{"key": "kbc3d23", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "신호 이상 시 기본값 복귀를 씀, 의료 모니터링"},
+{"key": "k9c26ab", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "목재 균등화 조건이 생형 1~2시간에는 안 맞음"},
+{"key": "kab5af9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슬롯과 조정 나사의 공차 흡수가 동일"},
+{"key": "kb99279", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "동선 위계화와 판매점 배치 원리가 통함"},
+{"key": "k75e30a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "정상 가진 전제라 짧은 고과부하엔 안 맞음"},
+{"key": "k6098c5", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "강체 고정 원리, 생형사는 국부 가압에 무너짐"}
+]}

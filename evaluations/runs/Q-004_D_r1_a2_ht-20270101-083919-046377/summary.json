@@ -1,0 +1,105 @@
+{
+ "problems": {
+  "total": 1,
+  "resource_analyses": 0,
+  "by_category": {
+   "eng": 1
+  }
+ },
+ "resources": {
+  "total": 0,
+  "depth_0": 0,
+  "depth_1": 0,
+  "depth_2": 0,
+  "deeper_or_missing_depth": 0
+ },
+ "scopes": {
+  "problem_sets": 0,
+  "total": 0,
+  "in_original_problem_set": 0,
+  "by_level": {},
+  "citing_depth_2_resource": 0,
+  "resource_references_not_in_catalog": 0,
+  "selected_for_analysis": 0
+ },
+ "expansion": {
+  "scopes_analysed": 0,
+  "local_problems": 0,
+  "local_problems_base": 0,
+  "local_problems_added": 0,
+  "local_problems_per_scope": {},
+  "trade_offs": 0,
+  "paradoxes": 0,
+  "trade_offs_in_added_pairs": 0,
+  "paradoxes_in_added_pairs": 0,
+  "resource_mappings": 0,
+  "added_resources": 0
+ },
+ "function_analysis": {
+  "components": 0,
+  "function_edges": 0,
+  "trimming_candidates": 0
+ },
+ "contradiction_classification": {
+  "technical": 0,
+  "physical": 0,
+  "separation_selections": 0
+ },
+ "raw_ideas": {
+  "by_stage": {
+   "모순행렬 발상": 0,
+   "분리원리 발상": 0,
+   "표준해 발상": 0,
+   "진화경향 발상": 0,
+   "트리밍 발상": 0,
+   "알려진 해법 모으기": 0
+  },
+  "total": 0,
+  "elements_without_text": 0,
+  "closing_line": null
+ },
+ "merging": {
+  "grouping_orders": 0,
+  "groups": 0,
+  "group_variants_entries": 0,
+  "raw_ideas_referenced": 0,
+  "raw_ideas_referenced_twice_or_more": 0,
+  "excluded": 0,
+  "unassigned": 0,
+  "review_orders": 0,
+  "review_levels": 0,
+  "families_per_level": {},
+  "families_final_level": null,
+  "closing_line_unique_solutions": null,
+  "ids_offered_for_selection": null,
+  "unique_solutions": null,
+  "versions": null,
+  "entries_judged_same": null,
+  "other_merge_orders": []
+ },
+ "solutions_selected_for_research": 0,
+ "later_stages": {
+  "other_field_orders": 0,
+  "other_field_cases": 0,
+  "other_field_child_orders": 0,
+  "effect_orders": 0,
+  "effects_applied": 0,
+  "research_orders": 0,
+  "researched_versions": 0,
+  "review_orders": 0,
+  "reviewed_versions": 0,
+  "review_status": {},
+  "key_solutions": 0,
+  "high_value_ideas": 0,
+  "patent_directions": 0
+ },
+ "all_stages": {
+  "문제 재정의": {
+   "answers": 1,
+   "list_items": {
+    "problems": 1,
+    "baseline": 9
+   }
+  }
+ }
+}

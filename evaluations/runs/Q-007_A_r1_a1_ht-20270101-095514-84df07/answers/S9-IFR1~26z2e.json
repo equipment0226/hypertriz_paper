@@ -1,0 +1,142 @@
+{
+ "scope_id": "S9-IFR1",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "참조면 인식의 대상이자 기준면 정의의 대상",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "설계 기준면",
+   "type": "TOOL",
+   "role": "부품 설계 단계에서 명확히 정의된 기준면 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "[ENV-S1-R42][정보][필연] 참조면 표준화: 부품 설계 단계에서 명확히 정의된 기준면(datum) 정보; 자동 인식 알고리즘의 기초"
+   ]
+  },
+  {
+   "name": "CAM 프로그래밍 시스템",
+   "type": "TOOL",
+   "role": "부품 기준면 자동 인식 및 일관되게 관리, 고정구 교체 후에도 기준면 유지",
+   "resource_basis": [
+    "ENV-S1-R41"
+   ]
+  },
+  {
+   "name": "고정구",
+   "type": "TOOL",
+   "role": "단계별 교체 중에도 부품 기준면 기반 좌표 설정 유지",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "참조면 인식 알고리즘",
+   "type": "TOOL",
+   "role": "불규칙 형상 부품에서 주요 면·에지·원형 피처 등 특징 기반으로 기준면 후보 자동 생성",
+   "resource_basis": [
+    "[ENV-S1-R30][기하학][추론] 불규칙 형상의 특징 추출: 주요 면, 에지, 원형 피처 등 특징점에서 자동으로 기준면 후보 생성 가능"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "설계 기준면",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "기준면이 명확하게 정의되면 자동 인식의 신뢰도 향상"
+  },
+  {
+   "subject": "CAM 프로그래밍 시스템",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "부품 기준면을 일관되게 인식하고 모든 단계에서 유지 관리"
+  },
+  {
+   "subject": "참조면 인식 알고리즘",
+   "object": "부품",
+   "effect": "USEFUL",
+   "note": "불규칙한 형상에서도 특징 기반으로 기준면 후보 생성 및 선택"
+  },
+  {
+   "subject": "고정구",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "고정구 교체 시 부품 위치 변화 발생하지만 CAM이 기준면을 유지하므로 절차 단순화 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S9-IFR1-F1",
+   "subject": "CAM 프로그래밍 시스템",
+   "object": "부품",
+   "action": "참조면 자동 인식 및 기준 좌표 계산",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기준면 일관성",
+   "problem_link": "불규칙한 형상의 부품에서 참조면 모호함 제거 및 설정 오류 감소",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[기하학][필연] ENV-S1-R30/R42: 불규칙 형상에서도 최대 면적 평면, 원형 피처의 중심축, 모서리 교점 등의 기준을 알고리즘으로 선정 가능; 단, 부품 설계의 의도된 기준면이 명확할수록 자동 선택 정확도 ↑"
+   ]
+  },
+  {
+   "function_id": "S9-IFR1-F2",
+   "subject": "설계 기준면",
+   "object": "부품",
+   "action": "기준면 명시적 정의",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기준면 정의 명확도",
+   "problem_link": "자동 인식의 신뢰도 기초 확보",
+   "resource_basis": [
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S9-IFR1-F3",
+   "subject": "CAM 프로그래밍 시스템",
+   "object": "부품",
+   "action": "고정구 교체 후 기준면 기반 좌표 자동 재계산",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "좌표 설정 기준의 일관성",
+   "problem_link": "고정구 교체 시 좌표 재설정 필요 제거 및 절차 시간 단축",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R44"
+   ],
+   "physics_basis": [
+    "[정보처리][필연] ENV-S1-R41: 부품마다 서로 다른 좌표계 기준을 자동 인식하려면 각 부품 타입별로 인식 규칙(기준면 선택 우선순위) 또는 부품 라이브러리 필요"
+   ]
+  },
+  {
+   "function_id": "S9-IFR1-F4",
+   "subject": "부품",
+   "object": "설계 기준면",
+   "action": "기준면 정의 불명확",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "기준면 인식 신뢰도",
+   "problem_link": "기준면 정의 부족으로 자동 인식 실패 또는 모호한 선택 가능성",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R42"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

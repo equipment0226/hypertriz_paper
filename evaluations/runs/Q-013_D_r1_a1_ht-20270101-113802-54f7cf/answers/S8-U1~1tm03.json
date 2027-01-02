@@ -1,0 +1,22 @@
+{
+ "unique_id": "S8-U1",
+ "generalized_function": "신호 투과성을 유지하면서 습도 환경에서 선택적 부위 방수 처리",
+ "cases": [
+  {
+   "leading_area": "소비 전자/통신 기기",
+   "title": "스마트폰의 내부 안테나 방수 설계",
+   "transferred_feature": "고주파 신호 투과율을 유지하면서 방수 처리 (저손실 물질 선택)",
+   "adaptation_note": "GPS 1.6GHz 신호에 맞는 투과율 높은 방수막 선택(PTFE, 나노코팅 등), 케이싱 재료와의 열팽창 계수 차이 관리",
+   "source": ""
+  },
+  {
+   "leading_area": "웨어러블/IoT",
+   "title": "스마트 워치의 부위별 선택적 방수 설계",
+   "transferred_feature": "센서/안테나 부위만 강화된 방수 처리, 다른 부위는 기본 방수로 비용 절감",
+   "adaptation_note": "GPS 안테나 부위에 선택적으로 투과성 우수한 방수막 적용, 접합부 습기 침입 방지 설계 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "부품 원가 RM215 미만 + 배터리 30일 이상 → 방수 처리로 습도 환경 대응(원가 내 수용 가정)",
+ "obstacle": "GPS 1.6GHz 투과율 검증과 케이싱-방수막 접합부의 습기 침입 방지 설계"
+}

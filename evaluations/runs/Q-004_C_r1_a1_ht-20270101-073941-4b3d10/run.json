@@ -1,0 +1,594 @@
+{
+ "question": "Q-004",
+ "condition": "C",
+ "repeat": 1,
+ "attempt": 1,
+ "run_id": "ht-20270101-073941-4b3d10",
+ "depth_profile": "standard",
+ "question_text": "300마력급 대마력 트랙터의 동력전달계를 개선하려고 합니다. 기존 파워시프트 변속기는 습식 클러치 두 세트를 결합·분리하며 동력을 전달하는데, 밭의 부하가 계속 변해 클러치 결합·분리가 잦고 동력 손실이 커서 신뢰성이 문제입니다. 대안인 기계-유압식 CVT는 고압 유압 부품의 가공 정밀도 요구가 높고 정비 비용이 비싸며, 중부하 경운 조건에서 토크 용량과 효율에 한계가 있습니다. 또한 로터리 경운에서는 로터리가 트랙터 전체 동력의 70–80%를 소비하는데, 로터리 부하가 변동하면 트랙터 작업의 평활성이 나빠지고, 쟁기 작업에서도 부하 변동으로 작업 속도가 흔들립니다. 변속 신뢰성을 높이고 부하가 변동해도 작업 속도를 매끄럽게 유지하고자 합니다. 이를 달성할 수 있는 동력계 구성 방안을 제시해 주세요.",
+ "constraints_text": "",
+ "started_at": "2027-01-01T07:39:46.953Z",
+ "ended_at": "2027-01-01T07:58:38.751Z",
+ "completion": {
+  "server_completion_response": false,
+  "closing_line": null,
+  "orders_not_settled": {
+   "S13-IFR1~2qty2": "not_answered",
+   "S14~16lty": "not_answered",
+   "S1~1ectz": "not_answered",
+   "S4~ye3dt": "not_answered",
+   "S10-IFR1-PC1-SEP-BYPASS~18fxg": "not_answered",
+   "S10-IFR1-PC1-SEP-CONDITION~160qb": "not_answered",
+   "S10-IFR1-PC1-SEP-SYSTEM_LEVEL~1a5su": "not_answered",
+   "S13-IFR1-PC1-SEP-CONDITION~2f70g": "not_answered",
+   "S4-IFR1-PC1-SEP-SATISFY~tt8mb": "not_answered",
+   "S1-IFR1-PC1-SEP-BYPASS~20d98": "not_answered",
+   "S1-IFR1-PC1-SEP-SATISFY~u6ves": "not_answered",
+   "S4-IFR1-PC1-SEP-BYPASS~22wi4": "not_answered",
+   "S4-IFR1-PC1-SEP-CONDITION~1k0xb": "not_answered",
+   "S4-IFR1-PC1-SEP-SYSTEM_LEVEL~22tta": "not_answered",
+   "S1-IFR1-PC1-SEP-SYSTEM_LEVEL~12mq9": "not_answered",
+   "S1-PC1-SEP-BYPASS~1m8d7": "not_answered",
+   "S1-PC1-SEP-SYSTEM_LEVEL~7s4ya": "not_answered",
+   "S17-PC1-SEP-BYPASS~2bf1b": "not_answered",
+   "S17-PC1-SEP-SYSTEM_LEVEL~20ybc": "not_answered",
+   "S13-IFR1-TC1~2lbee": "not_answered",
+   "S13-TC1~218kr": "not_answered",
+   "S14-TC1~26785": "not_answered",
+   "S17-TC1~2llil": "not_answered",
+   "S1-IFR1-TC1~1kbdk": "not_answered",
+   "S14-IFR1-TC1~2b3bo": "not_answered",
+   "S17-TC2~1j26b": "not_answered",
+   "S4-IFR1-TC1~20p8g": "not_answered",
+   "S10-IFR1~6jkc6": "not_answered"
+  },
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": false,
+  "why_not": [
+   "no completion response from the server",
+   "28 orders not settled"
+  ]
+ },
+ "looks_complete": false,
+ "models": {
+  "expected": "claude-haiku-4-5-20251001",
+  "all_messages_by_model": {
+   "claude-haiku-4-5-20251001": 152
+  },
+  "only_expected_model": true,
+  "rule_by_role": "pass"
+ },
+ "lead": {
+  "messages_by_model": {
+   "claude-haiku-4-5-20251001": 21
+  },
+  "output_tokens": 12987,
+  "tools": {
+   "ToolSearch": 1,
+   "mcp__hypertriz__triz_solve": 1,
+   "Agent": 17,
+   "mcp__hypertriz__triz_next": 2
+  },
+  "memory_index_chars": 541
+ },
+ "helper_count": 17,
+ "spawn_rounds": [
+  {
+   "round": 1,
+   "time": "2027-01-01T07:39:52.979Z",
+   "helpers": 10
+  },
+  {
+   "round": 2,
+   "time": "2027-01-01T07:52:04.052Z",
+   "helpers": 7
+  }
+ ],
+ "helpers": [
+  {
+   "name": "sub-1",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:39:52.994Z",
+   "ended_at": "2027-01-01T07:51:26.204Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 14
+   },
+   "output_tokens": 45375,
+   "tools": {
+    "mcp__hypertriz__triz_next": 9,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 4,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-2",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:39:54.455Z",
+   "ended_at": "2027-01-01T07:44:30.081Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1520,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-3",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:39:55.894Z",
+   "ended_at": "2027-01-01T07:44:30.911Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1319,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-4",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:39:57.348Z",
+   "ended_at": "2027-01-01T07:44:33.136Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1459,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-5",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:39:58.798Z",
+   "ended_at": "2027-01-01T07:44:33.808Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1291,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-6",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:40:00.253Z",
+   "ended_at": "2027-01-01T07:46:44.628Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 50238,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 2
+   },
+   "answers_accepted": 2,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 2,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-7",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:40:01.692Z",
+   "ended_at": "2027-01-01T07:44:37.717Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1642,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-8",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:40:03.151Z",
+   "ended_at": "2027-01-01T07:51:47.875Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 12
+   },
+   "output_tokens": 48933,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 5,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 5,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-9",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:40:04.613Z",
+   "ended_at": "2027-01-01T07:44:39.493Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 1309,
+   "tools": {
+    "mcp__hypertriz__triz_next": 6
+   },
+   "answers_accepted": 0,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-10",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T07:40:06.048Z",
+   "ended_at": "2027-01-01T07:51:53.485Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 12
+   },
+   "output_tokens": 57122,
+   "tools": {
+    "mcp__hypertriz__triz_next": 7,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 7,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 7,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-11",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:04.067Z",
+   "ended_at": "2027-01-01T07:58:31.477Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 44279,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 21,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 21,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-12",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:05.519Z",
+   "ended_at": "2027-01-01T07:57:53.465Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 6
+   },
+   "output_tokens": 38344,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 4,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 4,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-13",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:06.971Z",
+   "ended_at": "2027-01-01T07:57:23.946Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 6
+   },
+   "output_tokens": 42854,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 13,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 13,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-14",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:08.417Z",
+   "ended_at": "2027-01-01T07:58:05.728Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 6
+   },
+   "output_tokens": 52514,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 6,
+   "answers_returned": 2,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 6,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-15",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:09.870Z",
+   "ended_at": "2027-01-01T07:58:05.955Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 33965,
+   "tools": {
+    "mcp__hypertriz__triz_next": 3,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 7,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 7,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-16",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:11.316Z",
+   "ended_at": "2027-01-01T07:56:15.446Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 5
+   },
+   "output_tokens": 31923,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 3
+   },
+   "answers_accepted": 7,
+   "answers_returned": 1,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 7,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  },
+  {
+   "name": "sub-17",
+   "agent_type": "triz-worker-h45-c",
+   "role": "generate",
+   "round": 2,
+   "finished": true,
+   "started_at": "2027-01-01T07:52:12.765Z",
+   "ended_at": "2027-01-01T07:58:08.166Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 7
+   },
+   "output_tokens": 43114,
+   "tools": {
+    "mcp__hypertriz__triz_next": 2,
+    "mcp__hypertriz__triz_submit": 4
+   },
+   "answers_accepted": 10,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 0,
+   "accepted_outside_replay_list": 10,
+   "memory_index_in_context": true,
+   "memory_index_chars": 541
+  }
+ ],
+ "memory_index": {
+  "helpers_with": 17,
+  "helpers_without": 0,
+  "chars_min": 541,
+  "chars_max": 541
+ },
+ "tools_total": {
+  "ToolSearch": 1,
+  "mcp__hypertriz__triz_solve": 1,
+  "Agent": 17,
+  "mcp__hypertriz__triz_next": 76,
+  "mcp__hypertriz__triz_submit": 39
+ },
+ "output_tokens_total": 510188,
+ "orders": {
+  "issued": 114,
+  "answered_at_least_once": 86,
+  "accepted": 86,
+  "returned_at_least_once": 8,
+  "failed": 0,
+  "open": 28
+ },
+ "submissions": {
+  "submit_calls": 39,
+  "answers": 94,
+  "by_outcome": {
+   "accepted": 86,
+   "returned": 8
+  },
+  "confirmed_by": {
+   "reply": 86
+  },
+  "by_parse": {
+   "strict": 47,
+   "raw_decode": 6,
+   "repaired": 41,
+   "failed": 0
+  }
+ },
+ "other_runs": {},
+ "anomalies": {
+  "answers_not_cleanly_parsed": [
+   {
+    "order_id": "S14~25gr1",
+    "helper": "sub-10",
+    "time": "2027-01-01T07:48:35.840Z",
+    "outcome": "returned",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S14~25gr1",
+    "helper": "sub-10",
+    "time": "2027-01-01T07:50:05.672Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S17~xsbuv",
+    "helper": "sub-17",
+    "time": "2027-01-01T07:55:16.722Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-PC1-SEP-CONDITION~2bjcs",
+    "helper": "sub-15",
+    "time": "2027-01-01T07:57:30.110Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S13-PC1-SEP-TIME~1jjru",
+    "helper": "sub-17",
+    "time": "2027-01-01T07:57:30.476Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S1-PC1-SEP-TIME~1xf38",
+    "helper": "sub-11",
+    "time": "2027-01-01T07:57:36.411Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   },
+   {
+    "order_id": "S10-TC1~1a94b",
+    "helper": "sub-11",
+    "time": "2027-01-01T07:58:14.721Z",
+    "outcome": "accepted",
+    "parse": "repaired",
+    "repair": "inside"
+   }
+  ],
+  "accepted_answers_without_usable_text": [],
+  "accepted_answers_with_two_possible_texts": [],
+  "unconfirmed_answers": [],
+  "submissions_with_count_mismatch": [],
+  "orders_returned_twice_or_more": {},
+  "orders_failed": [],
+  "orders_without_stage_name": [],
+  "finished_helpers_with_zero_accepted_answers": [
+   "sub-2",
+   "sub-3",
+   "sub-4",
+   "sub-5",
+   "sub-7",
+   "sub-9"
+  ],
+  "unreadable_transcript_lines": 0
+ },
+ "notes": [],
+ "folder": "Q-004_C_r1_a1_ht-20270101-073941-4b3d10",
+ "redactions": {}
+}

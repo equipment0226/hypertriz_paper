@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-020", "verdicts": [
+  {"key": "kb7f626", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "접합 후 단면분석으로 공정조정 반복, 성립"},
+  {"key": "k593450", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간제한과 회복주기로 습도 관리, 성립"},
+  {"key": "k115955", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "클램프가 파지력 부담, 로봇은 위치만 담당"},
+  {"key": "kb5b61b", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "상온 예비교반은 가열 중 온도구배를 못 바꿈"},
+  {"key": "kb05890", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "폐쇄셀 발포체의 경량·충격흡수를 그대로 씀"},
+  {"key": "k07deac", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "글과 사진의 역할 분담이 안내판에도 성립"},
+  {"key": "k2d7d34", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고정 윙 단면의 다조건 절충, 같은 모터스포츠"},
+  {"key": "k2e81a2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "같은 관로·펌프의 시간 분할 공유가 성립"},
+  {"key": "k75527d", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "개방면 냉각과 달리 주형 안에 수증기 갇힘"},
+  {"key": "k5fd264", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "노즐 거리·각도 사전배치로 충돌조건 설정"},
+  {"key": "keba397", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "구간별로 조절 단위를 달리하는 작용이 같음"},
+  {"key": "k3d4493", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저표면에너지로 부착 약화, 분진에도 가능"},
+  {"key": "k74f766", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세부품 정렬용, 상방 분사로는 부양 불가"},
+  {"key": "k7373a9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초기 보정 후 주기 갱신, 같은 IoT 센서 계열"},
+  {"key": "kaf8b86", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세분진은 중력침강 미미, 선광 조건과 다름"},
+  {"key": "k560366", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "흡착압을 올려도 로봇 반력은 줄지 않음"},
+  {"key": "k438c0d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조건 충족 시 다음 단계 진행 규칙이 같음"},
+  {"key": "kd427e3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경계부 진동에너지로 탈착, 같은 배기필터류"},
+  {"key": "k8d0e10", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "초음파 kHz대 홈 작용은 20 Hz 토괴에 못 옮김"},
+  {"key": "kbdffbb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "배치 조합별 무게중심 사전계산이 동일"}
+]}

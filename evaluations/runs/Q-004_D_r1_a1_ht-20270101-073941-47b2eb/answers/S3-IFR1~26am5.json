@@ -1,0 +1,123 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "변속 중 토크 전달을 위한 마찰판과 드럼의 결합/분리를 제어하고 슬립 에너지를 발생시키는 요소",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "마찰판",
+   "type": "TOOL",
+   "role": "습식 클러치 내 토크 전달을 위한 마찰 요소",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ]
+  },
+  {
+   "name": "드럼",
+   "type": "TOOL",
+   "role": "습식 클러치 내 마찰판과 접촉하여 토크를 수신하는 요소",
+   "resource_basis": [
+    "ENV-S1-R17"
+   ]
+  },
+  {
+   "name": "행성 기어",
+   "type": "PRODUCT",
+   "role": "클러치로부터 토크를 전달받아 변속기 내 동력 전달을 수행하는 대상",
+   "resource_basis": [
+    "행성 기어열"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "습식 클러치",
+   "object": "행성 기어",
+   "effect": "USEFUL",
+   "note": "변속 과정에 필요한 토크를 전달하여 동력 연속 전달 유지"
+  },
+  {
+   "subject": "마찰판",
+   "object": "드럼",
+   "effect": "MIXED",
+   "note": "슬립 중 필요한 토크 전달이 일어나면서 동시에 슬립 에너지 손실과 유체 온도 상승 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "습식 클러치",
+   "object": "행성 기어",
+   "action": "클러치 슬립 중 토크 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "전달 토크",
+   "problem_link": "변속 기능 유지",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "마찰판",
+   "object": "드럼",
+   "action": "슬립으로 인한 에너지 손실 및 유체 온도 상승",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "유체 온도",
+   "problem_link": "클러치 슬립 중 에너지 손실로 인한 유체 온도 상승",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R17"
+   ],
+   "physics_basis": [
+    "[열 발생][필연] ENV-S1-R4/ENV-S1-R17: 슬립 에너지 손실이 유체 열로 변환; 유체 온도 상승 = 손실 에너지 / (유체 질량 × 비열)"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F3",
+   "subject": "습식 클러치",
+   "object": "마찰판",
+   "action": "고온 유체로 인한 유막 강도 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "유막 강도",
+   "problem_link": "유체 온도 상승으로 인한 유성 내구성 저하",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R16"
+   ],
+   "physics_basis": [
+    "[유막 강도][추론] ENV-S1-R16/ENV-S1-R17: 유체 온도 상승으로 점도 저하 → 유막 두께 감소 → 금속 접촉 위험 증가"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F4",
+   "subject": "습식 클러치",
+   "object": "드럼",
+   "action": "고온 유체로 인한 유막 강도 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "유막 강도",
+   "problem_link": "유체 온도 상승으로 인한 유성 내구성 저하",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R17"
+   ],
+   "physics_basis": [
+    "[유막 강도][추론] ENV-S1-R16/ENV-S1-R17: 유체 온도 상승으로 점도 저하 → 유막 두께 감소 → 금속 접촉 위험 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

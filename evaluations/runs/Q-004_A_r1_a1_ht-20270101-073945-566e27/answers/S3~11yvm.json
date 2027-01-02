@@ -1,0 +1,165 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "TOOL",
+   "role": "토양과 접하여 설정된 깊이까지 경운하고 토양으로부터 토크 부하를 받음",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "TOOL",
+   "role": "토양과 접하여 설정된 깊이까지 경운하고 토양으로부터 토크 부하를 받음",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "깊이별 경도 프로파일을 가지며 로터리·쟁기에 저항력을 제공함",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R26][조건부] 토양 깊이별 경도 변화; 조건: 밭의 고르지 않은 상태"
+   ]
+  },
+  {
+   "name": "구동축",
+   "type": "TOOL",
+   "role": "로터리·쟁기에 동력을 공급하고 토크 부하를 받아 변속기로 전달함",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "토양",
+   "effect": "HARMFUL",
+   "note": "깊이별 경도 급변층이 로터리 깊이 범위에 노출될 때 토크 부하가 급격히 증감하여 부하 급변 발생"
+  },
+  {
+   "subject": "쟁기",
+   "object": "토양",
+   "effect": "HARMFUL",
+   "note": "깊이별 경도 급변층이 쟁기 깊이 범위에 노출될 때 토크 부하가 급격히 증감하여 부하 급변 발생"
+  },
+  {
+   "subject": "로터리",
+   "object": "구동축",
+   "effect": "HARMFUL",
+   "note": "로터리에서 발생한 급변 토크 부하가 구동축으로 전달되어 파워시프트 변속기에 부하 급변을 야기함"
+  },
+  {
+   "subject": "쟁기",
+   "object": "구동축",
+   "effect": "HARMFUL",
+   "note": "쟁기에서 발생한 급변 토크 부하가 구동축으로 전달되어 파워시프트 변속기에 부하 급변을 야기함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "로터리",
+   "object": "토양",
+   "action": "설정된 깊이까지 경운하기",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경운 깊이, 토양 뒤집기",
+   "problem_link": "부하 급변을 줄이면서 필요한 경운 깊이 유지",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "쟁기",
+   "object": "토양",
+   "action": "설정된 깊이까지 경운하기",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "경운 깊이, 토양 쟁기질",
+   "problem_link": "부하 급변을 줄이면서 필요한 경운 깊이 유지",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "토양",
+   "object": "로터리",
+   "action": "깊이별 경도에 따라 토크 저항 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "토크 부하, 부하 변동폭",
+   "problem_link": "깊이별 경도 급변으로 인한 급격한 부하 변동",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R38"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R26: 밭의 고르지 않은 상태] [토양물리][추론] ENV-S1-R26 + ENV-S1-R38, ENV-S1-R40: 로터리/쟁기가 경도 급변층을 지나면서 토크 부하가 급격히 증감한다"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "토양",
+   "object": "쟁기",
+   "action": "깊이별 경도에 따라 토크 저항 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "토크 부하, 부하 변동폭",
+   "problem_link": "깊이별 경도 급변으로 인한 급격한 부하 변동",
+   "resource_basis": [
+    "ENV-S1-R26",
+    "ENV-S1-R40"
+   ],
+   "physics_basis": [
+    "[조건부: ENV-S1-R26: 밭의 고르지 않은 상태] [토양물리][추론] ENV-S1-R26 + ENV-S1-R38, ENV-S1-R40: 로터리/쟁기가 경도 급변층을 지나면서 토크 부하가 급격히 증감한다"
+   ]
+  },
+  {
+   "function_id": "S3-F5",
+   "subject": "로터리",
+   "object": "구동축",
+   "action": "토크 부하 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "구동축 토크 부하, 부하 급변 폭",
+   "problem_link": "로터리 부하 급변이 구동축으로 전달되어 변속기에 급변 부하 야기",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-F6",
+   "subject": "쟁기",
+   "object": "구동축",
+   "action": "토크 부하 전달",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "구동축 토크 부하, 부하 급변 폭",
+   "problem_link": "쟁기 부하 급변이 구동축으로 전달되어 변속기에 급변 부하 야기",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

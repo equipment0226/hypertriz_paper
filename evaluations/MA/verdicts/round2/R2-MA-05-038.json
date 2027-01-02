@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-038", "verdicts": [
+  {"key": "kb31b6c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "혼잡·대기 정보로 선택을 분산시키는 작용 동일"},
+  {"key": "kac19f2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표지 대신 환경 단서로 동선을 유도하는 작용 동일"},
+  {"key": "k784770", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "변화율 임계값에 따라 동작 빈도 조절, 이전 가능"},
+  {"key": "kc20fd3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "여러 위치 센서로 무게중심 운동 산출, 원리 성립"},
+  {"key": "k16b8d8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "실시간 혼잡 감지·표시로 대체 경로 유도 동일"},
+  {"key": "k93fa7f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "부하에 맞춘 유압 조절 동일, 건설·농기계는 인접"},
+  {"key": "kbcfa94", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "건조·물 부족 조건에서 함수량 유지 성립 어려움"},
+  {"key": "k151013", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층별 다짐 차등으로 밀도 조절하는 작용 이전 가능"},
+  {"key": "kfa39dd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경로별 압력강하를 맞춰 균등 분배하는 작용 동일"},
+  {"key": "kae0b3d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연속 흐름에 간격을 양초보다 좁혀 조건 불성립"},
+  {"key": "k8da43b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연속 운동 베어링과 달리 간헐 조립 클립은 조건 불일치"},
+  {"key": "k0ef8ac", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초음파 거리 측정·피드백 위치 제어가 동일"},
+  {"key": "kb33dd0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "최소량 보장·우선순위·단계 배분 작용 동일"},
+  {"key": "k31481b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "좁은 용접부는 열전도로 위치별 냉각 차등 어려움"},
+  {"key": "k74f2b4", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계별 샘플링 가변 동일, 비행체 계측은 인접 분야"},
+  {"key": "kca0375", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경계 결과의 조건부 대응 사전 설계가 동일"},
+  {"key": "kd223dd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 피드백으로 힘을 목표값에 맞추는 작용 동일"},
+  {"key": "k2a2265", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "복합재 벨트·동축 응력에 Von Mises 부적합"},
+  {"key": "kea3022", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비례밸브로 공압을 조절해 그립력 설정, 조건 성립"},
+  {"key": "k38fda7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "중력 흐름과 선택적 개폐 배분이 같고 원리 성립"}
+]}

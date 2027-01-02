@@ -1,0 +1,325 @@
+{
+ "doi": "10.1115/1.4005222",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:54Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1115/1.4005222",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://asme.onlinelibrary.wiley.com/doi/10.1115/1.4005222"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-28T15:23:57Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2026122807231300283"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-28T15:23:57Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1002",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-11-23T22:21:55Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:54Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       28
+      ]
+     ],
+     "date-time": "2026-12-28T16:00:45Z",
+     "timestamp": 1798473645995,
+     "version": "4.11.3"
+    },
+    "reference-count": 24,
+    "publisher": "Wiley",
+    "issue": "10",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         11,
+         3
+        ]
+       ],
+       "date-time": "2011-11-03T00:00:00Z",
+       "timestamp": 1320278400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 33,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2011-10-01T00:00:00Z",
+       "timestamp": 1317427200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "asmedigitalcollection.asme.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "J. Biomechanical Eng."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2011,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1115/1.4005222",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       11,
+       3
+      ]
+     ],
+     "date-time": "2011-11-03T18:10:55Z",
+     "timestamp": 1320343855000
+    },
+    "update-policy": "https://doi.org/10.1115/crossmarkpolicy-asme",
+    "source": "Crossref",
+    "is-referenced-by-count": 17,
+    "title": [
+     "A Novel Sensor Concept for Optimization of Loosening Diagnostics in Total Hip Replacement"
+    ],
+    "prefix": "10.1002",
+    "volume": "133",
+    "author": [
+     {
+      "given": "Cathérine",
+      "family": "Ruther",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hartmut",
+      "family": "Ewald",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wolfram",
+      "family": "Mittelmeier",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andreas",
+      "family": "Fritsche",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Rainer",
+      "family": "Bader",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniel",
+      "family": "Kluess",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2011,
+       11,
+       3
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Biomechanical Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/pdf/10.1115/1.4005222",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/full-xml/10.1115/1.4005222",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://asmedigitalcollection.asme.org/biomechanical/article-pdf/doi/10.1115/1.4005222/5651023/104503_1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+     },
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/pdf/10.1115/1.4005222",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       28
+      ]
+     ],
+     "date-time": "2026-12-28T15:23:58Z",
+     "timestamp": 1798471438000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/10.1115/1.4005222"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       10
+      ]
+     ]
+    },
+    "references-count": 24,
+    "journal-issue": {
+     "issue": "10",
+     "published-print": {
+      "date-parts": [
+       [
+        2011,
+        10
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1115/1.4005222"
+    ],
+    "URL": "https://doi.org/10.1115/1.4005222",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+     "0148-0731",
+     "1528-8951"
+    ],
+    "issn-type": [
+     {
+      "value": "0148-0731",
+      "type": "print"
+     },
+     {
+      "value": "1528-8951",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       10
+      ]
+     ]
+    },
+    "article-number": "104503"
+   }
+  }
+ }
+}

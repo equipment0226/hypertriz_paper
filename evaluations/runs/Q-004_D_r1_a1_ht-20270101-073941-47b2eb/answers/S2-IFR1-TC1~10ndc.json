@@ -1,0 +1,11 @@
+{
+ "tc_id": "S2-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": "28",
+  "parameter_name": "Measurement accuracy"
+ },
+ "worsen_parameter": {
+  "parameter_number": "35",
+  "parameter_name": "Adaptability or versatility"
+ }
+}

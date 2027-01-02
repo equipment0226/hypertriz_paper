@@ -1,0 +1,131 @@
+{
+ "scope_id": "S15",
+ "components": [
+  {
+   "name": "로터리 칼날",
+   "type": "TOOL",
+   "role": "토양과 접촉하여 깊이에 따라 토양 저항력을 결정하고 흙을 파냄",
+   "resource_basis": [
+    "ENV-S1-R79"
+   ]
+  },
+  {
+   "name": "로터리 프레임",
+   "type": "TOOL",
+   "role": "칼날의 깊이가 토양 저항 변동에 탄성으로 자동 추적하여 로터리 토크 변동 완화",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ]
+  },
+  {
+   "name": "변속기 유압 제어 시스템",
+   "type": "TOOL",
+   "role": "로터리 부하 신호를 감지하여 유압으로 칼날 깊이를 능동적으로 제어 가능한 요소",
+   "resource_basis": [
+    "ENV-S1-R3",
+    "ENV-S1-R14",
+    "ENV-S1-R51"
+   ]
+  },
+  {
+   "name": "토양",
+   "type": "SUPERSYSTEM",
+   "role": "불균일한 저항력으로 로터리 토크 변동 유발",
+   "resource_basis": [
+    "ENV-S1-R84",
+    "ENV-S1-R93"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리 칼날",
+   "object": "토양",
+   "effect": "MIXED",
+   "note": "칼날이 토양을 파내는 필수 기능과 토양 저항으로 인한 토크 변동 유발이 동시 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S15-F1",
+   "subject": "로터리 칼날",
+   "object": "토양",
+   "action": "토양을 파내고 절단",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "토양 절단 깊이",
+   "problem_link": "로터리가 흙을 파내야 하는 기본 요구",
+   "resource_basis": [
+    "ENV-S1-R79"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S15-F2",
+   "subject": "로터리 프레임",
+   "object": "로터리 칼날",
+   "action": "토양 저항에 따라 칼날 깊이를 탄성으로 자동 조절하여 로터리 토크 요구 일정화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "로터리 칼날 깊이 및 로터리 토크 변동폭",
+   "problem_link": "토양 저항 변동에 따른 로터리 토크 변동 완화",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R79",
+    "ENV-S1-R84"
+   ],
+   "physics_basis": [
+    "[농기계][추론] ENV-S1-R5/ENV-S1-R79: 로터리 프레임의 기계적 응답 특성"
+   ]
+  },
+  {
+   "function_id": "S15-F3",
+   "subject": "로터리 프레임",
+   "object": "로터리 칼날",
+   "action": "탄성 변형으로 인해 칼날 깊이 불균일하게 변동",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "파내기 깊이 균일성",
+   "problem_link": "탄성 프레임으로 인한 파내기 깊이 변동으로 작업 품질 저하",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R79"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S15-F4",
+   "subject": "토양",
+   "object": "로터리 칼날",
+   "action": "불균일한 저항력으로 로터리 토크 급격히 변동",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 토크 변동폭",
+   "problem_link": "토양 불균일성으로 인한 로터리 토크 변동",
+   "resource_basis": [
+    "ENV-S1-R84",
+    "ENV-S1-R93"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S15-TR1",
+   "target_component": "로터리 프레임",
+   "function_id": "S15-F2",
+   "rule": "C",
+   "reason": "로터리 프레임의 기계적 탄성 자동 조절을 변속기의 유압 제어 시스템의 능동적 깊이 조절로 대체하여 토양 저항 변동에 더 빠르게 대응할 수 있다. 유압 제어 시스템이 로터리 부하 신호를 감지하여 유압으로 칼날 깊이를 제어하면 토크 변동 완화 기능을 유지하면서 깊이 조절 응답성을 개선할 수 있으나, 유압 제어 밸브의 응답 속도가 토양 저항 변동 주기보다 빨아야 한다.",
+   "replacement_component": "변속기 유압 제어 시스템",
+   "uses_resources": [
+    "ENV-S1-R3",
+    "ENV-S1-R14",
+    "ENV-S1-R51"
+   ]
+  }
+ ]
+}

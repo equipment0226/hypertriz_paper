@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-008", "verdicts": [
+  {"key": "k5ccc36", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "소형 세라믹 봉지로 체적 축소, 작용 동일"},
+  {"key": "k5e0c8d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "국부 가압은 같으나 생형사는 약해 안 맞음"},
+  {"key": "kfa0ef1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "2단 기준·판로 분리 동일, 같은 유산관광"},
+  {"key": "k3580b0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "승인·결정 중 후속 준비 병렬화가 같음"},
+  {"key": "kbee4b5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공압 압력 조절 클램핑, 같은 박벽 가공"},
+  {"key": "kc9408d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "층상 발포재의 압력 분산 작용 동일"},
+  {"key": "kc94811", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "잠금 절단은 프레임 고유주파수를 안 바꿈"},
+  {"key": "k1e9e5b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경사 분할·에너지 풀 원리는 배수에도 성립"},
+  {"key": "k3edd95", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "탄성 다른 다층 착용물, 이웃 제품군"},
+  {"key": "k7c2716", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "인구 유출 마을은 보행 흐름이 너무 희박"},
+  {"key": "kcacb2a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "이동하는 흙덩이는 실시간 함수율 측정 곤란"},
+  {"key": "k073f10", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "환기 증발로 모세관 습기 제거, 건축 이웃"},
+  {"key": "ke9d0ce", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "후속 패스 재가열 작용 동일, 같은 용접"},
+  {"key": "k5ce9a9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "m급 방풍 능선 효과는 mm 홈에 안 옮겨짐"},
+  {"key": "kae6735", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "캐비테이션 붕괴는 완충과 다른 작용"},
+  {"key": "ke8521f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "동선 겹침 열지도 분석 동일, 같은 유산분야"},
+  {"key": "kbe6bc5", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "음파 점성 감쇠는 보행 응력에 성립 안 함"},
+  {"key": "k7c3ada", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "캐시로 즉시 응답 후 비동기 갱신 동일"},
+  {"key": "kfa031a", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "자력 정렬은 도웨 핀 끼워맞춤과 작용이 다름"},
+  {"key": "kdd7988", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "감지 후 간격 조절은 같으나 규모·하중 상이"},
+  {"key": "k947469", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "다층 식생 차폐 동일, 유산 경관 조경"}
+]}

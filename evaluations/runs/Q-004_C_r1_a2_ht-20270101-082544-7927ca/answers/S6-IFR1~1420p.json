@@ -1,0 +1,136 @@
+{
+ "scope_id": "S6-IFR1",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "부하를 받고 회전하며 동력을 출력하는 요소; 기계 시상수 2-5초 특성 보유",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "로터리 부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "밭 조건 변화에 따라 로터리에 변동하는 토크 인가(플러스마이너스 25%, 1-3초 주기)",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "로터리 부하 신호 수신 처리 분석하여 변속기에 기어비 조정 명령 생성",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 습식 클러치 결합 분리로 기어비 조정 수행",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "로터리 부하 변동",
+   "effect": "MIXED",
+   "note": "필요한 동력 전달과 동시에 로터리 회전 속도 변동 유발; 관성(2-5초)과 부하 주기(1-3초) 불일치로 과도 응답 초래"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "로터리 부하 변동",
+   "effect": "USEFUL",
+   "note": "토크 센서 신호로 부하 변동 감지 및 신호 처리"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "파워시프트 변속기",
+   "effect": "USEFUL",
+   "note": "부하 신호 기반 기어비 조정 명령 생성 및 제어"
+  },
+  {
+   "subject": "파워시프트 변속기",
+   "object": "로터리 출력",
+   "effect": "USEFUL",
+   "note": "기어비 조정으로 로터리 출력 속도 제어"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-IFR1-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리 출력",
+   "action": "기어비 조정으로 로터리 회전 속도 및 투입 동력 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "출력 속도 변동폭",
+   "problem_link": "부하 변동 시 기어비 조정의 부분적 효과 제한으로 인한 출력 속도 과도 변동 제어 불충분",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "로터리 관성(시상수 2-5초)과 부하 변동 주기(1-3초)의 시간 스케일 유사성으로 인해 기어비 조정 후에도 로터리 회전 속도 과도 응답 가능; 급격한 부하 변동 시 플러스마이너스 10-15% 일시 변동 발생"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F2",
+   "subject": "로터리 부하 변동",
+   "object": "로터리 회전 속도",
+   "action": "부하 변동으로 인한 로터리 토크 및 회전 속도 변화 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전 속도 변동폭 및 변동 속도",
+   "problem_link": "부하 변동이 로터리 회전 속도 변동을 야기하는 근본 원인; 로터리 관성의 시상수와 부하 주기의 불일치로 인한 과도 응답",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "로터리 관성(시상수 2-5초)과 부하 변동 속도(1-3초 주기)의 시간 스케일 불일치로 기어비 조정의 즉각적 효과와 로터리 회전 변화의 지연 사이에 불일치 발생"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F3",
+   "subject": "변속 제어 시스템",
+   "object": "기어비 조정 명령",
+   "action": "로터리 부하 신호 감지 처리하여 피드포워드 방식 변속 명령 생성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "명령 응답 시간 및 정확도",
+   "problem_link": "부하 변동 감지 지연 및 신호 필터링으로 인한 기어비 조정의 부분적 효과 저감",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "신호 처리 파이프라인: 토크 센서 에서 A/D 변환 필터링 부하 검출 변속 명령 생성. 총 지연 = 감지 지연(수ms) + 처리 지연(필터 차수에 따라 1-10ms) + 연산 지연(수ms)"
+   ]
+  },
+  {
+   "function_id": "S6-IFR1-F4",
+   "subject": "파워시프트 변속기",
+   "object": "주행 동력",
+   "action": "클러치 빈번한 결합 분리로 인한 동력 손실 및 신뢰성 저하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실률 및 신뢰성",
+   "problem_link": "기어비 조정이 자주 강하게 일어나면 습식 클러치 동작 빈도 증가로 20-30% 주행 동력 여유 침식 가능",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

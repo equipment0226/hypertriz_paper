@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-045", "verdicts": [
+  {"key": "k5caf76", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "슬릿 주입은 같으나 비관통 얕은 홈이라 성립 어려움"},
+  {"key": "ke5201a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "구간별 감도 차등은 같으나 정적 착용엔 이득 없음"},
+  {"key": "k3e9043", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "베인 관성분리는 같으나 개방 자연풍엔 조건 불일치"},
+  {"key": "k2a0fd0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 표준시간·점검이 가이드 투어에도 성립"},
+  {"key": "ke80365", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "생분해 킬레이트 대체 동일, 세제와 인접 화학"},
+  {"key": "k938d69", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "입력 감축은 같으나 후기 발열이 작아 성립 안 됨"},
+  {"key": "k2a8fef", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "힘 센서 피드백으로 작업자 편차 제거, 연마에도 성립"},
+  {"key": "k92c692", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열팽창 적층은 같으나 이송관엔 큰 열조건 없음"},
+  {"key": "k884036", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "교체형 마모 가이드 동일, 포장 이송 같은 분야"},
+  {"key": "ka5e2e0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "같은 UR 협동로봇의 타이머 압력 단계 제어"},
+  {"key": "k82e21e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저장 후 우선순위 재전송, 무선 단절에도 성립"},
+  {"key": "k8490d1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표준 체크리스트로 개인차 축소, 공장에도 성립"},
+  {"key": "k8337fe", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "진단 체크리스트와 복구 절차 동일, 이식 가능"},
+  {"key": "k85e91b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "배터리·슈퍼캡 경로 전환, 통신 피크에도 성립"},
+  {"key": "kadf105", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "색 띠 육안 대조 동일, 같은 항공우주 분야"},
+  {"key": "k2bfc6c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 형상 전이로 응력 분산, 금속에도 성립"},
+  {"key": "ka455b1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "m급 풍사 능선 효과는 벽면 mm 규모에 안 맞음"},
+  {"key": "k24fa2c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "쐐기각 차등은 같으나 암석 절삭과 점질토는 다름"},
+  {"key": "ke411fa", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "차등 절삭은 같으나 수확기는 접촉부 선택 불가"},
+  {"key": "k5bc4d5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상황별 플랩각 제어 동일, 유사 Re라 성립"}
+]}

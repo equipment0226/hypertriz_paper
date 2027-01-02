@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-051", "verdicts": [
+{"key": "k3af5a3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "영상 디블로킹은 텐션 제어 설명과 무관"},
+{"key": "k296a2b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고정 받음각 양력은 구간별 선택 작동 불가"},
+{"key": "ke109d9", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "수처리 응집·플록은 멀칭 기전과 무관"},
+{"key": "ke56a76", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "필터는 흐름 방향으로 굵어져야 함, 방향 반대"},
+{"key": "kf47c2c", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "분주 원리는 맞으나 해법 설명에 불필요"},
+{"key": "kff89c8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "대기 구간이 초과 도착을 흡수하는 버퍼"},
+{"key": "k2e120e", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "계면 전달은 맞지만 커플링 설명에 불필요"},
+{"key": "kbabd3b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "근부 함수량은 성벽 표면 응집력에 작용 안 함"},
+{"key": "kf4576b", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "AGV 전용 제어 설계이며 보행 분산에 불필요"},
+{"key": "kb85fdb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "강성 증대는 패시브 변형 기전에 안 쓰임"},
+{"key": "ka54700", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 마운트 절연이 진동 저감의 핵심"},
+{"key": "k231813", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 협의체 설계를 효과처럼 적음"},
+{"key": "k68cdfd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "단계 임계값 선별은 로그 장벽 최적화 아님"},
+{"key": "ka4f551", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "미세분말은 짧은 체류로 중력 침강이 안 됨"},
+{"key": "kbe807d", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "늘어나면 장력 증가인데 감소를 기대"},
+{"key": "ke34e12", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용해·팽윤은 핵심 밖이며 탄성 회복 못 줌"},
+{"key": "kf7ddde", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다공 흡음재의 감쇠를 그대로 활용"},
+{"key": "kcf067a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "패드 교체 계획 자체를 효과로 명명"},
+{"key": "k7b761f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "고Re는 경계층이 얇아 h/δ 증가, 방향 반대"},
+{"key": "kf5e337", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 절대압 감시로 오리피스 차압 미사용"},
+{"key": "k28879a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 모니터링 할 일에 이름 붙인 것"}
+]}

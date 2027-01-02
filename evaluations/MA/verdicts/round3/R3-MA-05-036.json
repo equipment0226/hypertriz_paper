@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-036", "verdicts": [
+  {"key": "k127769", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고정 받음각은 구간별로 골라 작용하지 못함"},
+  {"key": "kae9a4c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "클럭·DMA 버퍼링에 부하 변조 응답은 무관"},
+  {"key": "kdf68c0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "체감 혼잡 효과를 실제 동선 분산에 붙임"},
+  {"key": "ka4da64", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "침하 임계 감시와 단계 대응이 기전에 쓰임"},
+  {"key": "kefafc1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "셀 위치 DB 캐시·갱신에 맞게 적용"},
+  {"key": "k93d61a", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가표 설계를 이름 붙여 옮김"},
+  {"key": "kc9953f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "낮은 표면에너지·요철로 부착 감소"},
+  {"key": "ka83a28", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "100Hz 샘플링으론 2~5kHz 분석 불가"},
+  {"key": "k582635", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "맵 갱신 주기라는 할 일에 이름만 붙임"},
+  {"key": "k167180", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초기 위치 보정에 오차 피드백을 맞게 씀"},
+  {"key": "kc5cce9", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 모니터링 계획을 이름 붙여 적음"},
+  {"key": "kf8e4f3", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "현장 감사 기법 없이도 허가기준 설명 동일"},
+  {"key": "k0d60a2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "보호회로가 용량을 ±3%로 감지한다는 건 틀림"},
+  {"key": "k63e240", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "미로 밀봉은 감압·디퓨저 기전과 무관"},
+  {"key": "k549fbc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "부분 안전계수를 최소 직경 산정에 사용"},
+  {"key": "ke65c4b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "시각각 보정은 멀수록 커야 해 방향 반대"},
+  {"key": "k4f3e32", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 헤드의 하중 분산이 기전의 핵심"},
+  {"key": "k5f1d0f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "황토·모래 배합의 충전율 증가에 맞게 씀"},
+  {"key": "ka0c648", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "흙 속 곡면은 진자식 주기 조정이 안 됨"},
+  {"key": "k1017ed", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선제 예약 배정·알림을 해법은 쓰지 않음"},
+  {"key": "k02de90", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "중력 침강 챔버 설명에 케이크 여과 불필요"}
+]}

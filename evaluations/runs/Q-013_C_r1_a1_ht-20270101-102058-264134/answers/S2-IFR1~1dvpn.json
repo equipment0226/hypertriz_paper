@@ -1,0 +1,132 @@
+{
+ "scope_id": "S2-IFR1",
+ "components": [
+  {
+   "name": "모바일 애플리케이션",
+   "type": "TOOL",
+   "role": "자전거 주차 시 백그라운드 모니터링을 자동으로 활성화하고 유지하여 사용자 비활성화로 인한 알림 미전달 방지",
+   "resource_basis": [
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "스마트폰",
+   "type": "TOOL",
+   "role": "모바일 애플리케이션을 실행하고 백그라운드 프로세스 및 푸시 알림을 처리",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "말레이시아 자전거 이용자",
+   "type": "SUPERSYSTEM",
+   "role": "모바일 애플리케이션을 설치·운영하며 모니터링 알림을 수신하는 외부 액터",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "모니터링 시스템",
+   "type": "SUPERSYSTEM",
+   "role": "도난 감지 신호를 생성하고 사용자에게 알림을 전달하는 백엔드 시스템",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "모바일 애플리케이션",
+   "object": "스마트폰",
+   "effect": "MIXED",
+   "note": "앱이 백그라운드에서 모니터링을 유지하지만, 백그라운드 프로세스는 스마트폰 배터리를 소비(2-5% 추가)"
+  },
+  {
+   "subject": "스마트폰",
+   "object": "말레이시아 자전거 이용자",
+   "effect": "USEFUL",
+   "note": "스마트폰이 푸시 알림을 사용자에게 즉시 전달"
+  },
+  {
+   "subject": "모바일 애플리케이션",
+   "object": "말레이시아 자전거 이용자",
+   "effect": "USEFUL",
+   "note": "앱이 자동 모니터링 활성화로 사용자의 수동 개입 제거 및 알림 수신률 향상"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-IFR1-F1",
+   "subject": "모바일 애플리케이션",
+   "object": "스마트폰",
+   "action": "백그라운드에서 자동으로 모니터링을 활성화 및 유지하여 도난 감지 신호 대기",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "모니터링 자동 활성화 상태 유지 여부",
+   "problem_link": "사용자가 앱을 종료하거나 모니터링을 비활성화하여 알림을 받지 못하는 상황 제거",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[소프트웨어][필연] 모바일 애플리케이션의 모니터링 활성화 상태 유지 메커니즘"
+   ]
+  },
+  {
+   "function_id": "S2-IFR1-F2",
+   "subject": "스마트폰",
+   "object": "말레이시아 자전거 이용자",
+   "action": "푸시 알림을 받아 사용자에게 즉시 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "알림 전달 속도 및 수신률",
+   "problem_link": "자동 모니터링 활성화 후 침입 알림 수신 확보",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-IFR1-FH1",
+   "subject": "모바일 애플리케이션",
+   "object": "스마트폰",
+   "action": "백그라운드 모니터링 자동 활성화로 스마트폰 배터리 추가 소비(2-5%)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "스마트폰 배터리 방전 속도",
+   "problem_link": "자동 모니터링 활성화와 30일 배터리 수명 동시 충족의 모순; 항상-켜기(~100mA) vs 주기적 확인(~1-10mA)",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[전력][조건부] 저전력 모드에서 네트워크 신호 수신 감도 저하로 신호 포착 시간 지연(10배 이상)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S2-IFR1-TR1",
+   "target_component": "모바일 애플리케이션",
+   "function_id": "S2-IFR1-F1",
+   "rule": "D",
+   "reason": "iOS/Android 운영 체제의 네이티브 백그라운드 알림 기능(예: iOS의 Silent Push, Android의 Data Message)이 별도 앱 백그라운드 모니터링 없이 자동으로 모니터링 기능 유지 가능하다면 앱 백그라운드 프로세스 제거 가능; OS 레벨 푸시 인프라가 이미 갖춰진 리소스이고 앱 레벨 백그라운드보다 저전력",
+   "replacement_component": "스마트폰",
+   "uses_resources": [
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "candidate_id": "S2-IFR1-TR2",
+   "target_component": "모바일 애플리케이션",
+   "function_id": "S2-IFR1-F1",
+   "rule": "C",
+   "reason": "스마트폰에 이미 설치된 보안 앱 또는 기타 자동 백그라운드 모니터링 기능(예: 안티바이러스, 모바일 뱅킹)이 스마트 자전거 잠금장치의 모니터링 로직을 통합하여 수행할 수 있다면 별도 모니터링 앱 제거 가능; 이미 백그라운드 권한을 확보한 기존 앱의 활용",
+   "replacement_component": "기존 보안 앱",
+   "uses_resources": [
+    "ENV-S1-R24"
+   ]
+  }
+ ]
+}

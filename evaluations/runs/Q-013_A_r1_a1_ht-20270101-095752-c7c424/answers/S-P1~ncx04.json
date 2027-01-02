@@ -1,0 +1,874 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "저가형 IoT 스마트 자전거 잠금장치",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "잠금 기구",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.1.1",
+   "parent_id": "R1.1",
+   "depth": 2,
+   "name": "강철/스테인레스 스틸 본체",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.1.2",
+   "parent_id": "R1.1",
+   "depth": 2,
+   "name": "스프링 메커니즘",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.2",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "모니터링 센서 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "도난 감지 기능 구현 필요"
+  },
+  {
+   "resource_id": "R1.2.1",
+   "parent_id": "R1.2",
+   "depth": 2,
+   "name": "가속도계(3축 가속도 센서)",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "모션 감지를 위해 필요할 수 있음"
+  },
+  {
+   "resource_id": "R1.2.2",
+   "parent_id": "R1.2",
+   "depth": 2,
+   "name": "모션 감지 알고리즘",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "비정상 움직임 판별을 위해 필수"
+  },
+  {
+   "resource_id": "R1.3",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "GPS 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "GPS 추적 기능 구현 필요"
+  },
+  {
+   "resource_id": "R1.3.1",
+   "parent_id": "R1.3",
+   "depth": 2,
+   "name": "GPS 칩 및 안테나",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "구조 필수성 근거: 저가형 GPS 모듈 기술 확인 필요"
+  },
+  {
+   "resource_id": "R1.3.2",
+   "parent_id": "R1.3",
+   "depth": 2,
+   "name": "신호 처리 회로",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.4",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "배터리",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "30일 연속 작동 필요"
+  },
+  {
+   "resource_id": "R1.4.1",
+   "parent_id": "R1.4",
+   "depth": 2,
+   "name": "배터리 셀(용량 mAh)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "저전력 설계 및 500g 무게 제약 내에서 30일 용량 달성 확인 필요"
+  },
+  {
+   "resource_id": "R1.4.2",
+   "parent_id": "R1.4",
+   "depth": 2,
+   "name": "배터리 관리 시스템(BMS)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.5",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "마이크로컨트롤러",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.5.1",
+   "parent_id": "R1.5",
+   "depth": 2,
+   "name": "저전력 CPU 및 메모리",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.5.2",
+   "parent_id": "R1.5",
+   "depth": 2,
+   "name": "통신 인터페이스(Bluetooth/GSM/NB-IoT)",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "비용과 전력 소비를 고려한 프로토콜 선택 필요"
+  },
+  {
+   "resource_id": "R1.6",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "경보 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "2초 내 경보 응답 필요"
+  },
+  {
+   "resource_id": "R1.6.1",
+   "parent_id": "R1.6",
+   "depth": 2,
+   "name": "스피커 또는 부저",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.6.2",
+   "parent_id": "R1.6",
+   "depth": 2,
+   "name": "신호 처리 로직(2초 응답 시간)",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.7",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "외부 케이싱 및 방수 처리",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.7.1",
+   "parent_id": "R1.7",
+   "depth": 2,
+   "name": "플라스틱/알루미늄 케이싱",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "500g 무게 제약"
+  },
+  {
+   "resource_id": "R1.8",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "배터리 에너지",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1.8.1",
+   "parent_id": "R1.8",
+   "depth": 2,
+   "name": "저전력 모드(슬립/대기)",
+   "resource_type": "기능",
+   "basis": "inferred",
+   "condition": "30일 배터리 유지를 위해 필수"
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 자전거 잠금장치",
+   "resource_type": "제품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "기계식 잠금 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.1.1",
+   "parent_id": "R2.1",
+   "depth": 2,
+   "name": "철/스테인레스 스틸 구성",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2.2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "외부 케이싱",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "프레임",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.1.1",
+   "parent_id": "R3.1",
+   "depth": 2,
+   "name": "프레임 튜브(스테인레스/알루미늄)",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "바퀴",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.3",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "핸들바",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3.4",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "공공장소 주차 접촉 표면",
+   "resource_type": "환경",
+   "basis": "inferred",
+   "condition": "도난 시도 시 물리적 접촉이 일어나는 곳"
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "말레이시아 자전거 이용자",
+   "resource_type": "주체",
+   "basis": "explicit",
+   "condition": "55명 설문 응답자"
+  },
+  {
+   "resource_id": "R4.1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "사용자 행동 및 주차 습관",
+   "resource_type": "행동",
+   "basis": "explicit",
+   "condition": "43.6%는 RM200 미만, 78.2%는 RM399 이하 지불 의향"
+  },
+  {
+   "resource_id": "R4.1.1",
+   "parent_id": "R4.1",
+   "depth": 2,
+   "name": "주차 위치 선택",
+   "resource_type": "결정",
+   "basis": "inferred",
+   "condition": "공공장소 도난 위험 환경"
+  },
+  {
+   "resource_id": "R4.2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "사용자 모니터링 능력",
+   "resource_type": "능력",
+   "basis": "inferred",
+   "condition": "모바일 앱 알림 확인 여부"
+  },
+  {
+   "resource_id": "R4.2.1",
+   "parent_id": "R4.2",
+   "depth": 2,
+   "name": "스마트폰 소지 및 앱 설치",
+   "resource_type": "기기",
+   "basis": "conditional",
+   "condition": "모니터링 기능 활용을 위해 필요"
+  },
+  {
+   "resource_id": "R4.3",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "도난 방지 인식 및 요구",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": "GPS 추적과 도난 방지가 가장 중요한 요구"
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "IoT 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5.1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "무선 통신 프로토콜",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5.1.1",
+   "parent_id": "R5.1",
+   "depth": 2,
+   "name": "Bluetooth Low Energy(BLE)",
+   "resource_type": "기술",
+   "basis": "conditional",
+   "condition": "저전력, 근거리 통신용 RM215 원가 제약 내 가능성 확인 필요"
+  },
+  {
+   "resource_id": "R5.1.2",
+   "parent_id": "R5.1",
+   "depth": 2,
+   "name": "NB-IoT/LTE-M",
+   "resource_type": "기술",
+   "basis": "conditional",
+   "condition": "원거리 추적용, 통신료 고려 필요"
+  },
+  {
+   "resource_id": "R5.2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "센서 기술",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5.2.1",
+   "parent_id": "R5.2",
+   "depth": 2,
+   "name": "모션/가속도 감지 알고리즘",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "비정상 움직임 감지를 위한 알고리즘 최적화 필요"
+  },
+  {
+   "resource_id": "R5.3",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "클라우드/서버 백엔드",
+   "resource_type": "시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5.3.1",
+   "parent_id": "R5.3",
+   "depth": 2,
+   "name": "모바일 앱 및 알림 서비스",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "사용자 알림 및 위치 확인"
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "GPS 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": "10m 정확도 필요"
+  },
+  {
+   "resource_id": "R6.1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "GPS 수신기 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6.1.1",
+   "parent_id": "R6.1",
+   "depth": 2,
+   "name": "GPS 칩(SiRF/u-blox 등 저가형)",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "10m 정확도 달성을 위한 저가형 칩 기술 확인 필요"
+  },
+  {
+   "resource_id": "R6.1.2",
+   "parent_id": "R6.1",
+   "depth": 2,
+   "name": "GPS 안테나",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6.2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위성 신호 환경",
+   "resource_type": "환경",
+   "basis": "inferred",
+   "condition": "공공장소 주차 환경에서 위성 신호 수신 확인 필요"
+  },
+  {
+   "resource_id": "R6.3",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위치 처리 알고리즘",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "칼만 필터 등 정확도 개선 기술"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배터리 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": "30일 연속 작동 필요"
+  },
+  {
+   "resource_id": "R7.1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "배터리 화학 구성",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7.1.1",
+   "parent_id": "R7.1",
+   "depth": 2,
+   "name": "Li-ion/Li-Po 셀",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "에너지 밀도와 500g 무게 제약 내 용량 확인 필요"
+  },
+  {
+   "resource_id": "R7.2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "배터리 관리 및 최적화",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7.2.1",
+   "parent_id": "R7.2",
+   "depth": 2,
+   "name": "저전력 펌웨어 및 슬립 모드",
+   "resource_type": "소프트웨어",
+   "basis": "inferred",
+   "condition": "GPS 및 모니터링 센서의 주기적 활성화 제어"
+  },
+  {
+   "resource_id": "R7.3",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "에너지 소비 프로파일",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "모니터링(상시), GPS 스캔(주기적), 경보(필요시)의 전력 소비 분석"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공공장소 환경",
+   "resource_type": "환경",
+   "basis": "explicit",
+   "condition": "도난 시도가 발생하는 장소"
+  },
+  {
+   "resource_id": "R8.1",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "도난자의 물리적 접촉",
+   "resource_type": "작용",
+   "basis": "inferred",
+   "condition": "잠금 기구에 대한 파괴 또는 절단 시도"
+  },
+  {
+   "resource_id": "R8.1.1",
+   "parent_id": "R8.1",
+   "depth": 2,
+   "name": "도난 시도 시 진동/충격",
+   "resource_type": "신호",
+   "basis": "inferred",
+   "condition": "모니터링 센서가 감지할 수 있는 물리량"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "저가형 IoT 스마트 자전거 잠금장치",
+   "key_problem": "부품 원가 RM215 미만 제약 내에서 모든 성능 요구(강도, 배터리, GPS, 경보, 무게)를 동시에 달성하기 어려움; 모니터링 및 GPS 추적 기능 구현에 따른 비용 및 무게 증가 우려",
+   "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 주차 중인 동안 도난 방지 기능을 유지하면서 모니터링·GPS 추적·경보를 스스로 제공한다. 그때 기기는 RM215 미만의 부품 원가, 500g 미만의 무게, 30일 이상 배터리 수명을 모두 만족하며, 도난 감지 2초 이내 경보 응답을 수행한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "저가형 IoT 스마트 자전거 잠금장치 전체 시스템",
+     "key_problem": "부품 원가·무게·배터리 제약 내에서 모니터링·GPS·경보 기능의 동시 구현 어려움",
+     "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 사용자가 주차하는 동안 기존 기계식 잠금 강도(500 N)를 유지하면서 도난 모니터링·GPS 추적·경보를 스스로 제공한다. 그때 기기는 RM215 미만 원가와 500g 미만 무게로 제약되면서도 30일 배터리 수명과 2초 경보 응답을 달성한다",
+     "resource_ids": [
+      "R1",
+      "R1.1",
+      "R1.1.1",
+      "R1.1.2",
+      "R1.2",
+      "R1.2.1",
+      "R1.2.2",
+      "R1.3",
+      "R1.3.1",
+      "R1.3.2",
+      "R1.4",
+      "R1.4.1",
+      "R1.4.2",
+      "R1.5",
+      "R1.5.1",
+      "R1.5.2",
+      "R1.6",
+      "R1.6.1",
+      "R1.6.2",
+      "R1.7",
+      "R1.7.1",
+      "R1.8",
+      "R1.8.1"
+     ],
+     "operative_zone": "잠금 기구, 모니터링 센서, GPS 모듈, 배터리, 경보 시스템 간 통합 영역",
+     "operative_time": {
+      "before": "사용자가 자전거를 주차하고 앱 또는 기기를 활성화하기 전",
+      "during": "자전거가 주차되어 있고 누군가 도난을 시도하는 시간",
+      "after": "도난 감지 후 2초 이내 경보가 울리고 GPS 신호 전송까지의 시간"
+     },
+     "co_workers": [
+      "IoT 기기 설계 엔지니어(부품 최적화)",
+      "배터리 관리 시스템 전문가",
+      "GPS 모듈 통합 설계자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "모니터링 센서와 마이크로컨트롤러의 신호 처리",
+     "key_problem": "도난 시도 감지 알고리즘의 정확도와 응답 시간(2초) 달성 어려움",
+     "ifr": "모니터링 센서와 마이크로컨트롤러가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기기가 주차된 상태에서 정상 환경 변화(바람, 약한 충격)를 구분하면서 도난 시도(비정상 진동, 절단 시도)를 2초 이내에 감지해 경보를 발생시킨다. 그때 알고리즘은 거짓 경보를 최소화하면서도 실제 도난 시도를 놓치지 않는다",
+     "resource_ids": [
+      "R1.2",
+      "R1.2.1",
+      "R1.2.2",
+      "R1.5",
+      "R1.5.1",
+      "R1.6",
+      "R1.6.2",
+      "R8.1",
+      "R8.1.1"
+     ],
+     "operative_zone": "가속도계/진동 센서에서 수집된 신호가 처리되는 MCU 영역",
+     "operative_time": {
+      "before": "기기 활성화부터 모니터링 시작 전까지의 초기 설정 시간",
+      "during": "주차 중 연속 모니터링 수행 시간",
+      "after": "비정상 신호 감지부터 경보 발생까지의 2초 이내 응답 시간"
+     },
+     "co_workers": [
+      "신호 처리 및 기계 학습 알고리즘 전문가",
+      "실시간 임베디드 시스템 개발자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "배터리와 저전력 펌웨어",
+     "key_problem": "모니터링·GPS·통신 등 여러 기능을 동시에 수행하면서 30일 배터리 수명 달성의 어려움",
+     "ifr": "배터리와 저전력 펌웨어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 30일 연속 작동 동안 GPS 주기적 스캔(예: 1시간 단위), 항상 활성 모니터링(저전력 모드), 주기적 신호 전송을 유지하면서 배터리를 스스로 효율적으로 관리한다. 그때 기기는 500g 미만 무게 제약 내 용량으로도 30일 수명을 달성한다",
+     "resource_ids": [
+      "R1.4",
+      "R1.4.1",
+      "R1.4.2",
+      "R1.8",
+      "R1.8.1",
+      "R7",
+      "R7.1",
+      "R7.1.1",
+      "R7.2",
+      "R7.2.1",
+      "R7.3"
+     ],
+     "operative_zone": "배터리 셀과 BMS, 저전력 펌웨어 간 에너지 관리 인터페이스",
+     "operative_time": {
+      "before": "기기 초기 구성 시 배터리 설정 단계",
+      "during": "30일 연속 작동 기간",
+      "after": "배터리 부족 경고부터 완전 방전까지의 시간"
+     },
+     "co_workers": [
+      "저전력 MCU 펌웨어 최적화 엔지니어",
+      "배터리 케미스트리 및 BMS 설계자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "GPS 모듈과 위치 처리 알고리즘",
+     "key_problem": "저가형 GPS 칩으로 10m 정확도 달성 및 RM215 원가 제약 만족",
+     "ifr": "GPS 모듈과 위치 처리 알고리즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 공공장소 실외 환경에서 주기적으로(예: 1시간마다) 신호를 수신해 10m 이내의 정확도로 자전거 위치를 결정하면서, RM215 미만의 원가 제약을 유지한다. 그때 칼만 필터 등의 알고리즘으로 노이즈를 제거하고 정확도를 개선한다",
+     "resource_ids": [
+      "R1.3",
+      "R1.3.1",
+      "R1.3.2",
+      "R6",
+      "R6.1",
+      "R6.1.1",
+      "R6.1.2",
+      "R6.2",
+      "R6.3"
+     ],
+     "operative_zone": "GPS 수신기에서 신호를 수집해 위치 데이터를 계산하고 전송하는 경로",
+     "operative_time": {
+      "before": "기기가 주차되고 GPS 모듈이 초기화되는 단계",
+      "during": "주기적(예: 1시간마다) GPS 스캔 및 위치 갱신 시간",
+      "after": "도난 감지 직후 긴급 GPS 신호 전송 단계"
+     },
+     "co_workers": [
+      "GPS 칩 선택 및 통합 설계자",
+      "위치 기반 서비스 알고리즘 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "자전거 주차 환경(도난 방지 예방 단계)",
+   "key_problem": "주차 위치 선택 또는 환경 조건이 도난 위험을 높일 수 있음",
+   "ifr": "자전거 주차 환경이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 사용자가 주차 시간 동안 공공장소에서 기기의 모니터링 기능을 활용해 위험 수준을 인식하면서 도난 방지 선택지를 스스로 결정한다. 그때 기기는 주차 환경의 위험도(CCTV 여부, 시간대, 주변 인구 밀도 정보) 기반 권고를 제시한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "사용자의 주차 위치 선택과 도난 위험도 평가",
+     "key_problem": "주차 환경의 도난 위험도 판단 정보 부족",
+     "ifr": "주차 환경이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 사용자가 앱에서 주차 위치의 과거 도난 기록 또는 위험도 정보를 확인하면서 자신의 선택에 따라 기기를 활성화하거나 강화 모니터링을 할지 스스로 결정한다. 그때 앱은 GPS 좌표와 연결된 위험도 데이터베이스를 제공한다",
+     "resource_ids": [
+      "R3.4",
+      "R4",
+      "R4.1",
+      "R4.1.1",
+      "R4.3",
+      "R5.3",
+      "R5.3.1",
+      "R6.2"
+     ],
+     "operative_zone": "사용자의 주차 위치 선택 단계와 앱의 위험도 정보 제시",
+     "operative_time": {
+      "before": "사용자가 자전거를 주차하기 전에 주변 환경 조사",
+      "during": "주차 중 기기의 강화 모니터링 활성화 판단",
+      "after": "주차 완료 후 앱 알림 확인"
+     },
+     "co_workers": [
+      "UX/UI 디자이너(위험도 정보 표시)",
+      "위치 기반 서비스 데이터 분석가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "도난 시도 감지 시 신호 전달 경로",
+     "key_problem": "도난 감지 후 사용자에게 경보 및 위치 정보 전달 지연",
+     "ifr": "신호 전달 경로가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기기에서 도난을 감지한 2초 이내에 로컬 경보(스피커/진동)를 발생시키면서 동시에 서버로 GPS 좌표와 타임스탐프를 전송해 사용자의 모바일 앱에서 실시간 알림을 받을 수 있게 한다. 그때 네트워크 지연이나 신호 두절 상황에서도 로컬 경보는 반드시 작동한다",
+     "resource_ids": [
+      "R1.6",
+      "R1.6.1",
+      "R1.6.2",
+      "R1.5.2",
+      "R5.1",
+      "R5.1.1",
+      "R5.1.2",
+      "R5.3.1"
+     ],
+     "operative_zone": "기기의 센서에서 도난 신호를 감지해 경보 및 서버 전송까지의 경로",
+     "operative_time": {
+      "before": "기기 활성화부터 도난 감지 직전까지",
+      "during": "도난 감지부터 경보 발생 및 서버 전송까지 2초 이내",
+      "after": "사용자가 알림을 받은 후 자전거 위치 확인 및 대응"
+     },
+     "co_workers": [
+      "네트워크 프로토콜 및 통신 최적화 엔지니어",
+      "실시간 알림 서비스 개발자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "도난 감지 및 경보 신호 전달 시스템",
+   "key_problem": "도난 시도의 정확한 감지와 2초 이내 경보 응답 달성의 어려움",
+   "ifr": "도난 감지 및 경보 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 주차 중 주변 환경의 정상 변화(바람, 차량 진동, 우산 스치임 등)와 도난 시도(절단, 파괴, 강제 열기)를 구분하면서 비정상 신호를 2초 이내에 감지해 경보를 발생시킨다. 그때 거짓 경보로 인한 사용자 신뢰도 저하를 최소화하면서도 실제 도난을 놓치지 않는다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "모니터링 센서의 신호 감지와 경보 발생",
+     "key_problem": "도난 시도 신호의 정확한 판별과 2초 이내 응답",
+     "ifr": "모니터링 센서가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 주차 상태에서 비정상 진동/충격을 감지한 즉시 마이크로컨트롤러가 신호를 분석해 2초 이내에 도난 여부를 판단하고 스피커 또는 부저로 경보를 발생시킨다. 그때 기기는 RM215 미만의 원가로 저가형 가속도계만 사용하면서도 신뢰성 있는 감지를 수행한다",
+     "resource_ids": [
+      "R1.2",
+      "R1.2.1",
+      "R1.2.2",
+      "R1.5",
+      "R1.5.1",
+      "R1.6",
+      "R1.6.1",
+      "R1.6.2",
+      "R8.1",
+      "R8.1.1"
+     ],
+     "operative_zone": "가속도계 센서에서 신호 수집부터 스피커 구동까지의 신호 처리 경로",
+     "operative_time": {
+      "before": "기기 활성화부터 모니터링 시작 전까지의 설정 시간",
+      "during": "주차 중 연속 모니터링 및 신호 수집 시간",
+      "after": "비정상 신호 감지부터 경보 발생까지의 2초 이내 응답 시간"
+     },
+     "co_workers": [
+      "신호 처리 및 모션 인식 알고리즘 전문가",
+      "저가형 센서 통합 설계자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "펌웨어 알고리즘과 거짓 경보 판별",
+     "key_problem": "환경 노이즈로 인한 거짓 경보의 과다 발생",
+     "ifr": "펌웨어 알고리즘이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 시간대·주차 위치·주변 차량 통행 등의 컨텍스트 정보를 학습해 정상 진동과 도난 시도를 구분하면서도 2초 이내 응답 시간을 유지한다. 그때 기기는 초기 주차 후 30초 동안의 환경 기준선을 수립하고 그 이후 비정상 신호만을 경보 대상으로 처리한다",
+     "resource_ids": [
+      "R1.2.2",
+      "R1.5",
+      "R1.5.1",
+      "R1.5.2",
+      "R5.2",
+      "R5.2.1"
+     ],
+     "operative_zone": "마이크로컨트롤러의 알고리즘 처리 영역",
+     "operative_time": {
+      "before": "기기 활성화 후 초기 30초 환경 기준선 설정 단계",
+      "during": "주차 중 연속 신호 비교 분석",
+      "after": "도난 확정 신호 검출 후 경보 발생"
+     },
+     "co_workers": [
+      "머신 러닝/신호 처리 알고리즘 연구자",
+      "임베디드 시스템 최적화 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "사용자의 모니터링 및 대응 역량",
+   "key_problem": "사용자가 앱 알림을 받아도 2초 이내 대응 불가능",
+   "ifr": "사용자의 모니터링 앱이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 감지 알림을 받은 사용자가 앱에서 자전거의 실시간 GPS 위치를 확인하고 즉시 112(경찰) 신고 또는 자체 확인을 수행할 수 있게 한다. 그때 앱은 과거 위치 기록(궤적)도 함께 제시해 도난차를 추적할 수 있는 정보를 제공한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "사용자 모바일 앱의 실시간 알림 및 위치 확인 인터페이스",
+     "key_problem": "사용자가 알림을 받아도 앱에서 위치 정보를 빠르게 확인하기 어려움",
+     "ifr": "모바일 앱이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 감지 시 팝업 알림을 띄우고 자동으로 자전거의 실시간 GPS 위치를 지도 위에 표시하면서 과거 2시간 궤적을 추적 가능하게 한다. 그때 사용자는 원탭 112 신고 버튼으로 즉시 경찰에 신고할 수 있다",
+     "resource_ids": [
+      "R4",
+      "R4.2",
+      "R4.2.1",
+      "R4.3",
+      "R5.3.1",
+      "R6"
+     ],
+     "operative_zone": "사용자의 스마트폰 앱 인터페이스",
+     "operative_time": {
+      "before": "사용자가 앱을 설치하고 기기와 연동하는 초기 설정 단계",
+      "during": "도난 감지 알림을 받은 후 앱에서 위치 확인",
+      "after": "경찰 신고 후 자전거 회수 단계"
+     },
+     "co_workers": [
+      "모바일 UX/UI 디자이너",
+      "GPS 기반 위치 추적 서비스 개발자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "클라우드 서버의 GPS 데이터 저장 및 궤적 추적",
+     "key_problem": "GPS 데이터 저장·전송 비용 증가 및 서버 부하",
+     "ifr": "클라우드 서버가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기기에서 주기적(예: 1시간마다)으로 수신한 GPS 데이터를 저장하고 도난 감지 시에만 과거 2시간 궤적과 현재 위치를 사용자 앱으로 전송한다. 그때 데이터 압축 및 주기적 저장으로 서버 비용을 최소화한다",
+     "resource_ids": [
+      "R5.3",
+      "R5.3.1",
+      "R6"
+     ],
+     "operative_zone": "클라우드 서버의 데이터 저장소 및 API",
+     "operative_time": {
+      "before": "기기에서 GPS 데이터를 주기적으로 수집하는 단계",
+      "during": "도난 감지 후 저장된 궤적 데이터를 앱으로 전송",
+      "after": "사용자가 확인 완료 후 불필요한 오래된 데이터 삭제"
+     },
+     "co_workers": [
+      "클라우드 아키텍처 및 데이터베이스 설계자",
+      "비용 최적화 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

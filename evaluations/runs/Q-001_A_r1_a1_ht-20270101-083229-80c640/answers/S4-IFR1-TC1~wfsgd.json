@@ -1,0 +1,11 @@
+{
+ "tc_id": "S4-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": "27",
+  "parameter_name": "Reliability"
+ },
+ "worsen_parameter": {
+  "parameter_number": "32",
+  "parameter_name": "Ease of manufacture"
+ }
+}

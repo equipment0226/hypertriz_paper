@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-044", "verdicts": [
+{"key": "kdf465f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "간섭 받음각의 기하각 역보정 동일, 경주차 공력은 인접"},
+{"key": "ke065e7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 경계에서 재확인 요청, 신발장에도 성립"},
+{"key": "k681ff6", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "체크리스트·평가 기반 교육 동일, 관광업 내 사례"},
+{"key": "kae9913", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서별 파라미터 테이블 방식 동일, 이식 가능"},
+{"key": "kf88a30", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슬라이드 후 클립 고정 작용이 해법에 쓰임"},
+{"key": "k094b91", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "훼손·환경 감시로 수용 기준 갱신, 유산 보존 분야"},
+{"key": "k8c007a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "보호 건물과 상업 공간 분리, 유산 보존 분야"},
+{"key": "k02ab3b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "닫힌 트랩 속 필터에는 실내 가습이 닿기 어려움"},
+{"key": "k422d8f", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "80mL 수계 개시제 조건에 다공 금속층 부적합"},
+{"key": "k24d738", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "온화한 단계 건조로 수분 조절, 주형에도 성립"},
+{"key": "k700a28", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "사례는 피부 접착, 해법은 슬라이드 기구"},
+{"key": "k0dd646", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "세탁 중 써야 할 EDTA를 가둬 조건이 어긋남"},
+{"key": "k9fbe31", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "임계 초과 때만 깨우는 방식, 자물쇠에 적용 가능"},
+{"key": "k9984cd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "판축 성벽 하부 급수는 손상 위험, 조건 불일치"},
+{"key": "k782e14", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 공표한 단계별 우선 배분, 용수에도 성립"},
+{"key": "k5f77a7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "동시 RFQ 비교 작용 동일, 조달에 바로 적용"},
+{"key": "ke612cc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "착수 전 거버넌스·배분 협약 작용 동일"},
+{"key": "k29d5d9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "색차 수치로 허용 범위 설정, 건축 보존 분야"},
+{"key": "kb0669a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "필요 구간 단계적 지보 작용, 흙 구조에 적용"},
+{"key": "kc84289", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외경 구속과 단계 완화, 권취 뭉치에 적용"},
+{"key": "k62b75d", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "질량 배치 맵과 편차 사전 계산 동일, 항공 인접"}
+]}

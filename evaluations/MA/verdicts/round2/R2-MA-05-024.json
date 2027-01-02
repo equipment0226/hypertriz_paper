@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-024", "verdicts": [
+  {"key": "k2ce82e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열용량 차를 존 연장·체류로 보정, 조건 성립"},
+  {"key": "k46c2c3", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "타이어 점탄성과 코팅 젖음 천이는 다른 작용"},
+  {"key": "k334578", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다조성 병렬 평가·선정이 같은 작용"},
+  {"key": "k5e7411", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "진동으로 필터 분진 털기는 여기서도 성립"},
+  {"key": "kfdd9cc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정례 회의·결정 게이트를 개발 조직에 적용"},
+  {"key": "k8d7280", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "열처리의 흡습 감소를 활용, 건축 목재 분야"},
+  {"key": "kdd8597", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "예약·체류 제한 작용이 해법에 없음"},
+  {"key": "kde5a20", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "교반 액상에서 단일 센서 구배 추정은 어려움"},
+  {"key": "k4aeabe", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사전 경로 안내와 현장 표지 일치가 동일"},
+  {"key": "kcf3e1e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "보행로 선형 배치·주차 분리가 동일"},
+  {"key": "k2ccc4a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "파지 응력 분산은 이음부 적체 조건과 다름"},
+  {"key": "k63c8c1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연마는 내부 발진이라 양압 조건이 안 맞음"},
+  {"key": "k361560", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "플럭스 입자는 CGHAZ 모재에 못 들어감"},
+  {"key": "kf105c1", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "압력 센서·액추에이터 폐루프가 동일"},
+  {"key": "ka867b8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "부유 입자 중화는 퇴적층 탈리에 안 통함"},
+  {"key": "kf04215", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "프레임 내 부품 보관이 동일, 같은 침대류"},
+  {"key": "k362c9b", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 참여·수익 배분 협약, 관광 보전 분야"},
+  {"key": "kf03a9e", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "강제 흡입 유동 조건이 개방 바람에는 없음"},
+  {"key": "k567b4d", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "관내 고정 메시는 막히고 미분 제거도 불가"},
+  {"key": "k5ebf81", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가동 전 영점·작동점 설정 원리가 성립"},
+  {"key": "k681132", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "희박 수계는 발열이 미미해 PU 조건과 다름"}
+]}

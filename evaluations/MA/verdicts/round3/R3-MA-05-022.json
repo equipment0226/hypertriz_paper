@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-022", "verdicts": [
+  {"key": "kb35b9e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "함수율 차로 가열 속도차를 설명하며 방향 맞음"},
+  {"key": "ka72fcd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "대전 저감 설계라 전기장 집진은 쓰이지 않음"},
+  {"key": "kaa5237", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세척 작동의 핵심이며 부착물 제거에 씀"},
+  {"key": "k846188", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "TDM 이름만 붙인 설계, 위치 자동 추론은 근거 없음"},
+  {"key": "k32ccba", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 부품 명명, 너트 나사라 마모 없음은 틀림"},
+  {"key": "k6e9a82", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "선 유도는 일반 원리나 저대비 벽면엔 조건 불일치"},
+  {"key": "k01dce3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "체결력 센서 피드백 설명에 필요, 방향 맞음"},
+  {"key": "ke3523b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "외경 변화율 보정에 쓰는 일반 차분 원리"},
+  {"key": "ka40a30", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "토크 신호로 압력을 보정하는 폐루프의 핵심"},
+  {"key": "kf760e3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "펠티에 해법이라 열량 효과는 쓰이지 않음"},
+  {"key": "k0b5ff8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉점 증가로 응력이 준다는 설명에 맞음"},
+  {"key": "k243940", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "원가 추적 할 일에 이름만 붙임, 계산은 맞음"},
+  {"key": "k6ae3ca", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "응력 분산이 목적이라 파단 유도와 방향 반대"},
+  {"key": "kc2f247", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "호퍼 설계 예로 이송과 무관, 완경사 안정화는 틀림"},
+  {"key": "k74d13b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "광학 거칠기 센서의 측정 원리로 필요하고 맞음"},
+  {"key": "k6ed7b8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "핀 구속으로 위치가 반복 결정되는 설명에 해당"},
+  {"key": "kb2d294", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "사전 협의는 확립된 관행, 병렬화의 전제로 씀"},
+  {"key": "k2dc9cb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "슬리브와 클립의 복원력이 고정력의 원천"},
+  {"key": "k76d8e3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "MOSFET 1개뿐이라 상호 배타 스위치가 없음"},
+  {"key": "k3bd0df", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "일회성 붕괴 흡수는 반복 마모 조건과 안 맞음"},
+  {"key": "k6a39c3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 완충재로 충격을 누그러뜨리는 설명에 해당"}
+]}

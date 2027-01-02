@@ -1,0 +1,106 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "작업자의 가압력에 따라 절삭 깊이를 제어하여 롤 표면의 오염물을 제거하고 거칠기를 형성하는 주요 절삭 요소",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "휠의 절삭을 받아 거칠기 값이 변화하는 대상",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "휠 입자",
+   "type": "TOOL",
+   "role": "휠과 함께 롤 표면에 기계적 절삭 작용을 수행하는 구성요소",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "[ENV-S1-R50][기계 가공][명시] 휠 입자의 크기 (100메시 ≈ 150 μm)와 절삭 기전의 역할"
+   ]
+  },
+  {
+   "name": "작업자 손 제어",
+   "type": "TOOL",
+   "role": "휠의 접촉 깊이를 조절하여 절삭량을 결정하며, 수동 조절의 한계로 깊이 편차가 필연적으로 발생",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "[ENV-S1-R54][제어][명시] 휠의 가압력 조절 (작업자 손 제어)과 절삭량 결정의 직접 관계"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 절삭으로 거칠기 목표 달성을 위한 오염물 제거와 함께, 작업자 손 제어의 편차로 인한 과도·부족 절삭이 거칠기 편차를 동시에 초래한다. 기술적 모순: 절삭 깊이 증가는 거칠기 기준 달성을 용이하지만 편차를 확대하고, 깊이 감소는 편차를 줄이지만 기준 미달을 초래한다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "절삭으로 표면 오염물을 제거하고 거칠기를 형성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "표면 거칠기 (Ra 값)",
+   "problem_link": "일정한 절삭 깊이 달성 불완전으로 거칠기 기준 불합격 및 편차 발생",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R37",
+    "ENV-S1-R50"
+   ],
+   "physics_basis": [
+    "[기계 가공][명시] ENV-S1-R13/ENV-S1-R50: 휠의 기계적 절삭은 휠 입자(100메시 ≈ 150 μm)와 가압력 f에 따라 절삭량 q = k·f (k: 재료와 휠 특성 함수)로 정해지고, 이는 롤 표면의 거칠기 Ra를 직접 결정한다"
+   ]
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "작업자 손 제어",
+   "object": "롤 표면",
+   "action": "절삭 깊이 변동",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "절삭 깊이 편차 및 거칠기 편차",
+   "problem_link": "표면 거칠기 불합격 및 거칠기 편차",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[기계 가공][필연] ENV-S1-R54: 작업자의 손 제어로는 절삭 깊이 편차를 완전히 제거할 수 없으며, 수동 제어의 기계적·신체적 한계로 인해 수십 마이크로미터 범위의 깊이 편차가 필연적으로 발생한다"
+   ]
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "휠 입자",
+   "object": "롤 표면",
+   "action": "기계적 절삭 기전으로 표면 거칠기 형성",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "표면 거칠기 프로파일 및 입자도",
+   "problem_link": "롤 기하 편차에 따른 휠 접촉 깊이 불균일이 거칠기 편차의 주요 원인 중 하나",
+   "resource_basis": [
+    "ENV-S1-R50",
+    "ENV-S1-R37",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[기계 가공][조건부] ENV-S1-R50/ENV-S1-R13: 휠 입자의 기계적 절삭은 롤 표면의 기하 편차(편심, 원형도 편차, 길이 방향 변형)에 민감하며, 현재 롤의 사양 범위(직경 40–80 mm, 길이 2500–4000 mm)에서는 롤 편차로 인한 휠 접촉 깊이 불균일이 거칠기 편차의 주요 원인 중 하나가 될 수 있다"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

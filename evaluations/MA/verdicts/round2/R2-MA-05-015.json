@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-015", "verdicts": [
+  {"key": "k300d8c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "셀·관성·칼만 융합 작용이 같고 도심에도 성립"},
+  {"key": "ka68762", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서·비례밸브 압력 폐루프가 같고 연마에 성립"},
+  {"key": "kd96063", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "압력 역산 고정이 같음. 같은 공압 이송 분야"},
+  {"key": "k29d7dc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "작동 전 기준 설정·사전 인가가 같고 적용 가능"},
+  {"key": "k49c630", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "색 표식 육안 대조는 같음. 항공우주 같은 분야"},
+  {"key": "kfd4ffd", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "외주 압박은 같으나 열수축은 방사선·하중에 안 맞음"},
+  {"key": "k90dc88", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "요철 마찰 안정은 같으나 타이어 배수 조건과 다름"},
+  {"key": "kc5ddc7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슬롯·조정나사의 공차 흡수가 같고 침대에도 성립"},
+  {"key": "kb022b0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "음향력은 같으나 액체 미세채널 조건이 기상 분말과 다름"},
+  {"key": "k5a2069", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "복층 라이너는 같으나 해법은 관 바깥에 붙임"},
+  {"key": "kb3d900", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "래칫 톱니 고정과 단계 강성 클립은 작용이 다름"},
+  {"key": "ka5fa57", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "재료 조합 국부 보강 경량화가 같고 샤클에 적용 가능"},
+  {"key": "k76bf6d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "3자 위원회·기록 공시가 같고 마을에도 성립"},
+  {"key": "kbf2f48", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "사이즈별 밴드 고정이 같음. 착용형 센서 동일 제품군"},
+  {"key": "kfb0a70", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "pH 감응 코팅 방출과 효소 수화 보호는 다름"},
+  {"key": "k5a87c1", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "호습 작용은 같으나 얇은 외벽층의 계절 완충은 무리"},
+  {"key": "kcebec0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "취약도별 구역 차등이 같음. 유적 관리 같은 분야"},
+  {"key": "kec9fa0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "구역별 밀집 지도화와 대응이 같고 마을에도 가능"},
+  {"key": "k7aaa90", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 파지력 제한이 같고 박벽 변형 억제에 성립"},
+  {"key": "ke8f3a4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "진동 응력완화는 같으나 하중 응력은 못 줄임"}
+]}

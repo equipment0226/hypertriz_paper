@@ -1,0 +1,385 @@
+{
+ "doi": "10.1007/978-3-030-01845-0_12",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:06Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/978-3-030-01845-0_12",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://link.springer.com/10.1007/978-3-030-01845-0_12"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-15T04:54:34Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20190518172258217"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-05-19T04:52:43Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-15T04:54:34Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:06Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       13
+      ]
+     ],
+     "date-time": "2026-11-13T14:05:38Z",
+     "timestamp": 1794578738879,
+     "version": "4.9.1"
+    },
+    "publisher-location": "Cham",
+    "reference-count": 15,
+    "publisher": "Springer International Publishing",
+    "isbn-type": [
+     {
+      "value": "9783030018443",
+      "type": "print"
+     },
+     {
+      "value": "9783030018450",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         10,
+         16
+        ]
+       ],
+       "date-time": "2018-10-16T00:00:00Z",
+       "timestamp": 1539648000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    },
+    "DOI": "10.1007/978-3-030-01845-0_12",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2018-10-15T00:53:33Z",
+     "timestamp": 1539564813000
+    },
+    "page": "58-63",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "A Simple and Complete Model of Thalamocortical Interactions for Neuroengineering Applications"
+    ],
+    "prefix": "10.1007",
+    "author": [
+     {
+      "given": "M.",
+      "family": "Saponati",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Ceccarelli",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "E.",
+      "family": "Cataldo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Mazzoni",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       16
+      ]
+     ]
+    },
+    "container-title": [
+     "Biosystems &amp; Biorobotics",
+     "Converging Clinical and Engineering Research on Neurorehabilitation III"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/978-3-030-01845-0_12",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       19
+      ]
+     ],
+     "date-time": "2019-05-19T00:52:44Z",
+     "timestamp": 1558227164000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/978-3-030-01845-0_12"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       16
+      ]
+     ]
+    },
+    "ISBN": [
+     "9783030018443",
+     "9783030018450"
+    ],
+    "references-count": 15,
+    "URL": "https://doi.org/10.1007/978-3-030-01845-0_12",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1007/978-3-030-01845-0",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "2195-3562",
+     "2195-3570"
+    ],
+    "issn-type": [
+     {
+      "value": "2195-3562",
+      "type": "print"
+     },
+     {
+      "value": "2195-3570",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       16
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "16 October 2018",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ChapterHistory",
+       "label": "Chapter History"
+      }
+     },
+     {
+      "value": "ICNR",
+      "order": 1,
+      "name": "conference_acronym",
+      "label": "Conference Acronym",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "International Conference on NeuroRehabilitation",
+      "order": 2,
+      "name": "conference_name",
+      "label": "Conference Name",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "Pisa",
+      "order": 3,
+      "name": "conference_city",
+      "label": "Conference City",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "Italy",
+      "order": 4,
+      "name": "conference_country",
+      "label": "Conference Country",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "2018",
+      "order": 5,
+      "name": "conference_year",
+      "label": "Conference Year",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "16 October 2018",
+      "order": 7,
+      "name": "conference_start_date",
+      "label": "Conference Start Date",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "20 October 2018",
+      "order": 8,
+      "name": "conference_end_date",
+      "label": "Conference End Date",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "5",
+      "order": 9,
+      "name": "conference_number",
+      "label": "Conference Number",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "icnr2018",
+      "order": 10,
+      "name": "conference_id",
+      "label": "Conference ID",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     },
+     {
+      "value": "http://www.icnr2018.org",
+      "order": 11,
+      "name": "conference_url",
+      "label": "Conference URL",
+      "group": {
+       "name": "ConferenceInfo",
+       "label": "Conference Information"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

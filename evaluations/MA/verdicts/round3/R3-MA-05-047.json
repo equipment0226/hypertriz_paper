@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-047", "verdicts": [
+  {"key": "k8b4c3e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 완충 존 설계를 수치째 효과로 적음"},
+  {"key": "kb753ed", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "클러치 압 증가는 엔진 부하를 늘려 방향 반대"},
+  {"key": "kb7f8fb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "순서 복원은 안 쓰고 도착 순서·간격만 검사"},
+  {"key": "k7edf32", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고분자 바인더로 풍식 저항 높임, 용도 일치"},
+  {"key": "k82c81a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접착 복층의 열응력 한계, CTE 관리와 연결"},
+  {"key": "kf5860f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "집진 핵심과 무관, 입자 응집 작용은 아님"},
+  {"key": "k9f0af8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉압을 올려 마찰로 미끄럼 줄이는 데 씀"},
+  {"key": "kd92d53", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "프레임으로 전파된 진동 파형으로 절단 감지"},
+  {"key": "k7afcd2", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "400~600μm 세공은 10~100μm 입자를 못 거름"},
+  {"key": "k5dd868", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 비교표 작성 할 일을 효과로 적음"},
+  {"key": "kf146d4", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "충전율 증가는 해법 작동 설명에 쓰이지 않음"},
+  {"key": "k771454", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "특정 치과 사례의 단계 토크 절차를 적음"},
+  {"key": "kc67fc2", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "기판 열전대 실시간 제어·2℃에 큰 조정은 틀림"},
+  {"key": "k6ddc0a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "통신 두절 시 메시지 큐 저장·재전송에 쓰임"},
+  {"key": "k269e6b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "스프링이 토크 충격을 저장 후 되돌려 줌"},
+  {"key": "k478b5b", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "반여과층은 흐름 방향으로 굵어져야 함"},
+  {"key": "kf05b12", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "습윤층 유지로 마찰 증가 기대는 효과 밖"},
+  {"key": "k06d2ad", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조례 배분·통제는 현장 위임과 이어지지 않음"},
+  {"key": "kd75077", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "말단부 설계 방침을 효과 이름으로 적음"},
+  {"key": "k306951", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계 전환 제어의 과도 억제 설명에 필요"},
+  {"key": "ka9a27e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이동평균 필터의 무작위 잡음 감소와 일치"}
+]}

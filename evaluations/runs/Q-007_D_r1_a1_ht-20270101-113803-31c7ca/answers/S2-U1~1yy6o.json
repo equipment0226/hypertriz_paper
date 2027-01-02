@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-U1",
+ "generalized_function": "단일 접촉점을 다중 접촉점으로 분산하여 국소 응력 완화",
+ "cases": [
+  {
+   "leading_area": "의료기기",
+   "title": "욕창 방지 매트리스(pressure-relieving mattress)",
+   "transferred_feature": "신체 하중을 여러 기둥형 또는 원형 에어셀로 분산하여 국소 압력 저감",
+   "adaptation_note": "부품 접촉면을 2-5개의 미소 버튼으로 분산. 알루미늘 합금 표면 손상 방지를 위해 부드러운 소재(알루미나 또는 구리) 선택. 접촉점 간격 설계로 불규칙 형상 수용",
+   "source": ""
+  },
+  {
+   "leading_area": "건설/토목",
+   "title": "분산 기초 설계(distributed foundation)",
+   "transferred_feature": "구조물 하중을 말뚝/기둥으로 여러 지점에 분산하여 접지 응력 저감",
+   "adaptation_note": "고정구의 접촉 부를 선접촉 대신 점접촉 분산으로 변경. 부품 기하에 맞춰 최적 접촉점 배치. 청결 유지로 칩/철편 제거 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로 ±0.1mm(국소 응력 저감으로 항복 변형 방지, 불합격률 감소 돕기)",
+ "obstacle": "접촉점 크기·간격·배열 최적화, 기존 고정구 용접/삽입 가능성, 불규칙 형상 기준점 설정 복잡"
+}

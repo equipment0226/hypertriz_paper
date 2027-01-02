@@ -1,0 +1,147 @@
+{
+ "question": "Q-001",
+ "condition": "B",
+ "repeat": 1,
+ "attempt": 2,
+ "run_id": "ht-20270101-093623-6ca797",
+ "depth_profile": "standard",
+ "question_text": "석탄·화학·에너지 산업에서 쓰는 공압(기류) 이송 시스템의 곡관(엘보) 부위에서 여러 문제가 반복되고 있습니다. 곡관에서는 기-고 2상 유동의 속도 분포가 불균일해 관벽이 국부적으로 침식되며, 마모율이 직관부의 3~5배에 달해 배관 수명이 크게 줄어듭니다. 마모 외에도 곡관 막힘, 낮은 이송 효율, 과도한 에너지 소비, 석탄 입자 파손이 흔하게 나타납니다. 곡관의 마모·막힘과 낮은 이송 효율 문제를 줄일 수 있는 실용적인 해결 방안을 제시해 주세요.",
+ "constraints_text": "",
+ "started_at": "2027-01-01T09:36:29.624Z",
+ "ended_at": "2027-01-01T09:41:35.446Z",
+ "completion": {
+  "server_completion_response": false,
+  "closing_line": null,
+  "orders_not_settled": {
+   "S1-PC1~1964n": "not_answered",
+   "S1-TC1~1260b": "not_answered",
+   "S10-PC1~2qzlz": "not_answered",
+   "S10-TC1~1qhlk": "not_answered",
+   "S10~2qlit": "not_answered",
+   "S1~3hts3": "not_answered",
+   "S2-PC1~21p8j": "not_answered",
+   "S2-TC1~19why": "not_answered",
+   "S4-PC1~14fp0": "not_answered",
+   "S4-TC1~2dwwo": "not_answered",
+   "S8-PC1~rzm3l": "not_answered",
+   "S8-TC1~2poi0": "not_answered"
+  },
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": false,
+  "why_not": [
+   "no completion response from the server",
+   "12 orders not settled"
+  ]
+ },
+ "looks_complete": false,
+ "models": {
+  "expected": "claude-haiku-4-5-20251001",
+  "all_messages_by_model": {
+   "claude-haiku-4-5-20251001": 15
+  },
+  "only_expected_model": true,
+  "rule_by_role": "pass"
+ },
+ "lead": {
+  "messages_by_model": {
+   "claude-haiku-4-5-20251001": 6
+  },
+  "output_tokens": 4112,
+  "tools": {
+   "ToolSearch": 1,
+   "mcp__hypertriz__triz_solve": 1,
+   "Agent": 1,
+   "Bash": 1
+  },
+  "memory_index_chars": 701
+ },
+ "helper_count": 1,
+ "spawn_rounds": [
+  {
+   "round": 1,
+   "time": "2027-01-01T09:36:37.196Z",
+   "helpers": 1
+  }
+ ],
+ "helpers": [
+  {
+   "name": "sub-1",
+   "agent_type": "triz-replay-q001-b2",
+   "role": "replay",
+   "round": 1,
+   "finished": true,
+   "started_at": "2027-01-01T09:36:37.201Z",
+   "ended_at": "2027-01-01T09:41:20.429Z",
+   "messages_by_model": {
+    "claude-haiku-4-5-20251001": 9
+   },
+   "output_tokens": 38197,
+   "tools": {
+    "mcp__hypertriz__triz_next": 1,
+    "mcp__hypertriz__triz_submit": 7
+   },
+   "answers_accepted": 11,
+   "answers_returned": 0,
+   "accepted_inside_replay_list": 11,
+   "accepted_outside_replay_list": 0,
+   "memory_index_in_context": true,
+   "memory_index_chars": 701
+  }
+ ],
+ "memory_index": {
+  "helpers_with": 1,
+  "helpers_without": 0,
+  "chars_min": 701,
+  "chars_max": 701
+ },
+ "tools_total": {
+  "ToolSearch": 1,
+  "mcp__hypertriz__triz_solve": 1,
+  "Agent": 1,
+  "Bash": 1,
+  "mcp__hypertriz__triz_next": 1,
+  "mcp__hypertriz__triz_submit": 7
+ },
+ "output_tokens_total": 42309,
+ "orders": {
+  "issued": 23,
+  "answered_at_least_once": 11,
+  "accepted": 11,
+  "returned_at_least_once": 0,
+  "failed": 0,
+  "open": 12
+ },
+ "submissions": {
+  "submit_calls": 7,
+  "answers": 11,
+  "by_outcome": {
+   "accepted": 11
+  },
+  "confirmed_by": {
+   "reply": 11
+  },
+  "by_parse": {
+   "strict": 11,
+   "raw_decode": 0,
+   "repaired": 0,
+   "failed": 0
+  }
+ },
+ "other_runs": {},
+ "anomalies": {
+  "answers_not_cleanly_parsed": [],
+  "accepted_answers_without_usable_text": [],
+  "accepted_answers_with_two_possible_texts": [],
+  "unconfirmed_answers": [],
+  "submissions_with_count_mismatch": [],
+  "orders_returned_twice_or_more": {},
+  "orders_failed": [],
+  "orders_without_stage_name": [],
+  "finished_helpers_with_zero_accepted_answers": [],
+  "unreadable_transcript_lines": 0
+ },
+ "notes": [],
+ "folder": "Q-001_B_r1_a2_ht-20270101-093623-6ca797",
+ "redactions": {}
+}

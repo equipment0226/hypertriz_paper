@@ -1,0 +1,22 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    1,
+    3,
+    7
+   ],
+   "reason": "외측 (충돌 부위)는 강한 재질로 구성하고 내측은 얇은 재질을 사용하여 강도와 무게를 동시에 만족한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5,
+    12
+   ],
+   "reason": "벽을 외층 강재(케바코)와 내층 약재로 구성한 복합 구조로 만들어 전체는 충분히 강하되 평균 두께와 무게를 최소화한다."
+  }
+ ]
+}

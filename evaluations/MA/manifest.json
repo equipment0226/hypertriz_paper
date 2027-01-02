@@ -1,0 +1,5596 @@
+{
+ "seed": 20270101,
+ "rounds": 3,
+ "max_items": 25,
+ "max_item_chars": 40000,
+ "items": 4749,
+ "sample_sha256": "3ade7421802defb9185dffd0c348fc220680a9dc4ff7d39b92b5044a3c1ab582",
+ "key_map_sha256": "1bf9abfcb8f387408faa0cfc3ded317e812433e52b783df7809e336d49e823b8",
+ "prompts_sha256": {
+  "MA-01.md": "aad52f51afae11f5ff50d416a78a33b08c322090a7bf8ea81a7535531edad5d5",
+  "MA-02.md": "8ca6732fa41f75b850299db614cf0f2f51aca719cdda7b6ae30a7b3aa8ec6c85",
+  "MA-03.md": "bd8cd1f0fcbd0eb9023d179284ff66467b527844777d8cad5fe6da1740d0687a",
+  "MA-04.md": "5cfb297265a7bcdceb23d7d3550b6f57b2b7a27e34c5369f434c6bb44c9f6269",
+  "MA-05.md": "f12533f1c3b688f1c6232239923abfedde618d6f5144179bebf9b4e4a16b3564",
+  "MA-06.md": "e1055d192f7a6f07d9174f448adfc023cddbbd9da5a39d50856e7ae733c41f3b"
+ },
+ "scripts_sha256": {
+  "analyze.py": "6736d114ca15e7084b0d09d4654646a0c241349733228b2917f23d74100ce43f",
+  "check_verdicts.py": "9acc789b178e856a1d52c4cdc72963e583d9ed9ff370789ca39c9557f37dd24d",
+  "extract_reports.py": "a058ccb016935802f87e934d5c11035818530ad34dc41563a8510b000d73df58",
+  "extract_stage_records.py": "3d73f27937391ff45e83d0df1213ff785867a4c8220525e06e27a8af0fbd3bf6",
+  "latex_tables.py": "d2c7890199d96f02024b958dec489173ad214ed68079b4532f10da5e3087ff60",
+  "ma_common.py": "c0bdf1a9ce8a9292dcc0c85ced73ad6ae7e5685aa237b525d294fd7b3012ccab",
+  "make_batches.py": "bb648945f455f2b2724739b5ab41020dde91de6d4a60345b546db228e7c9e16d",
+  "make_label_sheets.py": "18e44fcdef245bce906286ba845b40621ef4e354bc313a2eb4651b727df657b3",
+  "make_tasks.py": "e37e3f52ed0f1a8498e621b67e76b5e1755e7a243067d7ee4eb27714b7ede19e",
+  "merge_verdicts.py": "c48702f66b7458f1fc3e90222329f499730ea5811f5cb77ea8c1ae30066e1c14",
+  "sample_items.py": "ef4b5ef8c70bbb3224e5dfe00bddd9782fecf97201d8952c7716af5835e20a53",
+  "selftest.py": "79c6a71a582f6e5116e17e11c966af3bdd2a5b5f2e69e867c49bbae2aa377519",
+  "write_docs.py": "c1fd5a8a54e5fee107b170d1ef93ac073384ee6ad6b6571fb917319d1f3ecdb8",
+  "sampling_plan.json": "8846757e84675d97a1dc47713058b5d9914e22f2642bee3b5d9341b8113af338"
+ },
+ "batches_per_round": {
+  "1": {
+   "MA-01": 11,
+   "MA-02": 18,
+   "MA-03": 38,
+   "MA-04": 65,
+   "MA-05": 53,
+   "MA-06": 20
+  },
+  "2": {
+   "MA-01": 11,
+   "MA-02": 18,
+   "MA-03": 38,
+   "MA-04": 65,
+   "MA-05": 53,
+   "MA-06": 20
+  },
+  "3": {
+   "MA-01": 11,
+   "MA-02": 18,
+   "MA-03": 38,
+   "MA-04": 65,
+   "MA-05": 53,
+   "MA-06": 20
+  }
+ },
+ "batches": [
+  {
+   "batch_id": "R1-MA-03-001",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23166,
+   "sha256": "a514426167fabe3466f03ac8bc0e49b74a5eb4f1c4f9625ef976c4752c9a4d16"
+  },
+  {
+   "batch_id": "R1-MA-06-001",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 19,
+   "chars": 35059,
+   "sha256": "bb1b965c310d9ad51be6b71cdb70961e567339f166cb786c1a3e2b7785ec070f"
+  },
+  {
+   "batch_id": "R1-MA-06-002",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35700,
+   "sha256": "53e6d01c76bef8f0d2352a0d4ab69885d2319ffef825d3bacc965f073c2df39a"
+  },
+  {
+   "batch_id": "R1-MA-03-002",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 35067,
+   "sha256": "e510cf527764dc56f8c7787e6f94709b76578026f75f91b22caad3d5f8988136"
+  },
+  {
+   "batch_id": "R1-MA-02-001",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12716,
+   "sha256": "d90495d7c78db69a553283e2bff0062bc29e94347fee0e5f6d259bcaa0d33370"
+  },
+  {
+   "batch_id": "R1-MA-02-002",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 15138,
+   "sha256": "c163166d377bed6ecd1988c500181eb6312399476b13f9a2249ca827fdd12560"
+  },
+  {
+   "batch_id": "R1-MA-01-001",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 10502,
+   "sha256": "a762405287771127d0856a5a8dfb7957c572b4c5978e736790ccb75118a982b3"
+  },
+  {
+   "batch_id": "R1-MA-03-003",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23448,
+   "sha256": "ed6a9944deb0b88ff4b5fa9453006b8478fc230bfff0120052d99f556f733663"
+  },
+  {
+   "batch_id": "R1-MA-06-003",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35331,
+   "sha256": "6d842212699a1a0d7951b488eba0b76caa0544ed3710f54d7e8f7f90fb86b8d7"
+  },
+  {
+   "batch_id": "R1-MA-02-003",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 23,
+   "chars": 12333,
+   "sha256": "ae3397b055a948c4745abc80e3b97c0ee0ca3cf979d341f33259b4f6d10129a5"
+  },
+  {
+   "batch_id": "R1-MA-04-001",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30866,
+   "sha256": "491f0c1d2fc78862050b673655621a70cc9778ec5fbe4e6660591dad1d2d77ca"
+  },
+  {
+   "batch_id": "R1-MA-04-002",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29131,
+   "sha256": "087a99f29f3814d5879a8383003caf1970dc526585e0df51ed25d841a85516d3"
+  },
+  {
+   "batch_id": "R1-MA-04-003",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31707,
+   "sha256": "a83dd934a694591cfeaa665cf88a0b3d0e4ee22ca4a0f3d70ebc115eb7311e88"
+  },
+  {
+   "batch_id": "R1-MA-05-001",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 22,
+   "chars": 50537,
+   "sha256": "d7edfa2551971e324e47e3049a044693096395eaa2f605f806bdc99a1b39f849"
+  },
+  {
+   "batch_id": "R1-MA-03-004",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34617,
+   "sha256": "909988fc882930c89adc957c23610a5c9958f6dac3af6500a360594a97c8d26e"
+  },
+  {
+   "batch_id": "R1-MA-05-002",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 46978,
+   "sha256": "eef95d6b8e7cbe010b9b0f14f353c84e971404015b55f853d241e888d1d6f8ec"
+  },
+  {
+   "batch_id": "R1-MA-03-005",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23645,
+   "sha256": "82ca03a820750ba794515c79194e4d81e66375937f154eecda48a825ed33f8f0"
+  },
+  {
+   "batch_id": "R1-MA-04-004",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29610,
+   "sha256": "7591fb0e8ace4a619ef1695e21c1b66f8f52555c220433acd8ba43ae4656a8f6"
+  },
+  {
+   "batch_id": "R1-MA-05-003",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 47756,
+   "sha256": "b36818b2620a7e173bbc763f457fc5e33e68c351ab6219def1e2e877a413eada"
+  },
+  {
+   "batch_id": "R1-MA-03-006",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 35365,
+   "sha256": "3b625ac999efc300d841aa747e079291088ff2cfb55cfd2880f0a2b6d52bcbad"
+  },
+  {
+   "batch_id": "R1-MA-05-004",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 44357,
+   "sha256": "b04d53edeb6aff6cfad4edee16fa18b3fe8d0b69ed95d018c1fac3d9a5430b2c"
+  },
+  {
+   "batch_id": "R1-MA-04-005",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34490,
+   "sha256": "44dbbfdf7a3fba6a4d03827dd571a705c5ef235bc223d9f6a56dc8113ef49824"
+  },
+  {
+   "batch_id": "R1-MA-04-006",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33284,
+   "sha256": "55a33426b31f4e8b688cada967ee22d5a4cbaa50cc5a0c7e408f027088c7960e"
+  },
+  {
+   "batch_id": "R1-MA-05-005",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48464,
+   "sha256": "2d59919a411d0ee532d98b458469063e8b9883b5c46ad46355650f11cef5734f"
+  },
+  {
+   "batch_id": "R1-MA-03-007",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 24,
+   "chars": 24011,
+   "sha256": "efb8066ccb98caf71c75cbaf4cc376267d7e6144ea73b326c0a4a98cf0177217"
+  },
+  {
+   "batch_id": "R1-MA-05-006",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 48237,
+   "sha256": "88642aa392036620f789fbc9fc000d7e23aea7d16463c5bddfe080e4fd25e2c0"
+  },
+  {
+   "batch_id": "R1-MA-04-007",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32591,
+   "sha256": "9e3c74d441e525ac7101ed8486def44b9d8c291c0f22b86db83d9ab2fe43f32d"
+  },
+  {
+   "batch_id": "R1-MA-03-008",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 22713,
+   "sha256": "364a2f3381e12906da6179453da1d2c58416617458a15805d82df2150c604b4a"
+  },
+  {
+   "batch_id": "R1-MA-03-009",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 25622,
+   "sha256": "4f4f82e7a9edc52007c4ff8dd4e0d1278edc6969aac588aa38befae9c65689e4"
+  },
+  {
+   "batch_id": "R1-MA-05-007",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48450,
+   "sha256": "ccec89231732330b8f7a223bdfee92d23af2ca1ce60b26ecca4b1457040345d3"
+  },
+  {
+   "batch_id": "R1-MA-04-008",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29296,
+   "sha256": "e1ed01c6e2b3121dd789fce0fd0a984013c746524686897e0d4eb9eaf634a388"
+  },
+  {
+   "batch_id": "R1-MA-04-009",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30979,
+   "sha256": "a1484e50bd0f728d128c6617b2bff8e9c37a621562f18b00213124928c2731d4"
+  },
+  {
+   "batch_id": "R1-MA-02-004",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12133,
+   "sha256": "5e71b5fb0debaea9ffaeb1310dc4bb0cd5c1173a74dff465844f879df049af22"
+  },
+  {
+   "batch_id": "R1-MA-05-008",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 49037,
+   "sha256": "0840f544d13b478b6dd0aaf7f6a890a9aaa57e1c306390d3b362880e890e7386"
+  },
+  {
+   "batch_id": "R1-MA-02-005",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 15436,
+   "sha256": "91e45703684a3064521830836c38bd6861a226da458daab7bb5be4ebc19d3516"
+  },
+  {
+   "batch_id": "R1-MA-03-010",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 35217,
+   "sha256": "50d69ad9128d4de833fe27e071db4a29e900a884f6641534c9d0779ea2805022"
+  },
+  {
+   "batch_id": "R1-MA-04-010",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30549,
+   "sha256": "d5f8f02651f75bfb0eae1666654defebfc3090f2a79cb8aeda4cf5551ce1eddf"
+  },
+  {
+   "batch_id": "R1-MA-02-006",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 13059,
+   "sha256": "db31ed33934a04bcab2abc7760db61f8dd87144dead992ea4b1ad14c3f4c8aa5"
+  },
+  {
+   "batch_id": "R1-MA-04-011",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32449,
+   "sha256": "a31dc1a9e75325f1d642348580b4fd4c7df40b1d7d31b5386a685ee1a9f77ccd"
+  },
+  {
+   "batch_id": "R1-MA-04-012",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30504,
+   "sha256": "46aef39edc644817c3c68afb426f926f10bf6e6fe7533050aaa749fee1a8f39e"
+  },
+  {
+   "batch_id": "R1-MA-05-009",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 49871,
+   "sha256": "806b57df6fb6b4892419f501c82995135f5fc03ddb3df3136206d7df69a298ab"
+  },
+  {
+   "batch_id": "R1-MA-03-011",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23224,
+   "sha256": "1f5bb4f51d2eae4afee430ce99877252eb9c7b7ee5a4a5f95676007818176984"
+  },
+  {
+   "batch_id": "R1-MA-03-012",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 24067,
+   "sha256": "c5e670a14e6a23aa001d956b40c196f8664ab7b8c3331dd5555bd04631709e66"
+  },
+  {
+   "batch_id": "R1-MA-03-013",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23089,
+   "sha256": "ab76ab12fa52c6a787018eb7568960cc3c1ef69e7d58d18ed3c51a7cb51852be"
+  },
+  {
+   "batch_id": "R1-MA-06-004",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 36031,
+   "sha256": "836b7195e8bb2db80d1fdd50bc971bb95bf2fc153b438fdab36ee32a5d66ccd2"
+  },
+  {
+   "batch_id": "R1-MA-05-010",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 46742,
+   "sha256": "cc52faad3b528b970f5055edaed8d7fbe1c5320740250a373d696ab9bd10a4d1"
+  },
+  {
+   "batch_id": "R1-MA-04-013",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32235,
+   "sha256": "c10748451f169c94ce0eabf635a31cf94dd28192daa0c14a3cf0963910b90631"
+  },
+  {
+   "batch_id": "R1-MA-04-014",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30020,
+   "sha256": "66153aee0234315944b711629de23902d5c9173ac2f8f450399ba521f7bd0cc1"
+  },
+  {
+   "batch_id": "R1-MA-01-002",
+   "module": "MA-01",
+   "item_type": "frame",
+   "round": 1,
+   "n": 21,
+   "chars": 23899,
+   "sha256": "b02066ecde1fdc78c9462c656bad1ebfd0aa5feadd5657df35f1a82fc9921428"
+  },
+  {
+   "batch_id": "R1-MA-05-011",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 49963,
+   "sha256": "572b8e4d87017421dbcdbe5a49938375e082a48d2d16af8b78760411ea6e62e5"
+  },
+  {
+   "batch_id": "R1-MA-04-015",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29636,
+   "sha256": "31f4421eb937eea775609f149011a27bdef74d80e95259feefa8a119f888d252"
+  },
+  {
+   "batch_id": "R1-MA-01-003",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 23,
+   "chars": 10455,
+   "sha256": "522a96a24e8fa0de39e2b7a9e2b8a293557b9360d080347ff11f2399ff9fc596"
+  },
+  {
+   "batch_id": "R1-MA-05-012",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 46842,
+   "sha256": "9f6bb3c1865f694e68edbbdd2325f293d114045921f3771525707d9238e9c40e"
+  },
+  {
+   "batch_id": "R1-MA-03-014",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23215,
+   "sha256": "ff0f041bd07f64f06bae6e653fadbd5850e90b71660cf778d7aefde6a85fc129"
+  },
+  {
+   "batch_id": "R1-MA-01-004",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 9209,
+   "sha256": "657d72d5d00a56b28e934153623725b50ddc37f49d446fd9e12930e6276969fa"
+  },
+  {
+   "batch_id": "R1-MA-05-013",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 47265,
+   "sha256": "d4a24183b7ac402031a2f9c579da3cc74b2e80203cc7d6585c2df75db53e7bc2"
+  },
+  {
+   "batch_id": "R1-MA-03-015",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 22458,
+   "sha256": "0565f6339b75a54028b47e458ab736d87eb5e9739e08e6282ddfeb550dc5111d"
+  },
+  {
+   "batch_id": "R1-MA-05-014",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 45150,
+   "sha256": "4c31d350728bc12d87a24d34a54afc1c7f45efe9a81646efa8fea198fd9cd3d6"
+  },
+  {
+   "batch_id": "R1-MA-05-015",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 49701,
+   "sha256": "b4b459b359801796ea7c5a20590814500fe79351f8e69fcf70eaa6f35df2172c"
+  },
+  {
+   "batch_id": "R1-MA-04-016",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29052,
+   "sha256": "d9cd317b608487443096971d351986f379d4970c068aeb5ce2247d4057afce9e"
+  },
+  {
+   "batch_id": "R1-MA-04-017",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30037,
+   "sha256": "86d085c8351725a196edafaacb38ed923a69151c25488ff86e5f4ebdc9bd0656"
+  },
+  {
+   "batch_id": "R1-MA-05-016",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 47259,
+   "sha256": "e662e3997302177367ed7abdddc83337f6feabd4aa20921bc091e5f2aa6d80ef"
+  },
+  {
+   "batch_id": "R1-MA-05-017",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 46761,
+   "sha256": "c1cf419b48464b5c2783f2f51ade023b490cdf8ea5c215768df66342703906ea"
+  },
+  {
+   "batch_id": "R1-MA-06-005",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 36305,
+   "sha256": "9ddc0d1b207ca0c2ae05e8763ecfa93267ea6a54504b198ab8cadccb6f33dd89"
+  },
+  {
+   "batch_id": "R1-MA-01-005",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 9672,
+   "sha256": "d4310ff0103a76a93db049dcf9594d102be93582c14cf7cd206e41532d99550a"
+  },
+  {
+   "batch_id": "R1-MA-04-018",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29931,
+   "sha256": "b806fa453ada086e5d5f07bb9ba98a93db9ce7796cce0d00f2e87e7410f90bb2"
+  },
+  {
+   "batch_id": "R1-MA-04-019",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32268,
+   "sha256": "6bf2310926d28982414587705e0fd135732469e112077a47032ddc49615fb657"
+  },
+  {
+   "batch_id": "R1-MA-04-020",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 29467,
+   "sha256": "58fc4321719211ca5f964dba5b04961fd503d837dcdf8b2bdc642045a5dff2a7"
+  },
+  {
+   "batch_id": "R1-MA-05-018",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 47272,
+   "sha256": "a76c3ff341204eb65446ead12ad074f3a2e6a3ebe3b89fb09f40b4138df5979a"
+  },
+  {
+   "batch_id": "R1-MA-03-016",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34833,
+   "sha256": "6e7246de9dd6b651cc985e0755d01d74ee8c29ff019209ee7ce8f149eeddf35b"
+  },
+  {
+   "batch_id": "R1-MA-03-017",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23611,
+   "sha256": "f253a9f54f1b59c4e1b042a26729780b8c0ff89b361a9e33339ed958f5c1d242"
+  },
+  {
+   "batch_id": "R1-MA-06-006",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35706,
+   "sha256": "73de97990e75d8c299dffb06368b8068b875b6c1fccc538ed8cd6f3e257ed82d"
+  },
+  {
+   "batch_id": "R1-MA-04-021",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30497,
+   "sha256": "450b4ff129cb3c3479f668cb0f26087f368175792a62f9536d8562fb2d926249"
+  },
+  {
+   "batch_id": "R1-MA-04-022",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30964,
+   "sha256": "080e53139d42db4a1c54f84a1d428cdfcd8ba1f86a8a31daaf3a8de81c3e6a21"
+  },
+  {
+   "batch_id": "R1-MA-05-019",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 46807,
+   "sha256": "4ce03936b4b44520869efd5a920cc9c87a436a8068a5c2b5ff33ad80ee086bcf"
+  },
+  {
+   "batch_id": "R1-MA-05-020",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48333,
+   "sha256": "cbbe4f3385bf684bc3b2b7b7aabdaf50faa5120188f3f809b363e9f6afa53c3d"
+  },
+  {
+   "batch_id": "R1-MA-02-007",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 14763,
+   "sha256": "7f1c7a4e4c50a8b76723dbb26859477c3128dd7ae8186a9a7d81dc8835a74582"
+  },
+  {
+   "batch_id": "R1-MA-01-006",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 1,
+   "n": 25,
+   "chars": 13190,
+   "sha256": "4a01bfe4e0724dbc7c46cd33a16be66df998d8884f6b551a97c6041cf4ab7701"
+  },
+  {
+   "batch_id": "R1-MA-02-008",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 14353,
+   "sha256": "bc68a9e705a5c83973fee418d2d1acb41b223a7a9f9145b9253ba54fb74dfb01"
+  },
+  {
+   "batch_id": "R1-MA-05-021",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 46354,
+   "sha256": "b4e348951e0279d7379d85bb6663cc73bec703e181d087050d911acf40065628"
+  },
+  {
+   "batch_id": "R1-MA-05-022",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 47386,
+   "sha256": "03f0924d2740d91610413de4a8a93fb912a7f6a7a4de47a81fdc681b81675359"
+  },
+  {
+   "batch_id": "R1-MA-05-023",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 49008,
+   "sha256": "68fed467f09ef789d704cc4040492819b13d47a88b1977099ca377785dab21a4"
+  },
+  {
+   "batch_id": "R1-MA-04-023",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30555,
+   "sha256": "b5b21dde04dbe5094439c8ef1c8a60e006dc40c77b196300c19188e5bbf25efd"
+  },
+  {
+   "batch_id": "R1-MA-01-007",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 11405,
+   "sha256": "c96193fab58657885b1c3a411497d7cc3acadaf731571bfbc12aff51d47321a1"
+  },
+  {
+   "batch_id": "R1-MA-01-008",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 1,
+   "n": 25,
+   "chars": 13080,
+   "sha256": "59248615d166592f95599067aff720ff5f546f04bebb59002a2a3599c83ac4cf"
+  },
+  {
+   "batch_id": "R1-MA-05-024",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 45715,
+   "sha256": "5e1b34d1a164fb7f24560de507a69e72e0d185218c33c8eba9721ebca38c516e"
+  },
+  {
+   "batch_id": "R1-MA-04-024",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32028,
+   "sha256": "44a681ba6778e54dd75c66151be2faaa5dc51ba09f32b387612d3c5a95f9e72a"
+  },
+  {
+   "batch_id": "R1-MA-06-007",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 23,
+   "chars": 41370,
+   "sha256": "f00c5142fae5abe39cf278c707ee33a2b2d14c1412eb71c5fa037e0f126f5e09"
+  },
+  {
+   "batch_id": "R1-MA-01-009",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 1,
+   "n": 25,
+   "chars": 12313,
+   "sha256": "ba05e4af41517af8a75723639cf3a4b266403df2dde4f89da02dd40b7a61720d"
+  },
+  {
+   "batch_id": "R1-MA-02-009",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 13026,
+   "sha256": "b76697e6b71b1b539964d1a7a179f33f86f6c321645ee42ea28aa6f5bbf62e7f"
+  },
+  {
+   "batch_id": "R1-MA-04-025",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29847,
+   "sha256": "07b32c45bbcd4c0a3c7c27230ababdf679ecbaaaf0d40a47907728ab99e7e90f"
+  },
+  {
+   "batch_id": "R1-MA-05-025",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 49234,
+   "sha256": "6eeb5cdbc3fd8ae7ec6e59a463bae9c3b9396c8cfa7bab16ca42d56b397e7017"
+  },
+  {
+   "batch_id": "R1-MA-05-026",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 50844,
+   "sha256": "80705b325db33ebf4046f2fdfcfbb255b790617ad4497c672595d4f77ae56a46"
+  },
+  {
+   "batch_id": "R1-MA-04-026",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 28561,
+   "sha256": "7d867df5cc9cd664540d6b1280e1b797b2a2b35e20cff8cbb46fa91e0727bc40"
+  },
+  {
+   "batch_id": "R1-MA-05-027",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 50182,
+   "sha256": "fa346167529af64ad10fcb083576144f56f3b26756f86ad442262819e278c996"
+  },
+  {
+   "batch_id": "R1-MA-04-027",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30726,
+   "sha256": "bf6e310f2b8e7aad2862bc9c10ba2c0d7ac02c6117844cac8cb1def715e8d126"
+  },
+  {
+   "batch_id": "R1-MA-06-008",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 34996,
+   "sha256": "5310425701688f55e324943433c7ffa46bb44f0c7425ba7e527a142dbb8e07dc"
+  },
+  {
+   "batch_id": "R1-MA-04-028",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33631,
+   "sha256": "41ce777d3bfebf2d2498622ffdbcfd15acc8c9351f3ab540a9d125a1fd21d3c7"
+  },
+  {
+   "batch_id": "R1-MA-03-018",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 24123,
+   "sha256": "79947926ecc0da51b2395759689c6ff62c3c4210812d9406d9912df857f7ee2c"
+  },
+  {
+   "batch_id": "R1-MA-03-019",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23574,
+   "sha256": "6e60e62cad4ecad228b74eddf99d12d18fc76224b8f86f14fc26684084eef6c7"
+  },
+  {
+   "batch_id": "R1-MA-04-029",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32224,
+   "sha256": "f62e6d096d9e326358447ab5b69fd6c71495bce630f0b9bb01596c60b7cec3ec"
+  },
+  {
+   "batch_id": "R1-MA-03-020",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 24,
+   "chars": 22701,
+   "sha256": "03781e9047cddb8f9b592513e553c61559b3335098c8ae6b311b8f4039b3e6d8"
+  },
+  {
+   "batch_id": "R1-MA-02-010",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12753,
+   "sha256": "82c85b95581e19798eb24842bcba1286174ba6097d43ea57a32e6c485326970a"
+  },
+  {
+   "batch_id": "R1-MA-04-030",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30719,
+   "sha256": "c32c6b3fb35128f0fcd6330858d0be8af56c5feed4dace8f4a538ee5098fbe21"
+  },
+  {
+   "batch_id": "R1-MA-02-011",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12777,
+   "sha256": "403139ac4abf666b8ff0489a1210746a2ef331f3ace95c55b2ec9d4d64a58034"
+  },
+  {
+   "batch_id": "R1-MA-06-009",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35130,
+   "sha256": "6a0044ddc170b98f73601e277c8d924ed6cf68cbaad0a100946e5b53fe6c33a3"
+  },
+  {
+   "batch_id": "R1-MA-05-028",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 22,
+   "chars": 49337,
+   "sha256": "057d29c1c5fc28559be1eb3900c750b81597c34f919cfcbdafcd9342f349cbbc"
+  },
+  {
+   "batch_id": "R1-MA-04-031",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30468,
+   "sha256": "9c75c5fa8d6c75cc08a68dd686bbb5338e40028574970a0a7eade5048f499783"
+  },
+  {
+   "batch_id": "R1-MA-04-032",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29555,
+   "sha256": "7f53ecb8524cdf2d06c1161ae8f71d889d726147f6809340c0a1ceeb11ec444d"
+  },
+  {
+   "batch_id": "R1-MA-05-029",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 47272,
+   "sha256": "3ba24fe1b1a2149c08a7e1a831bed83d75a0ff1a9eacd018cb166a7bdf959698"
+  },
+  {
+   "batch_id": "R1-MA-06-010",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 34954,
+   "sha256": "1934838b74a31366d8957e46af2832585bcc8413022cdf35b6a5dfeca280a5d3"
+  },
+  {
+   "batch_id": "R1-MA-04-033",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 31637,
+   "sha256": "cf4e979f392c528001a87a52d45a2a122c18b8829854f9b4000c73d2eaf0ecb8"
+  },
+  {
+   "batch_id": "R1-MA-04-034",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31842,
+   "sha256": "008d7ffbce3c251ceb0b60c267a2bed07038d7562b6585493d1c1353d569b9e4"
+  },
+  {
+   "batch_id": "R1-MA-02-012",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12579,
+   "sha256": "fc33ba71661f4f9eb371af860c52fed77969508083749c9ce4c32d2a35198aff"
+  },
+  {
+   "batch_id": "R1-MA-04-035",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31657,
+   "sha256": "862e359582f669832356d17d6b0ddbf2e23a039524d724c5843097814b566853"
+  },
+  {
+   "batch_id": "R1-MA-03-021",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23236,
+   "sha256": "770ea0274d8fa82ff2e655b74b62eac6cafbecb12ab2cee58ddb9331f063d10b"
+  },
+  {
+   "batch_id": "R1-MA-04-036",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31193,
+   "sha256": "816c2e2d5dc63b8fbea5c508782d7573cad61282df477d73b68c47cdf19628ae"
+  },
+  {
+   "batch_id": "R1-MA-04-037",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29805,
+   "sha256": "3f5d22bd69cd3799c26482f3a2e3fb46a6753ead5d3626fe96e30c76780844f4"
+  },
+  {
+   "batch_id": "R1-MA-02-013",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12053,
+   "sha256": "92e4e4fc00ba523244c25dde88b7bf48fa5a2c01463c8ab81486894ca7f4996c"
+  },
+  {
+   "batch_id": "R1-MA-04-038",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31477,
+   "sha256": "b888348ef9999eaad52bb9ae9d7345bf87de1477ce3c4bc3329356469ff967a9"
+  },
+  {
+   "batch_id": "R1-MA-04-039",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33424,
+   "sha256": "8b1d81f2c05bd4a33d2629ff91bc13507f12efca69253b0879e1c6c77c06f5e6"
+  },
+  {
+   "batch_id": "R1-MA-04-040",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32369,
+   "sha256": "dc51cfeb692f7d7d1b5c72824a5cca0446bdad5d58331dcbb5ec05f34af4b207"
+  },
+  {
+   "batch_id": "R1-MA-06-011",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 36060,
+   "sha256": "85a8ebd664548a5586fd533d9f54860f5e215541475f1f20ddc474545e0943df"
+  },
+  {
+   "batch_id": "R1-MA-05-030",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 48564,
+   "sha256": "2d546154ca72452c8a78fb94f8809f375297e8de3cdc1268867038ddb1e75bc5"
+  },
+  {
+   "batch_id": "R1-MA-05-031",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 50601,
+   "sha256": "feec1eb671e2635c58c450834f07d6c591baec30bcc7eb42fd6938512835385d"
+  },
+  {
+   "batch_id": "R1-MA-05-032",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 46791,
+   "sha256": "21948c090ef05ece70f076062ddfb6daa355667104972ca36772790c7794d0c3"
+  },
+  {
+   "batch_id": "R1-MA-05-033",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 46769,
+   "sha256": "e401415a6018ac240868750afe7e3fb544fd9e3622443ea3e86c75ad1b8788ff"
+  },
+  {
+   "batch_id": "R1-MA-04-041",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30165,
+   "sha256": "9aef3c5a20e489df0a85bd2c88c6cd0d8e94f8cb0852524d87cc16c3a3a8847b"
+  },
+  {
+   "batch_id": "R1-MA-02-014",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 13846,
+   "sha256": "84ae3d890f891a5e8f6f700bd66a69b11dafc21eb465909906b3e45c4239f2ae"
+  },
+  {
+   "batch_id": "R1-MA-05-034",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 45694,
+   "sha256": "d15d9c70d22caa3c029fa35e3a2cca1a4156d9eb4a241942da43bd6707219b9d"
+  },
+  {
+   "batch_id": "R1-MA-04-042",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 31193,
+   "sha256": "a53115d73a5e643e97dc4bd525094363ed2aba9f9b1ac6c2cd4782c1f417861f"
+  },
+  {
+   "batch_id": "R1-MA-03-022",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 24472,
+   "sha256": "96366b909639f42b4497c622864d533c0f1cfcdea482775d9f0f463368519064"
+  },
+  {
+   "batch_id": "R1-MA-06-012",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 37200,
+   "sha256": "c153806c4f549dd09c6a084ff7f166bdee1590d94b441abd2c6fa2fd4ea20255"
+  },
+  {
+   "batch_id": "R1-MA-06-013",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 37597,
+   "sha256": "053db27745d7fd3d55d8db64906418f3321e3aec6a26ff95ad27d35b468316f1"
+  },
+  {
+   "batch_id": "R1-MA-04-043",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30918,
+   "sha256": "5c594c0f9a8c263f07d33f9195e2ca5206ff290357d00e1669f94255da32d0f9"
+  },
+  {
+   "batch_id": "R1-MA-03-023",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34987,
+   "sha256": "36230e886c6b3f8279aac4b14a423fb7368fd131fcf00c82c55d916b1ad76258"
+  },
+  {
+   "batch_id": "R1-MA-05-035",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 46807,
+   "sha256": "0cdea98e21def584658a2032818b655c3f24c9547c6c19eb525a83d177be381d"
+  },
+  {
+   "batch_id": "R1-MA-05-036",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 22,
+   "chars": 51285,
+   "sha256": "295d8ac1ca48fab7b59841a2ab7c3028d395d3edb2a961d685af8fad079068f7"
+  },
+  {
+   "batch_id": "R1-MA-05-037",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 49557,
+   "sha256": "6745ea15e8ab254424a0b51edb933e7540549b9dc4ac4e1ca0303cc7c500b356"
+  },
+  {
+   "batch_id": "R1-MA-04-044",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 28289,
+   "sha256": "f30ab4c6c4193274c754fba4bf218bf595bfc5a90528e82d25b3d378e38ae7b2"
+  },
+  {
+   "batch_id": "R1-MA-05-038",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 48604,
+   "sha256": "af2d3ed8049965e0f080e1243852a360fec4084b290cf0939520abdb74b33117"
+  },
+  {
+   "batch_id": "R1-MA-05-039",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 46766,
+   "sha256": "8c91cd3365e99f1915884179d29683f7d45e8a08f46c8f2aee9c700bf7b8254b"
+  },
+  {
+   "batch_id": "R1-MA-03-024",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 35458,
+   "sha256": "b43d23a5a45b2517baae70f54505e1ce70f43a5bee99efc2414351695ec1513e"
+  },
+  {
+   "batch_id": "R1-MA-04-045",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 31166,
+   "sha256": "fd8f3fd5c347964950d3b1c1df0786f9da128771ea61f5614caff608fca8ee76"
+  },
+  {
+   "batch_id": "R1-MA-04-046",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32178,
+   "sha256": "36dac773d403899e90b05c56c7c08fac99d1efec3417eb1ab8694efe08bc81f8"
+  },
+  {
+   "batch_id": "R1-MA-03-025",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23297,
+   "sha256": "915b3b6d397d734abc7d40e122fd338f63ed58ff8b0f29b48983892f5481ee56"
+  },
+  {
+   "batch_id": "R1-MA-03-026",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23333,
+   "sha256": "4bcf4d39fad0ba849cea42f81af203b53f2a54bcb4dfe9fae22d3b09748d8b00"
+  },
+  {
+   "batch_id": "R1-MA-03-027",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34686,
+   "sha256": "f4fa4a06e51b377fe1685ecdb114b19fa84fd0c519ada2f102425455b42a0ccd"
+  },
+  {
+   "batch_id": "R1-MA-03-028",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33912,
+   "sha256": "b72dcb360fa2614589f6a50313d7cc2a2ff109e8ece4682baf9e2f41ebde00d9"
+  },
+  {
+   "batch_id": "R1-MA-04-047",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31265,
+   "sha256": "b4765cf76de0e0847e282054c31e4eb520aa871c368a01423d739bfb49b819ae"
+  },
+  {
+   "batch_id": "R1-MA-03-029",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23051,
+   "sha256": "ae6865570c27eb34a1870b92cdfa55f9646cef22be59ab6978119bf478d9cf4a"
+  },
+  {
+   "batch_id": "R1-MA-04-048",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31123,
+   "sha256": "089d7ba2dc09d6a49a1b1beac1fdc3df4b978905acf1a3da1757ae42dce2e1b4"
+  },
+  {
+   "batch_id": "R1-MA-04-049",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32971,
+   "sha256": "c3a6287fe975900137a0559fd7c8e75abbd1c23a1ae93ef729f79471e65aedd3"
+  },
+  {
+   "batch_id": "R1-MA-04-050",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31944,
+   "sha256": "df72ee01ca9fb144092231a940d6c9534d844063aadfcca9a62df20699509062"
+  },
+  {
+   "batch_id": "R1-MA-04-051",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32652,
+   "sha256": "774bd2dc988d905a49e2def28cf0005f7f26945ddedff1381de7c52e9b72b421"
+  },
+  {
+   "batch_id": "R1-MA-06-014",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35987,
+   "sha256": "996729734fa986dc621c00d9af4009d6c87c29d388bdc8787b7db8e26b75494d"
+  },
+  {
+   "batch_id": "R1-MA-04-052",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 27576,
+   "sha256": "afe40fe018ca6ef93a43a8db89a8d8139feb56993201752b871e3d6c88207469"
+  },
+  {
+   "batch_id": "R1-MA-06-015",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35445,
+   "sha256": "571706f4afdf1bd9c2bda26cab979e08e31c19b5866a2c2d2ecba5d405fde306"
+  },
+  {
+   "batch_id": "R1-MA-05-040",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 45975,
+   "sha256": "9b6c80a7fc7d0688fa645e49bd194d7398299aa26ccfd4b510cb1f38b53d47e0"
+  },
+  {
+   "batch_id": "R1-MA-03-030",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 22832,
+   "sha256": "acbf4c05b55447fb126b79d77c95ab0c3d2754de39fca31e6d66bd333b1f52a4"
+  },
+  {
+   "batch_id": "R1-MA-03-031",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 22856,
+   "sha256": "190a490c5b7359f9b42aab67ebd9d209801f80724a896f3dc426290ed250f77c"
+  },
+  {
+   "batch_id": "R1-MA-05-041",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48183,
+   "sha256": "8c91f2109245baa913ce285be6b4062933d2ff99bb96940921fb17178953fce7"
+  },
+  {
+   "batch_id": "R1-MA-03-032",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23149,
+   "sha256": "7bfe9a9ac252166ad58b3b4fb6464e1e741e7dd6f0b0f21fb55c66921c671aff"
+  },
+  {
+   "batch_id": "R1-MA-04-053",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 29076,
+   "sha256": "1834682a7574c0d1760d41c179bc33d303f602c117a07808cf342f92ce248a7a"
+  },
+  {
+   "batch_id": "R1-MA-04-054",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30113,
+   "sha256": "fbdef1820bda791fa85a1ca0e42392022ef66783133861c02c628297e19cc274"
+  },
+  {
+   "batch_id": "R1-MA-05-042",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 48180,
+   "sha256": "a7c64f9f9d9f730303c6a84248c97d758810f1f6685a9a7c9fb68318a10343e4"
+  },
+  {
+   "batch_id": "R1-MA-02-015",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 12232,
+   "sha256": "6b8ac92fbb3054be4497455f8f93abd62985e6e6a28ee8c73ed9b42970efbe7b"
+  },
+  {
+   "batch_id": "R1-MA-04-055",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 24,
+   "chars": 27399,
+   "sha256": "8f43362504482aa2b072bde978a647e8d8b33d4d17723553286c59e9895a6f49"
+  },
+  {
+   "batch_id": "R1-MA-02-016",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 13163,
+   "sha256": "3473879becca26821b0924266eabff6e493827ff4e874fb2df00700e5d1a7772"
+  },
+  {
+   "batch_id": "R1-MA-03-033",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33366,
+   "sha256": "e8940ed1e5d16e7f04d7a7101c2a45aca5ebcc1e054e753419c04692d2d865a3"
+  },
+  {
+   "batch_id": "R1-MA-03-034",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 24661,
+   "sha256": "376d479205f92e4dadfd7e2ba3607003c076dc097eb4fe10b878f66ef08d5c28"
+  },
+  {
+   "batch_id": "R1-MA-05-043",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 49050,
+   "sha256": "285e4bf9667c5bb4363f043bd934550bab86a1e2c320c1ac1511a1287db65d86"
+  },
+  {
+   "batch_id": "R1-MA-01-010",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 10186,
+   "sha256": "db2404fd5a75eaea30daadaff001ffaf3dbc3f7c2be01aac0f5d29178486b0d3"
+  },
+  {
+   "batch_id": "R1-MA-04-056",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32389,
+   "sha256": "9e9c99b1ccf5ee59fd95fad3dd4e21264a1c447cf6a57e41a57ab80156560c29"
+  },
+  {
+   "batch_id": "R1-MA-05-044",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 22,
+   "chars": 51489,
+   "sha256": "21823eedf8cdaa5400d8dab3e9830ca6dd22f381e4029f41b2959d363fa64a55"
+  },
+  {
+   "batch_id": "R1-MA-06-016",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 34056,
+   "sha256": "b781167bdd0f635c75d8455cc6d079117e2b767b7d2fa22a7b61cde35d4834e3"
+  },
+  {
+   "batch_id": "R1-MA-02-017",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 23,
+   "chars": 12507,
+   "sha256": "338d8faf4260d10f4d120817176f81f46f20cf1ea5007c145c0be2a4f7bc6217"
+  },
+  {
+   "batch_id": "R1-MA-03-035",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 23513,
+   "sha256": "1d65387e9085eb1eaf2eb9e289eda4cb4dcd987942e27f14f6bd3d6aa498d449"
+  },
+  {
+   "batch_id": "R1-MA-05-045",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 48152,
+   "sha256": "b55199e17f87dbeb89c6aa3c14f1a97c96ce98728407ca9e552185f645d464ef"
+  },
+  {
+   "batch_id": "R1-MA-02-018",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 1,
+   "n": 24,
+   "chars": 13045,
+   "sha256": "e46231b3ef722f25eda55ee3fcce5c2b1227598e9ab8974a8a1dbb85e076db80"
+  },
+  {
+   "batch_id": "R1-MA-04-057",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 34581,
+   "sha256": "21a8a3e75d5d818e5561e03d1933f56fc17ade726c5ee9ec1b917d43e9f07e59"
+  },
+  {
+   "batch_id": "R1-MA-04-058",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30226,
+   "sha256": "6d1d0ba87b026638ab32f77a0021409cb211efe9ada70d8c817c24a35c4c0e79"
+  },
+  {
+   "batch_id": "R1-MA-06-017",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 36272,
+   "sha256": "9f53951b9c0c6981b5fe80b7dc5957b37a0a4c7084ae5a199cc3167498b629b1"
+  },
+  {
+   "batch_id": "R1-MA-04-059",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33128,
+   "sha256": "60069a7f9af06433ff7d490630fcbc5bbdaed55707fce73ab76e8dac124fcadd"
+  },
+  {
+   "batch_id": "R1-MA-04-060",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 28637,
+   "sha256": "15a68ec7d9f0aabe2406271ad12cdd8bc7da6b979416a4acf0914d80799db194"
+  },
+  {
+   "batch_id": "R1-MA-03-036",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 1,
+   "n": 25,
+   "chars": 22863,
+   "sha256": "28bc55208986fa4b34ef794d9f2cf4980300d9558c4f438860848e4d23ecf762"
+  },
+  {
+   "batch_id": "R1-MA-03-037",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 36098,
+   "sha256": "b5bcec0bcb7f1df529c96a8031840afb9e680a40909eeec14b2f44fa935e10c3"
+  },
+  {
+   "batch_id": "R1-MA-04-061",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 32795,
+   "sha256": "9c750d4c5e0fa3d81714e98e8d1e073b19237c7eb7316218e89320876b4385ec"
+  },
+  {
+   "batch_id": "R1-MA-05-046",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48042,
+   "sha256": "1ee6575c00508578992cd97673b89c390f64262a9f829768e365746edb8da8d0"
+  },
+  {
+   "batch_id": "R1-MA-06-018",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 35376,
+   "sha256": "28316e18f8d1cfdeb3d13fc000744c4771aa77147f004daefbbe0232537fddd3"
+  },
+  {
+   "batch_id": "R1-MA-04-062",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 30834,
+   "sha256": "f0868fd62f50b57b2621d68d2530e5cd0afca6aead1399bb4c04186fbdfb71b5"
+  },
+  {
+   "batch_id": "R1-MA-03-038",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33288,
+   "sha256": "dd39e7fefaf3df2a056f24989ea4a85c8f965ad1d11336a84dfb37ba2971c225"
+  },
+  {
+   "batch_id": "R1-MA-05-047",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 48464,
+   "sha256": "2d927bca111257fe940a436760816ba24fb7cb3170225d59776a660bed2541bf"
+  },
+  {
+   "batch_id": "R1-MA-04-063",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31157,
+   "sha256": "c9bb2ffd46827b15d61fd6c682df0436dc0cf46a0ecd58074f56a03086e94111"
+  },
+  {
+   "batch_id": "R1-MA-06-019",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 20,
+   "chars": 37108,
+   "sha256": "69d3eda71ce6fdbbc58479b27fc877b962dee10d7df208f3662fb421293ac4bb"
+  },
+  {
+   "batch_id": "R1-MA-05-048",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 21,
+   "chars": 49102,
+   "sha256": "359e112fb6691c66cf2900254ea7565fbdafad8acb200269c155ac64c80705d6"
+  },
+  {
+   "batch_id": "R1-MA-06-020",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 1,
+   "n": 18,
+   "chars": 33130,
+   "sha256": "194e292f0add726efe6deb655bc3594e095226ca170780e975b34e87ade85d40"
+  },
+  {
+   "batch_id": "R1-MA-05-049",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 46257,
+   "sha256": "286e00b447dc20ed513b184abb46c4e5e73585502507337276ed5c263b6564d0"
+  },
+  {
+   "batch_id": "R1-MA-05-050",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 47933,
+   "sha256": "c9d17d762c89d9c755cf9ceedc31625fa1ab23e44b3ae5b032e322cfbde15d65"
+  },
+  {
+   "batch_id": "R1-MA-04-064",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 31625,
+   "sha256": "2f14cb401fe5ef56d9cd6ac324b6edaeecbd6b68cd0267d32a941963faf9bd11"
+  },
+  {
+   "batch_id": "R1-MA-05-051",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 45616,
+   "sha256": "8db745305561fe783f6595958de6ce93263e89cdb7a037e35639a1a2dda9f5fa"
+  },
+  {
+   "batch_id": "R1-MA-05-052",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 1,
+   "n": 20,
+   "chars": 47066,
+   "sha256": "107e205a491893b9ffaede813709bed74061a4dfa721194e84022c976b37bc1a"
+  },
+  {
+   "batch_id": "R1-MA-05-053",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 1,
+   "n": 21,
+   "chars": 49368,
+   "sha256": "e2299e027e6a58ef7f79b1089a327f3b97552983b9f7758e25f425ae5c527ba3"
+  },
+  {
+   "batch_id": "R1-MA-01-011",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 1,
+   "n": 22,
+   "chars": 9572,
+   "sha256": "29f0ece3d1feca8feb6c13402fdaff281a4f3a11093847caaaec138f4b014223"
+  },
+  {
+   "batch_id": "R1-MA-04-065",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 1,
+   "n": 25,
+   "chars": 33687,
+   "sha256": "9a45fac2f7b8d622252c5ad1d44de4df0d6d8e41cc4220d39d7378ddabbf12eb"
+  },
+  {
+   "batch_id": "R2-MA-03-001",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 34444,
+   "sha256": "8ab1fc357f6090017d0024a61b333642bf8cb1b656501171af24b4a1077ff191"
+  },
+  {
+   "batch_id": "R2-MA-05-001",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 50446,
+   "sha256": "1f7694da5095437c73b8e48fab9a9c12ec7d56c668d0243f57f0eb11787a6c20"
+  },
+  {
+   "batch_id": "R2-MA-06-001",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35130,
+   "sha256": "fb09a04448a1440fcdc75826203e96001a8d429833d7e15f7b4dd8e4168b7c49"
+  },
+  {
+   "batch_id": "R2-MA-06-002",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 36060,
+   "sha256": "891d9e76d219a177aaefcc7a89c222f635ddcdf1e7519abe282ea9b0680d2538"
+  },
+  {
+   "batch_id": "R2-MA-04-001",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29997,
+   "sha256": "921036c8d12d663cdbe02770484aee5282011a230ebbd139c84d1a2f714bb54c"
+  },
+  {
+   "batch_id": "R2-MA-04-002",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35386,
+   "sha256": "306824a531fcd074acacfd349bf456afa2349f19fd6f5d6313ab37abeabf4cf7"
+  },
+  {
+   "batch_id": "R2-MA-05-002",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48868,
+   "sha256": "72246f4bd17458186b17f2d92b08f38b478d1bbaa94e41fc0dada949c8c373ee"
+  },
+  {
+   "batch_id": "R2-MA-04-003",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33066,
+   "sha256": "1455bf629d0a6a0409f82a72eda73c14fc1e7053319c29980670def09cfdc92b"
+  },
+  {
+   "batch_id": "R2-MA-04-004",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32431,
+   "sha256": "93039287885ff1dade30e52ccdac651276e7f36ba10fc87d30ba63b692f0c004"
+  },
+  {
+   "batch_id": "R2-MA-03-002",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35409,
+   "sha256": "ecac70c77831bfab6c2a14c4f46f95dbd294d944e9b765f0e1072ef78a6ab2db"
+  },
+  {
+   "batch_id": "R2-MA-03-003",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33795,
+   "sha256": "42cbfc7bf43c8d8209b920c6456bb6efb4dc08cd59bca2820ca59e80dfae52ba"
+  },
+  {
+   "batch_id": "R2-MA-05-003",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46196,
+   "sha256": "c8fb8f5f31f61cea7d42477a96f5925d82e154b910e1ed8b6f130e4c259046f1"
+  },
+  {
+   "batch_id": "R2-MA-04-005",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 30103,
+   "sha256": "7c4accdcc1b5a4b9e1d88bcc75696bbdcc6aed7c2065e60b517159c26d51cbda"
+  },
+  {
+   "batch_id": "R2-MA-04-006",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31939,
+   "sha256": "2a64f6c2aebd678d6c56ce8a46db0e726892eb63631fc0e40f22c0d4c784f040"
+  },
+  {
+   "batch_id": "R2-MA-05-004",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48035,
+   "sha256": "89afa23122d44200cc552699940711bee48db29d4d97dbd79cfbb0557ab9d043"
+  },
+  {
+   "batch_id": "R2-MA-05-005",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 22,
+   "chars": 49350,
+   "sha256": "040d236bdc7c9f3c1ca82f5aefbc1dbce80766ebc6d0b0c03780792adfe7d27f"
+  },
+  {
+   "batch_id": "R2-MA-03-004",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35626,
+   "sha256": "6a491df1657def734c4d8e00306f2141607ad868280ddaa51ec77f06cf4628da"
+  },
+  {
+   "batch_id": "R2-MA-02-001",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12818,
+   "sha256": "4e516ea1e4984e34b53741d5980c17ff66c7c736721525e235ccef09cc25e9ee"
+  },
+  {
+   "batch_id": "R2-MA-04-007",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30407,
+   "sha256": "56d8d2cf4b6b1aae71c070c962c6a37f1deb7485500090eeaa2f1c72ca7b9de8"
+  },
+  {
+   "batch_id": "R2-MA-03-005",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23782,
+   "sha256": "291d648b6b176efb3ec4367144db0f001ea090f1879d8e32e20a29d10594cbe2"
+  },
+  {
+   "batch_id": "R2-MA-03-006",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32662,
+   "sha256": "0507018a692aa5b4363f2a10a422fae2bbea858ffcc596941d2ad469aa943dc0"
+  },
+  {
+   "batch_id": "R2-MA-04-008",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30952,
+   "sha256": "3b433c9226baf0337d1681f03fa09728b91c1cbe5187d29439b220882e9aa5c7"
+  },
+  {
+   "batch_id": "R2-MA-06-003",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 36031,
+   "sha256": "0b3706d98e30e2c514cd8c0fee84acfeaf737cc7a7a5e3e0171126bf94f60d2e"
+  },
+  {
+   "batch_id": "R2-MA-04-009",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31619,
+   "sha256": "3cdb98678d48e725dd244406c8b9d98ac76a8180b18bc8e8aedd02860050a5bf"
+  },
+  {
+   "batch_id": "R2-MA-05-006",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47106,
+   "sha256": "809c581c8797fe31d01df03ec90d4e7a5ec3e606c1804abc5abfd50d5172d65d"
+  },
+  {
+   "batch_id": "R2-MA-05-007",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 22,
+   "chars": 51206,
+   "sha256": "97b5b400a50df6ca52c084d38025b78746267a73a5fe5c4abeb12df137c6d851"
+  },
+  {
+   "batch_id": "R2-MA-03-007",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24451,
+   "sha256": "dd470cefdca5e3908f69520c716beffd31cb644a70ee9da983c8086958d44943"
+  },
+  {
+   "batch_id": "R2-MA-04-010",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33489,
+   "sha256": "ba635cac7b1d968b0e0a113569cd1ea30ab53d2d3f8e64990898cc6b00cd9fa8"
+  },
+  {
+   "batch_id": "R2-MA-04-011",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 27044,
+   "sha256": "365236c18399bfec7982d1b9c1549a0eb4b372ba8c7ef6de067272501f1d0c12"
+  },
+  {
+   "batch_id": "R2-MA-03-008",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 25090,
+   "sha256": "4cecc79173a717584f194af8fbf8ef80cdb0df444eab3f1a238c6f2e0f29baea"
+  },
+  {
+   "batch_id": "R2-MA-04-012",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31601,
+   "sha256": "871d1248a9cec991c77d51285da9cb5100275f401127a445dd7042e7f1944fcd"
+  },
+  {
+   "batch_id": "R2-MA-05-008",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 48819,
+   "sha256": "ccfa99a56776d160596c6685909766a1edf91a3db1b41e21a45ff35f158c7b80"
+  },
+  {
+   "batch_id": "R2-MA-02-002",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 11080,
+   "sha256": "db15f2641b0d3bbdac3ccb4b61d913a141b3fc6e838895cea940a1858d69d7c9"
+  },
+  {
+   "batch_id": "R2-MA-01-001",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 2,
+   "n": 25,
+   "chars": 14365,
+   "sha256": "2b72a395844948debdcc32179c1efda3edf5fd570ce1cf319ba326b5f1923a48"
+  },
+  {
+   "batch_id": "R2-MA-04-013",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31721,
+   "sha256": "31f57dd508e6769d68d43ed10ab9fd282ea27cc008fc21f693176e75e79d0038"
+  },
+  {
+   "batch_id": "R2-MA-04-014",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32392,
+   "sha256": "b82540f63a8ee9ef2308bbec543a08f6d0d44085a038010e0fb83929c52163e0"
+  },
+  {
+   "batch_id": "R2-MA-01-002",
+   "module": "MA-01",
+   "item_type": "frame",
+   "round": 2,
+   "n": 21,
+   "chars": 23899,
+   "sha256": "676782f1f5ce2f50230ca570ee91313d484b05c2aae3b8cf0ab47e0f754b3077"
+  },
+  {
+   "batch_id": "R2-MA-04-015",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29895,
+   "sha256": "14ced0dd6933b8af44624811bf2003ec8c42fba6a89e47aa1f9fed99c11af72b"
+  },
+  {
+   "batch_id": "R2-MA-05-009",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 46934,
+   "sha256": "b204f660e791ce17bfa31c1b3ea48304527555a31b79d19c1d9cf7a4588799be"
+  },
+  {
+   "batch_id": "R2-MA-06-004",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 34996,
+   "sha256": "789e4dfb54f67ad4df8109c2280685fd2721155b26f8dd222411e114618a2c26"
+  },
+  {
+   "batch_id": "R2-MA-02-003",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 14268,
+   "sha256": "0d25a870a83b32acf634f3ca263797d71d66eb14c0d077430353450ed2a9f314"
+  },
+  {
+   "batch_id": "R2-MA-03-009",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23098,
+   "sha256": "03073e859bb52a997515edfa3f3a2979ed05c102cab22038f6ae0e0f2703a9a8"
+  },
+  {
+   "batch_id": "R2-MA-04-016",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32057,
+   "sha256": "826cdb35412ab8a460b9638e291d28ee82862ef739a55f59e27c0b74b114f469"
+  },
+  {
+   "batch_id": "R2-MA-06-005",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 37597,
+   "sha256": "db759d414b2de140a9c5c0f1c8e7e410cbe768b6265b07de179cadfbe8edc5eb"
+  },
+  {
+   "batch_id": "R2-MA-03-010",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24683,
+   "sha256": "281a4a81638d6e50781ba18bcc94ecb7b25feaca443fc219709796024092a8eb"
+  },
+  {
+   "batch_id": "R2-MA-04-017",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28889,
+   "sha256": "961766f63563267cded194761bd90eaf31a49fb9ecb107c86ec4a7719b88428c"
+  },
+  {
+   "batch_id": "R2-MA-04-018",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28669,
+   "sha256": "d1a0d50c4516450fd58e9a48af73a1f503807ef2dc1c8687b9bad938f7f1a4f8"
+  },
+  {
+   "batch_id": "R2-MA-04-019",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 29158,
+   "sha256": "c02979dbaaca89c2682325e505bd8f734a63c1a05eaa63f092d92dc35a206fa6"
+  },
+  {
+   "batch_id": "R2-MA-06-006",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35331,
+   "sha256": "697400d324474fbd505d333bd0547261372421aa5f6a3299c93b61e25e52a00f"
+  },
+  {
+   "batch_id": "R2-MA-02-004",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 13443,
+   "sha256": "c6e20e8f7d3faa285e188b75aeebb184800be853b871c699f9db448db4971e2e"
+  },
+  {
+   "batch_id": "R2-MA-03-011",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23758,
+   "sha256": "b495ff5793483ab49d5ff5b2a1844ca6312eb34d5fa6d23d11523f5f56b4a6be"
+  },
+  {
+   "batch_id": "R2-MA-04-020",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 29776,
+   "sha256": "3b9b17348fc4ddec807daf362db9abe30616254d008a541f55b22257f822ab1b"
+  },
+  {
+   "batch_id": "R2-MA-04-021",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32694,
+   "sha256": "191ab13b35dd96b66c30c9541b3f370effa4b6294ea673ea1556c940c88f45c8"
+  },
+  {
+   "batch_id": "R2-MA-05-010",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47232,
+   "sha256": "3acce0d77f7d7b4cd43fd3f9f7e4d8ca128120cf63579467d28d6e4c3056e979"
+  },
+  {
+   "batch_id": "R2-MA-06-007",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35376,
+   "sha256": "3eeaf17ad57162e75dd3c7a091be7361baea034d9fd462c138745ffc5deaafe5"
+  },
+  {
+   "batch_id": "R2-MA-03-012",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24477,
+   "sha256": "23930c5fe9ec744400d30d1c1b789067bef770a696650c22652d2fb5948666ba"
+  },
+  {
+   "batch_id": "R2-MA-04-022",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 27204,
+   "sha256": "bbe0fd92dc7a2a2e351c830e5c79bff54539d77b25749956fdc966ca6b9f9c9c"
+  },
+  {
+   "batch_id": "R2-MA-04-023",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29460,
+   "sha256": "e00e26d2f128392950be32b446a701331832616005d72192bcc3062e765798f8"
+  },
+  {
+   "batch_id": "R2-MA-02-005",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 11692,
+   "sha256": "8aa097d21bb9fbc2db79c7a87e16463e83efc5690e74c32986804dc6622ec8b4"
+  },
+  {
+   "batch_id": "R2-MA-03-013",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23082,
+   "sha256": "120d83feab6a994558504d2888cd6c6312d866ee1fe1681f2c54bc129fc109ff"
+  },
+  {
+   "batch_id": "R2-MA-06-008",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 37108,
+   "sha256": "d3739d95e6cdc83ea268a845f4d07310e9c88d4646d726548ddc7cd9cd7693e1"
+  },
+  {
+   "batch_id": "R2-MA-01-003",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 23,
+   "chars": 9872,
+   "sha256": "36b4cf53bfb403f2bb9ef5a05aa251162a5172e5f34912995b0679548d75acd7"
+  },
+  {
+   "batch_id": "R2-MA-04-024",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29451,
+   "sha256": "1614cd35b77e76a153778b49af74356173e1cf6c20a1dc8d21cb14686e1571fe"
+  },
+  {
+   "batch_id": "R2-MA-04-025",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30079,
+   "sha256": "c4999232444a091d78927fcd3ffa8c638e059492a042448c1f7657e5e382c821"
+  },
+  {
+   "batch_id": "R2-MA-06-009",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 36272,
+   "sha256": "f6bf0c0fcba17769de9e5b2c5e0a9cc0e12cdea139f7a10f18174b5d9d74d34f"
+  },
+  {
+   "batch_id": "R2-MA-01-004",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 9834,
+   "sha256": "cfeab4eeb6a439276a7eb9b715971ebe747ddd5a92b1e98a25d5a38d5e69f32e"
+  },
+  {
+   "batch_id": "R2-MA-03-014",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24381,
+   "sha256": "e6e4a7e4d9ed54892c043253262d2ef762424fe0ae85d7a44e19dc2c799fdcb2"
+  },
+  {
+   "batch_id": "R2-MA-04-026",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30838,
+   "sha256": "e1097a96f4b67432a72a1abdf581d812a9352b96d7c01d256ffd651b8b28b77f"
+  },
+  {
+   "batch_id": "R2-MA-02-006",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12607,
+   "sha256": "b1c7eadffc59aad0c1bb89552e21085026ee35c63617f0fda228757081f1bb15"
+  },
+  {
+   "batch_id": "R2-MA-02-007",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 14078,
+   "sha256": "c158b18c3d4d5493e8d584b7f366309fb6475a62ab12aa2f4eace4c36b183de2"
+  },
+  {
+   "batch_id": "R2-MA-05-011",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 49142,
+   "sha256": "a08d278b00df3e96d262be6dea836c530d9fff7c0bb4e00a5fd610a184e73939"
+  },
+  {
+   "batch_id": "R2-MA-06-010",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35706,
+   "sha256": "d1bf6da17d93bd244d0bd51f3653866a548ac49d4680029a22a14134bfbbeff5"
+  },
+  {
+   "batch_id": "R2-MA-03-015",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24535,
+   "sha256": "13a183205f9372088f70f9190a3369050c42b260ebf8a8ea0e96f2c391ff02fa"
+  },
+  {
+   "batch_id": "R2-MA-06-011",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 23,
+   "chars": 41370,
+   "sha256": "655f87d19bcf28c46174c30761eb7786429944b30da3128d0ea971d2bbf0b15f"
+  },
+  {
+   "batch_id": "R2-MA-03-016",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 24,
+   "chars": 23378,
+   "sha256": "0e213ab541d6ddf05882333850df1f1451a29c30f454e31fae8007bba3e30805"
+  },
+  {
+   "batch_id": "R2-MA-04-027",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33510,
+   "sha256": "2fc3d1713f621d680712801dd9509b85342bec7a82cd0c60df12201a00a7ea9e"
+  },
+  {
+   "batch_id": "R2-MA-02-008",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12998,
+   "sha256": "d56086dba9df5935edaf0899ebbe7d626ecb6bed7c4c18e6d201a5af2c5dc27b"
+  },
+  {
+   "batch_id": "R2-MA-05-012",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46447,
+   "sha256": "d1ca91c7f0f1a60cf861b10ab0215f62426029e4f1226264762577dff8fd54b7"
+  },
+  {
+   "batch_id": "R2-MA-03-017",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32795,
+   "sha256": "b573b6ed3c62486624d1ef818c3793aaccde273793f251cc7443cb65de3ceffd"
+  },
+  {
+   "batch_id": "R2-MA-01-005",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 11519,
+   "sha256": "5ea397caecb935d6a076b5b11d0f074c60fd485f592998a788118e1445f66d2f"
+  },
+  {
+   "batch_id": "R2-MA-05-013",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47854,
+   "sha256": "baac44352b762e66f61daedc0e37c62708d48758a3d536d56f95d5462d9105b9"
+  },
+  {
+   "batch_id": "R2-MA-05-014",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 49432,
+   "sha256": "14fa52a3b25b0136cbf5b4a0504e368cb51c3b27839c396ce80cdd9e31cf4da4"
+  },
+  {
+   "batch_id": "R2-MA-06-012",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35700,
+   "sha256": "819c7912c8e235b05fe91f859083289240705bd3ad429d4db63cf50f0fede474"
+  },
+  {
+   "batch_id": "R2-MA-04-028",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32371,
+   "sha256": "6e5f8b2e3bea443bce337f1ac9b51362de9ea6f51ff019db8b8b02cb4b8d8399"
+  },
+  {
+   "batch_id": "R2-MA-05-015",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 45392,
+   "sha256": "9ff085214c43f826ef11c55e602525472b0617fd5815f5f97e86ba584c42ed42"
+  },
+  {
+   "batch_id": "R2-MA-06-013",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35445,
+   "sha256": "b640de723b149f808673d43a60d3081f99f8cbb532369a7f11018b486a9dd1d4"
+  },
+  {
+   "batch_id": "R2-MA-02-009",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 11966,
+   "sha256": "156a61de640e8ab1585177bf5b605902fb914941edb90c954f250e9d7b875895"
+  },
+  {
+   "batch_id": "R2-MA-03-018",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 22517,
+   "sha256": "e8eb9d6fa35a0db07559615cac157310847c115405e45df9297247f4ba4430c2"
+  },
+  {
+   "batch_id": "R2-MA-03-019",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 22337,
+   "sha256": "e862b15cce2fd73ea5583c1f19f610f0e20bc8cf1b5fc1ed9854ede22fb1ad5e"
+  },
+  {
+   "batch_id": "R2-MA-05-016",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47880,
+   "sha256": "d3bc6645f1e4c57266ec80f83046b4148fcff7a73799302eeace4b5043bd53cb"
+  },
+  {
+   "batch_id": "R2-MA-04-029",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28644,
+   "sha256": "e865e6946dd51a9d3c391329f0abf4062b8ddf3ed0a16e9b3430bd669cd81385"
+  },
+  {
+   "batch_id": "R2-MA-05-017",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46402,
+   "sha256": "3f36cee54c0ddf9ad66c4cf927c161481a7df93a28f218e63e42394b7914e0ca"
+  },
+  {
+   "batch_id": "R2-MA-05-018",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 22,
+   "chars": 51476,
+   "sha256": "abc4e66dd6a1f78f3d27775cadb0931ccc4410f8e6bfffff76e619ab80fcd484"
+  },
+  {
+   "batch_id": "R2-MA-04-030",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32508,
+   "sha256": "840b665b54151935cb801dfa5106dd6320bade7bae5649db85157653195d0f16"
+  },
+  {
+   "batch_id": "R2-MA-04-031",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 34979,
+   "sha256": "88d9c91d47fc0b81b5614337361a037a9ac1d527c8c2768a95469fb5241cd2a3"
+  },
+  {
+   "batch_id": "R2-MA-03-020",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23482,
+   "sha256": "317d262a55fff7e7ed01ff001e38ab4303ba0dce9cc319813a76162c7281defb"
+  },
+  {
+   "batch_id": "R2-MA-05-019",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 46773,
+   "sha256": "a870b9a58cfd1f501712e53b5ae0bbf2ec3ad57196ded64b2acec4ce07de555a"
+  },
+  {
+   "batch_id": "R2-MA-03-021",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23194,
+   "sha256": "38e3776d44277a22b73c07b719042580c49431586a0436ed97e108ff4d23d57a"
+  },
+  {
+   "batch_id": "R2-MA-03-022",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23138,
+   "sha256": "6166b19009264e51912fb66fb86f3cb1de6944f659fe0ae1d9b514be8246f63a"
+  },
+  {
+   "batch_id": "R2-MA-03-023",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 22126,
+   "sha256": "bcad8d5fd913bb4b1e4e2c6b8e56f018b0cb9af47bcab8a0f9f0720fdf9fe857"
+  },
+  {
+   "batch_id": "R2-MA-04-032",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31099,
+   "sha256": "d8c8f255c667632bf49a404d41960bd471fc29ccc9bdf39d54c7ea2e7bcd873a"
+  },
+  {
+   "batch_id": "R2-MA-05-020",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47604,
+   "sha256": "195069ebe361641044338c5cd5847fdb7a8173ce9b1a3e16ec91f274eba65eee"
+  },
+  {
+   "batch_id": "R2-MA-02-010",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 13778,
+   "sha256": "675f63cc0c8bb35be93d911b55ce23832d32d0d551804566635c83ead228d549"
+  },
+  {
+   "batch_id": "R2-MA-04-033",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33141,
+   "sha256": "0d0e8d04aacc72e9fa24454264dbff1c8ce0a5a5535b9100f5456c566c7c20d7"
+  },
+  {
+   "batch_id": "R2-MA-05-021",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 48694,
+   "sha256": "8abfba0188bb76acffcbff592d330213c6a5c01f0a6cf2826f3cb788501a4995"
+  },
+  {
+   "batch_id": "R2-MA-01-006",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 2,
+   "n": 25,
+   "chars": 13055,
+   "sha256": "38164a4a11afc6ec39ce574459fd8dac87951489f37799ccdc4dc6f8fd8a43a7"
+  },
+  {
+   "batch_id": "R2-MA-04-034",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31061,
+   "sha256": "63c5289873ce1bf77a0eaff59f90b83d845687698160ed85e9c4b5764cd926dd"
+  },
+  {
+   "batch_id": "R2-MA-02-011",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 13243,
+   "sha256": "2638e229afb1ae33a9e5e2a7c359ebab0a998d4d52a46af3f07a73bcdc2f48c0"
+  },
+  {
+   "batch_id": "R2-MA-04-035",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33639,
+   "sha256": "9aa9b421a455951be0e3e7de93e9c828e6fccf5017f3e3ca9976c5a32b938f9d"
+  },
+  {
+   "batch_id": "R2-MA-06-014",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 19,
+   "chars": 35059,
+   "sha256": "43461dc8cf7c9d5e4066abf4d279769c824d8c75dd43178e4ff57a64d30a8ac6"
+  },
+  {
+   "batch_id": "R2-MA-02-012",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12253,
+   "sha256": "3e66150e52fd5468ecfd3b8a772373f23b99e5cecff48781bb2e4e9c59e18e26"
+  },
+  {
+   "batch_id": "R2-MA-04-036",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33299,
+   "sha256": "0660f3c1df849106a063951799aec676331e834707e19983fef32509a6cd761f"
+  },
+  {
+   "batch_id": "R2-MA-03-024",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33986,
+   "sha256": "dd486d6d7709cfecb79d3a84dc8039930596df4fb2cc554411430c3447730cb1"
+  },
+  {
+   "batch_id": "R2-MA-05-022",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 48562,
+   "sha256": "adfc4f5b447b8d727aa4d7a5828af944ae191dc5a0baf4812ec06355bf6c270e"
+  },
+  {
+   "batch_id": "R2-MA-04-037",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32186,
+   "sha256": "9b1f053d3d86834df091d36097c9f4926f888fc70d686a415fc64dd9fab32315"
+  },
+  {
+   "batch_id": "R2-MA-03-025",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23882,
+   "sha256": "a7321039dc544b711398777de37e2a64adee4d7796ce6bc7db5fc0fb42f7175b"
+  },
+  {
+   "batch_id": "R2-MA-04-038",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30221,
+   "sha256": "71527e2b87558578e58535b5bb46acb702a7544ce2b82b9f368013638d3cd226"
+  },
+  {
+   "batch_id": "R2-MA-06-015",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 34056,
+   "sha256": "212fc5601ad0d3d066c65d1dbf9fc7978d67cf434c65b5cf0093c55ce7a6f3e7"
+  },
+  {
+   "batch_id": "R2-MA-03-026",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24139,
+   "sha256": "5afc8601699233a635c2796bc97ae15de36fae833bf98a339e1445ebdcd9428a"
+  },
+  {
+   "batch_id": "R2-MA-05-023",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 47872,
+   "sha256": "3d05d78aead1dc5e77e8c55ea4b1fdf171808dc6cb72ec0b2c0d7242e4dd797f"
+  },
+  {
+   "batch_id": "R2-MA-04-039",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33079,
+   "sha256": "bb158712e5f6809e3d30c2c4759335a8e1e5aae520751873a46405ab6b270c08"
+  },
+  {
+   "batch_id": "R2-MA-03-027",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 25362,
+   "sha256": "ceba720ff58c89711bbee2c957018285b41193050048a2857b265cea90c03e4e"
+  },
+  {
+   "batch_id": "R2-MA-01-007",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 10413,
+   "sha256": "be180168422d4e77e92460e6308422efa35dcf37ee08ed6ef05cc02178a1d09e"
+  },
+  {
+   "batch_id": "R2-MA-06-016",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 37200,
+   "sha256": "0315cccabffff2d347d86a920efc4cab57d6e3621640cda1df94664dc934471a"
+  },
+  {
+   "batch_id": "R2-MA-04-040",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31182,
+   "sha256": "896c21549e00a238771818aba3c631a8fdf2df1cc85dbcc1440886eee0f879c5"
+  },
+  {
+   "batch_id": "R2-MA-02-013",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12027,
+   "sha256": "959d070fe89d9be9dc6066b1cafabe3af4bb8f10b7c2d9ebce2d76a3e8639e5c"
+  },
+  {
+   "batch_id": "R2-MA-04-041",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31431,
+   "sha256": "5c491ff836647269fdbb6718792bf15831c3c48dbf0015ebc231d935afabbe36"
+  },
+  {
+   "batch_id": "R2-MA-03-028",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23690,
+   "sha256": "2deec00b4289f24d9fbe68c8bddb442c338b286add218b6fbb027ee9b102f47c"
+  },
+  {
+   "batch_id": "R2-MA-05-024",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 48115,
+   "sha256": "e7d07e9b214fe609fc7ca1c91571f58e45668e8c5d30b046d4b1b458ebe00f01"
+  },
+  {
+   "batch_id": "R2-MA-04-042",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31234,
+   "sha256": "7f38ab33f0fa9ec8ea266e75da7daab71d1781401f7a8a02e06eb45111ef18ae"
+  },
+  {
+   "batch_id": "R2-MA-04-043",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30180,
+   "sha256": "0e5fe3182549637eed48144c835365df1ce3a838c74a113c13dd968dcba080a9"
+  },
+  {
+   "batch_id": "R2-MA-03-029",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35152,
+   "sha256": "4118ef85275f4ea0460e599f51e40d2d707b947d67aaeb74dfdddff3c23ebab7"
+  },
+  {
+   "batch_id": "R2-MA-05-025",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47919,
+   "sha256": "b314291d58f38109cfc4bdb31619795fc9551776c67d23153b6250ac26c14792"
+  },
+  {
+   "batch_id": "R2-MA-03-030",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33536,
+   "sha256": "5555f5647129ea7e1a544d8d3e702678036c54aaf6eadcfe5a74bb6682aa64b8"
+  },
+  {
+   "batch_id": "R2-MA-04-044",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30173,
+   "sha256": "bcefaa0f542c0af846f11b926c289171358043f3bc82e4bf509b949439afc194"
+  },
+  {
+   "batch_id": "R2-MA-04-045",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30073,
+   "sha256": "77413d9207f94e5bd9cf2b68236c924258a7ac9fa608069c44a7997e80d0c59b"
+  },
+  {
+   "batch_id": "R2-MA-01-008",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 10986,
+   "sha256": "2d4425b4d2bb4e9dd0c7cb4417aa1aee6f10aeb950e0b3f97de89ea43a8ab236"
+  },
+  {
+   "batch_id": "R2-MA-04-046",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31835,
+   "sha256": "ff65577a8ebc87489a4d59d422416c4aa7964980c704e7387e168bd7851f7804"
+  },
+  {
+   "batch_id": "R2-MA-05-026",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 48000,
+   "sha256": "3a34d83b5071f821816a0f74a2918e194108d2fe5cd779a359854305a114eec4"
+  },
+  {
+   "batch_id": "R2-MA-04-047",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 28008,
+   "sha256": "56f6db2afc6121de66358f534261f6ee782172ae7322231ab0139d2398ab8b18"
+  },
+  {
+   "batch_id": "R2-MA-04-048",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33861,
+   "sha256": "32f780928a74a9026a5b38b2f50c157d2783ae3f6d52a64cd849a9e777924b1f"
+  },
+  {
+   "batch_id": "R2-MA-04-049",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31573,
+   "sha256": "77f0666f635b17e22eb2c1f6db8064e2c72059f328588b73a2a6aa0a968ead22"
+  },
+  {
+   "batch_id": "R2-MA-03-031",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35778,
+   "sha256": "cd9d6b35382437dd00efeea138ae9ac67b2553288eceda2808ee24864c48bf82"
+  },
+  {
+   "batch_id": "R2-MA-05-027",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47392,
+   "sha256": "4b7f7688e0ba834635a48bb3bbc55d167b026bcb5f51af2a6940e323ec621f9b"
+  },
+  {
+   "batch_id": "R2-MA-04-050",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29918,
+   "sha256": "5ea52bf3600269173c1d53d0d255d6221d73c0754ddb560c279a9d227a7eaaf0"
+  },
+  {
+   "batch_id": "R2-MA-04-051",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30915,
+   "sha256": "95483977fa07e5fd57e220727dc3998a54e0d43818000abefbf667865a87bf8d"
+  },
+  {
+   "batch_id": "R2-MA-03-032",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 26383,
+   "sha256": "b05bccc04a90e112e845b7f853bbb633ed4fff6d1695f5e0c6a0503fdc8bc530"
+  },
+  {
+   "batch_id": "R2-MA-02-014",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 23,
+   "chars": 14376,
+   "sha256": "b8a96ce515c3726c25bd1b7b50f9f05f91eb3aa2bd7954fbd3a74fbec4799e91"
+  },
+  {
+   "batch_id": "R2-MA-04-052",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29726,
+   "sha256": "ae409d0bbc0ab9915fd9f2cd8d8b3599a1b18fcc5e301b9033a71fa81364520a"
+  },
+  {
+   "batch_id": "R2-MA-05-028",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 43469,
+   "sha256": "e9fbc0150e3fd1fbc8ebac5f440f0b1b33b78bfb09644c9daba1df2884eba88d"
+  },
+  {
+   "batch_id": "R2-MA-05-029",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 49203,
+   "sha256": "633009c64cac90f57fd0f7dc858c2d1cec44cfc38d4b02a49ff3fb6ece6fb4f9"
+  },
+  {
+   "batch_id": "R2-MA-03-033",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23237,
+   "sha256": "aea489698f16995cc1f89cdc7c5803d5740a149e25ca5aa659e8516fa2030607"
+  },
+  {
+   "batch_id": "R2-MA-01-009",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 2,
+   "n": 25,
+   "chars": 13052,
+   "sha256": "b9673a03cf567dfff5a57b938a94a821798ea3c140bb87bd9c675765fcf976d9"
+  },
+  {
+   "batch_id": "R2-MA-06-017",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 36305,
+   "sha256": "7bf00d82d5cab050d38f238eec59b32f1f4be8287f6a740b0d9d9ba09926491f"
+  },
+  {
+   "batch_id": "R2-MA-04-053",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 29474,
+   "sha256": "c6617ad3bca8a76063b5c3375ee322cbebc92209ca80b629ef6f329fae0b9422"
+  },
+  {
+   "batch_id": "R2-MA-04-054",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 24,
+   "chars": 31552,
+   "sha256": "51ad0235204066d63840c20bcdc240fff13b048714bc08d47c086c2c4bfa2b2e"
+  },
+  {
+   "batch_id": "R2-MA-05-030",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 22,
+   "chars": 50120,
+   "sha256": "add9f596ba9faae4d6c9ade05d33c2a36017ea9b96ebeba3d752c94b3d1d0a89"
+  },
+  {
+   "batch_id": "R2-MA-05-031",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46679,
+   "sha256": "5623f319a13a8ba5f3715458b5e7c95169c2e118648bf0a3e9a4a5a2eaae13ac"
+  },
+  {
+   "batch_id": "R2-MA-05-032",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46440,
+   "sha256": "743250f83000bc79a1edfd0f413b589621c0b46e0ec6a1b1a539ced39fed5881"
+  },
+  {
+   "batch_id": "R2-MA-01-010",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 9683,
+   "sha256": "21949d31c6f2a319cee5491527b6482d345d9a56b530e978cacfc229166cafc3"
+  },
+  {
+   "batch_id": "R2-MA-04-055",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28598,
+   "sha256": "37a449ab3d35f79e9f1cec8c17041cab9d151a47bbfb407bf4f9ef18e8caba64"
+  },
+  {
+   "batch_id": "R2-MA-02-015",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 12683,
+   "sha256": "ba61190e990818fda145386c5e0fd0014738b209089ba7fd02441e34d5b78a77"
+  },
+  {
+   "batch_id": "R2-MA-05-033",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 49112,
+   "sha256": "5c2495bb3033c91c017f444d5ef6c9ad7cba9d032dc15f9ba399246c43b8344a"
+  },
+  {
+   "batch_id": "R2-MA-05-034",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47388,
+   "sha256": "7979051cf4f2c26013e7e113a63a1f2d1b5e73cabdaff7a3bc073c794b0e60e0"
+  },
+  {
+   "batch_id": "R2-MA-05-035",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47714,
+   "sha256": "397eb1156281850f557f6e36941b88b3c8d304e1feeef74e83ab27b17b508359"
+  },
+  {
+   "batch_id": "R2-MA-02-016",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 13817,
+   "sha256": "0bebc779a7fa2e513c2ed715d740ce1f7a490ad56b149ccfa6c287186c63ff82"
+  },
+  {
+   "batch_id": "R2-MA-05-036",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 48313,
+   "sha256": "c2e123cad1ae3e787c28e26b07b9cecd85ceb9035b093ac06c42106e51a79e27"
+  },
+  {
+   "batch_id": "R2-MA-05-037",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 46191,
+   "sha256": "ad9c6838f7df3b1db5a089fc5be48e5018687acfa51e4447c887ba7c80a4cf77"
+  },
+  {
+   "batch_id": "R2-MA-05-038",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47595,
+   "sha256": "56a5d097e229246fcf6d9eedf9c13ea4e63683bfca7a4183fd60d6da9dfa81aa"
+  },
+  {
+   "batch_id": "R2-MA-02-017",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 23,
+   "chars": 12183,
+   "sha256": "4405b09a227558dc4dbb5cdbc2e163c836de1c37b039595128c7fd521ac84810"
+  },
+  {
+   "batch_id": "R2-MA-04-056",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32045,
+   "sha256": "610c7bc0d6ee1406f3d9fda8694082a9e5af886ddb767842ad2ed9a97af2313c"
+  },
+  {
+   "batch_id": "R2-MA-06-018",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 34954,
+   "sha256": "5f086e2db5f496769ce1eccc2db96facbd182ba5c1c9d3f611cd805d9d206912"
+  },
+  {
+   "batch_id": "R2-MA-04-057",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28629,
+   "sha256": "d4b86986c2bed8c52bab348f55e43c8b6ba7a2c0a685df206df0bb1a5f088645"
+  },
+  {
+   "batch_id": "R2-MA-05-039",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 45219,
+   "sha256": "a84ba89847dc134818302e36043242adc4a980d7d317eac780d8f79f413c5416"
+  },
+  {
+   "batch_id": "R2-MA-05-040",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 20,
+   "chars": 47871,
+   "sha256": "cf50c1d4dadce4c7ccae2b3d763113e02aa4e461031ba470d063521282ef35ee"
+  },
+  {
+   "batch_id": "R2-MA-05-041",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48898,
+   "sha256": "1592082c265bd2190a98dbdf6876c2028466bdf5f81ee3c86e77252efca9919c"
+  },
+  {
+   "batch_id": "R2-MA-03-034",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 34902,
+   "sha256": "33b78d24296f2cbd17194ee21b9b5b9532fce3c44dd88209585a6f92c70d65e6"
+  },
+  {
+   "batch_id": "R2-MA-05-042",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 49179,
+   "sha256": "eef6a0587f27e955a794bdecad58e5957ba5d64812c05d8706dccdb97a7032b4"
+  },
+  {
+   "batch_id": "R2-MA-04-058",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 28997,
+   "sha256": "ddc9f7b2de179ccec91020d08b21a2065392f3c66c1120d153c779d81ea55fc0"
+  },
+  {
+   "batch_id": "R2-MA-05-043",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48688,
+   "sha256": "18d7cb20236242b934d2fd8f6da5545b7881635abd33dd1118de84ad0270da48"
+  },
+  {
+   "batch_id": "R2-MA-04-059",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 33109,
+   "sha256": "bd2dbccb5d1c4956f85d3512dc654ff8a928d2413541d6a0abb9dc2d8f443f53"
+  },
+  {
+   "batch_id": "R2-MA-06-019",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 20,
+   "chars": 35987,
+   "sha256": "0742d480e6514ce9ae57c659aeb81fccc0f8f1cceb848c57cc9f91d8a9025569"
+  },
+  {
+   "batch_id": "R2-MA-03-035",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 35400,
+   "sha256": "80cfc937a7e4f578ac9fbc9655d09dfe5bbc402ee31f117a1177ec4b012f231b"
+  },
+  {
+   "batch_id": "R2-MA-04-060",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30370,
+   "sha256": "d8ddfcde2321fdfded4e8dedd7c626d9ee9a0498e70284649d7221a445618f4a"
+  },
+  {
+   "batch_id": "R2-MA-04-061",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30798,
+   "sha256": "3ee7c674f6dcbe14b1350ea63f1e5556a91d1e714c46964ad68371e57c4028ec"
+  },
+  {
+   "batch_id": "R2-MA-05-044",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 49864,
+   "sha256": "7c1b526a061a4e2f0a2744fab13f82486c21fbe25ef33deca381e2c1726e03c3"
+  },
+  {
+   "batch_id": "R2-MA-05-045",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48047,
+   "sha256": "af0eb447f29fe952071040e9fde4fdb5e4eddf21cb24a513d9263b6a79deaaa7"
+  },
+  {
+   "batch_id": "R2-MA-02-018",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 2,
+   "n": 24,
+   "chars": 14086,
+   "sha256": "bd2820c402e32b3c93a8d5c2d0f31a713eafb064800eea9af5ce01a4871ef720"
+  },
+  {
+   "batch_id": "R2-MA-05-046",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 2,
+   "n": 21,
+   "chars": 46906,
+   "sha256": "1bd2bca7c73d50793d6d5f2ede2c6ad6549818a3f7cbc554ec37d93d9eb7cb61"
+  },
+  {
+   "batch_id": "R2-MA-03-036",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 24,
+   "chars": 22314,
+   "sha256": "35ef9d81f50786267c51bee8d4ff187e1cfd3d792f2eba199ac58b850183d23e"
+  },
+  {
+   "batch_id": "R2-MA-04-062",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 32605,
+   "sha256": "c35ccad4201b0239b0b0e762c9e5d44c4670136014b05a4d12f869ba057afb2b"
+  },
+  {
+   "batch_id": "R2-MA-05-047",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48980,
+   "sha256": "b2a8a7957fa27f5b51cc29d0dc2b2b807f5eaf7ac1f55b6b5aa98e74d791ad05"
+  },
+  {
+   "batch_id": "R2-MA-04-063",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 31654,
+   "sha256": "0f40a096ef5a4274baeb548b2252013fdd95ba680bc135af6e9a1ce961827f5b"
+  },
+  {
+   "batch_id": "R2-MA-01-011",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 2,
+   "n": 22,
+   "chars": 8248,
+   "sha256": "45656d25473315b2e4e47063c061364a1df9d37815a2194faad1eb34a2aae106"
+  },
+  {
+   "batch_id": "R2-MA-05-048",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 46820,
+   "sha256": "af0b09e77d24a2cf4ac4261ebbbfdd101b0dc563bf06d33efac40aadb0a3e759"
+  },
+  {
+   "batch_id": "R2-MA-04-064",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30895,
+   "sha256": "46e799548f60cb7bded48912cee0e547b44824ce44083a939ae58a2938971bf1"
+  },
+  {
+   "batch_id": "R2-MA-03-037",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 23182,
+   "sha256": "f2e9fedf502af7f3014b8da55558a989e766d76f4e7ccfbce2d3912fb6a5c658"
+  },
+  {
+   "batch_id": "R2-MA-03-038",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 2,
+   "n": 25,
+   "chars": 24498,
+   "sha256": "7952ffe6b19d7f2497c98930f0d97c0bcad40394f0afcddd1b4916f8cd4fc8a0"
+  },
+  {
+   "batch_id": "R2-MA-05-049",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47268,
+   "sha256": "d7fd6937a4c75fee12f6ee93548391f672fb7367c3e2a551f82779171a8e4b5d"
+  },
+  {
+   "batch_id": "R2-MA-04-065",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 2,
+   "n": 25,
+   "chars": 30823,
+   "sha256": "0f268230a15668c54a6ee281779cf25f6cb7451c0f9cc0516bd33dfe43cd3e8f"
+  },
+  {
+   "batch_id": "R2-MA-05-050",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 46604,
+   "sha256": "cab223c3379f9fb41236b588b4c952b41dea2ed2634060c2b4778faeadc84968"
+  },
+  {
+   "batch_id": "R2-MA-05-051",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 48036,
+   "sha256": "83fbe601d9482ee019bcebd42e46b44644946b11516ff83e0379fb619d76cbce"
+  },
+  {
+   "batch_id": "R2-MA-05-052",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 46877,
+   "sha256": "4ec2b171c41b3eeac2271182f1831e0f5db22e939043fc8aa6e4423ff93adbfe"
+  },
+  {
+   "batch_id": "R2-MA-06-020",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 2,
+   "n": 18,
+   "chars": 33130,
+   "sha256": "bd326b925e9f22f5285bc08dbdbe94de3c91a87d7dc75dfab1dc7f86990bfd8c"
+  },
+  {
+   "batch_id": "R2-MA-05-053",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 2,
+   "n": 21,
+   "chars": 47400,
+   "sha256": "9eb4d171e22bdfcd52f375366d8e210209ec9c9a2750fe80d69445270988b133"
+  },
+  {
+   "batch_id": "R3-MA-02-001",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 23,
+   "chars": 15276,
+   "sha256": "263541d2297e9efde4d14f71aa184fab667026055c03bef62ca0569509d1e10e"
+  },
+  {
+   "batch_id": "R3-MA-04-001",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30288,
+   "sha256": "7d556acad3abe43c38d603abf47981d2e58cfd13edb101fb3b485552cee75f5f"
+  },
+  {
+   "batch_id": "R3-MA-03-001",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23366,
+   "sha256": "15ee086863c0efe1e68c2351d5b8c4ad7ce27ba152bd0a7e431b8bdfb3483550"
+  },
+  {
+   "batch_id": "R3-MA-05-001",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46424,
+   "sha256": "81e7fcaf44b75f7d5b1ac6735cf6a42d2fd45158781ee51594a239d0d6dacdf2"
+  },
+  {
+   "batch_id": "R3-MA-05-002",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46903,
+   "sha256": "0bf0d0a00f76337fea8ba2339b9419ddbeb73678f1c5959ccba056f770b93525"
+  },
+  {
+   "batch_id": "R3-MA-03-002",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33142,
+   "sha256": "c932d32eee4c5523b4f04ff9bea9cc1f3926c0755a01724c7bbe23b9f141dd68"
+  },
+  {
+   "batch_id": "R3-MA-05-003",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 22,
+   "chars": 50276,
+   "sha256": "e5774bbce575a14d5d596647ebae4bfc9a7b0c1260ca8fbc8ac5d85f6d369e09"
+  },
+  {
+   "batch_id": "R3-MA-04-002",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32239,
+   "sha256": "6276188043f3adc043e22b0f8842fef4bb1f34e17a0f875ad960c692f403ae06"
+  },
+  {
+   "batch_id": "R3-MA-04-003",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29663,
+   "sha256": "47057c7b2e9d6ee16aa3f905c8e94bc26c4d81eb2bcd3af95575cb97c9e617d1"
+  },
+  {
+   "batch_id": "R3-MA-02-002",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 13294,
+   "sha256": "23570d6c5ad4597aba02d73a6e3ecb43f5103850209a35d94c56af8b36b7b610"
+  },
+  {
+   "batch_id": "R3-MA-05-004",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47195,
+   "sha256": "9dcd93735f23b3dfe2ef38b3721e2cef8c9889a954ab18c4cd9be84f37c56402"
+  },
+  {
+   "batch_id": "R3-MA-06-001",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 34954,
+   "sha256": "80c3448efd466853134274c7debce13f712d2a9d057dfe838d7fc8a743194209"
+  },
+  {
+   "batch_id": "R3-MA-05-005",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 47937,
+   "sha256": "e00e1399413242f910a302dca78becc1d850d89b488e4c9c437c59a115a9957c"
+  },
+  {
+   "batch_id": "R3-MA-05-006",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 48848,
+   "sha256": "d42d7b4427d45813ca4022403bb0781a783e04b108235fe09521cdafcfecaac7"
+  },
+  {
+   "batch_id": "R3-MA-01-001",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 9482,
+   "sha256": "4ecb7aeb237539b43bca06d04ff19006e4bd8af2332db4665a49eaa64dcc5b3a"
+  },
+  {
+   "batch_id": "R3-MA-06-002",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 36031,
+   "sha256": "dc2e65c063581973edea1625411290a1dd348dd401c25263fc82c81d21703df5"
+  },
+  {
+   "batch_id": "R3-MA-04-004",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29620,
+   "sha256": "8a4b2948d6365c742dece1095b0ffe0e921f5d709ee27ee32c46650b566ffd56"
+  },
+  {
+   "batch_id": "R3-MA-03-003",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23973,
+   "sha256": "47c68c34658dfbe3e02a778bbb62afd02af0e443a19added49e0588ce8e99f7e"
+  },
+  {
+   "batch_id": "R3-MA-03-004",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 35363,
+   "sha256": "d1a58cf5ebe05c1857bc39fcdd4ab62bde011ff760ef77de9c24c2d91c36c41b"
+  },
+  {
+   "batch_id": "R3-MA-04-005",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31298,
+   "sha256": "55ef96654a522ca03d14ab9fdb29f712905a4b075c2a5f3fba81e092819396b8"
+  },
+  {
+   "batch_id": "R3-MA-06-003",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 23,
+   "chars": 41370,
+   "sha256": "424a900f72c933e611d8310a8c533046ddc08364b25cb9e92cecdcb74eb6f145"
+  },
+  {
+   "batch_id": "R3-MA-04-006",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30396,
+   "sha256": "036f03934ec26e40055eff285c3eb47e5fbcb93d3b88a2a6c891260742515f7d"
+  },
+  {
+   "batch_id": "R3-MA-05-007",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48235,
+   "sha256": "1e71e16db6c70121635e5a5de0473fa0e22d7e62446252103ca5dfd3246e725d"
+  },
+  {
+   "batch_id": "R3-MA-05-008",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 22,
+   "chars": 52139,
+   "sha256": "0c02ef30018d6337bc5a572122668c4f8f1febf2229de1f739a741fd1da2ce27"
+  },
+  {
+   "batch_id": "R3-MA-04-007",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30822,
+   "sha256": "ac4f866e66c80c0de01668c318c5af83b237977d935568ffca236ac3e2186bba"
+  },
+  {
+   "batch_id": "R3-MA-03-005",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 35800,
+   "sha256": "d622cdd1f25c673ef4457c661c869bba2be7e78e8ff9726f7ed27a89e7870765"
+  },
+  {
+   "batch_id": "R3-MA-03-006",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 24817,
+   "sha256": "9d5dbe3e24290c47b9296323f055e7584ecfe00265001891ccc25fe992f11195"
+  },
+  {
+   "batch_id": "R3-MA-04-008",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30756,
+   "sha256": "da01bd3570a167bb7dc55aebc6da29a3321763dfcde6bbf2c156adc2053a5e50"
+  },
+  {
+   "batch_id": "R3-MA-06-004",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 36272,
+   "sha256": "fd729df74851421806f71362da3482e1bec76c0efa95419b87c4ffd5b3dcbfbf"
+  },
+  {
+   "batch_id": "R3-MA-04-009",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30941,
+   "sha256": "c06e44ddaec1de072a0d829295c41d8a8df0f076e8476e85d7fa92f95bc5e56f"
+  },
+  {
+   "batch_id": "R3-MA-02-003",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 11124,
+   "sha256": "bba664da825103bf479bcea239a9911a689e692811da21b2da933ed24777029e"
+  },
+  {
+   "batch_id": "R3-MA-03-007",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 21646,
+   "sha256": "304ca6a829125b71e2cb7031df37b1d595f8783846b4fa32919acdfe394e5a7a"
+  },
+  {
+   "batch_id": "R3-MA-02-004",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 23,
+   "chars": 12418,
+   "sha256": "9584dec37bb464641692c6b91d5429fe2bcd3f970a4f9abb4b14ee42d0a228be"
+  },
+  {
+   "batch_id": "R3-MA-05-009",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48652,
+   "sha256": "a5d3b5c52d2d9c5cac368f1e4e7fc538bf6205421feb48e7084042c222f98910"
+  },
+  {
+   "batch_id": "R3-MA-04-010",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29998,
+   "sha256": "693227027607a18eeb344581eff183aff41f462bc3fb3f0f342212f188d5b581"
+  },
+  {
+   "batch_id": "R3-MA-04-011",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33001,
+   "sha256": "00ce058aaf6463c4272e5431daa54223a67f42a0a376562ea9f590cf353ab3da"
+  },
+  {
+   "batch_id": "R3-MA-03-008",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 34230,
+   "sha256": "ba0cc6fb83c895d0a63af3ddc0108360c04a5e7fcd92dae7f63c625115152d1d"
+  },
+  {
+   "batch_id": "R3-MA-05-010",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 45831,
+   "sha256": "4ff20ad7658a680d5de206c8c54684a5a0c7c8d4aefdb229ee32eee49d5d5c8f"
+  },
+  {
+   "batch_id": "R3-MA-03-009",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23539,
+   "sha256": "0f3c3ba68de74aa2cd1e94cace1a80def4c3c1909490a01fb18f02daa86090e2"
+  },
+  {
+   "batch_id": "R3-MA-05-011",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 48634,
+   "sha256": "52ff3a4b1436773081ddd6115b15186c16baef7c58986c10a7f004c623cc3f22"
+  },
+  {
+   "batch_id": "R3-MA-03-010",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23737,
+   "sha256": "059e4ef50b503a3b9420a24cb25ef3a8a9d7b9841a9e535a7462394695da1edc"
+  },
+  {
+   "batch_id": "R3-MA-05-012",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46384,
+   "sha256": "65cd0fc61180cd50e91fac43ffb3d38a21f94290aa80177573e126968cca0651"
+  },
+  {
+   "batch_id": "R3-MA-06-005",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 34056,
+   "sha256": "0bf530287a20c7efba9ef6ccae8486454810649ed32c5e59067b6bdf8bd0ad88"
+  },
+  {
+   "batch_id": "R3-MA-04-012",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32805,
+   "sha256": "53fb00cb45c7f8ebf65eef0a6f26464d713dd9360d0b8918fbbd4b345a4915c5"
+  },
+  {
+   "batch_id": "R3-MA-03-011",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23384,
+   "sha256": "92b198c8abae200b51fc9d713c4a5820bb9904c27bec67b61074efd10ddc9064"
+  },
+  {
+   "batch_id": "R3-MA-04-013",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 29438,
+   "sha256": "ef99224efbd767d8bae51aa57665a3cd24cffcf63cd376c23e4e021951748796"
+  },
+  {
+   "batch_id": "R3-MA-04-014",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32722,
+   "sha256": "479b7fc971d6db51bf8bcb8829a4df0a468413066edb654c6e78124f5b169f1a"
+  },
+  {
+   "batch_id": "R3-MA-06-006",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35445,
+   "sha256": "5fa375f972b954b00dc46b8ed6ee37da6bb2bf7bc21e13196edcf448486d1f00"
+  },
+  {
+   "batch_id": "R3-MA-03-012",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23118,
+   "sha256": "f2cb2346878e7b17470c0333cffdda8d4f2835f3986c3c2244bc860f1ae58ae6"
+  },
+  {
+   "batch_id": "R3-MA-04-015",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30328,
+   "sha256": "ad96f08987b82975eaf8c85f1aaa6d52c18665464f98e8deaf553c26c7a6ef14"
+  },
+  {
+   "batch_id": "R3-MA-04-016",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32317,
+   "sha256": "3c93f95d34dc0b4df259242f9f5a4017daa5db063ba3daa529de4d29e139de8e"
+  },
+  {
+   "batch_id": "R3-MA-03-013",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23508,
+   "sha256": "641606c6a3d549f8c9cca41abf6850912c470e66fe8d8f1e4873bc0e6a05300a"
+  },
+  {
+   "batch_id": "R3-MA-03-014",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33561,
+   "sha256": "597f56dd19150046b6833f0829f7aec0fd161b3ea03da3fb04572345d46a0b28"
+  },
+  {
+   "batch_id": "R3-MA-05-013",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46532,
+   "sha256": "60e420b51a39d89c29213a22f332423fc3e04293e90c0a24ff8dc6a1d8e3280f"
+  },
+  {
+   "batch_id": "R3-MA-02-005",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12261,
+   "sha256": "6554c9ff65c120d3a08cf260674667a5cd2ff957dcd0ea8903dfa5fb455a64d3"
+  },
+  {
+   "batch_id": "R3-MA-05-014",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48053,
+   "sha256": "5660de265e986485d03e44e22b8702f27143b818684009060e69fd2ac3848926"
+  },
+  {
+   "batch_id": "R3-MA-02-006",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 14224,
+   "sha256": "c9981e8a61628f67fc1a4d6b08fe5f2f906f4f1032555dcca8a6fdb107b0bc34"
+  },
+  {
+   "batch_id": "R3-MA-05-015",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 50234,
+   "sha256": "b9570715304182b806cc2077c9d35ab13462024602fa00c3569875c27caf4ac1"
+  },
+  {
+   "batch_id": "R3-MA-02-007",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 13278,
+   "sha256": "9fff53738ba8c8743acc28322d33762b67ef4f88b73bb801e910550fcaba1aa7"
+  },
+  {
+   "batch_id": "R3-MA-05-016",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47969,
+   "sha256": "8e46155a0821e3dc441f266fd53e429603e23739c624d454920e8cdd98fddf67"
+  },
+  {
+   "batch_id": "R3-MA-04-017",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33975,
+   "sha256": "fcef942d313fc06bab1dc544f7220c36b7ed6db951da3f8e402dbfdb5a8447d0"
+  },
+  {
+   "batch_id": "R3-MA-05-017",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46213,
+   "sha256": "450f4bd86e5bb3e939e9e051f02e4e5e0e685394f34bccf233ab9c870fcc87ab"
+  },
+  {
+   "batch_id": "R3-MA-03-015",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23333,
+   "sha256": "a6b53a1510afd58536d22dab11cb1bdc65449cd388c745348a24e085c0ad653b"
+  },
+  {
+   "batch_id": "R3-MA-03-016",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 25495,
+   "sha256": "fe0b1b9fc21b5f1bbfc5fbaa9cae8afbc71857da45dd679aa0939acec2c7d8f5"
+  },
+  {
+   "batch_id": "R3-MA-02-008",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12229,
+   "sha256": "257feab0eec58186a4e81c4b5537ed30c986fbae202e86d9345e3af331655bd3"
+  },
+  {
+   "batch_id": "R3-MA-06-007",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35331,
+   "sha256": "0889f1af73cbd7a2702aa9a51db5797727d9ed8d5eabac16b1085c38cca7cc66"
+  },
+  {
+   "batch_id": "R3-MA-01-002",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 11552,
+   "sha256": "b65d3206179395171ab3ada93c6c43395ccecf7ed03c69eb286b1d44f0b7917c"
+  },
+  {
+   "batch_id": "R3-MA-04-018",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 29763,
+   "sha256": "b18168d59ce769aa5ebe2fa80aa5474d06b21f56804c37674e560640b8a9383e"
+  },
+  {
+   "batch_id": "R3-MA-05-018",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 48875,
+   "sha256": "ceca636c30c033c56f1e0e02bb7921545d42007ff2580bd4562fd16e61cb5445"
+  },
+  {
+   "batch_id": "R3-MA-05-019",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46844,
+   "sha256": "fea0bdc6b4633fad6441912b26f0b75ac2ac232715686e85d6b9e4d907fbbda6"
+  },
+  {
+   "batch_id": "R3-MA-03-017",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33956,
+   "sha256": "158556d51b204fb238aec4e5804d66190f2dc6fd4da0f126c6cf9a4a51417180"
+  },
+  {
+   "batch_id": "R3-MA-04-019",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30927,
+   "sha256": "d4a3ac641d79b53ada4ec52546e139c7ad321ad32e685aa254d05974756629e1"
+  },
+  {
+   "batch_id": "R3-MA-04-020",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30211,
+   "sha256": "613a537baa6412592b09fe462587cd7b6daedf17d38867648bd7011964b34a18"
+  },
+  {
+   "batch_id": "R3-MA-04-021",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31983,
+   "sha256": "eaaa81fcf90b858ca2e52dca4c6c09bcbc5cf48806822ef73b153712896bb54e"
+  },
+  {
+   "batch_id": "R3-MA-02-009",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12333,
+   "sha256": "76216624ad5e1449c4281b13adf70dc435fb0b14b9038d8c31dcbc1a3e273192"
+  },
+  {
+   "batch_id": "R3-MA-04-022",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 31520,
+   "sha256": "ba3f9526d297d287c05630831df4644a9427d47ea9b2803e32a3d54ddac3e037"
+  },
+  {
+   "batch_id": "R3-MA-04-023",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31912,
+   "sha256": "5b970b628bdec9a889867a9759275ec4b5a9a1e6e3fb9f370cb47e81271d7eef"
+  },
+  {
+   "batch_id": "R3-MA-04-024",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29908,
+   "sha256": "df98924a3416137dfaa15ae6d49ba4b6f9a00fb744609be011f2f46ee5814378"
+  },
+  {
+   "batch_id": "R3-MA-03-018",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23574,
+   "sha256": "334b2473500549e0b0559859fcf74ae005d0dd9faef10645c071a0bdc7602483"
+  },
+  {
+   "batch_id": "R3-MA-06-008",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 37108,
+   "sha256": "a18af6b037de542ba58c1d23c0cccae24b50d2a37950523688465922f3523d71"
+  },
+  {
+   "batch_id": "R3-MA-05-020",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46817,
+   "sha256": "2bd66799f4231bbbc027ca97ed14534f2da8b95758577a2f1b09c013739d60a0"
+  },
+  {
+   "batch_id": "R3-MA-03-019",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 25036,
+   "sha256": "f1eda7bf3ed79615d2ad8f6562a72731cebfdc647fd13e6383d09106464c1479"
+  },
+  {
+   "batch_id": "R3-MA-06-009",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 37597,
+   "sha256": "a9dc53927c0e58c4be69c81179efb1cba4abbf5f2022fcb12e7b99639f57a41c"
+  },
+  {
+   "batch_id": "R3-MA-01-003",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 9834,
+   "sha256": "90ce37ea2a58972ba795fdc0cfcd929f2337f00fa201f6fa6e0a794e742a674d"
+  },
+  {
+   "batch_id": "R3-MA-06-010",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 18,
+   "chars": 33130,
+   "sha256": "efcf5a0411c984590ac61b4746e9ce7dc2a703eba5767c1615eb4cc4f1d39125"
+  },
+  {
+   "batch_id": "R3-MA-06-011",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 34996,
+   "sha256": "7c75e2baabff603941605f47f01b22aa271791b2973390468531fb26f829f3c8"
+  },
+  {
+   "batch_id": "R3-MA-04-025",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 28371,
+   "sha256": "aa7696c337f8ac4620e3e6445ffc5db30fea92f35c7fda82a5b6d6e719303ef4"
+  },
+  {
+   "batch_id": "R3-MA-01-004",
+   "module": "MA-01",
+   "item_type": "frame",
+   "round": 3,
+   "n": 21,
+   "chars": 23899,
+   "sha256": "5580dd2919449f0f82da6811dedc73ebd365d3d0c2601ebabc48e9fc330d3130"
+  },
+  {
+   "batch_id": "R3-MA-04-026",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31880,
+   "sha256": "5bdb1b6928a82e76a6ff8b57f6997fbc51f66517eb3ff431a5b9a0d40da85434"
+  },
+  {
+   "batch_id": "R3-MA-04-027",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29411,
+   "sha256": "39a10b0f4c45791daa083384fdc42eae729a5cd59b0e3fbe85b0dfda99195f80"
+  },
+  {
+   "batch_id": "R3-MA-06-012",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 37200,
+   "sha256": "2843970e66c4c7818e9091dd04947ecbc0e5c9802230e39e4b64e8c476613cdb"
+  },
+  {
+   "batch_id": "R3-MA-04-028",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30278,
+   "sha256": "0c1df626e55807bf484367f48341731120c9a0709f1548b2e6b2613ed3b2d5e2"
+  },
+  {
+   "batch_id": "R3-MA-03-020",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 24432,
+   "sha256": "b6c46ee807f741eb46818c9bc2639a88546b431131aff004feb8616a574cf258"
+  },
+  {
+   "batch_id": "R3-MA-04-029",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 37357,
+   "sha256": "d748ecbf7b8784f3cdef7d9307fa1c25486a5a09771b6d263e5e572c6173f77d"
+  },
+  {
+   "batch_id": "R3-MA-04-030",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 28589,
+   "sha256": "b113fd9dd144e6199809c9e436a27973366ceb0601825232af13b14fbe5d5d2f"
+  },
+  {
+   "batch_id": "R3-MA-05-021",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46183,
+   "sha256": "f4fd7d06063dad6e8a9c95985bec41c78b747a027e2bc238771ad1cce94c3b3b"
+  },
+  {
+   "batch_id": "R3-MA-03-021",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23542,
+   "sha256": "fca31721dcc2dfe9d9b7a8799cf2ec3afab4d8323dcb2d95fb859f798d50f888"
+  },
+  {
+   "batch_id": "R3-MA-06-013",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35987,
+   "sha256": "76af96c1b45d12871bb940b4ba0a068326938bf426fba581863b708729fbebfb"
+  },
+  {
+   "batch_id": "R3-MA-04-031",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 31061,
+   "sha256": "94622b9b98290d7f58c4e104717f621cc7f693f03aea67b8b30bd8ddeaa7e264"
+  },
+  {
+   "batch_id": "R3-MA-04-032",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31163,
+   "sha256": "0143880962822df3fc72afff81dd62fa8a0cb5b630b5aaef50e96c273abe1c39"
+  },
+  {
+   "batch_id": "R3-MA-06-014",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35130,
+   "sha256": "56d18205310fe7e5eaa418aecb352bc719762fa61d2b350063f13cd63233c90d"
+  },
+  {
+   "batch_id": "R3-MA-03-022",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 22929,
+   "sha256": "f78c475a53fd4c86a5377714013fa2023c4233ef7811820bb2b1947bb1b3d31d"
+  },
+  {
+   "batch_id": "R3-MA-02-010",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12393,
+   "sha256": "c0a19f08d8a1f2683f2d025d255c9ea6d97894e5580c49898fe7bc9b1fabcd02"
+  },
+  {
+   "batch_id": "R3-MA-05-022",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 49368,
+   "sha256": "599766b7808234e28f003910ef0fc35a0d5a4c75e2f6f18e3b175e2b3fa90e0e"
+  },
+  {
+   "batch_id": "R3-MA-01-005",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 23,
+   "chars": 11206,
+   "sha256": "d7aad7d8e383fe530717d4e8bb4857f1ea0adb84bb4ee27eea693d4396f5a6ed"
+  },
+  {
+   "batch_id": "R3-MA-04-033",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30635,
+   "sha256": "7d206eda8243685daa0bfd805094bbc5410389f1060cb19f78a0e5fba3ccc14a"
+  },
+  {
+   "batch_id": "R3-MA-06-015",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 36305,
+   "sha256": "9ce1484b7f1511b1b3b858dd7ecbfbce96797521830b2e6765d98b7537f74dd5"
+  },
+  {
+   "batch_id": "R3-MA-06-016",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35700,
+   "sha256": "180883ad9431e91c08ead27878053386e941b090744a9b299708602de78ca7ad"
+  },
+  {
+   "batch_id": "R3-MA-03-023",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 24147,
+   "sha256": "576ee44b77e9bc5d1e1a7f91d40d3edcf3fd5cd2c4f6d5b7624b4054dc3a3451"
+  },
+  {
+   "batch_id": "R3-MA-05-023",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 44838,
+   "sha256": "3a2e10736b2bb1208c88a528054c11aabfcb2523ef84499cbeeda10de91cc745"
+  },
+  {
+   "batch_id": "R3-MA-04-034",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31486,
+   "sha256": "19723a9e841d9e1855771b46469bcfd9fb7fc0772693bd4f5062489039616057"
+  },
+  {
+   "batch_id": "R3-MA-05-024",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 47078,
+   "sha256": "80bb0de3a3b6a5625d50e3aa0b4fe145507732345bd3a63a17567f8ab9d8ec25"
+  },
+  {
+   "batch_id": "R3-MA-05-025",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46955,
+   "sha256": "0dd1913d1e650dfedb157f8adba18d3187de941f55f6a76a9b8ef135e426318d"
+  },
+  {
+   "batch_id": "R3-MA-04-035",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29543,
+   "sha256": "f6c2b2a3e3c2100c5fb51c58d270725b21edf027c049f9abc451b3bcd55bc6db"
+  },
+  {
+   "batch_id": "R3-MA-04-036",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33792,
+   "sha256": "fbc408aa86db8864ccaf108e3515718554c7ea63f9ef3eae379087ca05e50f3c"
+  },
+  {
+   "batch_id": "R3-MA-05-026",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 49012,
+   "sha256": "eefd1592c7a1e4f5c37c8247281aae3d0d557df9f883d7b371f8bba859508c62"
+  },
+  {
+   "batch_id": "R3-MA-03-024",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23297,
+   "sha256": "7b256b5faa7e4b57e462aa63bf216c6a60cf207ae7097ee4c6da4a91bd0ddb5c"
+  },
+  {
+   "batch_id": "R3-MA-04-037",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29408,
+   "sha256": "c0426a0a37d0303ab4f914355c9749156078aa9acc6f2328060bfe07d5f1a25a"
+  },
+  {
+   "batch_id": "R3-MA-05-027",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48683,
+   "sha256": "469e4079aadd98569cfe2089de21654607fb87181e87b3930e8837a254a139d7"
+  },
+  {
+   "batch_id": "R3-MA-05-028",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 46125,
+   "sha256": "3da7652f30a42891660656e635a64164cf9aed89e13c10ce88c7a6ec660eb468"
+  },
+  {
+   "batch_id": "R3-MA-05-029",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 48586,
+   "sha256": "a8f7eba7f2f2420550e08396300adb58c6caaa3168ae94f4c19f62adffa36483"
+  },
+  {
+   "batch_id": "R3-MA-04-038",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31074,
+   "sha256": "e3e1d2e3f63a67e1bb7baf53ca2eee1fd56852dfd0e81ea50b8a066ac00b1334"
+  },
+  {
+   "batch_id": "R3-MA-06-017",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 36060,
+   "sha256": "3bc6cbc1610ea0524a5836fad5d9de505327f68c4acac0d449c4da41550b103f"
+  },
+  {
+   "batch_id": "R3-MA-03-025",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 34748,
+   "sha256": "5d233ef6be6fb9d4c883a4cd76e2b04659fc81376e93a8ba11d7a069e19751be"
+  },
+  {
+   "batch_id": "R3-MA-03-026",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 22642,
+   "sha256": "4310f9183839990fba8a75f50383a1640d0f7829ac7125e4a6d873718f7f89fc"
+  },
+  {
+   "batch_id": "R3-MA-05-030",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47846,
+   "sha256": "d70a68ff67ce7829531f5bb3ad85bf92e3f36a4ce89529fbdab81d7d0445c05b"
+  },
+  {
+   "batch_id": "R3-MA-02-011",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12676,
+   "sha256": "74623b297c923b489ac79c4ad158aef32cf6d97ffb53f35287cddff9e9ace1bb"
+  },
+  {
+   "batch_id": "R3-MA-03-027",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 34843,
+   "sha256": "996e3eae9cf05a53d0b31648b337cdc05e1687ff17fbd03686e0901f325d77c0"
+  },
+  {
+   "batch_id": "R3-MA-04-039",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30848,
+   "sha256": "5e5f75a9cf691b69ce6c98e087450eb4d4a4cdce6539de2913b8edb7c2a91e1b"
+  },
+  {
+   "batch_id": "R3-MA-05-031",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46823,
+   "sha256": "6c99e31278b231eeb715d625c530e345286884b0d168fb8ca3ae8486903ced7d"
+  },
+  {
+   "batch_id": "R3-MA-04-040",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32740,
+   "sha256": "f49265428640e55cc8622a52bed86f8450181c1d6370705a865e1c7cf5a7e1d9"
+  },
+  {
+   "batch_id": "R3-MA-05-032",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 49485,
+   "sha256": "7da4667bfffd7ce0fb8d1de934d3e6a99c59a7a3a433201e214da7b134b35aca"
+  },
+  {
+   "batch_id": "R3-MA-05-033",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 44783,
+   "sha256": "dc01cb1f0a8d2948fc9d5a5a3d98c97cd1923d22f966e4732363c63022981cb3"
+  },
+  {
+   "batch_id": "R3-MA-02-012",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12882,
+   "sha256": "aa7f89db9555b7c2041b430bbe370723d3cb1083cb178273f820d7a9b5640026"
+  },
+  {
+   "batch_id": "R3-MA-05-034",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 49703,
+   "sha256": "ca3fb369fbcf5b6b6ff10b4d1c2b696b5c82649447a9e2b18798083e9898e07c"
+  },
+  {
+   "batch_id": "R3-MA-04-041",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 28099,
+   "sha256": "b46822cacf4faf5ad94965d6b08bd04a70439e858a04f7a8000874e9c0f9d122"
+  },
+  {
+   "batch_id": "R3-MA-03-028",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 36272,
+   "sha256": "d3328f0742e17dd08bd7bd2bbde410cbf515faefd1306bf2fa840efa4239186e"
+  },
+  {
+   "batch_id": "R3-MA-05-035",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46773,
+   "sha256": "a3b08e7776eeda8b70adc7f925dbcc0eddb12288356c86cd47d98ea9f8fa47f3"
+  },
+  {
+   "batch_id": "R3-MA-05-036",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48926,
+   "sha256": "c2e4895700eecf1abb4f2a114b12d86f9571e3ea9bd56e0f75d36526b2c37ddc"
+  },
+  {
+   "batch_id": "R3-MA-04-042",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32614,
+   "sha256": "153d24d0b86bace6a5fe6453e4afd7633cf9748f717c6cf6f8d16d000336b757"
+  },
+  {
+   "batch_id": "R3-MA-05-037",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46135,
+   "sha256": "6cd838dfd6ae40960369e67ca12e87dff35abebf7f3d0c982e315f47b8f193e5"
+  },
+  {
+   "batch_id": "R3-MA-05-038",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 45891,
+   "sha256": "d9d1b576aac69adde03a3a8da4a1e67d51ffb5443ebcd31cd9b505f3ff81bf8d"
+  },
+  {
+   "batch_id": "R3-MA-02-013",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 13320,
+   "sha256": "76c1556279afdec3d6d75fb162d479d53d06b0ff21d0d4755039bf8f2953d587"
+  },
+  {
+   "batch_id": "R3-MA-04-043",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31874,
+   "sha256": "617a6e0b77ecd4a15030993a7b93a3a8e5e66499b4d118cceadf64ddd52819f0"
+  },
+  {
+   "batch_id": "R3-MA-03-029",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 24,
+   "chars": 22533,
+   "sha256": "faaa2ce6c4cfaf12034be6aa500007304684b7d1ed8849c0065cc0dc64f2cfea"
+  },
+  {
+   "batch_id": "R3-MA-02-014",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 11683,
+   "sha256": "63ebc0c6ccdd70db579399ac58273d59886a3a39d3f00f7c4d67ba804101c983"
+  },
+  {
+   "batch_id": "R3-MA-03-030",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 36281,
+   "sha256": "644188abaad4841b0a33d79b2914d1026399d7d9ea7ad7ecbcada01fed37c4c4"
+  },
+  {
+   "batch_id": "R3-MA-05-039",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46955,
+   "sha256": "5ee610966e5388371a9c0e7befb8737fe4847260c36024bf5a8e51166094e24f"
+  },
+  {
+   "batch_id": "R3-MA-03-031",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 21773,
+   "sha256": "a9bbd8bb21b755c3935276e12662413f870f5943197e8c5b4f773490c1cfd178"
+  },
+  {
+   "batch_id": "R3-MA-01-006",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 3,
+   "n": 25,
+   "chars": 14243,
+   "sha256": "f0e5fc4b5ac90056d1cdf1c2817c5e662cbee42688f680653e19c9dd46dfed7d"
+  },
+  {
+   "batch_id": "R3-MA-03-032",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 24866,
+   "sha256": "bac3ab14f9ce95f3a08c337cd5fd74717c40ac3588a7597dda6d932a38885907"
+  },
+  {
+   "batch_id": "R3-MA-04-044",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 24,
+   "chars": 30268,
+   "sha256": "778c9b7464884ff997b7c085e457432c9929fef624e5d613f7a3df7153ff8634"
+  },
+  {
+   "batch_id": "R3-MA-02-015",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 13716,
+   "sha256": "10c49df0d1441432f48666193692edcf1740e4a52b52cac76b5e600183d66245"
+  },
+  {
+   "batch_id": "R3-MA-04-045",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32276,
+   "sha256": "f69b8bc1bb776bed8e214a7c68a4d0e980ab899bb106acbd82f8edd744b0e1e7"
+  },
+  {
+   "batch_id": "R3-MA-04-046",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30956,
+   "sha256": "32bc6d0df9ac136972a264b715150a9d32156c8ce660f34cee133a92fd086001"
+  },
+  {
+   "batch_id": "R3-MA-05-040",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 45055,
+   "sha256": "ebfe366ece44efbb8ad2ac0268bbbb79ce2e055cfcfd7416714edfe67f03c4d7"
+  },
+  {
+   "batch_id": "R3-MA-04-047",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29645,
+   "sha256": "5ed8f7905776cc5e6a39cf36319fa85fc846225511b102ec9780a2a704da293d"
+  },
+  {
+   "batch_id": "R3-MA-04-048",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30141,
+   "sha256": "93f7ccb2dc68b746fdf8bc89cfab03fb77e576e6dbdbfa03773f395e02081a76"
+  },
+  {
+   "batch_id": "R3-MA-04-049",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31822,
+   "sha256": "3d22f2fceb2ca37a0c4a28de7f7ef17d6358d0e783a441cdd8b50ad36d995516"
+  },
+  {
+   "batch_id": "R3-MA-03-033",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33993,
+   "sha256": "2a7af8be0a3efd29c37c70e760091177e81032d6863376cacf4be59f3b88d154"
+  },
+  {
+   "batch_id": "R3-MA-01-007",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 8780,
+   "sha256": "38786a678479c0c280fda8a2675d585f1c6501b2856b31d4a012cc9d0a0651d3"
+  },
+  {
+   "batch_id": "R3-MA-06-018",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35706,
+   "sha256": "bc33ea1bb144f19873e2509258c09fa7cf0fbdf7517c9c35407427646a78706a"
+  },
+  {
+   "batch_id": "R3-MA-02-016",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 13182,
+   "sha256": "757e6dfbfa9167eaf6057744f99937eda3380a3423aea6b31a718f59e3a25c10"
+  },
+  {
+   "batch_id": "R3-MA-04-050",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31484,
+   "sha256": "d1737fd11c23e53d2d207e7ed7945d683a779cf0589fca075025e10aa2049169"
+  },
+  {
+   "batch_id": "R3-MA-05-041",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 48302,
+   "sha256": "0a6c8027b3962c30068304798b4b3551261fbb5ce71fdc976f53ed23030cadc8"
+  },
+  {
+   "batch_id": "R3-MA-01-008",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 3,
+   "n": 25,
+   "chars": 13640,
+   "sha256": "9a25c4c342f30cf0befad13b32de2a9c6d7ac885b86dcb72f692ec7a575aac1d"
+  },
+  {
+   "batch_id": "R3-MA-03-034",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 26485,
+   "sha256": "69d18a16e05b2b211b575de1d88ec9ad4c908e5f513f2007ce02812c472e3936"
+  },
+  {
+   "batch_id": "R3-MA-04-051",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32825,
+   "sha256": "96ed54212ae7984c8b29c6f3df5c5eb20fe76340a9e3e268e69831cd70a7910b"
+  },
+  {
+   "batch_id": "R3-MA-05-042",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47977,
+   "sha256": "161592196fc6cce942c9a2d13b3ae62fb3c77f633b4d5a127fe550e773293ca9"
+  },
+  {
+   "batch_id": "R3-MA-04-052",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 35018,
+   "sha256": "eb2365104cb527ffbf24de8a10b0ed28cd3a04197c2dbf43a47ca8021ec3a54d"
+  },
+  {
+   "batch_id": "R3-MA-04-053",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32087,
+   "sha256": "96e668089e0fe7e300186e5f6722048ce57717dc764395d128b162062cc2b7a5"
+  },
+  {
+   "batch_id": "R3-MA-03-035",
+   "module": "MA-03",
+   "item_type": "trace_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33071,
+   "sha256": "14d705b695d5d7c9d9582a3184c42d188462793ee7f92fef454ced50ce33e726"
+  },
+  {
+   "batch_id": "R3-MA-04-054",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31156,
+   "sha256": "319ab6068fc8034d39f1902076998260126290681f2998bf265230a316fb77ad"
+  },
+  {
+   "batch_id": "R3-MA-01-009",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 9988,
+   "sha256": "4e8aba49a5955dbba8bc2cf88d654c2fe34863685338a815ecee6d2581a5946e"
+  },
+  {
+   "batch_id": "R3-MA-01-010",
+   "module": "MA-01",
+   "item_type": "problem",
+   "round": 3,
+   "n": 25,
+   "chars": 11838,
+   "sha256": "cadcd204c901ea8eb45b9aa43c3d52de21708d07ee1df941f64575cd21779b69"
+  },
+  {
+   "batch_id": "R3-MA-04-055",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 28663,
+   "sha256": "f25968c50b5b2e2c50d0668bf741afb8078b2a0d79ee02b058f85820418687d0"
+  },
+  {
+   "batch_id": "R3-MA-05-043",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 50309,
+   "sha256": "9f65324c0049570e6f305b0d290f28a83042e654fbf47087bccc916bcd35a29b"
+  },
+  {
+   "batch_id": "R3-MA-04-056",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 29661,
+   "sha256": "6d61c767b5846e13d7d5e6f0b7b72e7cc82504f59ecbd109246c341ea6cb35c2"
+  },
+  {
+   "batch_id": "R3-MA-05-044",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 49154,
+   "sha256": "cd15dd7439388615295da941d68d9844bd0cefb687f6feb3fc190fb33eb1fe3a"
+  },
+  {
+   "batch_id": "R3-MA-04-057",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30180,
+   "sha256": "853aa453d44a1533504cd5cda7ccc750a2b2d71cb017c3bb6cd2c46a3866cdd9"
+  },
+  {
+   "batch_id": "R3-MA-06-019",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 20,
+   "chars": 35376,
+   "sha256": "e51d515cdb4bae7610476df1ff012af4bd69916ccf2ac3aaa4ed8d7a9f5884e4"
+  },
+  {
+   "batch_id": "R3-MA-01-011",
+   "module": "MA-01",
+   "item_type": "problem_pair",
+   "round": 3,
+   "n": 22,
+   "chars": 9215,
+   "sha256": "78779ed3e6fdf13f54bbe5143a1edeb7e6465eee7d494a5fa2d0c2f7f18865b3"
+  },
+  {
+   "batch_id": "R3-MA-02-017",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 14005,
+   "sha256": "490be5c171b7c8909e2427af36f112ce7dc607e124d9a1d0c93d9ee55eb3d281"
+  },
+  {
+   "batch_id": "R3-MA-04-058",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31270,
+   "sha256": "95dd0db59f03fb778afa9d6aae3c533c94d19d2e9720cb334c14ea1a67346b26"
+  },
+  {
+   "batch_id": "R3-MA-04-059",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 28822,
+   "sha256": "010aa6e5ace290702005d62586f2d2fbed77d5949821d8aa3841b6f7e29f914e"
+  },
+  {
+   "batch_id": "R3-MA-05-045",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 20,
+   "chars": 46388,
+   "sha256": "ac9bc4bb2b049be099c8031ceb270dcca7bd4a8133c247c9b6d29f0334bc8d63"
+  },
+  {
+   "batch_id": "R3-MA-04-060",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 33179,
+   "sha256": "2ba595c6856ada16310630cb97ea2c91e8c9224b9a7b33138e7c15f10616416a"
+  },
+  {
+   "batch_id": "R3-MA-04-061",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30370,
+   "sha256": "2be3d00e130e1bd4cae9805e49ad58816b1b2b40d6a7cd1796e83e6723f920c5"
+  },
+  {
+   "batch_id": "R3-MA-05-046",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47749,
+   "sha256": "1e6333b39843a832d12a7cb508d77021326ff5a538fb1fc93cbe1e69757c6e19"
+  },
+  {
+   "batch_id": "R3-MA-03-036",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 23144,
+   "sha256": "ee3bd62a853c5a11a477f9c54d182b9ac236d6ae3c166c4fdbe78e14bf6b14c7"
+  },
+  {
+   "batch_id": "R3-MA-05-047",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46694,
+   "sha256": "6b3dff8353e183d4ec87aeab42e5652746c78788ab32966f8037c242a61097a4"
+  },
+  {
+   "batch_id": "R3-MA-04-062",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 32478,
+   "sha256": "ba6ee8a66fa5f5181f254cb7d1442ea153d69204bf965874ba82540b8bef1676"
+  },
+  {
+   "batch_id": "R3-MA-05-048",
+   "module": "MA-05",
+   "item_type": "case",
+   "round": 3,
+   "n": 21,
+   "chars": 49507,
+   "sha256": "45851e713a1dc9064ff26756375b483d9d67721549660b8abb74405b2f76f37e"
+  },
+  {
+   "batch_id": "R3-MA-05-049",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46596,
+   "sha256": "6caab7f1f47571cf4072e64482d54ceee2b5be6ae287cfa7085350f9612e96d0"
+  },
+  {
+   "batch_id": "R3-MA-05-050",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 22,
+   "chars": 50473,
+   "sha256": "455d39e53588bfda724718945927136ad37ecd47df6166692500e2d6e2bb1d61"
+  },
+  {
+   "batch_id": "R3-MA-04-063",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31809,
+   "sha256": "d5061009f019b72d036b82126ef9e24c705ea561427c442cb3850cb2be3b28b9"
+  },
+  {
+   "batch_id": "R3-MA-04-064",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 31206,
+   "sha256": "24d968e1b85bc1dda6e8f13f2676a3ab4b8d9462ec064f4c5c3cad969ebf85fb"
+  },
+  {
+   "batch_id": "R3-MA-03-037",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 24,
+   "chars": 24453,
+   "sha256": "7507a800ca15e9f5e24026418261bd58cb62f6b626ce956efec24fddf167ccd4"
+  },
+  {
+   "batch_id": "R3-MA-02-018",
+   "module": "MA-02",
+   "item_type": "scope",
+   "round": 3,
+   "n": 24,
+   "chars": 12561,
+   "sha256": "47994a30b217c36e9c1975b9d0e7f5bd8d77534157e35dafdab13895faa40b55"
+  },
+  {
+   "batch_id": "R3-MA-05-051",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 22,
+   "chars": 50851,
+   "sha256": "aceaa74a381da9b5e2bd72888e4958b10961fbcc91bac456970b19d233bd2fa7"
+  },
+  {
+   "batch_id": "R3-MA-05-052",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 47223,
+   "sha256": "42aff2a4552440f25cea5b52d0cd6d9911849f9ae87a1da713308771024dcec4"
+  },
+  {
+   "batch_id": "R3-MA-03-038",
+   "module": "MA-03",
+   "item_type": "local_trace",
+   "round": 3,
+   "n": 25,
+   "chars": 24324,
+   "sha256": "bf09693cdaa0e0c45c4057286d793af499709fee9a0ddd9fd746929f62322286"
+  },
+  {
+   "batch_id": "R3-MA-04-065",
+   "module": "MA-04",
+   "item_type": "solution_pair",
+   "round": 3,
+   "n": 25,
+   "chars": 30603,
+   "sha256": "b635fe0dbe2d6d1bd6ecceca3cde29a08e52152808af3a90e5c7f6c56a8df9fd"
+  },
+  {
+   "batch_id": "R3-MA-06-020",
+   "module": "MA-06",
+   "item_type": "solution",
+   "round": 3,
+   "n": 19,
+   "chars": 35059,
+   "sha256": "e632d0c84ab6cee4eef3f324de31b2bbb325a115adac801286f4e3c5ac42e6ec"
+  },
+  {
+   "batch_id": "R3-MA-05-053",
+   "module": "MA-05",
+   "item_type": "effect",
+   "round": 3,
+   "n": 21,
+   "chars": 46934,
+   "sha256": "d47fbb1aeaebf2ce6265f040f466223cd2049a040237328c90da1e9d756c38e5"
+  }
+ ]
+}

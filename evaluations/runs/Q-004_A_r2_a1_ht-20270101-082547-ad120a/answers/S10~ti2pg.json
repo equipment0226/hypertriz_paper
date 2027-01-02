@@ -1,0 +1,168 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "로터리/쟁기 부하",
+   "type": "SUPERSYSTEM",
+   "role": "변속기에 동력 변동을 야기하는 외부 작업 부하 신호",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R48",
+    "[ENV-S1-R46][명시] 로터리 변동 부하; 조건: 흙 저항의 변동으로 인한 동적 부하",
+    "[ENV-S1-R48][명시] 쟁기 변동 부하; 조건: 흙 저항의 변동으로 인한 동적 부하"
+   ]
+  },
+  {
+   "name": "변속 제어 알고리즘",
+   "type": "TOOL",
+   "role": "부하 신호의 고주파 성분을 필터링하여 필요한 변속 명령만 판정",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "[ENV-S1-R23][추론] 변속 제어 알고리즘"
+   ]
+  },
+  {
+   "name": "클러치",
+   "type": "TOOL",
+   "role": "변속 명령에 따라 기어 전환 중 슬립으로 토크 손실을 제어하며 토크 전달",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R63",
+    "ENV-S1-R64",
+    "[ENV-S1-R40][추론] 습식 클러치 세트; 조건: 파워시프트 변속기의 필수 요소"
+   ]
+  },
+  {
+   "name": "기어셋",
+   "type": "TOOL",
+   "role": "선택된 기어 비에 따라 입력 토크를 변환하여 출력 속도 조절",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "[ENV-S1-R41][추론] 변속 기어셋; 조건: 다중 변속비 구현의 필수 요소"
+   ]
+  },
+  {
+   "name": "유압 제어계",
+   "type": "TOOL",
+   "role": "변속 명령을 클러치 제어 신호로 변환하여 액추에이터 구동",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R57",
+    "[ENV-S1-R42][추론] 유압 제어계; 조건: 클러치와 변속기 제어의 필수 요소"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리/쟁기 부하",
+   "object": "변속 제어 알고리즘",
+   "effect": "USEFUL",
+   "note": "부하 변동이 변속 신호를 통해 기어비 조정을 촉발하여 작업 속도 일정성 유지 필요"
+  },
+  {
+   "subject": "변속 제어 알고리즘",
+   "object": "유압 제어계",
+   "effect": "USEFUL",
+   "note": "필터링된 변속 명령이 유압 제어 신호로 변환되어 클러치 제어 시작"
+  },
+  {
+   "subject": "유압 제어계",
+   "object": "클러치",
+   "effect": "USEFUL",
+   "note": "유압 신호가 클러치 액추에이터를 구동하여 토크 점진 전달 제어"
+  },
+  {
+   "subject": "클러치",
+   "object": "기어셋",
+   "effect": "USEFUL",
+   "note": "슬립 제어로 기어 전환 시 토크 손실을 최소화하며 새 기어비 설정"
+  },
+  {
+   "subject": "클러치",
+   "object": "로터리/쟁기 부하",
+   "effect": "MIXED",
+   "note": "필요한 변속은 수행하지만 슬립 누적으로 에너지 손실과 토크 불연속 야기"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "변속 제어 알고리즘",
+   "object": "유압 제어계",
+   "action": "부하 신호의 필요한 저주파 성분을 추출하여 변속 명령 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "변속 명령의 정확도와 빈도",
+   "problem_link": "부하 신호의 고주파 과도성으로 인한 과도한 변속 명령 억제",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R46",
+    "ENV-S1-R48"
+   ],
+   "physics_basis": [
+    "[제어][조건부] ENV-S1-R23: 부하 신호가 고주파 성분을 포함하면 (변화가 급격하고 주기가 짧으면) 변속 제어 알고리즘이 과도하게 자주 변속 명령을 발생시킨다; 저주파 필터링(이동평균, 저통과필터)으로 고주파 노이즈를 제거하면 불필요한 변속 억제 가능"
+   ]
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "유압 제어계",
+   "object": "클러치",
+   "action": "변속 명령을 유압 신호로 변환하여 클러치 액추에이터 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 결합/분리 시간과 토크 전달 특성",
+   "problem_link": "변속 기간 중 토크 손실 최소화를 위한 제어 신호 전달",
+   "resource_basis": [
+    "ENV-S1-R42",
+    "ENV-S1-R57",
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": [
+    "[유압응답특성][필연] ENV-S1-R63, ENV-S1-R64: 액추에이터 속도 = (제어밸브 유량)/(액추에이터면적); 제어밸브 응답지연으로 인해 부하 변동을 t_delay만큼 뒤따라감"
+   ]
+  },
+  {
+   "function_id": "S10-F3",
+   "subject": "클러치",
+   "object": "기어셋",
+   "action": "슬립을 통해 토크 손실을 제어하며 기어 전환 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기어 전환 중 토크 연속성 및 에너지 손실",
+   "problem_link": "필요한 변속을 수행하면서 슬립 에너지 최소화",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": [
+    "[마찰동역학][필연] ENV-S1-R65: 클러치 슬립 중 토크 = μ(ω_slip) × N × r; 부하 급변 → ω_slip↑ → 유막형성 → μ↓ → 토크↓"
+   ]
+  },
+  {
+   "function_id": "S10-F4",
+   "subject": "클러치",
+   "object": "로터리/쟁기 부하",
+   "action": "변속 빈도 증가로 인한 누적 슬립 에너지 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "작업 속도 안정성 및 동력 손실",
+   "problem_link": "과도한 변속 명령으로 인한 에너지 손실 증가",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "ENV-S1-R64",
+    "ENV-S1-R65",
+    "ENV-S1-R50"
+   ],
+   "physics_basis": [
+    "[동력손실][필연] ENV-S1-R63/R64/R65/R50: 클러치 결합/분리 구간에서 드라이브축과 드리븐축의 속도 차이로 슬립 발생하면, 슬립 에너지 = (토크 차이) × (속도 차이) × (슬립 시간); 변속 빈도 증가 → 클러치 슬립 누적 → 총 슬립 에너지와 마찰열 증가 → 동력 손실 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

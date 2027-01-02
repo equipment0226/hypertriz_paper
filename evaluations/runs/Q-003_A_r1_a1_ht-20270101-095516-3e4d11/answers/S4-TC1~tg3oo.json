@@ -1,0 +1,11 @@
+{
+ "tc_id": "S4-TC1",
+ "improve_parameter": {
+  "parameter_number": 11,
+  "parameter_name": "Stress or pressure"
+ },
+ "worsen_parameter": {
+  "parameter_number": 23,
+  "parameter_name": "Loss of substance"
+ }
+}

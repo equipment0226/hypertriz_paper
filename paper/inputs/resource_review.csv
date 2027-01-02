@@ -1,0 +1,2459 @@
+﻿q,id,name,depth,parent,logged_basis,input_review
+Q-001,ENV-S1-R1,고체-기체 2상 유동 공압 이송 시스템,0,,explicit,O
+Q-001,ENV-S1-R2,기존 공압 이송 시스템,0,,explicit,O
+Q-001,ENV-S1-R3,곡관(엘보),0,,explicit,O
+Q-001,ENV-S1-R4,석탄·화학 고체 입자,0,,explicit,O
+Q-001,ENV-S1-R5,압축 기류,1,ENV-S1-R1,inferred,O
+Q-001,ENV-S1-R6,배관계,1,ENV-S1-R1,inferred,O
+Q-001,ENV-S1-R7,압축기,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R8,이송 제어부,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R9,곡관 외벽,1,ENV-S1-R3,explicit,?
+Q-001,ENV-S1-R10,곡관 내벽,1,ENV-S1-R3,explicit,?
+Q-001,ENV-S1-R11,곡률 반경,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R12,곡관 재질,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R13,단면적,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R14,입자 크기 분포,1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R15,입자 밀도,1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R16,입자 경도,1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R17,입자 가속도,1,ENV-S1-R4,inferred,X
+Q-001,ENV-S1-R18,운영 조건,1,ENV-S1-R1,explicit,X
+Q-001,ENV-S1-R19,곡관 내 2상 유동 분포,1,ENV-S1-R3,explicit,O
+Q-001,ENV-S1-R20,곡관의 곡률,1,ENV-S1-R3,explicit,?
+Q-001,ENV-S1-R21,벽 침식층,2,ENV-S1-R9,inferred,?
+Q-001,ENV-S1-R22,벽면 거칠기,2,ENV-S1-R9,explicit,X
+Q-001,ENV-S1-R23,국부 유동 박리,2,ENV-S1-R10,inferred,X
+Q-001,ENV-S1-R24,재질 경도,2,ENV-S1-R12,explicit,X
+Q-001,ENV-S1-R25,압력 에너지,2,ENV-S1-R5,inferred,X
+Q-001,ENV-S1-R26,기류 속도,2,ENV-S1-R5,explicit,?
+Q-001,ENV-S1-R27,기류의 주입 위치,2,ENV-S1-R5,explicit,X
+Q-001,ENV-S1-R28,입구 직관,2,ENV-S1-R6,inferred,?
+Q-001,ENV-S1-R29,출구 직관,2,ENV-S1-R6,inferred,?
+Q-001,ENV-S1-R30,이송 속도,2,ENV-S1-R18,explicit,?
+Q-001,ENV-S1-R31,입자 로딩율(고체/기체 질량비),2,ENV-S1-R18,explicit,X
+Q-001,ENV-S1-R32,속도 분포 불균일,2,ENV-S1-R19,explicit,O
+Q-001,ENV-S1-R33,입자-벽 충돌 각도,2,ENV-S1-R19,inferred,X
+Q-001,ENV-S1-R34,2상 분리 (기-고 분리),2,ENV-S1-R19,inferred,?
+Q-001,ENV-S1-R35,Dean vortex (2차 흐름),2,ENV-S1-R10,inferred,X
+Q-001,ENV-S1-R36,단면 직경,2,ENV-S1-R13,explicit,X
+Q-001,ENV-S1-R37,단면 형상,2,ENV-S1-R13,explicit,X
+Q-001,ENV-S1-R38,곡관 내 압력(압력 손실),0,,inferred,X
+Q-001,ENV-S1-R39,곡관 통과 가스의 속도 범위,0,,explicit,?
+Q-001,ENV-S1-R40,원심 가속도(a = v²/r),0,,inferred,X
+Q-001,ENV-S1-R41,중력(g),0,,inferred,X
+Q-001,ENV-S1-R42,입자-벽면 충돌각,0,,inferred,X
+Q-001,ENV-S1-R43,컴프레서(가압 소스),1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R44,송풍 배관(직관부),1,ENV-S1-R1,inferred,O
+Q-001,ENV-S1-R45,곡관(방향 전환 부),1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R46,고체 입자 공급부,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R47,분리·회수 단계,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R48,환경 대기,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R49,곡률반경(곡률 형상),1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R50,"단면 형상(직경, 형태)",1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R51,"굽은 각도(90°, 45° 등)",1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R52,입·출구 연결부,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R53,벽면 재질 및 표면 특성,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R54,곡관의 외벽(충돌 집중 부위),1,ENV-S1-R3,explicit,?
+Q-001,ENV-S1-R55,곡관의 내벽(침강·집적 부위),1,ENV-S1-R3,inferred,?
+Q-001,ENV-S1-R56,"입자 형태(구형, 각진 형상)",1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R57,입자의 밀도(ρ_particle),1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R58,입자 경도(모스 척도),1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R59,"입자 표면 특성(다공성, 습기 흡수)",1,ENV-S1-R4,conditional,X
+Q-001,ENV-S1-R60,곡관 단면 내 속도 분포(균일성),1,ENV-S1-R39,inferred,O
+Q-001,ENV-S1-R61,입자 공급 비율(질량 유량),1,ENV-S1-R1,explicit,X
+Q-001,ENV-S1-R62,D/r 비율(반경의 상대 크기),2,ENV-S1-R49,inferred,X
+Q-001,ENV-S1-R63,입구에서의 흐름 균일화 정도,2,ENV-S1-R52,inferred,X
+Q-001,ENV-S1-R64,벽면 경도(모스 척도 또는 경도값),2,ENV-S1-R53,explicit,X
+Q-001,ENV-S1-R65,"내마모 코팅층(세라믹, 고분자 등)",2,ENV-S1-R53,conditional,X
+Q-001,ENV-S1-R66,초기 표면 거칠기·상태,2,ENV-S1-R53,inferred,X
+Q-001,ENV-S1-R67,미세 입자(d < 임계값) 비율,2,ENV-S1-R14,inferred,X
+Q-001,ENV-S1-R68,대형 입자(d > 임계값) 비율,2,ENV-S1-R14,inferred,X
+Q-001,ENV-S1-R69,"외부 환경(압축 공기원, 집진 설비)",0,,inferred,X
+Q-001,ENV-S1-R70,기류(압축 공기),1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R71,고체 입자 흐름,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R72,배관 시스템,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R73,흡입구(inlet),1,ENV-S1-R3,inferred,X
+Q-001,ENV-S1-R74,토출구(outlet),1,ENV-S1-R3,inferred,X
+Q-001,ENV-S1-R75,내부 단면적,1,ENV-S1-R3,inferred,X
+Q-001,ENV-S1-R76,벽 표면 거칠기,1,ENV-S1-R3,explicit,X
+Q-001,ENV-S1-R77,입자 입도 분포,1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R78,입자 모양·각도,1,ENV-S1-R4,explicit,X
+Q-001,ENV-S1-R79,속도 분포,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R80,압력 강하,1,ENV-S1-R1,explicit,X
+Q-001,ENV-S1-R81,난류 강도,1,ENV-S1-R1,inferred,X
+Q-001,ENV-S1-R82,침식·마모,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R83,에너지 소비량,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R84,이송 효율,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R85,압축 공기 압력,1,ENV-S1-R69,explicit,X
+Q-001,ENV-S1-R86,압축 공기 유량,1,ENV-S1-R69,explicit,X
+Q-001,ENV-S1-R87,고체 입자 질량 유량,1,ENV-S1-R69,explicit,X
+Q-001,ENV-S1-R88,곡관 막힘,1,ENV-S1-R1,explicit,O
+Q-001,ENV-S1-R89,직관부,2,ENV-S1-R72,explicit,O
+Q-001,ENV-S1-R90,곡관 벽,2,ENV-S1-R72,inferred,O
+Q-001,ENV-S1-R91,입구 근처의 고속 영역,2,ENV-S1-R79,inferred,?
+Q-001,ENV-S1-R92,출구 근처의 저속 영역,2,ENV-S1-R79,inferred,?
+Q-001,ENV-S1-R93,형상 손실(곡관의 기하학적 형태),2,ENV-S1-R80,inferred,X
+Q-001,ENV-S1-R94,마찰 손실(벽면 접촉),2,ENV-S1-R80,inferred,X
+Q-001,ENV-S1-R95,입자-벽 충돌 각도,2,ENV-S1-R82,inferred,X
+Q-001,ENV-S1-R96,입자-벽 충돌 속도,2,ENV-S1-R82,inferred,X
+Q-001,ENV-S1-R97,입자 집적(퇴적),2,ENV-S1-R88,inferred,?
+Q-001,ENV-S1-R98,입자 고착(점착성),2,ENV-S1-R88,conditional,X
+Q-002,ENV-S1-R1,SensorTag 센서의 착용 및 고정 메커니즘,0,,explicit,O
+Q-002,ENV-S1-R2,Texas Instruments SensorTag 센서 보드 2개,0,,explicit,O
+Q-002,ENV-S1-R3,시판 경질 플라스틱 케이스,0,,explicit,O
+Q-002,ENV-S1-R4,시판 고무 슬리브,0,,explicit,O
+Q-002,ENV-S1-R5,벨크로 스트립(임시 고정용),0,,explicit,O
+Q-002,ENV-S1-R6,사용자(영유아~성인),0,,explicit,O
+Q-002,ENV-S1-R7,시판 케이스 보호 수준(시작 기준),0,,explicit,O
+Q-002,ENV-S1-R8,운동 모니터링 작동 환경,0,,inferred,O
+Q-002,ENV-S1-R9,센서 보드 고정부(케이스 내부),1,ENV-S1-R1,inferred,?
+Q-002,ENV-S1-R10,사지 착용 고정부,1,ENV-S1-R1,explicit,O
+Q-002,ENV-S1-R11,제거 및 조작 메커니즘,1,ENV-S1-R1,explicit,?
+Q-002,ENV-S1-R12,PCB 기판,1,ENV-S1-R2,explicit,O
+Q-002,ENV-S1-R13,가속도 센서(IMU),1,ENV-S1-R2,explicit,?
+Q-002,ENV-S1-R14,자이로스코프 센서,1,ENV-S1-R2,explicit,X
+Q-002,ENV-S1-R15,자기계 센서,1,ENV-S1-R2,explicit,X
+Q-002,ENV-S1-R16,온습도 센서,1,ENV-S1-R2,explicit,X
+Q-002,ENV-S1-R17,LED(동작 표시),1,ENV-S1-R2,explicit,O
+Q-002,ENV-S1-R18,배터리(CR2032 또는 유사),1,ENV-S1-R2,explicit,?
+Q-002,ENV-S1-R19,무선 통신(Bluetooth/BLE),1,ENV-S1-R2,explicit,?
+Q-002,ENV-S1-R20,케이스 하우징 본체(외부 보호),1,ENV-S1-R3,explicit,O
+Q-002,ENV-S1-R21,LED 개구부,1,ENV-S1-R3,explicit,X
+Q-002,ENV-S1-R22,배터리 커버(접근 개구),1,ENV-S1-R3,explicit,X
+Q-002,ENV-S1-R23,현재 뒷면 벨크로 접착면,1,ENV-S1-R3,explicit,O
+Q-002,ENV-S1-R24,케이스 내부 구조,1,ENV-S1-R3,inferred,?
+Q-002,ENV-S1-R25,슬리브 본체(탄성체),1,ENV-S1-R4,explicit,O
+Q-002,ENV-S1-R26,슬리브의 긴 구멍(벨크로 끼움용),1,ENV-S1-R4,explicit,O
+Q-002,ENV-S1-R27,슬리브와 케이스 접촉 경계,1,ENV-S1-R4,explicit,O
+Q-002,ENV-S1-R28,슬리브의 외부 표면(사지 접촉면),1,ENV-S1-R4,explicit,?
+Q-002,ENV-S1-R29,갈고리면(Hard side),1,ENV-S1-R5,explicit,X
+Q-002,ENV-S1-R30,루프면(Soft side),1,ENV-S1-R5,explicit,X
+Q-002,ENV-S1-R31,영유아 사용자(0~3세),1,ENV-S1-R6,explicit,?
+Q-002,ENV-S1-R32,소아 사용자(4~12세),1,ENV-S1-R6,explicit,?
+Q-002,ENV-S1-R33,청소년·성인 사용자(13세 이상),1,ENV-S1-R6,explicit,?
+Q-002,ENV-S1-R34,충격 보호,1,ENV-S1-R7,explicit,?
+Q-002,ENV-S1-R35,방진·방습,1,ENV-S1-R7,explicit,X
+Q-002,ENV-S1-R36,재활 운동 중 사지의 반복 운동,1,ENV-S1-R8,explicit,?
+Q-002,ENV-S1-R37,센서 신호 무선 송수신,1,ENV-S1-R8,explicit,O
+Q-002,ENV-S1-R38,케이스 내부 고정점(프레임/에지),2,ENV-S1-R9,inferred,X
+Q-002,ENV-S1-R39,슬리브와 케이스 맞춤 경계,2,ENV-S1-R10,explicit,O
+Q-002,ENV-S1-R40,케이스와 사지 간 압력 분산점,2,ENV-S1-R10,inferred,X
+Q-002,ENV-S1-R41,해제 순서와 조작력 요구사항,2,ENV-S1-R11,conditional,X
+Q-002,ENV-S1-R42,기판 외형 치수(약 50mm×50mm),2,ENV-S1-R12,explicit,X
+Q-002,ENV-S1-R43,센서 감지 성능,2,ENV-S1-R13,explicit,?
+Q-002,ENV-S1-R44,각속도 감지 정확도,2,ENV-S1-R14,explicit,X
+Q-002,ENV-S1-R45,LED 광원과 개구부의 정렬,2,ENV-S1-R17,explicit,X
+Q-002,ENV-S1-R46,배터리 접근 가능 영역,2,ENV-S1-R18,explicit,?
+Q-002,ENV-S1-R47,신호 품질(RSSI 등),2,ENV-S1-R19,explicit,?
+Q-002,ENV-S1-R48,케이스 외부 표면 질감,2,ENV-S1-R20,explicit,X
+Q-002,ENV-S1-R49,LED 개구부 위치와 크기,2,ENV-S1-R21,explicit,X
+Q-002,ENV-S1-R50,배터리 커버 개방 메커니즘,2,ENV-S1-R22,explicit,X
+Q-002,ENV-S1-R51,벨크로 접착의 반복 사용성 한계,2,ENV-S1-R23,explicit,O
+Q-002,ENV-S1-R52,케이스 내부 고정점(프레임/나사홀/클립),2,ENV-S1-R24,conditional,X
+Q-002,ENV-S1-R53,슬리브의 신축성과 복원력,2,ENV-S1-R25,explicit,X
+Q-002,ENV-S1-R54,구멍의 크기와 위치 편차,2,ENV-S1-R26,explicit,X
+Q-002,ENV-S1-R55,슬리브-케이스 맞춤 오차,2,ENV-S1-R27,explicit,O
+Q-002,ENV-S1-R56,슬리브와 사지 간 마찰 계수,2,ENV-S1-R28,explicit,X
+Q-002,ENV-S1-R57,갈고리 맞물림 반복 사용성,2,ENV-S1-R29,explicit,X
+Q-002,ENV-S1-R58,루프 접착층의 접착력,2,ENV-S1-R30,explicit,X
+Q-002,ENV-S1-R59,사지 둘레 15~20cm,2,ENV-S1-R31,explicit,?
+Q-002,ENV-S1-R60,운동 능력 제한 및 무의식적 움직임,2,ENV-S1-R31,explicit,X
+Q-002,ENV-S1-R61,사지 둘레 20~35cm,2,ENV-S1-R32,explicit,?
+Q-002,ENV-S1-R62,호기심과 조작 욕구,2,ENV-S1-R32,explicit,X
+Q-002,ENV-S1-R63,기본 조작 능력(착용/제거 이해),2,ENV-S1-R32,explicit,?
+Q-002,ENV-S1-R64,사지 둘레 35~50cm,2,ENV-S1-R33,explicit,?
+Q-002,ENV-S1-R65,자기관리 능력과 순응도,2,ENV-S1-R33,explicit,X
+Q-002,ENV-S1-R66,케이스 재질 강도(경질 플라스틱),2,ENV-S1-R34,explicit,?
+Q-002,ENV-S1-R67,케이스 밀폐 정도,2,ENV-S1-R35,explicit,X
+Q-002,ENV-S1-R68,근육 수축으로 인한 사지 둘레 변화,2,ENV-S1-R36,explicit,?
+Q-002,ENV-S1-R69,기구적 떨림에 의한 신호 잡음,2,ENV-S1-R37,explicit,?
+Q-002,ENV-S1-R70,벨크로 스트립,0,,explicit,O
+Q-002,ENV-S1-R71,외부 환경,0,,inferred,X
+Q-002,ENV-S1-R72,신호 품질,0,,explicit,O
+Q-002,ENV-S1-R73,센서 PCB,1,ENV-S1-R2,inferred,O
+Q-002,ENV-S1-R74,배터리(CR2032),1,ENV-S1-R2,inferred,?
+Q-002,ENV-S1-R75,LED(상태 표시),1,ENV-S1-R2,inferred,O
+Q-002,ENV-S1-R76,무선통신 모듈(Bluetooth LE),1,ENV-S1-R2,inferred,?
+Q-002,ENV-S1-R77,배터리 접촉점(메탈),1,ENV-S1-R2,inferred,X
+Q-002,ENV-S1-R78,케이스 본체,1,ENV-S1-R3,inferred,O
+Q-002,ENV-S1-R79,배터리 도어/뚜껑,1,ENV-S1-R3,inferred,X
+Q-002,ENV-S1-R80,벨크로 접착 영역(뒷면),1,ENV-S1-R3,explicit,O
+Q-002,ENV-S1-R81,슬리브 본체(탄성 고무 재료),1,ENV-S1-R4,inferred,O
+Q-002,ENV-S1-R82,슬릿(벨크로 띠 삽입 구멍),1,ENV-S1-R4,explicit,O
+Q-002,ENV-S1-R83,슬리브-케이스 결합 간격,1,ENV-S1-R4,explicit,?
+Q-002,ENV-S1-R84,갈고리면(Hooks),1,ENV-S1-R70,inferred,X
+Q-002,ENV-S1-R85,보풀면(Loops),1,ENV-S1-R70,inferred,X
+Q-002,ENV-S1-R86,접착층,1,ENV-S1-R70,explicit,O
+Q-002,ENV-S1-R87,사지 형태 및 크기,1,ENV-S1-R6,explicit,O
+Q-002,ENV-S1-R88,사용자 행동,1,ENV-S1-R6,explicit,?
+Q-002,ENV-S1-R89,중력,1,ENV-S1-R71,inferred,X
+Q-002,ENV-S1-R90,습도·온도 환경,1,ENV-S1-R71,conditional,X
+Q-002,ENV-S1-R91,의류 마찰,1,ENV-S1-R71,conditional,X
+Q-002,ENV-S1-R92,센서 칩셋(가속도계·자이로·자기계·온습도 센서),2,ENV-S1-R73,inferred,X
+Q-002,ENV-S1-R93,배터리 용량 및 교체 접근성,2,ENV-S1-R74,inferred,?
+Q-002,ENV-S1-R94,LED 발광 가시성,2,ENV-S1-R75,explicit,O
+Q-002,ENV-S1-R95,플라스틱 재질 경도 및 보호 성능,2,ENV-S1-R78,explicit,?
+Q-002,ENV-S1-R96,케이스 외부 형상(원형 또는 타원형 단면),2,ENV-S1-R78,explicit,X
+Q-002,ENV-S1-R97,뚜껑 고정 메커니즘(나사·걸림부),2,ENV-S1-R79,inferred,X
+Q-002,ENV-S1-R98,플라스틱 표면의 거칠기 및 접착층 상태,2,ENV-S1-R80,explicit,X
+Q-002,ENV-S1-R99,고무의 탄성 계수 및 복원력,2,ENV-S1-R81,inferred,X
+Q-002,ENV-S1-R100,슬릿의 위치·개수·폭,2,ENV-S1-R82,explicit,X
+Q-002,ENV-S1-R101,슬리브 내부 직경과 케이스 외부 직경의 공차,2,ENV-S1-R83,explicit,X
+Q-002,ENV-S1-R102,갈고리의 밀도·높이·경도,2,ENV-S1-R84,inferred,X
+Q-002,ENV-S1-R103,보풀의 길이·밀도,2,ENV-S1-R85,inferred,X
+Q-002,ENV-S1-R104,접착제 종류 및 초기 접착력,2,ENV-S1-R86,explicit,X
+Q-002,ENV-S1-R105,반복 사용에 따른 접착력 감소(반감기: 50~200회),2,ENV-S1-R86,inferred,X
+Q-002,ENV-S1-R106,사지 둘레 범위(15~50cm),2,ENV-S1-R87,explicit,?
+Q-002,ENV-S1-R107,근육 수축·이완에 따른 직경 변화(±10~15%),2,ENV-S1-R87,explicit,?
+Q-002,ENV-S1-R108,"재활운동 중 반복 동작(5~60분, 고주파 미소 진동)",2,ENV-S1-R88,explicit,?
+Q-002,ENV-S1-R109,배터리 교체 및 센서 조작(사용자 자신 또는 보호자),2,ENV-S1-R88,explicit,?
+Q-002,ENV-S1-R110,어린이의 센서 만지거나 뜯으려는 시도,2,ENV-S1-R88,explicit,O
+Q-002,ENV-S1-R111,중력 가속도(9.8 m/s²),2,ENV-S1-R89,inferred,X
+Q-002,ENV-S1-R112,습도 변화(50~95% RH),2,ENV-S1-R90,conditional,X
+Q-002,ENV-S1-R113,개선된 센서 하우징 설계,0,,conditional,O
+Q-002,ENV-S1-R114,가변형 고정 띠/밴드 메커니즘,0,,conditional,X
+Q-002,ENV-S1-R115,근육 수축 시 고정력 보정 메커니즘,0,,conditional,X
+Q-002,ENV-S1-R116,배터리/LED 접근 용 개폐 패널,0,,conditional,X
+Q-002,ENV-S1-R117,어린이 보호용 안전 잠금 메커니즘,0,,conditional,X
+Q-002,ENV-S1-R118,혈류 방해 방지용 쿠션 패드,0,,conditional,X
+Q-002,ENV-S1-R119,6축 IMU 센서 칩,1,ENV-S1-R2,inferred,X
+Q-002,ENV-S1-R120,BLE 무선 통신 모듈,1,ENV-S1-R2,inferred,X
+Q-002,ENV-S1-R121,LED 표시등,1,ENV-S1-R2,inferred,O
+Q-002,ENV-S1-R122,센서 보드 PCB,1,ENV-S1-R2,inferred,O
+Q-002,ENV-S1-R123,케이스 뚜껑,1,ENV-S1-R3,inferred,X
+Q-002,ENV-S1-R124,케이스 하단부,1,ENV-S1-R3,inferred,?
+Q-002,ENV-S1-R125,센서 고정 나사공,1,ENV-S1-R3,inferred,X
+Q-002,ENV-S1-R126,케이스 뒷면 표면,1,ENV-S1-R3,explicit,O
+Q-002,ENV-S1-R127,고무 슬리브 몸통,1,ENV-S1-R4,inferred,O
+Q-002,ENV-S1-R128,슬리브의 긴 구멍들,1,ENV-S1-R4,explicit,O
+Q-002,ENV-S1-R129,벨크로 갈고리 면(후크),1,ENV-S1-R70,inferred,X
+Q-002,ENV-S1-R130,벨크로 루프 면,1,ENV-S1-R70,inferred,X
+Q-002,ENV-S1-R131,사용자 연령대,1,ENV-S1-R6,explicit,O
+Q-002,ENV-S1-R132,사지 둘레,1,ENV-S1-R6,explicit,O
+Q-002,ENV-S1-R133,피부 상태,1,ENV-S1-R6,conditional,X
+Q-002,ENV-S1-R134,하우징 본체(이중 구조),1,ENV-S1-R113,conditional,X
+Q-002,ENV-S1-R135,마찰 증대 표면처리,1,ENV-S1-R113,conditional,X
+Q-002,ENV-S1-R136,배터리/LED 접근 패널,1,ENV-S1-R113,conditional,X
+Q-002,ENV-S1-R137,고정 띠 본체,1,ENV-S1-R114,conditional,?
+Q-002,ENV-S1-R138,강도 조정 구조,1,ENV-S1-R114,conditional,X
+Q-002,ENV-S1-R139,역장력 제공 요소,1,ENV-S1-R115,conditional,X
+Q-002,ENV-S1-R140,마찰 기반 고정부,1,ENV-S1-R115,conditional,X
+Q-002,ENV-S1-R141,배터리 충전/교체 창,1,ENV-S1-R116,conditional,X
+Q-002,ENV-S1-R142,LED 가시 창,1,ENV-S1-R116,conditional,X
+Q-002,ENV-S1-R143,패널 힌지/잠금 메커니즘,1,ENV-S1-R116,conditional,X
+Q-002,ENV-S1-R144,잠금 버튼/손잡이,1,ENV-S1-R117,conditional,X
+Q-002,ENV-S1-R145,이중 잠금 구조,1,ENV-S1-R117,conditional,X
+Q-002,ENV-S1-R146,비상 해제 기능,1,ENV-S1-R117,conditional,X
+Q-002,ENV-S1-R147,저압력 분산 패드,1,ENV-S1-R118,conditional,X
+Q-002,ENV-S1-R148,패드의 탄성복원력,1,ENV-S1-R118,conditional,X
+Q-002,ENV-S1-R149,센서 나사공,2,ENV-S1-R122,inferred,X
+Q-002,ENV-S1-R150,플라스틱의 경도와 마찰계수,2,ENV-S1-R124,inferred,X
+Q-002,ENV-S1-R151,슬리브와 케이스 간 맞춤 간극,2,ENV-S1-R127,explicit,?
+Q-002,ENV-S1-R152,접착층의 열화,2,ENV-S1-R129,explicit,O
+Q-002,ENV-S1-R153,어린이 월령,2,ENV-S1-R131,explicit,?
+Q-002,ENV-S1-R154,슬라이더/버튼식 고정부,2,ENV-S1-R138,conditional,X
+Q-002,ENV-S1-R155,텐션 불변성,2,ENV-S1-R137,conditional,X
+Q-003,ENV-S1-R1,알루미늄 스트립 생산 라인의 교정 롤 연마 공정,0,,explicit,O
+Q-003,ENV-S1-R2,"교정 롤(100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm, 무게 25–157 kg)",0,,explicit,O
+Q-003,ENV-S1-R3,현재 휴대용 앵글 그라인더(100메시 휠),0,,explicit,O
+Q-003,ENV-S1-R4,5년 이상 경력 작업자,0,,explicit,O
+Q-003,ENV-S1-R5,현재 작업장 환경,0,,explicit,?
+Q-003,ENV-S1-R6,주변 환경(대기·소음·습도),0,,inferred,X
+Q-003,ENV-S1-R7,연마 공정 단계,1,ENV-S1-R1,inferred,O
+Q-003,ENV-S1-R8,롤 표면,1,ENV-S1-R2,explicit,O
+Q-003,ENV-S1-R9,롤의 기하학적 형태,1,ENV-S1-R2,inferred,O
+Q-003,ENV-S1-R10,100Cr6 강의 물성,1,ENV-S1-R2,inferred,?
+Q-003,ENV-S1-R11,100메시 휠,1,ENV-S1-R3,explicit,O
+Q-003,ENV-S1-R12,그라인더 모터,1,ENV-S1-R3,inferred,X
+Q-003,ENV-S1-R13,그라인더 본체 및 제어,1,ENV-S1-R3,inferred,X
+Q-003,ENV-S1-R14,작업자의 경험·숙련도,1,ENV-S1-R4,explicit,O
+Q-003,ENV-S1-R15,작업자의 신체 능력,1,ENV-S1-R4,inferred,X
+Q-003,ENV-S1-R16,작업자의 판단 능력,1,ENV-S1-R4,inferred,O
+Q-003,ENV-S1-R17,조명 조건,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R18,환기·먼지 처리,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R19,작업 공간·작업대,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R20,대기 조건(습도·온도),1,ENV-S1-R6,inferred,X
+Q-003,ENV-S1-R21,작업장 소음 환경,1,ENV-S1-R6,inferred,X
+Q-003,ENV-S1-R22,초기 오염도 평가,2,ENV-S1-R7,inferred,X
+Q-003,ENV-S1-R23,연마 작업,2,ENV-S1-R7,inferred,O
+Q-003,ENV-S1-R24,육안/촉각 품질 판단,2,ENV-S1-R7,explicit,?
+Q-003,ENV-S1-R25,표면 거칠기(Ra 값),2,ENV-S1-R8,explicit,O
+Q-003,ENV-S1-R26,표면에 달라붙은 금속 입자·미세 부스러기,2,ENV-S1-R8,explicit,O
+Q-003,ENV-S1-R27,롤 길이방향(2500–4000 mm),2,ENV-S1-R9,explicit,O
+Q-003,ENV-S1-R28,롤 직경(40–80 mm)과 편차,2,ENV-S1-R9,explicit,?
+Q-003,ENV-S1-R29,롤 무게(25–157 kg)와 편차,2,ENV-S1-R9,explicit,?
+Q-003,ENV-S1-R30,100Cr6 강의 경도(HRC 60–62),2,ENV-S1-R10,inferred,X
+Q-003,ENV-S1-R31,100Cr6 강의 취성,2,ENV-S1-R10,inferred,X
+Q-003,ENV-S1-R32,휠 입자 크기(100메시 ≈ 150 μm),2,ENV-S1-R11,inferred,?
+Q-003,ENV-S1-R33,휠의 경도 및 결합제 종류,2,ENV-S1-R11,inferred,X
+Q-003,ENV-S1-R34,휠의 접촉 각도·압력·속도,2,ENV-S1-R11,inferred,X
+Q-003,ENV-S1-R35,모터 회전속도(rpm),2,ENV-S1-R12,inferred,X
+Q-003,ENV-S1-R36,모터 토크·출력,2,ENV-S1-R12,inferred,X
+Q-003,ENV-S1-R37,그라인더 무게·크기·휴대성,2,ENV-S1-R13,inferred,?
+Q-003,ENV-S1-R38,수동 조작의 안정성·정밀도,2,ENV-S1-R13,inferred,X
+Q-003,ENV-S1-R39,촉각 감지(거칠기 느낌),2,ENV-S1-R14,inferred,X
+Q-003,ENV-S1-R40,연마 기술 경험(금속 입자 제거 경험),2,ENV-S1-R14,inferred,O
+Q-003,ENV-S1-R41,팔·손의 근력 및 안정성,2,ENV-S1-R15,inferred,X
+Q-003,ENV-S1-R42,신체 자세와 작업 중 움직임,2,ENV-S1-R15,explicit,?
+Q-003,ENV-S1-R43,시각적 판단(깨끗함 정도),2,ENV-S1-R16,explicit,O
+Q-003,ENV-S1-R44,촉각적 판단(거칠기 평가),2,ENV-S1-R16,inferred,X
+Q-003,ENV-S1-R45,조도(lux) 수준,2,ENV-S1-R17,inferred,X
+Q-003,ENV-S1-R46,조명의 균일성 및 그림자,2,ENV-S1-R17,inferred,X
+Q-003,ENV-S1-R47,환기 효율·먼지 제거 체계,2,ENV-S1-R18,inferred,X
+Q-003,ENV-S1-R48,작업대 높이·형태·롤 고정·회전 메커니즘,2,ENV-S1-R19,inferred,X
+Q-003,ENV-S1-R49,선행 공정(스트립 생산·적용),0,,inferred,O
+Q-003,ENV-S1-R50,표면 거칠기 품질 기준 및 검사,0,,explicit,O
+Q-003,ENV-S1-R51,100Cr6 강 재질,1,ENV-S1-R2,explicit,O
+Q-003,ENV-S1-R52,외경 표면,1,ENV-S1-R2,explicit,O
+Q-003,ENV-S1-R53,표면의 오염물,1,ENV-S1-R2,explicit,O
+Q-003,ENV-S1-R54,모터 및 구동부,1,ENV-S1-R3,inferred,X
+Q-003,ENV-S1-R55,그라인더 헤드 및 접촉 메커니즘,1,ENV-S1-R3,inferred,X
+Q-003,ENV-S1-R56,기술과 경험,1,ENV-S1-R4,explicit,O
+Q-003,ENV-S1-R57,신체 동작 및 조작,1,ENV-S1-R4,explicit,?
+Q-003,ENV-S1-R58,"작업 상태(주의력, 피로도)",1,ENV-S1-R4,inferred,X
+Q-003,ENV-S1-R59,조명,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R60,환기 및 분진 처리,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R61,작업 공간 배치,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R62,스트립과 교정 롤의 접촉 과정,1,ENV-S1-R49,inferred,O
+Q-003,ENV-S1-R63,오염물의 발생·부착,1,ENV-S1-R49,inferred,O
+Q-003,ENV-S1-R64,표면 거칠기 품질 기준,1,ENV-S1-R50,explicit,O
+Q-003,ENV-S1-R65,거칠기 측정 방법 및 도구,1,ENV-S1-R50,inferred,?
+Q-003,ENV-S1-R66,강의 경도와 내마모성,2,ENV-S1-R51,inferred,X
+Q-003,ENV-S1-R67,롤의 직경 편차(40-80 mm),2,ENV-S1-R9,explicit,?
+Q-003,ENV-S1-R68,롤의 길이(2500-4000 mm),2,ENV-S1-R9,explicit,O
+Q-003,ENV-S1-R69,현재 표면 거칠기(Ra 0.73-1.23 μm),2,ENV-S1-R52,explicit,O
+Q-003,ENV-S1-R70,표면 오염물의 길이 방향 분포,2,ENV-S1-R52,inferred,X
+Q-003,ENV-S1-R71,오염물의 입자 크기와 종류,2,ENV-S1-R53,conditional,?
+Q-003,ENV-S1-R72,오염물의 표면 접착 강도,2,ENV-S1-R53,conditional,X
+Q-003,ENV-S1-R73,연마제 입자 크기(100메시 ~149 μm),2,ENV-S1-R11,explicit,?
+Q-003,ENV-S1-R74,휠의 경도 및 마모 상태,2,ENV-S1-R11,inferred,X
+Q-003,ENV-S1-R75,회전 속도(rpm),2,ENV-S1-R54,inferred,X
+Q-003,ENV-S1-R76,연마 압력(작업자 손으로 조절),2,ENV-S1-R55,explicit,X
+Q-003,ENV-S1-R77,접촉 각도(휠-롤 표면),2,ENV-S1-R55,inferred,X
+Q-003,ENV-S1-R78,연마 기술의 숙련도,2,ENV-S1-R56,explicit,O
+Q-003,ENV-S1-R79,육안 판정 기준(감각적 판단),2,ENV-S1-R56,explicit,O
+Q-003,ENV-S1-R80,자세의 안정성과 일관성,2,ENV-S1-R57,inferred,X
+Q-003,ENV-S1-R81,그라인더 조작의 일관성(압력·속도·각도),2,ENV-S1-R57,explicit,X
+Q-003,ENV-S1-R82,주의력과 집중도,2,ENV-S1-R58,inferred,X
+Q-003,ENV-S1-R83,육체적 피로도 누적,2,ENV-S1-R58,inferred,X
+Q-003,ENV-S1-R84,조명 밝기와 색온도,2,ENV-S1-R59,conditional,X
+Q-003,ENV-S1-R85,집진 시스템 효율 및 미세먼지 농도,2,ENV-S1-R60,conditional,X
+Q-003,ENV-S1-R86,작업 거리 및 롤 고정 상태,2,ENV-S1-R61,inferred,X
+Q-003,ENV-S1-R87,오염물의 종류(금속 입자 조성),2,ENV-S1-R62,conditional,?
+Q-003,ENV-S1-R88,오염물의 양과 부착 위치의 패턴,2,ENV-S1-R62,conditional,X
+Q-003,ENV-S1-R89,접촉 압력·속도·온도 조건,2,ENV-S1-R63,inferred,X
+Q-003,ENV-S1-R90,목표 거칠기 기준값(Ra ≤ 0.6 μm),2,ENV-S1-R64,explicit,O
+Q-003,ENV-S1-R91,거칠기 측정 도구(표면 거칠기계),2,ENV-S1-R65,conditional,X
+Q-003,ENV-S1-R92,측정 위치·횟수·기준(길이 방향 균일성 평가),2,ENV-S1-R65,conditional,X
+Q-003,ENV-S1-R93,롤 표면(접촉면),1,ENV-S1-R2,inferred,O
+Q-003,ENV-S1-R94,롤 본체(100Cr6 강 구조),1,ENV-S1-R2,inferred,O
+Q-003,ENV-S1-R95,롤의 회전 중심 및 베어링,1,ENV-S1-R2,inferred,X
+Q-003,ENV-S1-R96,100메시 연마 휠,1,ENV-S1-R3,explicit,O
+Q-003,ENV-S1-R97,그라인더 모터 및 회전 속도,1,ENV-S1-R3,inferred,X
+Q-003,ENV-S1-R98,휠 접촉 압력 제어,1,ENV-S1-R3,conditional,X
+Q-003,ENV-S1-R99,작업자의 육안 판단(종료 시점),1,ENV-S1-R4,explicit,O
+Q-003,ENV-S1-R100,작업자의 작업 기술 및 경험,1,ENV-S1-R4,explicit,O
+Q-003,ENV-S1-R101,작업자의 작업 자세(앉은 자세),1,ENV-S1-R4,explicit,O
+Q-003,ENV-S1-R102,작업장 환기 및 분진 제거,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R103,작업장 조명,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R104,작업 공간 레이아웃,1,ENV-S1-R5,inferred,X
+Q-003,ENV-S1-R105,현재 품질 검사 방법(육안),1,ENV-S1-R1,explicit,O
+Q-003,ENV-S1-R106,연마 프로세스 파라미터,1,ENV-S1-R1,inferred,X
+Q-003,ENV-S1-R107,오염물 발생 원점,1,ENV-S1-R1,inferred,X
+Q-003,ENV-S1-R108,월 처리량(현재 55개/월),1,ENV-S1-R1,explicit,O
+Q-003,ENV-S1-R109,롤 표면의 과도한 재료 제거 위험,1,ENV-S1-R1,explicit,O
+Q-003,ENV-S1-R110,"롤 표면의 오염물(금속 입자, 미세 부스러기)",2,ENV-S1-R93,explicit,O
+Q-003,ENV-S1-R111,현재 표면 거칠기(Ra 0.73–1.23 μm),2,ENV-S1-R93,explicit,O
+Q-003,ENV-S1-R112,롤의 열처리 경도 및 강도,2,ENV-S1-R94,inferred,X
+Q-003,ENV-S1-R113,휠의 입도(100메시)와 재질,2,ENV-S1-R96,inferred,?
+Q-003,ENV-S1-R114,휠의 마모도 및 열 발생,2,ENV-S1-R96,inferred,X
+Q-003,ENV-S1-R115,모터 회전 속도(RPM),2,ENV-S1-R97,inferred,X
+Q-003,ENV-S1-R116,모터 출력 및 토크,2,ENV-S1-R97,inferred,X
+Q-003,ENV-S1-R117,작업자가 가하는 접촉 압력,2,ENV-S1-R98,conditional,X
+Q-003,ENV-S1-R118,롤 표면의 외관 상태 평가,2,,conditional,?
+Q-003,ENV-S1-R119,반복적 연마 움직임 패턴,2,,conditional,X
+Q-003,ENV-S1-R120,작업자의 피로도 및 반복 운동 부상 위험,2,,conditional,X
+Q-003,ENV-S1-R121,연마 먼지 및 금속 입자,2,ENV-S1-R102,inferred,X
+Q-003,ENV-S1-R122,롤 표면 시각 검사 가능성,2,ENV-S1-R103,inferred,?
+Q-003,ENV-S1-R123,롤 셋업·교체·이송 시간,2,ENV-S1-R104,inferred,X
+Q-003,ENV-S1-R124,표면 거칠기 판정 기준(Ra ≤ 0.6 μm),2,ENV-S1-R105,explicit,O
+Q-003,ENV-S1-R125,"거칠기 편차(길이 방향, 롤 간)",2,ENV-S1-R105,explicit,O
+Q-003,ENV-S1-R126,연마 시간(현재 롤당 120분),2,ENV-S1-R106,explicit,O
+Q-003,ENV-S1-R127,연마 속도 및 궤적,2,ENV-S1-R106,conditional,X
+Q-003,ENV-S1-R128,연마 휠의 회전 속도,2,ENV-S1-R106,inferred,X
+Q-003,ENV-S1-R129,스트립과 교정 롤의 마찰로 인한 금속 입자 생성,2,ENV-S1-R107,explicit,?
+Q-003,ENV-S1-R130,환경의 먼지 및 부스러기 침입,2,ENV-S1-R107,inferred,X
+Q-004,ENV-B1-R1,기계-유압식 CVT 도입에 따른 초기 투자 및 운영 비용,0,,explicit,?
+Q-004,ENV-B1-R2,기계-유압식 CVT,0,,explicit,O
+Q-004,ENV-B1-R3,고압 유압 부품 가공 설비,0,,explicit,?
+Q-004,ENV-B1-R4,정비 인력 및 비용,0,,explicit,?
+Q-004,ENV-B1-R5,300마력급 대마력 트랙터 동력전달 시스템,0,,explicit,O
+Q-004,ENV-B1-R6,파워시프트 변속기,0,,explicit,O
+Q-004,ENV-B1-R7,습식 클러치 두 세트,0,,explicit,O
+Q-004,ENV-B1-R8,로터리 경운 작업,0,,explicit,O
+Q-004,ENV-B1-R9,쟁기 작업,0,,explicit,O
+Q-004,ENV-B1-R10,엔진 출력,0,,explicit,?
+Q-004,ENV-B1-R11,밭의 부하 변동,0,,explicit,O
+Q-004,ENV-B1-R12,토크 변환기 (Torque Converter),0,,conditional,X
+Q-004,ENV-B1-R13,하이드로스태틱 변속기,0,,conditional,X
+Q-004,ENV-B1-R14,하이브리드 구동계 (엔진+전기모터),0,,conditional,X
+Q-004,ENV-B1-R15,이중 클러치 변속기 (DCT),0,,conditional,X
+Q-004,ENV-B1-R16,작업 부하 감지 센서,0,,conditional,X
+Q-004,ENV-B1-R17,동력 분배 메커니즘,0,,conditional,?
+Q-004,ENV-B1-R18,변속 제어 알고리즘,0,,conditional,X
+Q-004,ENV-B1-R19,고압 유압 펌프,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R20,가변 용량 모터/액추에이터,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R21,고압 유압 배관 및 호스,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R22,비례 제어 밸브,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R23,필터 및 냉각기,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R24,습식 클러치 디스크,1,ENV-B1-R6,inferred,X
+Q-004,ENV-B1-R25,클러치 활성화 메커니즘,1,ENV-B1-R6,inferred,X
+Q-004,ENV-B1-R26,기어 배치 및 감속비 조합,1,ENV-B1-R6,inferred,?
+Q-004,ENV-B1-R27,변속기 케이싱 및 오일 냉각,1,ENV-B1-R6,inferred,X
+Q-004,ENV-B1-R28,클러치 디스크 마찰재,1,ENV-B1-R7,inferred,X
+Q-004,ENV-B1-R29,클러치 활성화 압유 시스템,1,ENV-B1-R7,inferred,X
+Q-004,ENV-B1-R30,클러치 오일 순환 및 냉각,1,ENV-B1-R7,inferred,X
+Q-004,ENV-B1-R31,엔진 회전수 센서,1,ENV-B1-R16,conditional,X
+Q-004,ENV-B1-R32,토크 센서 또는 부하 추정 알고리즘,1,ENV-B1-R16,conditional,X
+Q-004,ENV-B1-R33,로터리용 독립 클러치,1,ENV-B1-R17,conditional,X
+Q-004,ENV-B1-R34,엔진 출력 분할 제어,1,ENV-B1-R17,conditional,X
+Q-004,ENV-B1-R35,변속기 액체 필름,1,ENV-B1-R12,conditional,X
+Q-004,ENV-B1-R36,스테이터 (고정자),1,ENV-B1-R12,conditional,X
+Q-004,ENV-B1-R37,후단 변속기,1,ENV-B1-R12,conditional,X
+Q-004,ENV-B1-R38,각 기어 단계별 감속비,2,ENV-B1-R26,inferred,X
+Q-004,ENV-B1-R39,변속 제어 신호,2,ENV-B1-R25,inferred,X
+Q-004,ENV-B1-R40,오일 순환 팬 용량,2,ENV-B1-R27,inferred,X
+Q-004,ENV-B1-R41,냉각 용량,2,ENV-B1-R30,inferred,X
+Q-004,ENV-B1-R42,파워시프트 변속기를 사용하는 300마력급 트랙터의 동력전달 시스템,0,,explicit,O
+Q-004,ENV-B1-R43,농업 작업 환경(로터리·쟁기 작업),0,,explicit,O
+Q-004,ENV-B1-R44,변속 제어 시스템,0,,inferred,X
+Q-004,ENV-B1-R45,토폴로지 대안 자원(현재 미구현),0,,conditional,?
+Q-004,ENV-B1-R46,정밀도 요구 완화 자원,0,,conditional,?
+Q-004,ENV-B1-R47,가변 용량 모터,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R48,제어 밸브,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R49,유압유,1,ENV-B1-R2,inferred,X
+Q-004,ENV-B1-R50,정밀 가공 공작기계,1,ENV-B1-R3,inferred,X
+Q-004,ENV-B1-R51,품질 검사 체계,1,ENV-B1-R3,inferred,X
+Q-004,ENV-B1-R52,정비 인력,1,ENV-B1-R4,inferred,X
+Q-004,ENV-B1-R53,정비 장비,1,ENV-B1-R4,inferred,X
+Q-004,ENV-B1-R54,정비 주기,1,ENV-B1-R4,inferred,X
+Q-004,ENV-B1-R55,습식 클러치 두 세트,1,ENV-B1-R42,inferred,O
+Q-004,ENV-B1-R56,기어 조합,1,ENV-B1-R42,inferred,O
+Q-004,ENV-B1-R57,엔진 출력,1,ENV-B1-R42,explicit,?
+Q-004,ENV-B1-R58,로터리 경운 작업,1,ENV-B1-R43,explicit,O
+Q-004,ENV-B1-R59,쟁기 작업,1,ENV-B1-R43,explicit,O
+Q-004,ENV-B1-R60,센서 체계,1,ENV-B1-R44,inferred,X
+Q-004,ENV-B1-R61,ECU(제어 로직),1,ENV-B1-R44,inferred,X
+Q-004,ENV-B1-R62,토크 컨버터,1,ENV-B1-R45,conditional,X
+Q-004,ENV-B1-R63,보조 유압 모터(로터리 독립 구동),1,ENV-B1-R45,conditional,X
+Q-004,ENV-B1-R64,하이브리드 변속 토폴로지,1,ENV-B1-R45,conditional,X
+Q-004,ENV-B1-R65,고압 부품 모듈화,1,ENV-B1-R46,conditional,X
+Q-004,ENV-B1-R66,펌프 가공 정밀도 요구도(공차 범위),2,ENV-B1-R19,inferred,?
+Q-004,ENV-B1-R67,밸브 응답 시간,2,ENV-B1-R48,inferred,X
+Q-004,ENV-B1-R68,CNC 공작기계의 측정 정밀도,2,ENV-B1-R50,inferred,X
+Q-004,ENV-B1-R69,정밀도 검사 주기·기준,2,ENV-B1-R51,inferred,X
+Q-004,ENV-B1-R70,CVT 전문 기술 교육 이수,2,ENV-B1-R52,inferred,X
+Q-004,ENV-B1-R71,유압 시스템 성능 진단 도구,2,ENV-B1-R53,conditional,X
+Q-004,ENV-B1-R72,예방 정비 간격(유압유 교체 등),2,ENV-B1-R54,conditional,X
+Q-004,ENV-B1-R73,클러치 결합·분리 빈도,2,ENV-B1-R55,inferred,O
+Q-004,ENV-B1-R74,선택된 기어비,2,ENV-B1-R56,inferred,X
+Q-004,ENV-B1-R75,로터리 소비 동력 비율,2,ENV-B1-R58,explicit,O
+Q-004,ENV-B1-R76,로터리 부하 변동 패턴,2,ENV-B1-R58,inferred,O
+Q-004,ENV-B1-R77,쟁기 부하 변동 패턴,2,ENV-B1-R59,inferred,O
+Q-004,ENV-B1-R78,엔진 회전속 센서,2,ENV-B1-R60,inferred,X
+Q-004,ENV-B1-R79,부하·토크 감지 센서,2,ENV-B1-R60,conditional,X
+Q-004,ENV-B1-R80,변속 판단 로직(부하 임계값),2,ENV-B1-R61,inferred,X
+Q-004,ENV-B1-R81,응답 시간,2,ENV-B1-R61,inferred,X
+Q-004,ENV-B1-R82,토크 컨버터 토크 증가 비율,2,ENV-B1-R62,conditional,X
+Q-004,ENV-B1-R83,로터리 독립 구동 시 로터리 토크 안정화,2,ENV-B1-R63,conditional,X
+Q-004,ENV-B1-R84,파워시프트·CVT 토크 경로 분담 비율,2,ENV-B1-R64,conditional,X
+Q-004,ENV-B1-R85,표준 규격 부품 적용 시 공차 범위,2,ENV-B1-R65,conditional,X
+Q-004,ENV-S1-R1,"300마력급 트랙터의 엔진에서 작업기(로터리, 쟁기)로의 동력전달계",0,,explicit,O
+Q-004,ENV-S1-R2,300마력급 엔진,0,,explicit,?
+Q-004,ENV-S1-R3,파워시프트 변속기,0,,explicit,O
+Q-004,ENV-S1-R4,습식 클러치 두 세트,0,,explicit,O
+Q-004,ENV-S1-R5,로터리 경운 작업 조건,0,,explicit,O
+Q-004,ENV-S1-R6,쟁기 작업 조건,0,,explicit,O
+Q-004,ENV-S1-R7,기존 동력전달 경로,0,,explicit,O
+Q-004,ENV-S1-R8,기계-유압식 CVT 옵션,0,,conditional,O
+Q-004,ENV-S1-R9,토크컨버터,0,,conditional,X
+Q-004,ENV-S1-R10,듀얼 클러치 변속기,0,,conditional,X
+Q-004,ENV-S1-R11,부하 센싱 유압 시스템,0,,conditional,X
+Q-004,ENV-S1-R12,하이드로스태틱 드라이브 (로터리 독립 구동),0,,conditional,X
+Q-004,ENV-S1-R13,엔진의 토크 출력 곡선,1,ENV-S1-R2,inferred,X
+Q-004,ENV-S1-R14,엔진 최적 작동 RPM 범위,1,ENV-S1-R2,inferred,X
+Q-004,ENV-S1-R15,엔진 최대 토크 도달 RPM,1,ENV-S1-R2,inferred,X
+Q-004,ENV-S1-R16,플래너터리 기어세트,1,ENV-S1-R3,inferred,X
+Q-004,ENV-S1-R17,변속 제어 유압 시스템,1,ENV-S1-R3,inferred,X
+Q-004,ENV-S1-R18,엔진-변속기 연결부,1,ENV-S1-R3,inferred,X
+Q-004,ENV-S1-R19,습식 클러치 세트 1 (A),1,ENV-S1-R4,explicit,O
+Q-004,ENV-S1-R20,습식 클러치 세트 2 (B),1,ENV-S1-R4,explicit,O
+Q-004,ENV-S1-R21,로터리 소비 동력 (전체의 70~80%),1,ENV-S1-R5,explicit,O
+Q-004,ENV-S1-R22,토양 저항에 의한 부하 변동,1,ENV-S1-R5,explicit,?
+Q-004,ENV-S1-R23,로터리 회전속도 변동,1,ENV-S1-R5,inferred,?
+Q-004,ENV-S1-R24,로터리 PTO 토크 요구,1,ENV-S1-R5,inferred,X
+Q-004,ENV-S1-R25,쟁기 소비 동력,1,ENV-S1-R6,explicit,X
+Q-004,ENV-S1-R26,토양 저항의 급격한 변동,1,ENV-S1-R6,explicit,?
+Q-004,ENV-S1-R27,쟁기 작업 속도 안정성 요구,1,ENV-S1-R6,explicit,O
+Q-004,ENV-S1-R28,엔진 출력축,1,ENV-S1-R7,inferred,X
+Q-004,ENV-S1-R29,파워시프트 변속기 입력축,1,ENV-S1-R7,inferred,X
+Q-004,ENV-S1-R30,파워시프트 변속기 출력축,1,ENV-S1-R7,inferred,X
+Q-004,ENV-S1-R31,PTO(Power Take-Off) 샤프트,1,ENV-S1-R7,inferred,X
+Q-004,ENV-S1-R32,엔진-변속기 연결부의 플라이휠,1,ENV-S1-R1,conditional,X
+Q-004,ENV-S1-R33,엔진 디젤 분사 압력 제어,1,ENV-S1-R1,conditional,X
+Q-004,ENV-S1-R34,전자 제어 유닛 (ECU) + 센서,1,ENV-S1-R1,conditional,X
+Q-004,ENV-S1-R35,클러치 1 마찰면,2,ENV-S1-R19,inferred,X
+Q-004,ENV-S1-R36,클러치 1 유압 액추에이터,2,ENV-S1-R19,inferred,X
+Q-004,ENV-S1-R37,클러치 1 결합·분리 주기,2,ENV-S1-R19,inferred,?
+Q-004,ENV-S1-R38,클러치 2 마찰면,2,ENV-S1-R20,inferred,X
+Q-004,ENV-S1-R39,클러치 2 유압 액추에이터,2,ENV-S1-R20,inferred,X
+Q-004,ENV-S1-R40,클러치 2 결합·분리 주기,2,ENV-S1-R20,inferred,?
+Q-004,ENV-S2-R1,로터리 경운 및 쟁기 작업에서의 작업 속도 제어,0,,explicit,O
+Q-004,ENV-S2-R2,300마력급 엔진,0,,explicit,?
+Q-004,ENV-S2-R3,로터리 경운 작업 조건,0,,explicit,O
+Q-004,ENV-S2-R4,쟁기 작업 조건,0,,explicit,O
+Q-004,ENV-S2-R5,기존 동력전달 경로,0,,explicit,O
+Q-004,ENV-S2-R6,엔진의 토크 곡선,1,ENV-S2-R2,inferred,X
+Q-004,ENV-S2-R7,엔진의 RPM 범위,1,ENV-S2-R2,inferred,X
+Q-004,ENV-S2-R8,엔진의 연소실,1,ENV-S2-R2,inferred,X
+Q-004,ENV-S2-R9,파워시프트 변속기,1,ENV-S2-R5,explicit,O
+Q-004,ENV-S2-R10,로터리 경운 부하 특성,1,ENV-S2-R3,explicit,O
+Q-004,ENV-S2-R11,쟁기 작업 부하 특성,1,ENV-S2-R4,explicit,O
+Q-004,ENV-S2-R12,변속기,1,ENV-S2-R1,inferred,O
+Q-004,ENV-S2-R13,엔진-변속기-작업기 연결 경로,1,ENV-S2-R1,inferred,O
+Q-004,ENV-S2-R14,작업 속도 안정성,1,ENV-S2-R1,explicit,O
+Q-004,ENV-S2-R15,변속 신뢰성,1,ENV-S2-R1,explicit,O
+Q-004,ENV-S2-R16,동력손실,1,ENV-S2-R5,explicit,O
+Q-004,ENV-S2-R17,파워트레인 토폴로지,1,ENV-S2-R5,explicit,O
+Q-004,ENV-S2-R18,부하 감응 신호,1,ENV-S2-R1,conditional,X
+Q-004,ENV-S2-R19,엔진-변속기 협조 제어,1,ENV-S2-R1,conditional,X
+Q-004,ENV-S2-R20,동력분할 메커니즘,1,ENV-S2-R1,conditional,X
+Q-004,ENV-S2-R21,저속 고토크 특성,2,ENV-S2-R6,inferred,X
+Q-004,ENV-S2-R22,부하 증가 시 RPM 하강,2,ENV-S2-R7,inferred,X
+Q-004,ENV-S2-R23,습식 클러치 세트 1,2,ENV-S2-R9,explicit,O
+Q-004,ENV-S2-R24,습식 클러치 세트 2,2,ENV-S2-R9,explicit,O
+Q-004,ENV-S2-R25,클러치 1 결합·분리 작동,2,,conditional,O
+Q-004,ENV-S2-R26,클러치 2 결합·분리 작동,2,,conditional,O
+Q-004,ENV-S2-R27,기어 배치,2,ENV-S2-R9,explicit,O
+Q-004,ENV-S2-R28,변속기 출력축,2,ENV-S2-R9,inferred,X
+Q-004,ENV-S2-R29,로터리 소비 동력(전체의 70-80%),2,,conditional,O
+Q-004,ENV-S2-R30,로터리 저항 순간 증가,2,ENV-S2-R10,inferred,?
+Q-004,ENV-S2-R31,쟁기 필요 토크 변동,2,,conditional,?
+Q-004,ENV-S2-R32,쟁기 작업 속도 흔들림,2,ENV-S2-R11,explicit,O
+Q-004,ENV-S2-R33,변속비 조정 메커니즘,2,ENV-S2-R12,inferred,X
+Q-004,ENV-S2-R34,부하 신호의 전달 지연,2,ENV-S2-R13,inferred,X
+Q-004,ENV-S2-R35,습식 클러치 슬립 열,2,ENV-S2-R16,inferred,X
+Q-004,ENV-S2-R36,엔진 출력 경로 구성,2,ENV-S2-R17,inferred,?
+Q-004,ENV-S2-R37,클러치 위치 및 개수,2,ENV-S2-R17,inferred,O
+Q-004,ENV-S2-R38,기어 배치 방식,2,ENV-S2-R17,inferred,O
+Q-004,ENV-S2-R39,로터리 토크 측정값,2,ENV-S2-R18,conditional,X
+Q-004,ENV-S2-R40,쟁기 토크 측정값,2,ENV-S2-R18,conditional,X
+Q-004,ENV-S2-R41,엔진 연료 분사 제어,2,ENV-S2-R19,conditional,X
+Q-004,ENV-S2-R42,변속기 선택 신호,2,ENV-S2-R19,conditional,X
+Q-004,ENV-S2-R43,기계식 경로 비율,2,ENV-S2-R20,conditional,X
+Q-004,ENV-S2-R44,유압식 경로 비율,2,ENV-S2-R20,conditional,X
+Q-004,ENV-S3-R1,기계-유압식 CVT의 토크 전달 및 에너지 효율,0,,explicit,O
+Q-004,ENV-S3-R2,기계-유압식 CVT,0,,explicit,O
+Q-004,ENV-S3-R3,중부하 경운 작업 조건,0,,explicit,O
+Q-004,ENV-S3-R4,로터리 70-80% 동력 소비 조건,0,,explicit,O
+Q-004,ENV-S3-R5,기존 파워시프트 변속기,0,,explicit,O
+Q-004,ENV-S3-R6,토크 용량 한계의 근본 원인,0,,conditional,?
+Q-004,ENV-S3-R7,입력 클러치,1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R8,기계식 기어 단 (전진/후진 선택용),1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R9,유압 펌프 (변위제어식),1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R10,유압 모터 (변위제어식),1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R11,고압 제어 시스템,1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R12,출력축 및 최종 감속기,1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R13,냉각 및 여과 시스템,1,ENV-S3-R2,inferred,X
+Q-004,ENV-S3-R14,쟁기/로터리 작업 부하,1,ENV-S3-R3,explicit,O
+Q-004,ENV-S3-R15,로터리 PTO 토크 (전체 엔진 토크의 70-80% 소비),1,ENV-S3-R4,explicit,X
+Q-004,ENV-S3-R16,엔진 (대마력),1,ENV-S3-R1,explicit,?
+Q-004,ENV-S3-R17,변속 신뢰성 요구,1,ENV-S3-R1,explicit,O
+Q-004,ENV-S3-R18,작업 속도 안정성 요구,1,ENV-S3-R1,explicit,O
+Q-004,ENV-S3-R19,습식 클러치 1번 세트,1,ENV-S3-R5,explicit,O
+Q-004,ENV-S3-R20,습식 클러치 2번 세트,1,ENV-S3-R5,explicit,O
+Q-004,ENV-S3-R21,습식 클러치의 결합력,2,ENV-S3-R7,conditional,X
+Q-004,ENV-S3-R22,기어비 고정값,2,ENV-S3-R8,inferred,X
+Q-004,ENV-S3-R23,펌프 배치 (cc/rev),2,ENV-S3-R9,inferred,X
+Q-004,ENV-S3-R24,펌프 입력 회전수,2,ENV-S3-R9,inferred,X
+Q-004,ENV-S3-R25,모터 배치 (cc/rev),2,ENV-S3-R10,inferred,X
+Q-004,ENV-S3-R26,모터 출력 회전수,2,ENV-S3-R10,inferred,X
+Q-004,ENV-S3-R27,압력 센서,2,ENV-S3-R11,inferred,X
+Q-004,ENV-S3-R28,제어 밸브 (방향/압력),2,ENV-S3-R11,inferred,X
+Q-004,ENV-S3-R29,액추에이터 (소유압 모터/실린더),2,ENV-S3-R11,inferred,X
+Q-004,ENV-S3-R30,고압 유연성 손실 (누유·마찰),2,ENV-S3-R11,explicit,X
+Q-004,ENV-S3-R31,냉각 용량 (radiator),2,ENV-S3-R13,conditional,X
+Q-004,ENV-S3-R32,여과 등급 (micron),2,ENV-S3-R13,inferred,X
+Q-004,ENV-S3-R33,토양 경도·습도 변화,2,ENV-S3-R14,conditional,X
+Q-004,ENV-S3-R34,작업 깊이 변동,2,ENV-S3-R14,inferred,X
+Q-004,ENV-S3-R35,부하 변동 속도 (s 단위),2,ENV-S3-R14,conditional,X
+Q-004,ENV-S3-R36,PTO 출력축 회전 관성,2,ENV-S3-R15,inferred,X
+Q-004,ENV-S3-R37,엔진 출력 (300마력),2,ENV-S3-R16,explicit,?
+Q-004,ENV-S3-R38,엔진 최대 토크 및 RPM 특성,2,ENV-S3-R16,explicit,X
+Q-004,ENV-S3-R39,클러치 슬립 (응답 지연),2,,conditional,X
+Q-004,ENV-S3-R40,클러치 토크 한계,2,,conditional,X
+Q-005,ENV-S1-R1,고속 비제어 비행체용 고과부하 시험 장치의 내부 부품 배치 및 구조,0,,explicit,O
+Q-005,ENV-S1-R2,표준 비행체 구조(고정 형상),0,,explicit,O
+Q-005,ENV-S1-R3,센서,0,,explicit,O
+Q-005,ENV-S1-R4,배터리,0,,explicit,O
+Q-005,ENV-S1-R5,저장 장치,0,,explicit,O
+Q-005,ENV-S1-R6,유선 인터페이스 커넥터,0,,explicit,?
+Q-005,ENV-S1-R7,균형추 조정 기능,0,,explicit,O
+Q-005,ENV-S1-R8,비행체 내부의 제한된 가용 공간,1,ENV-S1-R1,explicit,O
+Q-005,ENV-S1-R9,내부 부품 배치 구조,1,ENV-S1-R1,explicit,O
+Q-005,ENV-S1-R10,외부 형상 경계,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R11,질량 및 무게중심 특성,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R12,비행체 내부 구조 공간,1,ENV-S1-R2,inferred,O
+Q-005,ENV-S1-R13,규정 동작 기능 및 성능,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R14,센서 케이싱 및 보호,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R15,센서 신호 처리 회로,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R16,센서 마운팅 및 고정,1,ENV-S1-R3,conditional,X
+Q-005,ENV-S1-R17,배터리 형태 및 크기,1,ENV-S1-R4,explicit,X
+Q-005,ENV-S1-R18,배터리 질량 및 위치,1,ENV-S1-R4,explicit,?
+Q-005,ENV-S1-R19,메모리 형태 및 용량,1,ENV-S1-R5,explicit,X
+Q-005,ENV-S1-R20,저장 장치 연결 인터페이스,1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R21,커넥터 형태 및 크기,1,ENV-S1-R6,explicit,X
+Q-005,ENV-S1-R22,커넥터 위치 및 접근성,1,ENV-S1-R6,explicit,X
+Q-005,ENV-S1-R23,커넥터 신뢰성 (고과부하 환경),1,ENV-S1-R6,conditional,X
+Q-005,ENV-S1-R24,균형추 질량 및 위치,1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R25,무게분산 배치 전략,1,ENV-S1-R7,conditional,?
+Q-005,ENV-S1-R26,외부 형상 고정으로 인한 체적 한계,2,ENV-S1-R8,explicit,O
+Q-005,ENV-S1-R27,부품 고정·위치 결정 방식,2,ENV-S1-R9,explicit,?
+Q-005,ENV-S1-R28,돌출부 없는 유선형 단면,2,ENV-S1-R10,explicit,O
+Q-005,ENV-S1-R29,전체 질량,2,ENV-S1-R11,explicit,O
+Q-005,ENV-S1-R30,무게중심 위치,2,ENV-S1-R11,explicit,O
+Q-005,ENV-S1-R31,활용 가능한 cavity 위치,2,ENV-S1-R12,conditional,X
+Q-005,ENV-S1-R32,구조적 강성 조건,2,ENV-S1-R12,inferred,X
+Q-005,ENV-S1-R33,센서 외형 치수,2,ENV-S1-R14,explicit,X
+Q-005,ENV-S1-R34,샘플링 속도 및 해상도,2,ENV-S1-R15,explicit,X
+Q-005,ENV-S1-R35,진동절연 재료 (탄성 부재),2,ENV-S1-R16,conditional,X
+Q-005,ENV-S1-R36,배터리 에너지 밀도,2,ENV-S1-R17,inferred,X
+Q-005,ENV-S1-R37,"배터리 형태 (각형, 박형, 맞춤형)",2,ENV-S1-R17,conditional,X
+Q-005,ENV-S1-R38,배터리 무게,2,ENV-S1-R18,explicit,X
+Q-005,ENV-S1-R39,배터리 고정 위치,2,ENV-S1-R18,explicit,?
+Q-005,ENV-S1-R40,저장 용량 (GB 단위),2,ENV-S1-R19,explicit,X
+Q-005,ENV-S1-R41,"메모리 형태 (SD카드, eMMC, SSD)",2,ENV-S1-R19,conditional,X
+Q-005,ENV-S1-R42,"프로토콜 (SPI, I2C, UART 등)",2,ENV-S1-R20,inferred,X
+Q-005,ENV-S1-R43,커넥터 치수 (외부 돌출도),2,ENV-S1-R21,explicit,?
+Q-005,ENV-S1-R44,"커넥터 타입 (USB-C, micro-USB, 커스텀)",2,ENV-S1-R21,explicit,X
+Q-005,ENV-S1-R45,돌출부 최소화 설계,2,ENV-S1-R22,explicit,O
+Q-005,ENV-S1-R46,접점 고정 및 손상 방지,2,ENV-S1-R23,conditional,X
+Q-005,ENV-S1-R47,균형추 질량,2,ENV-S1-R24,explicit,?
+Q-005,ENV-S1-R48,균형추 위치 (반복 조정 가능),2,ENV-S1-R24,explicit,?
+Q-005,ENV-S1-R49,배터리·저장장치 무게중심 위치 선정,2,ENV-S1-R25,conditional,?
+Q-005,ENV-S1-R50,발사 플랫폼 및 비행 환경,0,,inferred,O
+Q-005,ENV-S1-R51,설계·성능 제약 조건,0,,explicit,O
+Q-005,ENV-S1-R52,외형·치수·돌출부 조건,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R53,내부 공간,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R54,질량·무게중심,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R55,규정 동작 기능,1,ENV-S1-R2,inferred,O
+Q-005,ENV-S1-R56,구조 강성,1,ENV-S1-R2,inferred,X
+Q-005,ENV-S1-R57,내부 공간 레이아웃,1,ENV-S1-R1,inferred,O
+Q-005,ENV-S1-R58,부품 고정 메커니즘,1,ENV-S1-R1,inferred,X
+Q-005,ENV-S1-R59,무게중심 조정 통합,1,ENV-S1-R1,conditional,?
+Q-005,ENV-S1-R60,고과부하 센서 패키지,1,ENV-S1-R3,explicit,?
+Q-005,ENV-S1-R61,센서 연결 케이블,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R62,배터리 팩,1,ENV-S1-R4,explicit,?
+Q-005,ENV-S1-R63,열 관리 필요성,1,ENV-S1-R4,inferred,X
+Q-005,ENV-S1-R64,충전 인터페이스,1,ENV-S1-R4,explicit,O
+Q-005,ENV-S1-R65,고속 메모리 모듈,1,ENV-S1-R5,explicit,X
+Q-005,ENV-S1-R66,데이터 버퍼링 및 저장 성능,1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R67,커넥터 조립체,1,ENV-S1-R6,explicit,?
+Q-005,ENV-S1-R68,내부 케이블 라우팅,1,ENV-S1-R6,inferred,X
+Q-005,ENV-S1-R69,조정 가능한 질량(균형추),1,ENV-S1-R7,explicit,O
+Q-005,ENV-S1-R70,조정 메커니즘,1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R71,발사 조건(고충격·고진동),1,ENV-S1-R50,inferred,?
+Q-005,ENV-S1-R72,비행 환경 및 공기역학,1,ENV-S1-R50,inferred,?
+Q-005,ENV-S1-R73,비행체 무게중심 범위(CG 범위),1,ENV-S1-R50,inferred,?
+Q-005,ENV-S1-R74,외형·치수 고정 제약,1,ENV-S1-R51,explicit,O
+Q-005,ENV-S1-R75,질량·무게중심 오차 한계(±5%),1,ENV-S1-R51,explicit,?
+Q-005,ENV-S1-R76,규정 동작 기능 유지,1,ENV-S1-R51,explicit,O
+Q-005,ENV-S1-R77,외부 돌출부 금지,1,ENV-S1-R51,explicit,O
+Q-005,ENV-S1-R78,센서 질량,2,ENV-S1-R60,explicit,X
+Q-005,ENV-S1-R79,센서 체적,2,ENV-S1-R60,explicit,X
+Q-005,ENV-S1-R80,센서 측정 신뢰도,2,ENV-S1-R60,explicit,X
+Q-005,ENV-S1-R81,케이블 길이·라우팅,2,ENV-S1-R61,inferred,X
+Q-005,ENV-S1-R82,케이블 질량,2,ENV-S1-R61,inferred,X
+Q-005,ENV-S1-R83,배터리 셀 및 화학 특성,2,ENV-S1-R62,explicit,X
+Q-005,ENV-S1-R84,배터리 질량(가장 무거운 부품),2,ENV-S1-R62,explicit,X
+Q-005,ENV-S1-R85,배터리 용량 및 에너지,2,ENV-S1-R62,explicit,X
+Q-005,ENV-S1-R86,배터리 보호회로,2,ENV-S1-R62,inferred,X
+Q-005,ENV-S1-R87,충방전 중 발열량,2,ENV-S1-R63,inferred,X
+Q-005,ENV-S1-R88,방열 경로,2,ENV-S1-R63,inferred,X
+Q-005,ENV-S1-R89,메모리 용량 및 타입,2,ENV-S1-R65,explicit,X
+Q-005,ENV-S1-R90,메모리 질량,2,ENV-S1-R65,explicit,X
+Q-005,ENV-S1-R91,메모리 속도 및 신뢰도,2,ENV-S1-R65,explicit,X
+Q-005,ENV-S1-R92,외부 포트 위치,2,ENV-S1-R67,explicit,X
+Q-005,ENV-S1-R93,포트 타입 및 개수,2,ENV-S1-R67,explicit,X
+Q-005,ENV-S1-R94,커넥터 질량,2,ENV-S1-R67,explicit,X
+Q-005,ENV-S1-R95,케이블 길이 및 배선도,2,ENV-S1-R68,inferred,X
+Q-005,ENV-S1-R96,케이블 질량,2,ENV-S1-R68,inferred,X
+Q-005,ENV-S1-R97,균형추 무게 범위,2,ENV-S1-R69,explicit,?
+Q-005,ENV-S1-R98,조정 가능 범위(±5%),2,ENV-S1-R69,explicit,?
+Q-005,ENV-S1-R99,균형추 위치 조정 단계성,2,ENV-S1-R69,conditional,X
+Q-005,ENV-S1-R100,기계적 조정 방식,2,ENV-S1-R70,explicit,X
+Q-005,ENV-S1-R101,조정 정확도 및 반복성,2,ENV-S1-R70,explicit,X
+Q-005,ENV-S1-R102,고정 및 잠금 방식,2,ENV-S1-R70,explicit,X
+Q-005,ENV-S1-R103,외부 환경(중력장),0,,inferred,X
+Q-005,ENV-S1-R104,부품 조립 및 검증 프로세스,0,,inferred,X
+Q-005,ENV-S1-R105,내부 부품 배치 공간,1,ENV-S1-R1,inferred,O
+Q-005,ENV-S1-R106,질량 분배 계산,1,ENV-S1-R1,inferred,?
+Q-005,ENV-S1-R107,부품 간 간섭 검토,1,ENV-S1-R1,conditional,X
+Q-005,ENV-S1-R108,외부 형상 프로필,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R109,무게중심 기준값,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R110,구조체 자체 질량,1,ENV-S1-R2,explicit,X
+Q-005,ENV-S1-R111,내부 공간의 기하학적 구조,1,ENV-S1-R2,inferred,?
+Q-005,ENV-S1-R112,센서 타입 및 조합,1,ENV-S1-R3,explicit,X
+Q-005,ENV-S1-R113,센서 패키지 질량,1,ENV-S1-R3,explicit,X
+Q-005,ENV-S1-R114,센서 부착 위치 선택지,1,ENV-S1-R3,conditional,?
+Q-005,ENV-S1-R115,배터리 형태 및 타입,1,ENV-S1-R4,explicit,X
+Q-005,ENV-S1-R116,배터리 질량 및 무게중심,1,ENV-S1-R4,explicit,X
+Q-005,ENV-S1-R117,배터리 배치 위치 선택지,1,ENV-S1-R4,conditional,?
+Q-005,ENV-S1-R118,저장 장치 타입,1,ENV-S1-R5,explicit,X
+Q-005,ENV-S1-R119,저장 장치 질량,1,ENV-S1-R5,explicit,X
+Q-005,ENV-S1-R120,저장 장치 위치 선택지,1,ENV-S1-R5,conditional,?
+Q-005,ENV-S1-R121,커넥터 타입 및 형태,1,ENV-S1-R6,explicit,X
+Q-005,ENV-S1-R122,커넥터 질량,1,ENV-S1-R6,explicit,X
+Q-005,ENV-S1-R123,커넥터 배치 위치,1,ENV-S1-R6,explicit,X
+Q-005,ENV-S1-R124,균형추 형태 및 종류,1,ENV-S1-R7,explicit,X
+Q-005,ENV-S1-R125,균형추 위치 및 범위,1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R126,균형추 조정 메커니즘,1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R127,무게중심 조정 오차 한계,1,ENV-S1-R7,explicit,O
+Q-005,ENV-S1-R128,중력 가속도,1,ENV-S1-R103,inferred,X
+Q-005,ENV-S1-R129,무게중심 계산 및 검증,1,ENV-S1-R104,explicit,X
+Q-005,ENV-S1-R130,머리부 배치 영역,2,ENV-S1-R105,inferred,X
+Q-005,ENV-S1-R131,중앙부 배치 영역,2,ENV-S1-R105,inferred,X
+Q-005,ENV-S1-R132,꼬리부 배치 영역,2,ENV-S1-R105,inferred,X
+Q-005,ENV-S1-R133,각 부품의 질량값,2,ENV-S1-R106,explicit,X
+Q-005,ENV-S1-R134,각 부품의 위치 좌표,2,ENV-S1-R106,inferred,?
+Q-005,ENV-S1-R135,질량중심 계산식,2,ENV-S1-R106,inferred,X
+Q-005,ENV-S1-R136,부품 간 최소 간격,2,ENV-S1-R107,conditional,X
+Q-005,ENV-S1-R137,부품 고정 및 단열 방식,2,ENV-S1-R107,conditional,X
+Q-005,ENV-S1-R138,축 방향 길이,2,ENV-S1-R108,explicit,?
+Q-005,ENV-S1-R139,반경 방향 외경,2,ENV-S1-R108,explicit,?
+Q-005,ENV-S1-R140,유선형 표면,2,ENV-S1-R108,explicit,O
+Q-005,ENV-S1-R141,축 방향 무게중심 위치(표준),2,ENV-S1-R109,explicit,?
+Q-005,ENV-S1-R142,반경 방향 무게중심(표준),2,ENV-S1-R109,explicit,?
+Q-005,ENV-S1-R143,구조체만의 무게중심,2,ENV-S1-R110,inferred,X
+Q-005,ENV-S1-R144,내부 단면 형태,2,ENV-S1-R111,conditional,X
+Q-005,ENV-S1-R145,단면별 유효 공간,2,ENV-S1-R111,conditional,X
+Q-005,ENV-S1-R146,3축 가속도계,2,ENV-S1-R112,explicit,X
+Q-005,ENV-S1-R147,3축 자이로 센서,2,ENV-S1-R112,explicit,X
+Q-005,ENV-S1-R148,기타 센서(온도/압력 등),2,ENV-S1-R112,conditional,X
+Q-005,ENV-S1-R149,MEMS 센서 패키지 질량,2,ENV-S1-R113,inferred,X
+Q-005,ENV-S1-R150,머리부 센서 위치,2,ENV-S1-R114,conditional,X
+Q-005,ENV-S1-R151,중앙부 센서 위치,2,ENV-S1-R114,conditional,X
+Q-005,ENV-S1-R152,꼬리부 센서 위치,2,ENV-S1-R114,conditional,X
+Q-005,ENV-S1-R153,LiPo 배터리 팩,2,ENV-S1-R115,inferred,X
+Q-005,ENV-S1-R154,배터리 셀 배치 형태,2,ENV-S1-R115,conditional,X
+Q-005,ENV-S1-R155,배터리 전체 질량,2,ENV-S1-R116,explicit,X
+Q-005,ENV-S1-R156,배터리 내부 무게중심,2,ENV-S1-R116,conditional,X
+Q-005,ENV-S1-R157,배터리 선택적 위치(머리/중앙/꼬리),2,ENV-S1-R117,conditional,X
+Q-005,ENV-S1-R158,배터리 분산 배치 가능성,2,ENV-S1-R117,conditional,X
+Q-005,ENV-S1-R159,microSD 카드 모듈,2,ENV-S1-R118,inferred,X
+Q-005,ENV-S1-R160,플래시 메모리 보드,2,ENV-S1-R118,conditional,X
+Q-005,ENV-S1-R161,microSD 카드 질량,2,ENV-S1-R119,inferred,X
+Q-005,ENV-S1-R162,저장 장치 위치(머리/중앙/꼬리),2,ENV-S1-R120,conditional,X
+Q-005,ENV-S1-R163,USB Type-C 커넥터,2,ENV-S1-R121,conditional,X
+Q-005,ENV-S1-R164,고속 직렬 고정식 커넥터,2,ENV-S1-R121,conditional,X
+Q-005,ENV-S1-R165,커넥터 어셈블리 질량,2,ENV-S1-R122,explicit,X
+Q-005,ENV-S1-R166,기체 외부 커넥터 위치,2,ENV-S1-R123,explicit,X
+Q-005,ENV-S1-R167,커넥터 배치에 의한 질량 불균형,2,ENV-S1-R123,inferred,X
+Q-005,ENV-S1-R168,삽입식 추(Head mass/Tail mass),2,ENV-S1-R124,inferred,X
+Q-005,ENV-S1-R169,분산형 균형추 세트,2,ENV-S1-R124,conditional,X
+Q-005,ENV-S1-R170,머리부 균형추 위치,2,ENV-S1-R125,explicit,X
+Q-005,ENV-S1-R171,꼬리부 균형추 위치,2,ENV-S1-R125,explicit,X
+Q-005,ENV-S1-R172,균형추 조정 가능 범위,2,ENV-S1-R125,explicit,?
+Q-005,ENV-S1-R173,균형추 질량 단위,2,ENV-S1-R126,conditional,X
+Q-005,ENV-S1-R174,균형추 고정 방식,2,ENV-S1-R126,conditional,X
+Q-005,ENV-S1-R175,CAD 모델 기반 질량 분포 시뮬레이션,2,ENV-S1-R129,conditional,X
+Q-005,ENV-S1-R176,저울 측정을 통한 실제 무게중심 확인,2,ENV-S1-R129,conditional,X
+Q-005,ENV-S1-R177,발사 플랫폼 및 고과부하 환경,0,,inferred,O
+Q-005,ENV-S1-R178,외부 작업 환경,0,,inferred,X
+Q-005,ENV-S1-R179,외부 구조체(외피),1,ENV-S1-R1,inferred,O
+Q-005,ENV-S1-R180,내부 부품 배치,1,ENV-S1-R1,inferred,O
+Q-005,ENV-S1-R181,전자 인터페이스부,1,ENV-S1-R1,inferred,?
+Q-005,ENV-S1-R182,외부 형상,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R183,무게중심 위치,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R184,질량,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R185,가속도 센서(3축),1,ENV-S1-R3,explicit,X
+Q-005,ENV-S1-R186,자세 센서(IMU),1,ENV-S1-R3,explicit,?
+Q-005,ENV-S1-R187,진동/충격 센서,1,ENV-S1-R3,explicit,O
+Q-005,ENV-S1-R188,센서 집적 패키지,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R189,전력 공급 셀,1,ENV-S1-R4,explicit,?
+Q-005,ENV-S1-R190,배터리 케이스 및 보호 구조,1,ENV-S1-R4,inferred,X
+Q-005,ENV-S1-R191,"전력 관리 회로(PMIC, BMS)",1,ENV-S1-R4,inferred,X
+Q-005,ENV-S1-R192,데이터 메모리,1,ENV-S1-R5,explicit,O
+Q-005,ENV-S1-R193,저장소 보호 하우징,1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R194,데이터 인터페이스 회로,1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R195,커넥터 단자,1,ENV-S1-R6,explicit,?
+Q-005,ENV-S1-R196,외부 차단 구조,1,ENV-S1-R6,conditional,X
+Q-005,ENV-S1-R197,착탈 또는 개방 메커니즘,1,ENV-S1-R6,conditional,X
+Q-005,ENV-S1-R198,가변 질량 요소,1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R199,위치 조정 메커니즘,1,ENV-S1-R7,explicit,X
+Q-005,ENV-S1-R200,발사 가속도·진동·충격,1,ENV-S1-R177,explicit,?
+Q-005,ENV-S1-R201,충전 및 데이터 전송 작업 공간,1,ENV-S1-R178,explicit,?
+Q-005,ENV-S1-R202,대기/온습도/기압 조건,1,ENV-S1-R178,conditional,X
+Q-005,ENV-S1-R203,"외형 형상(유선형, 무돌출)",2,ENV-S1-R179,inferred,O
+Q-005,ENV-S1-R204,외피 개구부 차단 메커니즘,2,ENV-S1-R179,conditional,X
+Q-005,ENV-S1-R205,센서 위치,2,ENV-S1-R180,inferred,?
+Q-005,ENV-S1-R206,배터리 위치,2,ENV-S1-R180,inferred,?
+Q-005,ENV-S1-R207,저장 장치 위치,2,ENV-S1-R180,inferred,?
+Q-005,ENV-S1-R208,커넥터 단자,2,ENV-S1-R181,explicit,?
+Q-005,ENV-S1-R209,커넥터 외부 차단 구조,2,ENV-S1-R181,conditional,X
+Q-005,ENV-S1-R210,착탈 또는 개방 메커니즘,2,ENV-S1-R181,conditional,X
+Q-005,ENV-S1-R211,"기준 외형 치수(길이, 직경)",2,ENV-S1-R182,explicit,O
+Q-005,ENV-S1-R212,돌출부 금지 조건,2,ENV-S1-R182,explicit,O
+Q-005,ENV-S1-R213,사용 가능 용적,2,ENV-S1-R53,explicit,O
+Q-005,ENV-S1-R214,구조 보강 위치,2,ENV-S1-R53,inferred,X
+Q-005,ENV-S1-R215,기준 무게중심 좌표,2,ENV-S1-R183,explicit,O
+Q-005,ENV-S1-R216,허용 오차 범위(±5%),2,ENV-S1-R183,explicit,?
+Q-005,ENV-S1-R217,표준 질량값,2,ENV-S1-R184,explicit,O
+Q-005,ENV-S1-R218,질량 편차 허용범위,2,ENV-S1-R184,explicit,?
+Q-005,ENV-S1-R219,센싱 소자 및 고과부하 범위,2,ENV-S1-R185,explicit,?
+Q-005,ENV-S1-R220,각속도/방향 감지,2,ENV-S1-R186,explicit,?
+Q-005,ENV-S1-R221,고주파 응답 특성,2,ENV-S1-R187,inferred,X
+Q-005,ENV-S1-R222,센서 간 PCB 집적도,2,ENV-S1-R188,inferred,X
+Q-005,ENV-S1-R223,발열 특성 및 방열 경로,2,ENV-S1-R188,inferred,X
+Q-005,ENV-S1-R224,에너지 용량,2,ENV-S1-R189,explicit,X
+Q-005,ENV-S1-R225,출력 전압/전류 특성,2,ENV-S1-R189,explicit,X
+Q-005,ENV-S1-R226,배터리 하우징 소재 및 충격 완화,2,ENV-S1-R190,inferred,X
+Q-005,ENV-S1-R227,충전 포트 연결,2,ENV-S1-R191,conditional,?
+Q-005,ENV-S1-R228,메모리 용량,2,ENV-S1-R192,explicit,X
+Q-005,ENV-S1-R229,샘플링 속도 및 데이터 형식,2,ENV-S1-R192,explicit,X
+Q-005,ENV-S1-R230,메모리 보호 하우징 및 쇼크 감시 패드,2,ENV-S1-R193,inferred,X
+Q-005,ENV-S1-R231,USB/UART 등 전송 프로토콜,2,ENV-S1-R194,conditional,X
+Q-005,ENV-S1-R232,전원 단자(충전),2,ENV-S1-R195,explicit,?
+Q-005,ENV-S1-R233,데이터 단자(전송),2,ENV-S1-R195,explicit,?
+Q-005,ENV-S1-R234,단자 배치 및 간격,2,ENV-S1-R195,explicit,X
+Q-005,ENV-S1-R235,캡/덮개 또는 플러시 마운트 베젤,2,ENV-S1-R196,conditional,X
+Q-005,ENV-S1-R236,방수·방진 밀폐 패드/씰,2,ENV-S1-R196,conditional,X
+Q-005,ENV-S1-R237,엔드캡/노즈 콘 착탈,2,ENV-S1-R197,conditional,X
+Q-005,ENV-S1-R238,플러시 커넥터 덮개 힌지/슬라이드,2,ENV-S1-R197,conditional,X
+Q-005,ENV-S1-R239,착탈 고정 장치(비행 중 이동 방지),2,ENV-S1-R197,conditional,X
+Q-005,ENV-S1-R240,"균형추 소재(텅스텐, 납 등) 및 질량 단위",2,ENV-S1-R198,explicit,X
+Q-005,ENV-S1-R241,질량 위치 가변 위치 목록,2,ENV-S1-R199,explicit,X
+Q-005,ENV-S1-R242,위치 조정 범위 및 고정 장치,2,ENV-S1-R199,explicit,X
+Q-005,ENV-S1-R243,제한된 내부 공간,0,,inferred,O
+Q-005,ENV-S1-R244,발사 및 비행 환경(가진 조건),0,,inferred,?
+Q-005,ENV-S1-R245,케이싱 및 마운팅 구조,0,,inferred,X
+Q-005,ENV-S1-R246,부품 고정 베이스(내부 케이싱),1,ENV-S1-R1,inferred,X
+Q-005,ENV-S1-R247,방진·격리 메커니즘,1,ENV-S1-R1,inferred,X
+Q-005,ENV-S1-R248,열관리 구조,1,ENV-S1-R1,conditional,X
+Q-005,ENV-S1-R249,외부 케이싱(동체),1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R250,무게중심 기준 위치,1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R251,질량 분포(표준값),1,ENV-S1-R2,explicit,O
+Q-005,ENV-S1-R252,3축 가속도계,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R253,3축 각속도 센서(자이로),1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R254,자기장 센서(나침반·IMU),1,ENV-S1-R3,conditional,X
+Q-005,ENV-S1-R255,센서 신호 조절 회로,1,ENV-S1-R3,inferred,X
+Q-005,ENV-S1-R256,배터리 셀(1차 또는 2차 전지),1,ENV-S1-R4,explicit,?
+Q-005,ENV-S1-R257,배터리 보호 회로(BMS),1,ENV-S1-R4,inferred,X
+Q-005,ENV-S1-R258,충전 포트,1,ENV-S1-R4,explicit,?
+Q-005,ENV-S1-R259,플래시 메모리(SD·eMMC·SSD),1,ENV-S1-R5,explicit,X
+Q-005,ENV-S1-R260,메모리 컨트롤러,1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R261,저장 인터페이스(SPI·I2C·UART),1,ENV-S1-R5,inferred,X
+Q-005,ENV-S1-R262,데이터 전송 포트,1,ENV-S1-R6,explicit,?
+Q-005,ENV-S1-R263,충전 포트,1,ENV-S1-R6,conditional,?
+Q-005,ENV-S1-R264,커넥터 보호 메커니즘,1,ENV-S1-R6,conditional,X
+Q-005,ENV-S1-R265,이동식 추가 질량(균형추),1,ENV-S1-R7,explicit,?
+Q-005,ENV-S1-R266,사용 가능한 내부 볼륨,1,ENV-S1-R243,inferred,O
+Q-005,ENV-S1-R267,배치 최적화 제약,1,ENV-S1-R243,inferred,?
+Q-005,ENV-S1-R268,발사 시 가진(가속도·충격),1,ENV-S1-R244,inferred,?
+Q-005,ENV-S1-R269,비행 중 고과부하,1,ENV-S1-R244,inferred,O
+Q-005,ENV-S1-R270,비행 중 진동 대역,1,ENV-S1-R244,inferred,X
+Q-005,ENV-S1-R271,환경 온도 범위,1,ENV-S1-R244,conditional,X
+Q-005,ENV-S1-R272,내부 고정 베이스(마운팅 판),1,ENV-S1-R245,inferred,X
+Q-005,ENV-S1-R273,방진·격리 메커니즘(현가·감쇠),1,ENV-S1-R245,inferred,X
+Q-005,ENV-S1-R274,열전도 경로 및 관리 구조,1,ENV-S1-R245,conditional,X
+Q-005,ENV-S1-R275,베이스 플레이트 질량,2,ENV-S1-R246,inferred,X
+Q-005,ENV-S1-R276,부품 고정 위치,2,ENV-S1-R246,inferred,?
+Q-005,ENV-S1-R277,방진재(탄성체·폼),2,ENV-S1-R247,inferred,X
+Q-005,ENV-S1-R278,고정 나사·클립,2,ENV-S1-R247,inferred,X
+Q-005,ENV-S1-R279,열전도 경로(그리스·충전재),2,ENV-S1-R248,conditional,X
+Q-005,ENV-S1-R280,공기 흐름(내부 대류),2,ENV-S1-R248,conditional,X
+Q-005,ENV-S1-R281,표면 형상(유선형),2,ENV-S1-R249,explicit,O
+Q-005,ENV-S1-R282,외부 치수,2,ENV-S1-R249,explicit,O
+Q-005,ENV-S1-R283,"비행 역학 특성(관성, 감쇠)",2,ENV-S1-R55,explicit,X
+Q-005,ENV-S1-R284,제어 응답 특성,2,ENV-S1-R55,inferred,X
+Q-005,ENV-S1-R285,고진동·고충격 응답,2,ENV-S1-R55,inferred,?
+Q-005,ENV-S1-R286,가속도계 질량,2,ENV-S1-R252,inferred,X
+Q-005,ENV-S1-R287,가속도계 외형(크기·무게),2,ENV-S1-R252,explicit,X
+Q-005,ENV-S1-R288,측정 범위(고과부하 대응),2,ENV-S1-R252,explicit,?
+Q-005,ENV-S1-R289,자이로 질량,2,ENV-S1-R253,inferred,X
+Q-005,ENV-S1-R290,신호 증폭 용량,2,ENV-S1-R255,inferred,X
+Q-005,ENV-S1-R291,배터리 용량(mAh·Wh),2,ENV-S1-R256,explicit,X
+Q-005,ENV-S1-R292,배터리 셀 질량,2,ENV-S1-R256,explicit,X
+Q-005,ENV-S1-R293,배터리 외형(크기),2,ENV-S1-R256,explicit,X
+Q-005,ENV-S1-R294,에너지 밀도(Wh/g),2,ENV-S1-R256,explicit,X
+Q-005,ENV-S1-R295,과전류·과방전 보호,2,ENV-S1-R257,inferred,X
+Q-005,ENV-S1-R296,충전 커넥터 형식,2,ENV-S1-R258,explicit,X
+Q-005,ENV-S1-R297,메모리 용량,2,ENV-S1-R259,explicit,X
+Q-005,ENV-S1-R298,저장 장치 질량,2,ENV-S1-R259,explicit,X
+Q-005,ENV-S1-R299,저장 장치 외형,2,ENV-S1-R259,explicit,X
+Q-005,ENV-S1-R300,커넥터 형식(USB·RS-232·기타),2,ENV-S1-R262,explicit,X
+Q-005,ENV-S1-R301,커넥터 외부 돌출부 길이,2,ENV-S1-R262,explicit,?
+Q-005,ENV-S1-R302,신호 차폐(전자기파 차단),2,ENV-S1-R262,inferred,X
+Q-005,ENV-S1-R303,전력 전달 용량,2,ENV-S1-R263,conditional,X
+Q-005,ENV-S1-R304,커넥터 뚜껑·보호 캡,2,ENV-S1-R264,conditional,X
+Q-005,ENV-S1-R305,추의 질량,2,ENV-S1-R265,explicit,?
+Q-005,ENV-S1-R306,추의 위치 가능성,2,ENV-S1-R265,explicit,?
+Q-005,ENV-S1-R307,조정 정밀도,2,ENV-S1-R199,explicit,?
+Q-005,ENV-S1-R308,고정 안정성(진동 환경),2,ENV-S1-R199,inferred,X
+Q-005,ENV-S1-R309,최대 내부 용적(mm³),2,ENV-S1-R266,inferred,?
+Q-005,ENV-S1-R310,실제 활용 가능 체적,2,ENV-S1-R266,conditional,?
+Q-005,ENV-S1-R311,부품 간 간섭 회피,2,ENV-S1-R267,inferred,X
+Q-005,ENV-S1-R312,무게중심 편차 범위,2,ENV-S1-R267,explicit,O
+Q-005,ENV-S1-R313,최대 가속도(g 단위),2,ENV-S1-R268,inferred,X
+Q-005,ENV-S1-R314,가진 지속 시간,2,ENV-S1-R268,inferred,X
+Q-005,ENV-S1-R315,주파수 범위(Hz),2,ENV-S1-R268,inferred,X
+Q-005,ENV-S1-R316,고과부하 크기,2,ENV-S1-R269,inferred,?
+Q-005,ENV-S1-R317,공진 주파수 위험 범위,2,ENV-S1-R270,inferred,X
+Q-005,ENV-S1-R318,베이스 재질,2,ENV-S1-R272,inferred,X
+Q-005,ENV-S1-R319,베이스 질량,2,ENV-S1-R272,inferred,X
+Q-005,ENV-S1-R320,방진재(탄성체·폼·겔),2,ENV-S1-R273,inferred,X
+Q-005,ENV-S1-R321,고정 나사·클립·스프링,2,ENV-S1-R273,inferred,X
+Q-005,ENV-S1-R322,방진 메커니즘의 공진 주파수,2,ENV-S1-R273,inferred,X
+Q-005,ENV-S1-R323,열전도 그리스·충전재,2,ENV-S1-R274,conditional,X
+Q-005,ENV-S1-R324,외부 케이싱 열전도도,2,ENV-S1-R274,conditional,X
+Q-006,ENV-S1-R1,교반식 회분 반응기의 온도 제어 및 열 전달 시스템,0,,explicit,O
+Q-006,ENV-S1-R2,"교반식 회분 반응기(용량 100mL, 작업 부피 80mL)",0,,explicit,O
+Q-006,ENV-S1-R3,외부 전기 히터,0,,explicit,O
+Q-006,ENV-S1-R4,온도 제어기,0,,explicit,O
+Q-006,ENV-S1-R5,300 rpm 교반 시스템,0,,explicit,O
+Q-006,ENV-S1-R6,온도 측정 센서,0,,explicit,X
+Q-006,ENV-S1-R7,"NIPAM 단량체, MBAA 가교제, APS 개시제, SDS 안정제, 수용매",0,,explicit,O
+Q-006,ENV-S1-R8,반응기를 둘러싼 환경,0,,inferred,X
+Q-006,ENV-S1-R9,열 평형 도달 시간 및 제어기 응답 지연,0,,inferred,X
+Q-006,ENV-S1-R10,반응기 용기(Jacket 타입),1,ENV-S1-R2,inferred,X
+Q-006,ENV-S1-R11,임펠러 및 회전축,1,ENV-S1-R2,inferred,X
+Q-006,ENV-S1-R12,전기 저항 발열소자,1,ENV-S1-R3,inferred,X
+Q-006,ENV-S1-R13,반응기 Jacket과의 열 교환 인터페이스,1,ENV-S1-R3,inferred,X
+Q-006,ENV-S1-R14,온도 센서 입력부,1,ENV-S1-R4,inferred,X
+Q-006,ENV-S1-R15,PID 제어 알고리즘,1,ENV-S1-R4,inferred,X
+Q-006,ENV-S1-R16,히터 출력 제어부,1,ENV-S1-R4,inferred,X
+Q-006,ENV-S1-R17,온도 센서 위치,1,ENV-S1-R6,explicit,X
+Q-006,ENV-S1-R18,센서의 응답 시간,1,ENV-S1-R6,inferred,X
+Q-006,ENV-S1-R19,임펠러의 회전 속도,1,ENV-S1-R5,explicit,?
+Q-006,ENV-S1-R20,임펠러 형태 및 블레이드 설계,1,ENV-S1-R5,inferred,X
+Q-006,ENV-S1-R21,반응 혼합물의 열용량,1,ENV-S1-R7,inferred,X
+Q-006,ENV-S1-R22,반응 혼합물의 열전도도,1,ENV-S1-R7,inferred,X
+Q-006,ENV-S1-R23,반응 열(반응열),1,ENV-S1-R7,explicit,X
+Q-006,ENV-S1-R24,반응 속도 및 발열 속도,1,ENV-S1-R7,explicit,X
+Q-006,ENV-S1-R25,주변 공기 온도,1,ENV-S1-R8,conditional,X
+Q-006,ENV-S1-R26,반응기 외부로의 복사 및 대류 열손실,1,ENV-S1-R8,inferred,X
+Q-006,ENV-S1-R27,외부 입열에서 반응기 중심부까지의 열 확산 시간,1,ENV-S1-R9,inferred,X
+Q-006,ENV-S1-R28,온도 제어기의 응답 지연(센서 감지 → 출력 명령),1,ENV-S1-R9,inferred,X
+Q-006,ENV-S1-R29,용기 벽의 열전도도,2,ENV-S1-R10,inferred,X
+Q-006,ENV-S1-R30,"용기 벽면의 기하학적 형상(곡률, 표면적)",2,ENV-S1-R10,inferred,X
+Q-006,ENV-S1-R31,임펠러 형상 및 위치,2,ENV-S1-R11,inferred,X
+Q-006,ENV-S1-R32,전기 저항의 발열 위치 및 분포,2,ENV-S1-R12,inferred,X
+Q-006,ENV-S1-R33,히터-Jacket 간 접촉 면적 및 열전도 경로,2,ENV-S1-R13,inferred,X
+Q-006,ENV-S1-R34,"PID 계수(Kp, Ki, Kd)의 튜닝 상태",2,ENV-S1-R15,explicit,X
+Q-006,ENV-S1-R35,제어 주기(샘플링 시간),2,ENV-S1-R15,inferred,X
+Q-006,ENV-S1-R36,히터 on/off 또는 전력 조절 응답,2,ENV-S1-R16,inferred,X
+Q-006,ENV-S1-R37,센서 위치의 반응기 내 대표성(중심부 vs 벽면),2,ENV-S1-R17,explicit,X
+Q-006,ENV-S1-R38,센서 열 용량 및 주변과의 열전도,2,ENV-S1-R18,inferred,X
+Q-006,ENV-S1-R39,현재 300 rpm의 혼합 효율성,2,ENV-S1-R19,explicit,?
+Q-006,ENV-S1-R40,혼합 사각지대(dead zone) 존재 여부,2,ENV-S1-R20,conditional,X
+Q-006,ENV-S1-R41,혼합물의 밀도,2,ENV-S1-R21,inferred,X
+Q-006,ENV-S1-R42,혼합물 내 성분 편석(segregation) 가능성,2,ENV-S1-R22,conditional,X
+Q-006,ENV-S1-R43,반응열 크기 및 발생 시점,2,ENV-S1-R23,explicit,X
+Q-006,ENV-S1-R44,온도와 반응 속도의 관계(Arrhenius 관계),2,ENV-S1-R24,inferred,X
+Q-006,ENV-S1-R45,"교반식 회분 반응기(용량 100 mL, 작업 부피 80 mL)",0,,explicit,O
+Q-006,ENV-S1-R46,외부 대기 환경,0,,inferred,X
+Q-006,ENV-S1-R47,열 입력 경로,1,ENV-S1-R1,inferred,?
+Q-006,ENV-S1-R48,혼합 및 열확산 경로,1,ENV-S1-R1,inferred,?
+Q-006,ENV-S1-R49,온도 제어 피드백 루프,1,ENV-S1-R1,inferred,?
+Q-006,ENV-S1-R50,반응기 용기,1,ENV-S1-R45,inferred,O
+Q-006,ENV-S1-R51,반응기 뚜껑,1,ENV-S1-R45,inferred,X
+Q-006,ENV-S1-R52,반응기 내부 공간,1,ENV-S1-R45,inferred,O
+Q-006,ENV-S1-R53,열 발생 소자,1,ENV-S1-R3,inferred,?
+Q-006,ENV-S1-R54,히터 내장 온도 센서,1,ENV-S1-R3,conditional,X
+Q-006,ENV-S1-R55,PID 제어 로직,1,ENV-S1-R4,inferred,X
+Q-006,ENV-S1-R56,신호 처리 및 출력부,1,ENV-S1-R4,inferred,X
+Q-006,ENV-S1-R57,모터,1,ENV-S1-R5,inferred,X
+Q-006,ENV-S1-R58,임펠러/프로펠러,1,ENV-S1-R5,inferred,X
+Q-006,ENV-S1-R59,샤프트,1,ENV-S1-R5,inferred,X
+Q-006,ENV-S1-R60,온도 센서 프로브,1,ENV-S1-R6,inferred,X
+Q-006,ENV-S1-R61,센서 설치 위치,1,ENV-S1-R6,inferred,X
+Q-006,ENV-S1-R62,반응물 혼합물,1,ENV-S1-R7,explicit,O
+Q-006,ENV-S1-R63,중합 반응 발열,1,ENV-S1-R7,inferred,X
+Q-006,ENV-S1-R64,대기 온도 및 대류,1,ENV-S1-R46,conditional,X
+Q-006,ENV-S1-R65,히터에서 반응기 벽면으로의 열 전달,2,ENV-S1-R47,inferred,?
+Q-006,ENV-S1-R66,반응기 내부 대류 패턴,2,ENV-S1-R48,inferred,X
+Q-006,ENV-S1-R67,온도 센서 측정 신호,2,ENV-S1-R49,inferred,X
+Q-006,ENV-S1-R68,히터 제어 신호,2,ENV-S1-R49,inferred,X
+Q-006,ENV-S1-R69,반응기 벽면,2,ENV-S1-R50,inferred,X
+Q-006,ENV-S1-R70,반응기 하부(가열 면),2,ENV-S1-R50,inferred,X
+Q-006,ENV-S1-R71,반응물 액체 부피 (80 mL),2,ENV-S1-R52,explicit,O
+Q-006,ENV-S1-R72,히터 발열 전력,2,ENV-S1-R53,inferred,X
+Q-006,ENV-S1-R73,"PID 게인 (Kp, Ki, Kd)",2,ENV-S1-R55,inferred,X
+Q-006,ENV-S1-R74,샘플링 주기 및 제어 갱신 빈도,2,ENV-S1-R55,inferred,X
+Q-006,ENV-S1-R75,PWM 출력 신호,2,ENV-S1-R56,conditional,X
+Q-006,ENV-S1-R76,모터 회전속도 (300 rpm),2,ENV-S1-R57,explicit,?
+Q-006,ENV-S1-R77,임펠러 형상 및 치수,2,ENV-S1-R58,inferred,X
+Q-006,ENV-S1-R78,임펠러 위치 (축 방향),2,ENV-S1-R58,inferred,X
+Q-006,ENV-S1-R79,센서 응답 시간,2,ENV-S1-R60,inferred,X
+Q-006,ENV-S1-R80,NIPAM 단량체,2,ENV-S1-R62,explicit,O
+Q-006,ENV-S1-R81,MBAA 가교제,2,ENV-S1-R62,explicit,O
+Q-006,ENV-S1-R82,APS 개시제,2,ENV-S1-R62,explicit,O
+Q-006,ENV-S1-R83,SDS 안정제,2,ENV-S1-R62,explicit,O
+Q-006,ENV-S1-R84,수용매 (증류수),2,ENV-S1-R62,explicit,?
+Q-007,ENV-S1-R1,5축 머시닝센터의 범용 고정구 및 박벽 부품 고정 시스템,0,,explicit,O
+Q-007,ENV-S1-R2,"기존 범용 고정구(바이스, 조/jaw)",0,,explicit,O
+Q-007,ENV-S1-R3,5축 머시닝센터,0,,explicit,O
+Q-007,ENV-S1-R4,5052 알루미늄 합금 불규칙 형상 박벽 부품,0,,explicit,O
+Q-007,ENV-S1-R5,부품별 좌표 설정 및 공구 정렬 시스템,0,,explicit,O
+Q-007,ENV-S1-R6,고정 조(stationary jaw),1,ENV-S1-R2,explicit,?
+Q-007,ENV-S1-R7,가동 조(moving jaw),1,ENV-S1-R2,explicit,?
+Q-007,ENV-S1-R8,"클램핑 메커니즘(나선, 편심 등)",1,ENV-S1-R2,explicit,?
+Q-007,ENV-S1-R9,조의 접촉 표면,1,ENV-S1-R2,explicit,X
+Q-007,ENV-S1-R10,조 교체 소요 시간,1,ENV-S1-R2,explicit,O
+Q-007,ENV-S1-R11,스핀들(회전축),1,ENV-S1-R3,inferred,X
+Q-007,ENV-S1-R12,절삭 공구,1,ENV-S1-R3,explicit,O
+Q-007,ENV-S1-R13,선형축(XYZ),1,ENV-S1-R3,inferred,X
+Q-007,ENV-S1-R14,"회전축(A, B축 또는 테이블)",1,ENV-S1-R3,inferred,X
+Q-007,ENV-S1-R15,벽 두께,1,ENV-S1-R4,explicit,O
+Q-007,ENV-S1-R16,불규칙한 외형,1,ENV-S1-R4,explicit,O
+Q-007,ENV-S1-R17,재료 특성(5052 Al 합금),1,ENV-S1-R4,explicit,?
+Q-007,ENV-S1-R18,절삭 중 현재 형상(변형된),1,ENV-S1-R4,explicit,O
+Q-007,ENV-S1-R19,부품 측정·정렬 센서/게이지,1,ENV-S1-R5,explicit,X
+Q-007,ENV-S1-R20,좌표 오프셋 설정 로직,1,ENV-S1-R5,inferred,X
+Q-007,ENV-S1-R21,공구 경로 프로그래밍/조정,1,ENV-S1-R5,inferred,X
+Q-007,ENV-S1-R22,절삭력의 방향 및 크기(부품에 작용),1,ENV-S1-R1,inferred,X
+Q-007,ENV-S1-R23,고정 조와 부품 간 상대 운동(간극 발생 가능성),1,ENV-S1-R1,inferred,X
+Q-007,ENV-S1-R24,"부품 고정 단계(조 교체, 위치설정 포함)",1,ENV-S1-R1,explicit,?
+Q-007,ENV-S1-R25,클램핑력 크기,2,ENV-S1-R8,inferred,X
+Q-007,ENV-S1-R26,접촉면적(단위 조당),2,ENV-S1-R9,inferred,X
+Q-007,ENV-S1-R27,접촉 응력 분포,2,ENV-S1-R9,inferred,?
+Q-007,ENV-S1-R28,절삭날,2,ENV-S1-R12,inferred,X
+Q-007,ENV-S1-R29,"절삭력(주분력, 이송분력, 배분력)",2,ENV-S1-R12,inferred,X
+Q-007,ENV-S1-R30,강성(박벽 형상의 고유 강성),2,ENV-S1-R17,inferred,O
+Q-007,ENV-S1-R31,열전도성(5052 Al),2,ENV-S1-R17,inferred,X
+Q-007,ENV-S1-R32,절삭 중 탄성 변형량,2,ENV-S1-R18,explicit,?
+Q-007,ENV-S1-R33,클램핑으로 인한 국소 변형 가능성,2,ENV-S1-R18,inferred,?
+Q-007,ENV-S1-R34,측정 작업 시간(25분/10개 소요),2,ENV-S1-R19,explicit,?
+Q-007,ENV-S1-R35,오프셋 계산 복잡도,2,ENV-S1-R20,inferred,X
+Q-007,ENV-S1-R36,"외부 환경(공장 가용시간, 비용 제약)",0,,inferred,X
+Q-007,ENV-S1-R37,바이스(Vice),1,ENV-S1-R2,explicit,O
+Q-007,ENV-S1-R38,조(Jaw),1,ENV-S1-R2,explicit,O
+Q-007,ENV-S1-R39,부품의 불규칙한 형상,1,ENV-S1-R4,explicit,O
+Q-007,ENV-S1-R40,박벽 구조(낮은 강성),1,ENV-S1-R4,explicit,O
+Q-007,ENV-S1-R41,5축 머시닝센터의 테이블 및 고정구 장착면,1,ENV-S1-R3,inferred,X
+Q-007,ENV-S1-R42,절삭 중 떨림 및 가공 정밀도,1,ENV-S1-R3,inferred,?
+Q-007,ENV-S1-R43,부품 로케이션 측정(좌표 설정),1,ENV-S1-R5,explicit,O
+Q-007,ENV-S1-R44,공구 정렬 센서 및 공구 길이 보정,1,ENV-S1-R5,explicit,X
+Q-007,ENV-S1-R45,고정구 교체 프로세스,1,ENV-S1-R1,inferred,O
+Q-007,ENV-S1-R46,고정 jaw 및 가동 jaw의 나선 체결 메커니즘,2,ENV-S1-R37,inferred,X
+Q-007,ENV-S1-R47,조 표면의 거칠기 및 형상,2,ENV-S1-R38,inferred,X
+Q-007,ENV-S1-R48,조와 부품 사이의 접촉면적,2,ENV-S1-R38,inferred,X
+Q-007,ENV-S1-R49,고정구 간 호환성(다양한 형상 비호환),2,,conditional,?
+Q-007,ENV-S1-R50,"부품의 변형(클램핑 중, 절삭 중)",2,,conditional,O
+Q-007,ENV-S1-R51,부품의 고정점 위치 가변성,2,,conditional,X
+Q-007,ENV-S1-R52,반복 셋업에 소요되는 시간(25분/부품),2,,conditional,O
+Q-007,ENV-S1-R53,자동화 수준(현재 수동/반자동),2,,conditional,X
+Q-007,ENV-S1-R54,고정구 분리/장착 시간,2,ENV-S1-R45,inferred,O
+Q-007,ENV-S1-R55,각 단계별 가공형상 차이,2,ENV-S1-R45,explicit,X
+Q-007,ENV-S1-R56,나선 메커니즘의 클램핑 응력,2,ENV-S1-R37,inferred,?
+Q-007,ENV-S1-R57,머신의 반복정밀도 및 위치결정 정확도,2,,conditional,X
+Q-007,ENV-S1-R58,5052 알루미늄의 낮은 가공경화 특성,2,,conditional,X
+Q-007,ENV-S1-R59,기존 고정구의 단순성 및 저가성,2,,conditional,?
+Q-008,ENV-S1-R1,노심 계측기 검출기 권취 및 차폐 시스템,0,,explicit,O
+Q-008,ENV-S1-R2,회전 드럼,0,,explicit,O
+Q-008,ENV-S1-R3,모의 검출기,0,,explicit,O
+Q-008,ENV-S1-R4,차폐 용기,0,,explicit,O
+Q-008,ENV-S1-R5,정비 통로,0,,explicit,O
+Q-008,ENV-S1-R6,시제품 권취 장비,0,,explicit,O
+Q-008,ENV-S1-R7,드럼과 검출기 사이 마찰력,0,,inferred,X
+Q-008,ENV-S1-R8,검출기 텐션,0,,inferred,X
+Q-008,ENV-S1-R9,검출기 탄성 복원력,0,,inferred,?
+Q-008,ENV-S1-R10,압축 상태,0,,inferred,?
+Q-008,ENV-S1-R11,고방사선 환경,0,,explicit,O
+Q-008,ENV-S1-R12,"공간 제약 (170mm, 협소한 정비 통로)",0,,explicit,O
+Q-008,ENV-S1-R13,드럼 축,1,ENV-S1-R2,inferred,X
+Q-008,ENV-S1-R14,드럼 표면,1,ENV-S1-R2,inferred,X
+Q-008,ENV-S1-R15,회전 메커니즘,1,ENV-S1-R2,inferred,?
+Q-008,ENV-S1-R16,회전 속도 제어,1,ENV-S1-R2,inferred,X
+Q-008,ENV-S1-R17,튜브 본체,1,ENV-S1-R3,inferred,O
+Q-008,ENV-S1-R18,튜브의 탄성 계수,1,ENV-S1-R3,explicit,X
+Q-008,ENV-S1-R19,튜브의 길이,1,ENV-S1-R3,explicit,O
+Q-008,ENV-S1-R20,튜브의 외경,1,ENV-S1-R3,explicit,?
+Q-008,ENV-S1-R21,튜브의 벽두께,1,ENV-S1-R3,explicit,O
+Q-008,ENV-S1-R22,용기 본체,1,ENV-S1-R4,inferred,O
+Q-008,ENV-S1-R23,용기 입구,1,ENV-S1-R4,inferred,X
+Q-008,ENV-S1-R24,용기 뚜껑,1,ENV-S1-R4,inferred,X
+Q-008,ENV-S1-R25,정비 통로 너비,1,ENV-S1-R5,inferred,?
+Q-008,ENV-S1-R26,정비 통로 높이,1,ENV-S1-R5,inferred,X
+Q-008,ENV-S1-R27,드럼 회전부,1,ENV-S1-R6,inferred,?
+Q-008,ENV-S1-R28,검출기 공급 메커니즘,1,ENV-S1-R6,inferred,X
+Q-008,ENV-S1-R29,감김 가이드,1,ENV-S1-R6,inferred,X
+Q-008,ENV-S1-R30,텐션 제어부,1,ENV-S1-R6,inferred,X
+Q-008,ENV-S1-R31,형상 제어부,1,ENV-S1-R6,conditional,?
+Q-008,ENV-S1-R32,드럼 표면 거칠기,2,ENV-S1-R14,inferred,X
+Q-008,ENV-S1-R33,드럼과 검출기 사이 마찰계수,2,ENV-S1-R14,inferred,X
+Q-008,ENV-S1-R34,튜브의 탄성 복원력,2,ENV-S1-R17,inferred,?
+Q-008,ENV-S1-R35,튜브의 굽힘 강성,2,ENV-S1-R17,inferred,X
+Q-008,ENV-S1-R36,모터,2,ENV-S1-R27,inferred,X
+Q-008,ENV-S1-R37,감속기/기어,2,ENV-S1-R27,inferred,X
+Q-008,ENV-S1-R38,가이드 위치 제어,2,ENV-S1-R29,inferred,X
+Q-008,ENV-S1-R39,텐션 센서,2,ENV-S1-R30,inferred,X
+Q-008,ENV-S1-R40,텐션 제어 로직,2,ENV-S1-R30,inferred,X
+Q-008,ENV-S1-R41,압축 고정 메커니즘,2,ENV-S1-R31,conditional,X
+Q-008,ENV-S1-R42,외경 제한 가이드/몰드,2,ENV-S1-R31,conditional,X
+Q-008,ENV-S1-R43,꼬리 끝 고정장치,2,ENV-S1-R31,conditional,X
+Q-009,ENV-S1-R1,트랙터 견인식 땅콩 수확기의 탈토 장치,0,,explicit,O
+Q-009,ENV-S1-R2,기존 트랙터 견인식 2줄(4고랑)식 수확기,0,,explicit,O
+Q-009,ENV-S1-R3,작업폭 1600 mm,0,,explicit,O
+Q-009,ENV-S1-R4,땅콩 뿌리판 지름 77.6–137.4 mm,0,,explicit,O
+Q-009,ENV-S1-R5,"중국 연해 염류알칼리 점질토(염분 약 3‰, 경도 0.72 MPa, 함수율 11.28–14.73%, 밀도 2270 kg/m³)",0,,explicit,O
+Q-009,ENV-S1-R6,중력장,0,,inferred,X
+Q-009,ENV-S1-R7,"주변 환경(공기, 추가 수분)",0,,inferred,X
+Q-009,ENV-S1-R8,진동 에너지(기계적 입력),0,,inferred,O
+Q-009,ENV-S1-R9,충격 에너지,0,,inferred,O
+Q-009,ENV-S1-R10,회전 에너지,0,,inferred,X
+Q-009,ENV-S1-R11,시간 자원,0,,inferred,X
+Q-009,ENV-S1-R12,물 또는 세정액(필요시),0,,conditional,X
+Q-009,ENV-S1-R13,진동/충격 발생 메커니즘,1,ENV-S1-R1,inferred,?
+Q-009,ENV-S1-R14,선별체/격자 구조,1,ENV-S1-R1,inferred,X
+Q-009,ENV-S1-R15,회전부/로터,1,ENV-S1-R1,inferred,X
+Q-009,ENV-S1-R16,배출/슈트 구조,1,ENV-S1-R1,inferred,X
+Q-009,ENV-S1-R17,굴착부/고르프(Gorget),1,ENV-S1-R2,inferred,X
+Q-009,ENV-S1-R18,운송 컨베이어/선별 체인,1,ENV-S1-R2,inferred,X
+Q-009,ENV-S1-R19,분급/송풍부,1,ENV-S1-R2,inferred,X
+Q-009,ENV-S1-R20,점토 광물 조성,1,ENV-S1-R5,inferred,X
+Q-009,ENV-S1-R21,염분 성분(약 3‰),1,ENV-S1-R5,inferred,O
+Q-009,ENV-S1-R22,함수율 11.28–14.73%,1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R23,"물리적 성질(경도 0.72 MPa, 밀도 2270 kg/m³)",1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R24,중력가속도 9.8 m/s²,1,ENV-S1-R6,inferred,X
+Q-009,ENV-S1-R25,대기 상대습도(%) 및 온도(°C),1,ENV-S1-R7,conditional,X
+Q-009,ENV-S1-R26,공기의 밀도 및 점도,1,ENV-S1-R7,inferred,X
+Q-009,ENV-S1-R27,진동 주파수(Hz) 및 진폭(mm),1,ENV-S1-R8,inferred,X
+Q-009,ENV-S1-R28,단위 시간당 충격 횟수(impacts/s),1,ENV-S1-R8,inferred,X
+Q-009,ENV-S1-R29,충격 속도(m/s) 및 충격 가속도(g),1,ENV-S1-R9,inferred,X
+Q-009,ENV-S1-R30,회전속도(rpm) 및 토크(N·m),1,ENV-S1-R10,inferred,X
+Q-009,ENV-S1-R31,체류 시간(ms),1,ENV-S1-R11,inferred,X
+Q-009,ENV-S1-R32,작업 사이클(s/row),1,ENV-S1-R11,inferred,X
+Q-009,ENV-S1-R33,재질의 탄성과 충격 흡수 특성,1,ENV-S1-R1,conditional,X
+Q-009,ENV-S1-R34,세정액의 표면장력 및 pH,1,ENV-S1-R12,conditional,X
+Q-009,ENV-S1-R35,유리 염분(Free Salt) 농도(g/kg),1,ENV-S1-R5,conditional,?
+Q-009,ENV-S1-R36,"흙의 접착 메커니즘(반데르발스력, 정전기적 인력)",1,ENV-S1-R5,inferred,?
+Q-009,ENV-S1-R37,편심축 및 회전속도(r/min),2,ENV-S1-R13,inferred,X
+Q-009,ENV-S1-R38,충격 에너지(J) 및 진동 주파수(Hz),2,ENV-S1-R13,inferred,?
+Q-009,ENV-S1-R39,메시 크기(mm) 및 개구율(%),2,ENV-S1-R14,inferred,X
+Q-009,ENV-S1-R40,선별체 경사각도(°),2,ENV-S1-R14,inferred,X
+Q-009,ENV-S1-R41,로터 날의 형태 및 회전각속도(rad/s),2,ENV-S1-R15,inferred,X
+Q-009,ENV-S1-R42,회전부 주변 흙 덩어리 체류 시간(ms),2,ENV-S1-R15,inferred,X
+Q-009,ENV-S1-R43,배출 각도(°) 및 배출 속도 제어 메커니즘,2,ENV-S1-R16,inferred,X
+Q-009,ENV-S1-R44,고르프 날의 형태 및 선별 판 각도(°),2,ENV-S1-R17,inferred,X
+Q-009,ENV-S1-R45,굴착 속도(mm/s) 및 굴착 깊이(mm),2,ENV-S1-R17,inferred,X
+Q-009,ENV-S1-R46,컨베이어 속도(m/min) 및 경사각(°),2,ENV-S1-R18,inferred,X
+Q-009,ENV-S1-R47,체 표면 거칠기(μm),2,ENV-S1-R18,inferred,X
+Q-009,ENV-S1-R48,송풍량(m³/min) 및 풍속(m/s),2,ENV-S1-R19,inferred,X
+Q-009,ENV-S1-R49,"몬모릴로나이트, 카올린 함량(%) 및 비표면적(m²/g)",2,ENV-S1-R20,conditional,X
+Q-009,ENV-S1-R50,"NaCl, Na₂SO₄, Na₂CO₃ 등 이온 종류 및 농도(mol/L)",2,ENV-S1-R21,conditional,X
+Q-009,ENV-S1-R51,모세관 수 및 흡착수 두께(nm),2,ENV-S1-R22,inferred,X
+Q-009,ENV-S1-R52,소성지수(PI) 및 액성한계(LL),2,ENV-S1-R22,inferred,X
+Q-009,ENV-S1-R53,경도/일축압축강도 0.72 MPa,2,ENV-S1-R23,explicit,O
+Q-009,ENV-S1-R54,밀도 2270 kg/m³ 및 공극률,2,ENV-S1-R23,explicit,?
+Q-009,ENV-S1-R55,선별체 표면의 테프론/세라믹 코팅 또는 자기 특성,2,ENV-S1-R14,conditional,X
+Q-009,ENV-S1-R56,로터 날의 덮개 또는 차폐 구조,2,ENV-S1-R15,conditional,X
+Q-009,ENV-S1-R57,선별 판(Separating Sieve Plate)의 각도 및 개구율,2,ENV-S1-R17,inferred,X
+Q-009,ENV-S1-R58,컨베이어 벨트/체인의 표면 질감 및 마찰계수,2,ENV-S1-R18,inferred,X
+Q-009,ENV-S1-R59,배출 슈트의 완충재 또는 충격 흡수 패드,2,ENV-S1-R16,conditional,X
+Q-009,ENV-S1-R60,진동부(진동 에너지 전달 메커니즘),1,ENV-S1-R1,inferred,?
+Q-009,ENV-S1-R61,충격·타악부(impact threshing),1,ENV-S1-R1,conditional,?
+Q-009,ENV-S1-R62,고압액체·기체 분사부(fluid/air injection),1,ENV-S1-R1,conditional,X
+Q-009,ENV-S1-R63,회전·문질부(friction/rubbing mechanism),1,ENV-S1-R1,conditional,X
+Q-009,ENV-S1-R64,선별·배출부(grading/discharge section),1,ENV-S1-R1,inferred,X
+Q-009,ENV-S1-R65,굴착부(digging unit),1,ENV-S1-R2,explicit,X
+Q-009,ENV-S1-R66,송출·운반 벨트(conveyor belt),1,ENV-S1-R2,inferred,X
+Q-009,ENV-S1-R67,엔진·동력원(engine/power source),1,ENV-S1-R2,explicit,X
+Q-009,ENV-S1-R68,유압계통(hydraulic system),1,ENV-S1-R2,conditional,X
+Q-009,ENV-S1-R69,"흙 입자(clay + silt 혼합, 점토 미네랄 함유율 높음)",1,ENV-S1-R5,explicit,?
+Q-009,ENV-S1-R70,"토양 수분(함수율 11.28–14.73%, 점성상 상태)",1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R71,"염분(salt, 약 3‰)",1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R72,"토양 경도(0.72 MPa, 매우 단단함)",1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R73,토양 밀도(2270 kg/m³),1,ENV-S1-R5,explicit,O
+Q-009,ENV-S1-R74,진동판·체(oscillating screen),2,ENV-S1-R60,inferred,X
+Q-009,ENV-S1-R75,"진동 주파수·진폭(15–30 Hz, 25–50 mm)",2,ENV-S1-R60,inferred,X
+Q-009,ENV-S1-R76,망치·해머 헤드(hammer bars),2,ENV-S1-R61,conditional,X
+Q-009,ENV-S1-R77,"충격 에너지(10–20 J/hit, 5–10 hits/sec)",2,ENV-S1-R61,conditional,?
+Q-009,ENV-S1-R78,고압 분사 노즐(nozzle),2,ENV-S1-R62,conditional,X
+Q-009,ENV-S1-R79,"분사 유체(고압수 3–5 MPa, 고압공기 0.6–1.0 MPa)",2,ENV-S1-R62,conditional,X
+Q-009,ENV-S1-R80,"회전 브러시/거친 표면 드럼(rotating brush drum, bristle diameter 2–4 mm)",2,ENV-S1-R63,conditional,X
+Q-009,ENV-S1-R81,회전 속도(300–600 rpm),2,ENV-S1-R63,conditional,X
+Q-009,ENV-S1-R82,"화면/스크린(screen mesh, aperture 2–5 mm)",2,ENV-S1-R64,inferred,X
+Q-009,ENV-S1-R83,배출 경로,2,ENV-S1-R64,inferred,X
+Q-009,ENV-S1-R84,굴착 톱니·셰어(digging blade/clevis),2,ENV-S1-R65,inferred,X
+Q-009,ENV-S1-R85,굴착 깊이·각도(최소 뿌리 완전 채취 조건),2,ENV-S1-R65,explicit,X
+Q-009,ENV-S1-R86,벨트 각도·속도(shaking conveyor 가능성),2,ENV-S1-R66,conditional,X
+Q-009,ENV-S1-R87,회전 속도·토크 가용성,2,ENV-S1-R67,explicit,X
+Q-009,ENV-S1-R88,"펌프·압력 조절 밸브(pump, pressure regulator)",2,ENV-S1-R68,conditional,X
+Q-009,ENV-S1-R89,"점토 미네랄 표면(실리케이트, 반데르발스 힘)",2,ENV-S1-R69,inferred,X
+Q-009,ENV-S1-R90,모세관 응축수(capillary water meniscus),2,ENV-S1-R70,inferred,X
+Q-010,ENV-S1-R1,UR10 협동로봇 기반 스톤페이퍼 원통형 보호통 성형 자동화 셀(디스태킹→접착제 도포→원통 성형),0,,explicit,O
+Q-010,ENV-S1-R2,UR10 협동로봇,0,,explicit,O
+Q-010,ENV-S1-R3,"스톤페이퍼 시트 2장(가로×세로 미명시, 추정 300×400mm)",0,,explicit,?
+Q-010,ENV-S1-R4,"현재 셀 구조(디스태킹, 접착제 도포, 성형 부분)",0,,explicit,O
+Q-010,ENV-S1-R5,공기압 시스템,0,,explicit,O
+Q-010,ENV-S1-R6,진공 시스템,0,,explicit,O
+Q-010,ENV-S1-R7,접착제 공급 시스템,0,,explicit,O
+Q-010,ENV-S1-R8,로봇 암(arm)과 관절,1,ENV-S1-R2,inferred,O
+Q-010,ENV-S1-R9,엔드이펙터 마운트 인터페이스,1,ENV-S1-R2,inferred,O
+Q-010,ENV-S1-R10,로봇 제어 시스템,1,ENV-S1-R2,inferred,X
+Q-010,ENV-S1-R11,시트 1(첫 번째 시트),1,ENV-S1-R3,explicit,O
+Q-010,ENV-S1-R12,시트 2(두 번째 시트),1,ENV-S1-R3,explicit,O
+Q-010,ENV-S1-R13,스톤페이퍼의 물리적 특성,1,ENV-S1-R3,inferred,X
+Q-010,ENV-S1-R14,디스태킹(시트 분리) 부분,1,ENV-S1-R4,explicit,O
+Q-010,ENV-S1-R15,접착제 도포 부분,1,ENV-S1-R4,explicit,O
+Q-010,ENV-S1-R16,원통 성형 부분,1,ENV-S1-R4,explicit,O
+Q-010,ENV-S1-R17,압축기 또는 외부 압력원,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R18,배관·호스,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R19,감압 밸브,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R20,방향 제어 밸브,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R21,압력 계기·센서,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R22,필터·레귤레이터,1,ENV-S1-R5,inferred,X
+Q-010,ENV-S1-R23,진공 펌프,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R24,배관·호스,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R25,진공 체크 밸브,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R26,진공 배기 밸브,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R27,진공 게이지·센서,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R28,필터,1,ENV-S1-R6,inferred,X
+Q-010,ENV-S1-R29,접착제 용기·저장소,1,ENV-S1-R7,inferred,X
+Q-010,ENV-S1-R30,공급 펌프,1,ENV-S1-R7,inferred,X
+Q-010,ENV-S1-R31,배관·호스(길고 가는 경로),1,ENV-S1-R7,inferred,X
+Q-010,ENV-S1-R32,도포 노즐·디스펜서,1,ENV-S1-R7,inferred,X
+Q-010,ENV-S1-R33,흐름량 제어,1,ENV-S1-R7,inferred,X
+Q-010,ENV-S1-R34,도포량 센서,1,ENV-S1-R7,conditional,X
+Q-010,ENV-S1-R35,외부 환경·조건,1,ENV-S1-R1,inferred,X
+Q-010,ENV-S1-R36,각 관절의 모터·감속기·인코더,2,ENV-S1-R8,inferred,X
+Q-010,ENV-S1-R37,관절 토크 센서,2,ENV-S1-R8,conditional,X
+Q-010,ENV-S1-R38,마운트 플랜지·나사 구멍,2,ENV-S1-R9,inferred,X
+Q-010,ENV-S1-R39,PolyScope UI 프로그램,2,ENV-S1-R10,inferred,X
+Q-010,ENV-S1-R40,외부 신호 입출력(I/O) 포트,2,ENV-S1-R10,inferred,X
+Q-010,ENV-S1-R41,속도·위치 제어기,2,ENV-S1-R10,inferred,X
+Q-010,ENV-S1-R42,시트 표면(흡착 대상),2,ENV-S1-R11,explicit,?
+Q-010,ENV-S1-R43,"시트 가장자리(길이 방향, 접착 대상)",2,ENV-S1-R11,explicit,O
+Q-010,ENV-S1-R44,시트 표면(흡착 대상),2,ENV-S1-R12,explicit,?
+Q-010,ENV-S1-R45,"시트 가장자리(길이 방향, 접착 대상)",2,ENV-S1-R12,explicit,O
+Q-010,ENV-S1-R46,시트 평면성(말림 경향),2,ENV-S1-R13,conditional,X
+Q-010,ENV-S1-R47,시트 강도(포섭력 견딤성),2,ENV-S1-R13,conditional,X
+Q-010,ENV-S1-R48,"흡입 헤드(흡착 패드, 흡입구)",2,ENV-S1-R14,inferred,X
+Q-010,ENV-S1-R49,진공 신호 전달(배관),2,ENV-S1-R14,inferred,X
+Q-010,ENV-S1-R50,시트 감지 센서(근접 센서 등),2,ENV-S1-R14,conditional,X
+Q-010,ENV-S1-R51,"도포 헤드(노즐, 분사 형태)",2,ENV-S1-R15,inferred,X
+Q-010,ENV-S1-R52,도포 경로(노즐이 움직이는 궤적),2,ENV-S1-R15,inferred,X
+Q-010,ENV-S1-R53,도포량 모니터(간접 측정 또는 센서),2,ENV-S1-R15,conditional,X
+Q-010,ENV-S1-R54,그립 메커니즘(흡착 또는 클램프),2,ENV-S1-R16,inferred,?
+Q-010,ENV-S1-R55,"성형 도구(원통 가이드, 금형)",2,ENV-S1-R16,inferred,X
+Q-010,ENV-S1-R56,압력 인가 메커니즘,2,ENV-S1-R16,inferred,?
+Q-010,ENV-S1-R57,성형 압력 센서,2,ENV-S1-R16,conditional,X
+Q-010,ENV-S1-R58,"압력 손실(마찰, 누출)",2,ENV-S1-R18,inferred,?
+Q-010,ENV-S1-R59,아날로그 압력 센서(0-10V),2,ENV-S1-R21,conditional,X
+Q-010,ENV-S1-R60,압력 스위치(ON/OFF),2,ENV-S1-R21,conditional,X
+Q-010,ENV-S1-R61,진공 펌프 용량(토출율),2,ENV-S1-R23,inferred,X
+Q-010,ENV-S1-R62,"누출(O-링, 연결부)",2,ENV-S1-R24,conditional,X
+Q-010,ENV-S1-R63,아날로그 진공 센서,2,ENV-S1-R27,conditional,X
+Q-010,ENV-S1-R64,진공도 스위치,2,ENV-S1-R27,conditional,X
+Q-010,ENV-S1-R65,펌프 토출 압력,2,ENV-S1-R30,inferred,X
+Q-010,ENV-S1-R66,배관 내 접착제 경화,2,ENV-S1-R31,conditional,X
+Q-010,ENV-S1-R67,배관 내 공기 버블,2,ENV-S1-R31,conditional,X
+Q-010,ENV-S1-R68,솔레노이드 밸브(ON/OFF),2,ENV-S1-R33,conditional,X
+Q-010,ENV-S1-R69,메터링 오리피스(제한 구멍),2,ENV-S1-R33,conditional,X
+Q-010,ENV-S1-R70,습도·온도(스톤페이퍼 변형 영향),2,ENV-S1-R35,conditional,X
+Q-010,ENV-S1-R71,진동(로봇 설치 환경),2,ENV-S1-R35,conditional,X
+Q-010,ENV-S1-R72,요구 사이클 타임(처리량),2,ENV-S1-R35,explicit,?
+Q-011,ENV-S1-R1,조립식 금속 침대 프레임의 조립·구조·포장·운송 시스템,0,,explicit,O
+Q-011,ENV-S1-R2,"기존 조립식 금속 침대 프레임(헤드보드, 침대 프레임)",0,,explicit,O
+Q-011,ENV-S1-R3,볼트 16개 수동 조립 체결식 메커니즘 및 육각 렌치,0,,explicit,O
+Q-011,ENV-S1-R4,"구조 해석 데이터(최대 응력 127MPa, 안전계수 1.85)",0,,explicit,O
+Q-011,ENV-S1-R5,FNAE 80-214A 가구 구조 시험 기준(수평 하중 ±334N),0,,explicit,O
+Q-011,ENV-S1-R6,헤드보드,1,ENV-S1-R2,explicit,O
+Q-011,ENV-S1-R7,침대 프레임/베드 프레임,1,ENV-S1-R2,explicit,O
+Q-011,ENV-S1-R8,포장 형태 및 부피,1,ENV-S1-R2,explicit,O
+Q-011,ENV-S1-R9,볼트 및 너트,1,ENV-S1-R3,explicit,?
+Q-011,ENV-S1-R10,조인트 연결 면,1,ENV-S1-R3,inferred,X
+Q-011,ENV-S1-R11,육각 렌치 등 수공구,1,ENV-S1-R3,explicit,O
+Q-011,ENV-S1-R12,조립 프로세스(단계별 조임),1,ENV-S1-R3,explicit,O
+Q-011,ENV-S1-R13,최대 응력,1,ENV-S1-R4,explicit,O
+Q-011,ENV-S1-R14,안전계수,1,ENV-S1-R4,explicit,O
+Q-011,ENV-S1-R15,허용 응력 범위,1,ENV-S1-R4,inferred,X
+Q-011,ENV-S1-R16,수평 하중 조건,1,ENV-S1-R5,explicit,O
+Q-011,ENV-S1-R17,하중 적용 위치,1,ENV-S1-R5,inferred,X
+Q-011,ENV-S1-R18,합격·불합격 기준,1,ENV-S1-R5,conditional,?
+Q-011,ENV-S1-R19,조립 시스템,1,ENV-S1-R1,explicit,O
+Q-011,ENV-S1-R20,구조 강도·강성 시스템,1,ENV-S1-R1,explicit,O
+Q-011,ENV-S1-R21,포장·운송 시스템,1,ENV-S1-R1,explicit,O
+Q-011,ENV-S1-R22,헤드보드 금속 프레임 부재,2,ENV-S1-R6,inferred,?
+Q-011,ENV-S1-R23,헤드보드 조인트/연결부,2,ENV-S1-R6,inferred,X
+Q-011,ENV-S1-R24,헤드보드 질량,2,ENV-S1-R6,explicit,O
+Q-011,ENV-S1-R25,사이드 프레임,2,ENV-S1-R7,explicit,O
+Q-011,ENV-S1-R26,침대 프레임 금속 부재,2,ENV-S1-R7,inferred,O
+Q-011,ENV-S1-R27,침대 프레임 조인트/연결부,2,ENV-S1-R7,inferred,?
+Q-011,ENV-S1-R28,침대 프레임 질량,2,ENV-S1-R7,explicit,O
+Q-011,ENV-S1-R29,헤드보드 포장 부피,2,ENV-S1-R8,explicit,O
+Q-011,ENV-S1-R30,침대 프레임 포장 부피,2,ENV-S1-R8,explicit,O
+Q-011,ENV-S1-R31,볼트 직경 및 나선,2,ENV-S1-R9,inferred,X
+Q-011,ENV-S1-R32,체결 깊이 및 토크,2,ENV-S1-R9,inferred,X
+Q-011,ENV-S1-R33,조인트 간극,2,ENV-S1-R10,inferred,X
+Q-011,ENV-S1-R34,조인트 면 마찰 계수,2,ENV-S1-R10,conditional,X
+Q-011,ENV-S1-R35,육각 렌치 크기,2,ENV-S1-R11,inferred,X
+Q-011,ENV-S1-R36,토크 전달 메커니즘,2,ENV-S1-R11,inferred,X
+Q-011,ENV-S1-R37,각 단계별 조임 소요 시간,2,ENV-S1-R12,explicit,?
+Q-011,ENV-S1-R38,사용자 힘 요구량,2,ENV-S1-R12,explicit,O
+Q-011,ENV-S1-R39,응력 집중부 위치,2,ENV-S1-R13,conditional,X
+Q-011,ENV-S1-R40,현재 설계의 여유도,2,ENV-S1-R14,inferred,?
+Q-011,ENV-S1-R41,조립 도구,2,ENV-S1-R19,explicit,O
+Q-011,ENV-S1-R42,조립 시간 단위(초),2,ENV-S1-R19,explicit,O
+Q-011,ENV-S1-R43,프레임 단면 형상,2,ENV-S1-R20,inferred,X
+Q-011,ENV-S1-R44,조인트 체결 방식,2,ENV-S1-R20,explicit,O
+Q-011,ENV-S1-R45,포장 형상 최적화,2,ENV-S1-R21,conditional,?
+Q-011,ENV-S1-R46,운송 취급성,2,ENV-S1-R21,explicit,O
+Q-011,ENV-S1-R47,헤드보드(36kg),1,ENV-S1-R2,explicit,O
+Q-011,ENV-S1-R48,침대 프레임(61kg),1,ENV-S1-R2,explicit,O
+Q-011,ENV-S1-R49,금속 재료,1,ENV-S1-R2,inferred,O
+Q-011,ENV-S1-R50,용접/체결 부위,1,ENV-S1-R2,inferred,?
+Q-011,ENV-S1-R51,16개 볼트 체결,1,ENV-S1-R3,explicit,O
+Q-011,ENV-S1-R52,육각 렌치 작업,1,ENV-S1-R3,explicit,O
+Q-011,ENV-S1-R53,조립 단계수,1,ENV-S1-R3,explicit,O
+Q-011,ENV-S1-R54,최대 응력 127MPa,1,ENV-S1-R4,explicit,O
+Q-011,ENV-S1-R55,안전계수 1.85,1,ENV-S1-R4,explicit,O
+Q-011,ENV-S1-R56,응력 분포 패턴,1,ENV-S1-R4,inferred,X
+Q-011,ENV-S1-R57,수평 하중 ±334N,1,ENV-S1-R5,explicit,O
+Q-011,ENV-S1-R58,강도 및 안정성 요구사항,1,ENV-S1-R5,explicit,O
+Q-011,ENV-S1-R59,조립 프로세스,1,ENV-S1-R1,inferred,O
+Q-011,ENV-S1-R60,포장 설계,1,ENV-S1-R1,inferred,O
+Q-011,ENV-S1-R61,운송 로직,1,ENV-S1-R1,inferred,?
+Q-011,ENV-S1-R62,구조 설계 및 응력 분석,1,ENV-S1-R1,inferred,O
+Q-011,ENV-S1-R63,금속 튜브(원형/각형),2,ENV-S1-R47,inferred,X
+Q-011,ENV-S1-R64,체결 홀 및 볼트 너트,2,ENV-S1-R47,inferred,?
+Q-011,ENV-S1-R65,사이드 프레임 튜브,2,ENV-S1-R48,inferred,?
+Q-011,ENV-S1-R66,주 프레임(길이방향 튜브),2,ENV-S1-R48,inferred,X
+Q-011,ENV-S1-R67,단면 형상 및 두께,2,ENV-S1-R48,inferred,X
+Q-011,ENV-S1-R68,강철의 밀도와 항복강도,2,ENV-S1-R49,explicit,X
+Q-011,ENV-S1-R69,알루미늄 합금 옵션,2,ENV-S1-R49,inferred,X
+Q-011,ENV-S1-R70,고강도강 옵션,2,ENV-S1-R49,inferred,X
+Q-011,ENV-S1-R71,개별 볼트 토크 및 체결력,2,ENV-S1-R51,inferred,X
+Q-011,ENV-S1-R72,"체결식 대체 옵션(클립, 스냅, 슬라이드)",2,ENV-S1-R51,conditional,X
+Q-011,ENV-S1-R73,렌치 크기 및 작업 각도,2,ENV-S1-R52,inferred,X
+Q-011,ENV-S1-R74,응력 집중 부위,2,ENV-S1-R54,inferred,X
+Q-011,ENV-S1-R75,여유 안전계수(1.85 vs 필요값),2,ENV-S1-R55,inferred,?
+Q-011,ENV-S1-R76,조립 시간(630초),2,ENV-S1-R59,explicit,O
+Q-011,ENV-S1-R77,사용자 작업력,2,ENV-S1-R59,explicit,O
+Q-011,ENV-S1-R78,포장 부피(0.3081+0.4664m³),2,ENV-S1-R60,explicit,O
+Q-011,ENV-S1-R79,포장 기하학,2,ENV-S1-R60,inferred,X
+Q-011,ENV-S1-R80,제품 무게(97kg),2,ENV-S1-R61,explicit,?
+Q-011,ENV-S1-R81,응력 분포 편차,2,ENV-S1-R62,inferred,X
+Q-012,ENV-S1-R1,생형사를 이용한 사형 주조(상·하형 주조),0,,explicit,O
+Q-012,ENV-S1-R2,생형사(greensand),0,,explicit,O
+Q-012,ENV-S1-R3,수작업 다지기 도구,0,,explicit,?
+Q-012,ENV-S1-R4,상·하형(cope/drag),0,,explicit,O
+Q-012,ENV-S1-R5,현재 주조 설비,0,,explicit,?
+Q-012,ENV-S1-R6,주형 표면 처리제 (부재),0,,conditional,X
+Q-012,ENV-S1-R7,외부 환경,0,,inferred,X
+Q-012,ENV-S1-R8,규사 입자,1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R9,점토 성분 (벤토나이트 등),1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R10,주형사 내 수분,1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R11,주형 표면층 (최상층 1~2mm),1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R12,분할면 (상형과 하형 접합면),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R13,상형 (cope),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R14,하형 (drag),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R15,다지기 작업 방식,1,ENV-S1-R3,explicit,O
+Q-012,ENV-S1-R16,용융 금속 주입 시스템,1,ENV-S1-R5,inferred,X
+Q-012,ENV-S1-R17,주형 초기 상태,1,ENV-S1-R5,inferred,X
+Q-012,ENV-S1-R18,표면 보호막 (고회토·탈크 현탁액),1,ENV-S1-R6,conditional,X
+Q-012,ENV-S1-R19,주변 습도 및 온도,1,ENV-S1-R7,inferred,X
+Q-012,ENV-S1-R20,입자 크기 분포,2,ENV-S1-R8,inferred,X
+Q-012,ENV-S1-R21,입자 표면 (각도·볼록함),2,ENV-S1-R8,inferred,X
+Q-012,ENV-S1-R22,점토 함량,2,ENV-S1-R9,inferred,X
+Q-012,ENV-S1-R23,가열 시 발생하는 수증기,2,ENV-S1-R10,inferred,X
+Q-012,ENV-S1-R24,표면 미세공극 및 가스,2,ENV-S1-R11,inferred,X
+Q-012,ENV-S1-R25,표면 미세입자,2,ENV-S1-R11,inferred,X
+Q-012,ENV-S1-R26,분할선 정렬도,2,ENV-S1-R12,explicit,X
+Q-012,ENV-S1-R27,분할면 사이 간극,2,ENV-S1-R12,inferred,X
+Q-012,ENV-S1-R28,상형 표면,2,ENV-S1-R13,explicit,?
+Q-012,ENV-S1-R29,하형 표면,2,ENV-S1-R14,explicit,?
+Q-012,ENV-S1-R30,다짐 압력 및 반복 횟수,2,ENV-S1-R15,explicit,X
+Q-012,ENV-S1-R31,다지기 도구 표면 거칠기,2,ENV-S1-R15,inferred,X
+Q-012,ENV-S1-R32,주입 온도,2,ENV-S1-R16,inferred,X
+Q-012,ENV-S1-R33,주입 속도,2,ENV-S1-R16,inferred,X
+Q-012,ENV-S1-R34,주입 직전 주형 온도,2,ENV-S1-R17,inferred,X
+Q-012,ENV-S1-R35,주형 조립 후 경과 시간,2,ENV-S1-R17,conditional,X
+Q-012,ENV-S1-R36,보호막 두께 및 투과성,2,ENV-S1-R18,conditional,X
+Q-012,ENV-S1-R37,계절별 대기 습도,2,ENV-S1-R19,conditional,X
+Q-012,ENV-S1-R38,주형 표면 품질 준비(주형 제조 후 주입 전),0,,conditional,X
+Q-012,ENV-S1-R39,용융 금속(molten metal),0,,explicit,?
+Q-012,ENV-S1-R40,주형 표면(mold surface),0,,explicit,?
+Q-012,ENV-S1-R41,모래 입자(sand grain),1,ENV-S1-R2,inferred,?
+Q-012,ENV-S1-R42,벤토나이트(bentonite) 점결제,1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R43,수분(moisture),1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R44,주형 압밀도(compaction),1,ENV-S1-R2,inferred,X
+Q-012,ENV-S1-R45,다짐봉(rammer),1,ENV-S1-R3,inferred,X
+Q-012,ENV-S1-R46,다짐 프로세스(ramming sequence),1,ENV-S1-R3,inferred,?
+Q-012,ENV-S1-R47,상형(cope),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R48,하형(drag),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R49,상·하형 분할선(parting line),1,ENV-S1-R4,explicit,O
+Q-012,ENV-S1-R50,용해·주입 시스템,1,ENV-S1-R5,inferred,X
+Q-012,ENV-S1-R51,냉각 환경,1,ENV-S1-R5,inferred,X
+Q-012,ENV-S1-R52,주형 표면층의 가스/습기,1,ENV-S1-R38,conditional,X
+Q-012,ENV-S1-R53,금속 온도,1,ENV-S1-R39,inferred,X
+Q-012,ENV-S1-R54,금속 유동성,1,ENV-S1-R39,inferred,X
+Q-012,ENV-S1-R55,표면 거칠기,1,ENV-S1-R40,explicit,?
+Q-012,ENV-S1-R56,표면층 응집력,1,ENV-S1-R40,inferred,X
+Q-012,ENV-S1-R57,표면층 가스 배출 채널,1,ENV-S1-R40,inferred,X
+Q-012,ENV-S1-R58,입도 분포(particle size distribution),2,ENV-S1-R41,inferred,X
+Q-012,ENV-S1-R59,입자 표면 형상,2,ENV-S1-R41,inferred,X
+Q-012,ENV-S1-R60,결합력(green strength),2,ENV-S1-R42,inferred,X
+Q-012,ENV-S1-R61,함수율(water content %),2,ENV-S1-R43,inferred,X
+Q-012,ENV-S1-R62,주형 내 습기 분포,2,ENV-S1-R43,inferred,X
+Q-012,ENV-S1-R63,압축률/겹침(green strength),2,ENV-S1-R44,inferred,X
+Q-012,ENV-S1-R64,기공률(porosity),2,ENV-S1-R44,inferred,X
+Q-012,ENV-S1-R65,다짐 무게(weight of blow),2,ENV-S1-R45,inferred,X
+Q-012,ENV-S1-R66,작용면 형태와 넓이,2,ENV-S1-R45,inferred,X
+Q-012,ENV-S1-R67,다짐 횟수 및 패턴,2,ENV-S1-R46,inferred,X
+Q-012,ENV-S1-R68,층별 다짐 강도,2,ENV-S1-R46,inferred,X
+Q-012,ENV-S1-R69,상형 표면층(cope surface),2,ENV-S1-R47,inferred,X
+Q-012,ENV-S1-R70,하형 표면층(drag surface),2,ENV-S1-R48,inferred,X
+Q-012,ENV-S1-R71,상·하형 간 갭(gap),2,ENV-S1-R49,inferred,X
+Q-012,ENV-S1-R72,클램핑력(clamping force),2,ENV-S1-R49,inferred,X
+Q-012,ENV-S1-R73,용탕 온도(pouring temperature),2,ENV-S1-R50,inferred,X
+Q-012,ENV-S1-R74,주입 속도(pouring rate),2,ENV-S1-R50,inferred,X
+Q-012,ENV-S1-R75,냉각 시간(solidification time),2,ENV-S1-R51,inferred,X
+Q-012,ENV-S1-R76,표면 습기 함유량,2,ENV-S1-R52,conditional,X
+Q-012,ENV-S1-R77,표면층 가스 압력,2,ENV-S1-R52,conditional,X
+Q-013,ENV-S1-R1,스마트 자전거 잠금장치의 센서·통신·전원 통합 시스템,0,,explicit,?
+Q-013,ENV-S1-R2,시장 조사 데이터(55명 설문),0,,explicit,O
+Q-013,ENV-S1-R3,고객 지불 의향 가격 기준(RM200/RM399 임계값),0,,explicit,O
+Q-013,ENV-S1-R4,도난 방지·GPS 추적이라는 사용자 요구도 분석,0,,explicit,O
+Q-013,ENV-S1-R5,말레이시아 시장·통신·공급망 환경,0,,inferred,?
+Q-013,ENV-S1-R6,저전력 센싱 소프트웨어 알고리즘,0,,conditional,X
+Q-013,ENV-S1-R7,셀룰러 기반 위치 측위 기술(A-GPS/삼각측량),0,,conditional,X
+Q-013,ENV-S1-R8,신호 처리·칼만 필터 알고리즘,0,,conditional,X
+Q-013,ENV-S1-R9,기계식 잠금 메커니즘,1,ENV-S1-R1,inferred,O
+Q-013,ENV-S1-R10,센서 모듈,1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R11,통신 모듈,1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R12,제어 시스템(MCU/프로세서),1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R13,전원 시스템,1,ENV-S1-R1,inferred,?
+Q-013,ENV-S1-R14,하우징/외형,1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R15,GSM/LTE 네트워크 커버리지,1,ENV-S1-R5,inferred,X
+Q-013,ENV-S1-R16,부품 공급업체 및 조달 경로,1,ENV-S1-R5,inferred,X
+Q-013,ENV-S1-R17,사용자 사용 환경 및 패턴,1,ENV-S1-R5,inferred,X
+Q-013,ENV-S1-R18,GPS 모듈(고정확도 10m 미만),2,ENV-S1-R10,explicit,O
+Q-013,ENV-S1-R19,탐퍼 센서(가속도계/자이로스코프),2,ENV-S1-R10,explicit,X
+Q-013,ENV-S1-R20,위치 감지 보조 센서,2,ENV-S1-R10,conditional,X
+Q-013,ENV-S1-R21,GSM/LTE 모듈(셀룰러 통신),2,ENV-S1-R11,explicit,X
+Q-013,ENV-S1-R22,BLE/Wi-Fi 모듈,2,ENV-S1-R11,conditional,X
+Q-013,ENV-S1-R23,안테나 및 필터,2,ENV-S1-R11,inferred,X
+Q-013,ENV-S1-R24,MCU/ARM 저전력 프로세서,2,ENV-S1-R12,inferred,X
+Q-013,ENV-S1-R25,메모리(ROM/RAM),2,ENV-S1-R12,inferred,X
+Q-013,ENV-S1-R26,배터리(Li-Po/Li-Ion),2,ENV-S1-R13,explicit,?
+Q-013,ENV-S1-R27,충전 회로,2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R28,전원 관리 IC(PMIC),2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R29,에너지 하베스팅(선택사항),2,ENV-S1-R13,conditional,X
+Q-013,ENV-S1-R30,외형 케이스(플라스틱/알루미늄),2,ENV-S1-R14,inferred,X
+Q-013,ENV-S1-R31,방진·방수 커버,2,ENV-S1-R14,inferred,X
+Q-013,ENV-S1-R32,외부 환경(햇빛·진동·온도),0,,inferred,X
+Q-013,ENV-S1-R33,사용자 충전·유지 행동,0,,explicit,X
+Q-013,ENV-S1-R34,클라우드/서버 측 로직,0,,conditional,X
+Q-013,ENV-S1-R35,배터리 모듈,1,ENV-S1-R1,explicit,O
+Q-013,ENV-S1-R36,GPS 모듈(GNSS 칩+안테나),1,ENV-S1-R1,explicit,?
+Q-013,ENV-S1-R37,무선통신 모듈(NB-IoT/4G/WiFi),1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R38,탬퍼 센서부(가속도계),1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R39,마이크로컨트롤러(MCU),1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R40,잠금 액추에이터(소형 모터·솔레노이드),1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R41,외부 인클로저(금속·플라스틱),1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R42,태양광 에너지,1,ENV-S1-R32,conditional,X
+Q-013,ENV-S1-R43,진동 에너지(자전거 주행),1,ENV-S1-R32,conditional,X
+Q-013,ENV-S1-R44,충전 주기(며칠),1,ENV-S1-R33,explicit,X
+Q-013,ENV-S1-R45,충전 편의성 인식,1,ENV-S1-R33,inferred,X
+Q-013,ENV-S1-R46,위치 데이터 처리 주기,1,ENV-S1-R34,conditional,X
+Q-013,ENV-S1-R47,도난 경보 판정 알고리즘,1,ENV-S1-R34,conditional,X
+Q-013,ENV-S1-R48,배터리 셀(LiPo 3.7V),2,ENV-S1-R35,explicit,X
+Q-013,ENV-S1-R49,배터리관리시스템(BMS),2,ENV-S1-R35,explicit,X
+Q-013,ENV-S1-R50,배터리 용량(mAh),2,ENV-S1-R35,inferred,X
+Q-013,ENV-S1-R51,배터리 무게(g),2,ENV-S1-R35,inferred,X
+Q-013,ENV-S1-R52,GNSS 칩 활성화 시간,2,ENV-S1-R36,inferred,X
+Q-013,ENV-S1-R53,GPS 신호 획득 주기,2,ENV-S1-R36,inferred,X
+Q-013,ENV-S1-R54,무선통신 송수신 주기(듀티사이클),2,ENV-S1-R37,inferred,X
+Q-013,ENV-S1-R55,신호 송신 전력,2,ENV-S1-R37,inferred,X
+Q-013,ENV-S1-R56,MCU 클럭 주파수,2,ENV-S1-R39,inferred,X
+Q-013,ENV-S1-R57,MCU 절전 모드(Sleep/Wake),2,ENV-S1-R39,inferred,X
+Q-013,ENV-S1-R58,액추에이터 활성화 시간,2,ENV-S1-R40,inferred,X
+Q-013,ENV-S1-R59,센서 샘플링 빈도,2,ENV-S1-R38,inferred,X
+Q-013,ENV-S1-R60,인클로저 재료 밀도,2,ENV-S1-R41,inferred,X
+Q-013,ENV-S1-R61,잠금 메커니즘,1,ENV-S1-R1,explicit,O
+Q-013,ENV-S1-R62,센서·감지 시스템,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R63,무선 통신 시스템,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R64,제어 및 처리 시스템,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R65,외장 및 기계 구조,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R66,경보 및 피드백,1,ENV-S1-R1,explicit,?
+Q-013,ENV-S1-R67,소프트웨어 및 알고리즘,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R68,도난 방지와 GPS 추적의 선호도,1,ENV-S1-R2,explicit,O
+Q-013,ENV-S1-R69,RM200 이하 선호율(43.6%),1,ENV-S1-R3,explicit,?
+Q-013,ENV-S1-R70,RM399 이하 선호율(78.2%),1,ENV-S1-R3,explicit,O
+Q-013,ENV-S1-R71,도난 방지 기능의 기대 수준,1,ENV-S1-R4,explicit,O
+Q-013,ENV-S1-R72,GPS 추적의 기대 정확도 및 반응성,1,ENV-S1-R4,explicit,?
+Q-013,ENV-S1-R73,금속 샤클(U자 또는 체인형),2,ENV-S1-R61,explicit,X
+Q-013,ENV-S1-R74,자물쇠 본체 및 고정 메커니즘,2,ENV-S1-R61,explicit,O
+Q-013,ENV-S1-R75,원격 해제용 액추에이터(솔레노이드/모터),2,ENV-S1-R61,inferred,X
+Q-013,ENV-S1-R76,배터리(LiPo/Li-ion 셀),2,ENV-S1-R13,explicit,?
+Q-013,ENV-S1-R77,전력 관리 IC 및 충전 회로,2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R78,USB/무선 충전 포트,2,ENV-S1-R13,conditional,X
+Q-013,ENV-S1-R79,GPS 모듈(또는 GNSS),2,ENV-S1-R62,explicit,O
+Q-013,ENV-S1-R80,3축 가속도계(MEMS),2,ENV-S1-R62,explicit,X
+Q-013,ENV-S1-R81,자이로스코프/진동 감지기,2,ENV-S1-R62,conditional,X
+Q-013,ENV-S1-R82,GSM/2G 모듈 또는 NB-IoT 모듈,2,ENV-S1-R63,conditional,X
+Q-013,ENV-S1-R83,WiFi 또는 Bluetooth LE 모듈,2,ENV-S1-R63,conditional,X
+Q-013,ENV-S1-R84,안테나,2,ENV-S1-R63,inferred,X
+Q-013,ENV-S1-R85,MCU(마이크로컨트롤러),2,ENV-S1-R64,explicit,X
+Q-013,ENV-S1-R86,메모리(Flash/RAM),2,ENV-S1-R64,inferred,X
+Q-013,ENV-S1-R87,플라스틱 하우징(PP/ABS),2,ENV-S1-R65,explicit,X
+Q-013,ENV-S1-R88,고무 패드 및 완충재,2,ENV-S1-R65,conditional,X
+Q-013,ENV-S1-R89,나사·핀·연결 부품,2,ENV-S1-R65,explicit,X
+Q-013,ENV-S1-R90,부저 또는 스피커,2,ENV-S1-R66,explicit,X
+Q-013,ENV-S1-R91,LED 표시등,2,ENV-S1-R66,conditional,X
+Q-013,ENV-S1-R92,저전력 모드 제어 로직,2,ENV-S1-R67,explicit,X
+Q-013,ENV-S1-R93,GPS 콜드/웜 스타트 최적화,2,ENV-S1-R67,explicit,X
+Q-013,ENV-S1-R94,센서 융합(가속도·자이로·GPS),2,ENV-S1-R67,conditional,X
+Q-013,ENV-S1-R95,센서 서브시스템,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R96,GPS 위치측정 모듈,1,ENV-S1-R1,explicit,O
+Q-013,ENV-S1-R97,마이크로컨트롤러 & 메모리,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R98,잠금 액추에이터,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R99,외부 케이싱 & 연결부,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R100,"가격대별 고객 세분화(43.6% RM200↓, 78.2% RM399↓)",1,ENV-S1-R2,explicit,?
+Q-013,ENV-S1-R101,"기능별 우선순위(도난방지 1순위, GPS 추적 2순위)",1,ENV-S1-R2,explicit,?
+Q-013,ENV-S1-R102,부품 원가 RM215 미만 제약,1,ENV-S1-R3,explicit,O
+Q-013,ENV-S1-R103,소매가 RM399 이하 목표,1,ENV-S1-R3,explicit,?
+Q-013,ENV-S1-R104,도난 감지 2초 응답 요구,1,ENV-S1-R4,explicit,?
+Q-013,ENV-S1-R105,GPS 10m 정확도 요구,1,ENV-S1-R4,explicit,O
+Q-013,ENV-S1-R106,배터리 30일 이상 사양,1,ENV-S1-R4,explicit,?
+Q-013,ENV-S1-R107,총중량 500g 미만 제약,1,ENV-S1-R4,explicit,O
+Q-013,ENV-S1-R108,운영 주기(자전거 사용 패턴),1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R109,3축 MEMS 가속도계,2,ENV-S1-R95,inferred,X
+Q-013,ENV-S1-R110,저전력 대기 센서(motion detector),2,ENV-S1-R95,conditional,X
+Q-013,ENV-S1-R111,센서 활성화 로직(이벤트 기반),2,ENV-S1-R95,inferred,X
+Q-013,ENV-S1-R112,2G/4G LTE 모뎀 칩,2,ENV-S1-R11,conditional,X
+Q-013,ENV-S1-R113,LoRa 또는 NB-IoT 옵션,2,ENV-S1-R11,conditional,X
+Q-013,ENV-S1-R114,이동통신사 SIM,2,ENV-S1-R11,conditional,X
+Q-013,ENV-S1-R115,안테나(통신용),2,ENV-S1-R11,inferred,X
+Q-013,ENV-S1-R116,"GPS 칩셋(u-blox, Quectel 등)",2,ENV-S1-R96,inferred,?
+Q-013,ENV-S1-R117,GPS 안테나,2,ENV-S1-R96,inferred,X
+Q-013,ENV-S1-R118,A-GPS(보조 GPS) 또는 WiFi 삼각측량,2,ENV-S1-R96,conditional,X
+Q-013,ENV-S1-R119,저정밀 셀 기반 위치측정(Cell-ID),2,ENV-S1-R96,conditional,X
+Q-013,ENV-S1-R120,1차 배터리(알카라인 또는 리튬),2,ENV-S1-R13,conditional,X
+Q-013,ENV-S1-R121,2차 배터리(리튬-이온/리튬-폴리머),2,ENV-S1-R13,conditional,X
+Q-013,ENV-S1-R122,배터리 관리 IC(BMS),2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R123,DCDC 컨버터 & 전압조절기,2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R124,태양광 미니 패널(1-2W),2,ENV-S1-R13,conditional,X
+Q-013,ENV-S1-R125,저전력 모드 제어부,2,ENV-S1-R13,inferred,X
+Q-013,ENV-S1-R126,저전력 MCU(ARM Cortex-M0/M4),2,ENV-S1-R97,inferred,X
+Q-013,ENV-S1-R127,FLASH 메모리(작은 용량 128-256KB),2,ENV-S1-R97,inferred,X
+Q-013,ENV-S1-R128,Real-Time Clock(RTC),2,ENV-S1-R97,inferred,X
+Q-013,ENV-S1-R129,솔레노이드 액추에이터,2,ENV-S1-R98,explicit,X
+Q-013,ENV-S1-R130,기계식 스프링 & 로크,2,ENV-S1-R98,inferred,X
+Q-013,ENV-S1-R131,알루미늄 또는 ABS 플라스틱 케이싱,2,ENV-S1-R99,explicit,X
+Q-013,ENV-S1-R132,말레이시아 모바일 통신 인프라,0,,inferred,X
+Q-013,ENV-S1-R133,GPS 위치 추적 모듈,1,ENV-S1-R1,explicit,O
+Q-013,ENV-S1-R134,이동통신 모듈(셀룰러/근거리),1,ENV-S1-R1,conditional,X
+Q-013,ENV-S1-R135,배터리 & 전원 관리 시스템,1,ENV-S1-R1,explicit,?
+Q-013,ENV-S1-R136,도난 감지 센서 시스템,1,ENV-S1-R1,explicit,?
+Q-013,ENV-S1-R137,기계식 잠금 액추에이터,1,ENV-S1-R1,explicit,X
+Q-013,ENV-S1-R138,외함 & 통합 안테나 설계,1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R139,LTE-M/NB-IoT 망 확충 현황,1,ENV-S1-R132,conditional,X
+Q-013,ENV-S1-R140,GPS/GNSS 신호 환경(실내 약화),1,ENV-S1-R132,inferred,X
+Q-013,ENV-S1-R141,도난 회수 서비스 인프라 부재,1,ENV-S1-R132,conditional,?
+Q-013,ENV-S1-R142,시스템 에너지 버짓 & 거래 관계,1,ENV-S1-R1,inferred,X
+Q-013,ENV-S1-R143,부품 원가 누적 & 시장 가격 간극,1,ENV-S1-R1,explicit,?
+Q-013,ENV-S1-R144,RF 수신칩(u-blox NEO-M8/SiRF),2,ENV-S1-R133,inferred,X
+Q-013,ENV-S1-R145,GPS 안테나,2,ENV-S1-R133,inferred,X
+Q-013,ENV-S1-R146,콜드스타트 메모리(SRAM/Flash),2,ENV-S1-R133,inferred,X
+Q-013,ENV-S1-R147,GPS 신호의 약화 환경,2,ENV-S1-R133,inferred,X
+Q-013,ENV-S1-R148,LTE-M 모듈(Quectel BG96),2,ENV-S1-R134,conditional,X
+Q-013,ENV-S1-R149,NB-IoT 모듈(SIM800H/SIM7020),2,ENV-S1-R134,conditional,X
+Q-013,ENV-S1-R150,BLE 근거리 모듈(nRF52840),2,ENV-S1-R134,conditional,X
+Q-013,ENV-S1-R151,Li-ion/LiPo 배터리 셀,2,ENV-S1-R135,explicit,X
+Q-013,ENV-S1-R152,배터리 관리 IC(BMS),2,ENV-S1-R135,inferred,X
+Q-013,ENV-S1-R153,LDO 레귤레이터 & DC-DC 컨버터,2,ENV-S1-R135,inferred,X
+Q-013,ENV-S1-R154,GPS/통신 모듈의 순간전류 수요,2,ENV-S1-R135,inferred,X
+Q-013,ENV-S1-R155,3축 가속도계(ADXL345/LSM6DS3),2,ENV-S1-R136,inferred,X
+Q-013,ENV-S1-R156,자이로스코프(복합 IMU),2,ENV-S1-R136,conditional,X
+Q-013,ENV-S1-R157,충격 임계값 처리 로직(MCU 펌웨어),2,ENV-S1-R136,inferred,X
+Q-013,ENV-S1-R158,ARM Cortex-M 저전력 MCU(STM32L152/nRF52810),2,ENV-S1-R97,inferred,X
+Q-013,ENV-S1-R159,플래시 메모리(활성화 코드/로그),2,ENV-S1-R97,inferred,X
+Q-013,ENV-S1-R160,전자기 솔레노이드 또는 소형 모터,2,ENV-S1-R137,inferred,X
+Q-013,ENV-S1-R161,기계식 맞물림 기구(톱니/레버),2,ENV-S1-R137,inferred,X
+Q-013,ENV-S1-R162,피드백 센서(위치/토크),2,ENV-S1-R137,conditional,X
+Q-013,ENV-S1-R163,알루미늄/플라스틱 하우징,2,ENV-S1-R138,inferred,X
+Q-013,ENV-S1-R164,GPS/LTE 안테나 통합 배치,2,ENV-S1-R138,inferred,X
+Q-013,ENV-S1-R165,EMI 차폐(페러이트/메시),2,ENV-S1-R138,conditional,X
+Q-014,ENV-S1-R1,DRAM 증착 공정 배기 시스템 중 파우더 트랩,0,,explicit,O
+Q-014,ENV-S1-R2,파우더 트랩 설비,0,,explicit,O
+Q-014,ENV-S1-R3,플라즈마 처리 장치,0,,explicit,O
+Q-014,ENV-S1-R4,필터 및 필터 하우징,0,,explicit,O
+Q-014,ENV-S1-R5,클린 포트,0,,explicit,O
+Q-014,ENV-S1-R6,진공청소기,0,,explicit,O
+Q-014,ENV-S1-R7,배기 덕트 및 배관,0,,explicit,X
+Q-014,ENV-S1-R8,필터 표면-파우더 입자 부착 메커니즘,0,,inferred,?
+Q-014,ENV-S1-R9,진공청소 메커니즘,0,,explicit,O
+Q-014,ENV-S1-R10,진동 에너지,0,,conditional,X
+Q-014,ENV-S1-R11,역류 가스/압축 공기,0,,conditional,X
+Q-014,ENV-S1-R12,정전기 중화 시스템,0,,conditional,X
+Q-014,ENV-S1-R13,습도 제어 환경,0,,conditional,X
+Q-014,ENV-S1-R14,작업자,0,,inferred,O
+Q-014,ENV-S1-R15,작업 환경,0,,inferred,O
+Q-014,ENV-S1-R16,집진·밀폐 시스템,0,,conditional,X
+Q-014,ENV-S1-R17,필터,1,ENV-S1-R2,inferred,O
+Q-014,ENV-S1-R18,필터 하우징,1,ENV-S1-R2,inferred,O
+Q-014,ENV-S1-R19,파우더 콜렉터/저장소,1,ENV-S1-R2,inferred,?
+Q-014,ENV-S1-R20,반응 챔버,1,ENV-S1-R3,inferred,X
+Q-014,ENV-S1-R21,플라즈마 생성부,1,ENV-S1-R3,inferred,X
+Q-014,ENV-S1-R22,배출구,1,ENV-S1-R3,inferred,X
+Q-014,ENV-S1-R23,정전기적 부착력,1,ENV-S1-R8,inferred,X
+Q-014,ENV-S1-R24,화학적 부착 (흡착),1,ENV-S1-R8,inferred,X
+Q-014,ENV-S1-R25,습도에 의한 응축 필름,1,ENV-S1-R8,conditional,X
+Q-014,ENV-S1-R26,음압 (흡입력),1,ENV-S1-R9,inferred,?
+Q-014,ENV-S1-R27,흡입 노즐,1,ENV-S1-R9,inferred,X
+Q-014,ENV-S1-R28,클린 포트 연결 배관,1,ENV-S1-R9,inferred,X
+Q-014,ENV-S1-R29,기계적 진동,1,ENV-S1-R10,conditional,X
+Q-014,ENV-S1-R30,초음파 진동,1,ENV-S1-R10,conditional,X
+Q-014,ENV-S1-R31,압축 공기 공급,1,ENV-S1-R11,conditional,X
+Q-014,ENV-S1-R32,가스 역류 압력,1,ENV-S1-R11,conditional,X
+Q-014,ENV-S1-R33,이온화기 (정전기 제거),1,ENV-S1-R12,conditional,X
+Q-014,ENV-S1-R34,접지 도체/메시,1,ENV-S1-R12,conditional,X
+Q-014,ENV-S1-R35,제습 장치,1,ENV-S1-R13,conditional,X
+Q-014,ENV-S1-R36,습도 모니터링,1,ENV-S1-R13,conditional,X
+Q-014,ENV-S1-R37,개인 보호 장비 (방독면),1,ENV-S1-R14,explicit,O
+Q-014,ENV-S1-R38,작업 시간,1,ENV-S1-R14,explicit,O
+Q-014,ENV-S1-R39,좁은 작업 공간 (클린 포트 주변),1,ENV-S1-R15,inferred,O
+Q-014,ENV-S1-R40,주변 습도·환기,1,ENV-S1-R15,conditional,X
+Q-014,ENV-S1-R41,악취 발생 (유해 물질 증발),1,ENV-S1-R15,inferred,?
+Q-014,ENV-S1-R42,로컬 집진 후드 (클린 포트 주변),1,ENV-S1-R16,conditional,X
+Q-014,ENV-S1-R43,밀폐 카트리지 (클린 포트 개구),1,ENV-S1-R16,conditional,X
+Q-014,ENV-S1-R44,필터 표면 (미세공 구조),2,ENV-S1-R17,inferred,X
+Q-014,ENV-S1-R45,정전기 축적 경향,2,ENV-S1-R17,inferred,X
+Q-014,ENV-S1-R46,하우징 내부 표면,2,ENV-S1-R18,inferred,X
+Q-014,ENV-S1-R47,필터-하우징 접촉면,2,ENV-S1-R18,inferred,X
+Q-014,ENV-S1-R48,미세 파우더 입자,2,ENV-S1-R22,inferred,O
+Q-014,ENV-S1-R49,입자 크기 분포,2,,conditional,X
+Q-014,ENV-S1-R50,입자의 정전하 (대전),2,,conditional,X
+Q-014,ENV-S1-R51,입자의 화학 성분,2,,conditional,X
+Q-014,ENV-S1-R52,습기 흡착 특성,2,,conditional,X
+Q-014,ENV-S1-R53,파우더 트랩 하우징,1,ENV-S1-R1,inferred,?
+Q-014,ENV-S1-R54,필터 조립체,1,ENV-S1-R1,inferred,O
+Q-014,ENV-S1-R55,클린 포트 메커니즘,1,ENV-S1-R1,inferred,O
+Q-014,ENV-S1-R56,입구 포트,1,ENV-S1-R1,inferred,X
+Q-014,ENV-S1-R57,배기 포트,1,ENV-S1-R1,inferred,X
+Q-014,ENV-S1-R58,포집 대상 파우더(플라즈마 부산물),1,ENV-S1-R2,explicit,O
+Q-014,ENV-S1-R59,트랩에 포집된 파우더,1,ENV-S1-R2,explicit,O
+Q-014,ENV-S1-R60,위험한 공정 부산물,1,ENV-S1-R3,explicit,O
+Q-014,ENV-S1-R61,필터,1,ENV-S1-R4,inferred,O
+Q-014,ENV-S1-R62,필터 하우징,1,ENV-S1-R4,inferred,O
+Q-014,ENV-S1-R63,포트 개방 메커니즘,1,ENV-S1-R5,inferred,?
+Q-014,ENV-S1-R64,포트 덕트 연결부,1,ENV-S1-R5,inferred,X
+Q-014,ENV-S1-R65,흡입 호스,1,ENV-S1-R6,inferred,X
+Q-014,ENV-S1-R66,모터,1,ENV-S1-R6,inferred,X
+Q-014,ENV-S1-R67,덕트 본체,1,ENV-S1-R7,inferred,X
+Q-014,ENV-S1-R68,배기 시스템 연결부,1,ENV-S1-R7,inferred,X
+Q-014,ENV-S1-R69,하우징 내부 공간,2,ENV-S1-R53,inferred,X
+Q-014,ENV-S1-R70,필터 본체,2,ENV-S1-R54,inferred,O
+Q-014,ENV-S1-R71,필터 표면의 파우더 층,2,ENV-S1-R54,explicit,?
+Q-014,ENV-S1-R72,필터 미세공,2,ENV-S1-R54,inferred,X
+Q-014,ENV-S1-R73,포트 개방 장치,2,ENV-S1-R55,inferred,?
+Q-014,ENV-S1-R74,클린 포트 내경,2,ENV-S1-R55,conditional,X
+Q-014,ENV-S1-R75,고체 파우더로 변환된 부산물,2,ENV-S1-R60,inferred,O
+Q-014,ENV-S1-R76,필터 미세공,2,ENV-S1-R61,inferred,X
+Q-014,ENV-S1-R77,필터 표면,2,ENV-S1-R61,inferred,?
+Q-014,ENV-S1-R78,필터 고정 메커니즘,2,ENV-S1-R62,inferred,X
+Q-014,ENV-S1-R79,하우징 내부 공간,2,ENV-S1-R62,inferred,X
+Q-014,ENV-S1-R80,포트 개방 시간,2,ENV-S1-R63,conditional,X
+Q-014,ENV-S1-R81,포트 내경 및 길이,2,ENV-S1-R64,conditional,X
+Q-014,ENV-S1-R82,호스 내경,2,ENV-S1-R65,inferred,X
+Q-014,ENV-S1-R83,흡입력(압력차),2,ENV-S1-R66,inferred,?
+Q-014,ENV-S1-R84,배기 흐름 속도,2,ENV-S1-R67,inferred,X
+Q-016,ENV-S1-R1,탠덤 서브머지드 아크 용접(SAW) 시스템 및 용접 열영향부 미세조직 형성,0,,explicit,O
+Q-016,ENV-S1-R2,탠덤 서브머지드 아크 용접 장비(공칭 입열 60 kJ/cm),0,,explicit,O
+Q-016,ENV-S1-R3,"Ti 미세합금 HSLA강 20mm 압연재(C 0.084 wt%, Mn 1.45 wt%, Ti 0.013-0.024 wt%, N 0.0041-0.0046 wt%)",0,,explicit,O
+Q-016,ENV-S1-R4,"용접 재료(플럭스, 와이어)",0,,explicit,X
+Q-016,ENV-S1-R5,샤르피 충격 시험 장비,0,,explicit,X
+Q-016,ENV-S1-R6,"미세조직 분석 장비(광학현미경, SEM)",0,,explicit,X
+Q-016,ENV-S1-R7,용접 열(입열 에너지),0,,explicit,O
+Q-016,ENV-S1-R8,냉각 메커니즘,0,,explicit,X
+Q-016,ENV-S1-R9,용접 열영향부 미세조직 구역,0,,explicit,O
+Q-016,ENV-S1-R10,용접 공정 제어 파라미터,0,,inferred,?
+Q-016,ENV-S1-R11,1차 토치 및 아크,1,ENV-S1-R2,inferred,?
+Q-016,ENV-S1-R12,2차 토치 및 아크,1,ENV-S1-R2,inferred,?
+Q-016,ENV-S1-R13,1차·2차 토치 간 거리,1,ENV-S1-R2,explicit,X
+Q-016,ENV-S1-R14,"냉각 환경(주변 공기, 온도)",1,ENV-S1-R2,inferred,X
+Q-016,ENV-S1-R15,초기 미세조직(페라이트·펄라이트),1,ENV-S1-R3,explicit,X
+Q-016,ENV-S1-R16,화학성분 조성,1,ENV-S1-R3,explicit,O
+Q-016,ENV-S1-R17,플럭스,1,ENV-S1-R4,explicit,X
+Q-016,ENV-S1-R18,용접 와이어,1,ENV-S1-R4,explicit,X
+Q-016,ENV-S1-R19,1차 아크 열,1,ENV-S1-R7,inferred,?
+Q-016,ENV-S1-R20,2차 아크 열,1,ENV-S1-R7,inferred,?
+Q-016,ENV-S1-R21,주변 공기와의 자연 냉각,1,ENV-S1-R8,explicit,X
+Q-016,ENV-S1-R22,용접 직후 냉각 속도(°C/s),1,ENV-S1-R8,inferred,X
+Q-016,ENV-S1-R23,용융부(FZ),1,ENV-S1-R9,explicit,O
+Q-016,ENV-S1-R24,조립 열영향부(CGHAZ),1,ENV-S1-R9,explicit,O
+Q-016,ENV-S1-R25,세립 열영향부(FGHAZ),1,ENV-S1-R9,explicit,O
+Q-016,ENV-S1-R26,용접 속도,1,ENV-S1-R10,inferred,X
+Q-016,ENV-S1-R27,1차·2차 토치 조건 조합,1,ENV-S1-R10,inferred,X
+Q-016,ENV-S1-R28,1차 아크 길이,2,ENV-S1-R11,inferred,X
+Q-016,ENV-S1-R29,1차 아크 전류,2,ENV-S1-R11,inferred,X
+Q-016,ENV-S1-R30,2차 아크 길이,2,ENV-S1-R12,inferred,X
+Q-016,ENV-S1-R31,2차 아크 전류,2,ENV-S1-R12,inferred,X
+Q-016,ENV-S1-R32,페라이트 결정립 크기,2,ENV-S1-R15,inferred,?
+Q-016,ENV-S1-R33,초기 집합조직(결정방위 분포),2,ENV-S1-R15,inferred,X
+Q-016,ENV-S1-R34,탄소(C) 함량 0.084 wt%,2,ENV-S1-R16,explicit,O
+Q-016,ENV-S1-R35,망간(Mn) 함량 1.45 wt%,2,ENV-S1-R16,explicit,O
+Q-016,ENV-S1-R36,타이타늄(Ti) 함량 0.013-0.024 wt%,2,ENV-S1-R16,explicit,O
+Q-016,ENV-S1-R37,질소(N) 함량 0.0041-0.0046 wt%,2,ENV-S1-R16,explicit,O
+Q-016,ENV-S1-R38,"플럭스 산화물 종류 및 비율(SiO2, Al2O3, MnO, TiO2, 망간철)",2,ENV-S1-R17,inferred,X
+Q-016,ENV-S1-R39,플럭스 망간 함량 및 형태(활성제),2,ENV-S1-R17,inferred,X
+Q-016,ENV-S1-R40,용접 와이어 화학성분,2,ENV-S1-R18,inferred,X
+Q-016,ENV-S1-R41,용접 와이어 직경,2,ENV-S1-R18,inferred,X
+Q-016,ENV-S1-R42,용접 와이어 공급 속도,2,ENV-S1-R18,inferred,X
+Q-016,ENV-S1-R43,CGHAZ 최고 온도(1200-1400°C),2,ENV-S1-R24,explicit,O
+Q-016,ENV-S1-R44,CGHAZ 냉각 속도(급냉),2,ENV-S1-R24,explicit,X
+Q-016,ENV-S1-R45,용접 패스 간 온도(Interpass Temperature),0,,conditional,X
+Q-016,ENV-S1-R46,"외부 환경(대기, 온도, 습도)",0,,inferred,X
+Q-016,ENV-S1-R47,용접 열원(아크),1,ENV-S1-R1,explicit,O
+Q-016,ENV-S1-R48,용융부(FZ),1,ENV-S1-R1,explicit,O
+Q-016,ENV-S1-R49,조립 열영향부(CGHAZ),1,ENV-S1-R1,explicit,O
+Q-016,ENV-S1-R50,세립 열영향부(FGHAZ),1,ENV-S1-R1,explicit,O
+Q-016,ENV-S1-R51,냉각 과정,1,ENV-S1-R1,explicit,X
+Q-016,ENV-S1-R52,미세조직 상변태,1,ENV-S1-R1,explicit,X
+Q-016,ENV-S1-R53,전원부(Power Source),1,ENV-S1-R2,inferred,X
+Q-016,ENV-S1-R54,급지 장치(Wire Feeder),1,ENV-S1-R2,inferred,X
+Q-016,ENV-S1-R55,플럭스 공급부,1,ENV-S1-R2,inferred,X
+Q-016,ENV-S1-R56,냉각 시스템,1,ENV-S1-R2,conditional,X
+Q-016,ENV-S1-R57,기지 조직(모재 초기 미세조직),1,ENV-S1-R3,explicit,X
+Q-016,ENV-S1-R58,결정립 크기(초기 모재),1,ENV-S1-R3,explicit,X
+Q-016,ENV-S1-R59,"티타늄 미세합금(Ti, 0.013-0.024 wt%)",1,ENV-S1-R3,explicit,O
+Q-016,ENV-S1-R60,"망간(Mn, 1.45 wt%)",1,ENV-S1-R3,explicit,O
+Q-016,ENV-S1-R61,"탄소(C, 0.084 wt%)",1,ENV-S1-R3,explicit,O
+Q-016,ENV-S1-R62,"질소(N, 0.0041-0.0046 wt%)",1,ENV-S1-R3,explicit,O
+Q-016,ENV-S1-R63,용접 플럭스,1,ENV-S1-R4,explicit,X
+Q-016,ENV-S1-R64,후속 패스의 열입력,1,ENV-S1-R45,conditional,X
+Q-016,ENV-S1-R65,패스 간 대기 시간,1,ENV-S1-R45,conditional,X
+Q-016,ENV-S1-R66,용접 이음부 내 응력 분포(Residual Stress),1,ENV-S1-R1,inferred,X
+Q-016,ENV-S1-R67,주변 온도,1,ENV-S1-R46,conditional,X
+Q-016,ENV-S1-R68,습도,1,ENV-S1-R46,conditional,X
+Q-016,ENV-S1-R69,냉각 속도(Cooling Rate),2,ENV-S1-R51,inferred,X
+Q-016,ENV-S1-R70,슬래그 단열 효과,2,ENV-S1-R51,conditional,X
+Q-016,ENV-S1-R71,마르텐사이트 형성,2,ENV-S1-R52,explicit,X
+Q-016,ENV-S1-R72,베이나이트 형성,2,ENV-S1-R52,explicit,X
+Q-016,ENV-S1-R73,석출 거동,2,ENV-S1-R52,inferred,X
+Q-016,ENV-S1-R74,탄화물/질화물 석출물,2,,conditional,X
+Q-016,ENV-S1-R75,"플럭스 조성(SiO2, Al2O3, MnO, CaO, TiO2 등)",2,ENV-S1-R63,inferred,X
+Q-016,ENV-S1-R76,슬래그 단열 효과(Slag Insulation),2,ENV-S1-R63,conditional,X
+Q-016,ENV-S1-R77,플럭스 가스 발생,2,ENV-S1-R63,inferred,X
+Q-016,ENV-S1-R78,와이어 조성(Fe-C-Mn-Mo-Cr-Ni 등),2,ENV-S1-R18,explicit,X
+Q-016,ENV-S1-R79,"경화 억제 합금원소(Mo, Cr, Ni)",2,ENV-S1-R18,conditional,X
+Q-016,ENV-S1-R80,와이어 중 니켈(Ni) 함량,2,ENV-S1-R18,conditional,X
+Q-016,ENV-S1-R81,용접선 주변 인장응력,2,ENV-S1-R66,inferred,X
+Q-016,ENV-S1-R82,CGHAZ 경화 미세조직의 취성,2,ENV-S1-R66,explicit,?
+Q-017,ENV-B1-R1,솔더링 불량 대응 및 운영비용,0,,explicit,O
+Q-017,ENV-B1-R2,웨이브 솔더링 라인,0,,explicit,O
+Q-017,ENV-B1-R3,불량 검사·수리 설비 및 인력(교대당 30명),0,,explicit,?
+Q-017,ENV-B1-R4,현재 불량 처리 운영,0,,explicit,O
+Q-017,ENV-B1-R5,유럽 시장용 계량기 회로기판(고객 제품),0,,explicit,O
+Q-017,ENV-B1-R6,웨이브 솔더링 중 기판의 열 환경,0,,inferred,X
+Q-017,ENV-B1-R7,웨이브 솔더링 라인 운영 환경(베트남 현지),0,,explicit,O
+Q-017,ENV-B1-R8,불량 대응 프로세스,1,ENV-B1-R1,inferred,O
+Q-017,ENV-B1-R9,운영 비용 항목,1,ENV-B1-R1,inferred,O
+Q-017,ENV-B1-R10,솔더 용액 및 온도 제어,1,ENV-B1-R2,inferred,?
+Q-017,ENV-B1-R11,플럭스 공급 시스템,1,ENV-B1-R2,inferred,?
+Q-017,ENV-B1-R12,컨베이어 및 타이밍 제어,1,ENV-B1-R2,inferred,?
+Q-017,ENV-B1-R13,웨이브 솔더링 헤드,1,ENV-B1-R2,inferred,X
+Q-017,ENV-B1-R14,프리히트 존 및 열 프로파일,1,ENV-B1-R2,inferred,X
+Q-017,ENV-B1-R15,검사 설비 및 프로세스,1,ENV-B1-R3,inferred,X
+Q-017,ENV-B1-R16,수리 인력(교대당 30명),1,ENV-B1-R3,explicit,O
+Q-017,ENV-B1-R17,수리 설비,1,ENV-B1-R3,inferred,X
+Q-017,ENV-B1-R18,불량 검출 단계,1,ENV-B1-R4,inferred,X
+Q-017,ENV-B1-R19,불량 분류 및 대기,1,ENV-B1-R4,inferred,X
+Q-017,ENV-B1-R20,재작업 흐름 및 일정 관리,1,ENV-B1-R4,inferred,?
+Q-017,ENV-B1-R21,기판 설계 및 부품 배치,1,ENV-B1-R5,explicit,O
+Q-017,ENV-B1-R22,고객 품질 기준,1,ENV-B1-R5,explicit,?
+Q-017,ENV-B1-R23,기판 위치별 온도 분포,1,ENV-B1-R6,inferred,X
+Q-017,ENV-B1-R24,대형 부품(커패시터)의 열 특성 및 웨이브와의 상호작용,1,ENV-B1-R6,inferred,X
+Q-017,ENV-B1-R25,현지 환경 조건,1,ENV-B1-R7,explicit,?
+Q-017,ENV-B1-R26,설비 유지보수 및 소모품 관리,1,ENV-B1-R7,inferred,X
+Q-017,ENV-B1-R27,현장 재작업 판정 및 분류 기준,2,ENV-B1-R8,inferred,X
+Q-017,ENV-B1-R28,고정 인력 급여(교대당 30명),2,ENV-B1-R9,explicit,?
+Q-017,ENV-B1-R29,"재작업 재료비(납땜, 플럭스)",2,ENV-B1-R9,inferred,X
+Q-017,ENV-B1-R30,솔더 온도(260°C),2,ENV-B1-R10,explicit,O
+Q-017,ENV-B1-R31,솔더 합금 조성(Sn/Pb 또는 lead-free),2,ENV-B1-R10,inferred,X
+Q-017,ENV-B1-R32,솔더 순도 및 산화막 관리,2,ENV-B1-R10,inferred,X
+Q-017,ENV-B1-R33,플럭스 분사량(12 mL/min),2,ENV-B1-R11,explicit,O
+Q-017,ENV-B1-R34,플럭스 도포 균일성 및 도달 범위,2,ENV-B1-R11,inferred,X
+Q-017,ENV-B1-R35,컨베이어 속도(1.0 m/min),2,ENV-B1-R12,explicit,O
+Q-017,ENV-B1-R36,기판 고정 및 수평도 유지,2,ENV-B1-R12,inferred,X
+Q-017,ENV-B1-R37,"웨이브 형상(파형, 높이, nip 각도)",2,ENV-B1-R13,inferred,X
+Q-017,ENV-B1-R38,"웨이브 안정성(산화물, 기포)",2,ENV-B1-R13,inferred,X
+Q-017,ENV-B1-R39,프리히트 온도 상향 경사 속도 및 최고 온도,2,ENV-B1-R14,inferred,X
+Q-017,ENV-B1-R40,프리히트 열 균일성(상·하 가열 편차),2,ENV-B1-R14,inferred,X
+Q-017,ENV-B1-R41,광학 검사(AOI) 또는 수동 검사 비율,2,ENV-B1-R15,conditional,X
+Q-017,ENV-B1-R42,브리지·홀 충진 판정 기준의 명확성,2,ENV-B1-R15,inferred,?
+Q-017,ENV-B1-R43,재작업자 숙련도 및 작업 편차,2,ENV-B1-R16,inferred,X
+Q-017,ENV-B1-R44,작업자 피로도·집중력(장시간 반복 작업 스트레스),2,ENV-B1-R16,inferred,X
+Q-017,ENV-B1-R45,"수리 도구(열풍총, 인두기, 미니 웨이브 솔더 등)",2,ENV-B1-R17,inferred,X
+Q-017,ENV-B1-R46,검사 처리 대기 시간 및 큐 길이,2,ENV-B1-R18,inferred,X
+Q-017,ENV-B1-R47,브리지·홀 충진 부족 등 불량 종류별 분류,2,ENV-B1-R19,inferred,O
+Q-017,ENV-B1-R48,불량 큐 적재량 및 재작업 대기 시간,2,ENV-B1-R20,inferred,X
+Q-017,ENV-B1-R49,불량 반복 위치의 대형 커패시터 두 개(위치·높이·간격),2,ENV-B1-R21,explicit,?
+Q-017,ENV-B1-R50,주변 스루홀 부품의 밀집도,2,ENV-B1-R21,explicit,?
+Q-017,ENV-B1-R51,불량 커패시터 위치의 프리히팅 후 온도 및 웨이브 통과 시 온도,2,ENV-B1-R23,inferred,X
+Q-017,ENV-B1-R52,커패시터 금속 케이스의 열 싱크 효과(방열도 높음),2,ENV-B1-R24,inferred,X
+Q-017,ENV-B1-R53,상대 습도(동남아 고습: 70~90%),2,ENV-B1-R25,inferred,X
+Q-017,ENV-B1-R54,솔더 용액 순도 관리 및 교환 주기,2,ENV-B1-R26,inferred,X
+Q-017,ENV-B1-R55,플럭스 필터 교환 및 도포 노즐 청소 주기,2,ENV-B1-R26,inferred,X
+Q-017,ENV-B1-R56,솔더 wetting 특성(가능성 조건: 현재 lead-free 여부 미확인),2,,conditional,X
+Q-017,ENV-B1-R57,유럽 시장용 전자식 계량기 회로기판 설계,0,,explicit,O
+Q-017,ENV-B1-R58,고객 품질 기준 및 불만,0,,explicit,?
+Q-017,ENV-B1-R59,웨이브 솔더링 프로세스 파라미터,1,ENV-B1-R2,inferred,O
+Q-017,ENV-B1-R60,웨이브 솔더링 설비 형식,1,ENV-B1-R2,inferred,?
+Q-017,ENV-B1-R61,회로기판의 부품 배치 및 패드 설계,1,ENV-B1-R57,explicit,?
+Q-017,ENV-B1-R62,회로기판 재료의 열 특성,1,ENV-B1-R57,inferred,X
+Q-017,ENV-B1-R63,불량 검사 설비 및 방식,1,ENV-B1-R3,inferred,X
+Q-017,ENV-B1-R64,불량 수리 설비 및 기술,1,ENV-B1-R3,inferred,X
+Q-017,ENV-B1-R65,불량 수리 인력,1,ENV-B1-R3,explicit,O
+Q-017,ENV-B1-R66,불량 데이터 수집·추적 및 분석,1,ENV-B1-R4,inferred,X
+Q-017,ENV-B1-R67,품질 관리 기준 및 목표,1,ENV-B1-R4,inferred,?
+Q-017,ENV-B1-R68,불량 발생 현상,1,ENV-B1-R1,explicit,O
+Q-017,ENV-B1-R69,불량 대응 운영 비용,1,ENV-B1-R1,explicit,O
+Q-017,ENV-B1-R70,컨베이어 속도,2,ENV-B1-R59,explicit,O
+Q-017,ENV-B1-R71,솔더 온도,2,ENV-B1-R59,explicit,O
+Q-017,ENV-B1-R72,플럭스 도포량,2,ENV-B1-R59,explicit,O
+Q-017,ENV-B1-R73,프리히트 온도와 시간,2,ENV-B1-R59,inferred,X
+Q-017,ENV-B1-R74,냉각 조건,2,ENV-B1-R59,inferred,X
+Q-017,ENV-B1-R75,솔더 웨이브 형태,2,ENV-B1-R60,inferred,X
+Q-017,ENV-B1-R76,프리히트 가열 시스템,2,ENV-B1-R60,inferred,X
+Q-017,ENV-B1-R77,플럭스 적용 시스템,2,ENV-B1-R60,inferred,?
+Q-017,ENV-B1-R78,대형 커패시터 위치(불량 반복 위치),2,ENV-B1-R61,explicit,O
+Q-017,ENV-B1-R79,저항·트랜스포머 등 다른 부품 배치,2,ENV-B1-R61,explicit,O
+Q-017,ENV-B1-R80,스루홀 패드 설계 및 열 보충(thermal relief),2,ENV-B1-R61,inferred,X
+Q-017,ENV-B1-R81,기판 소재의 열전도율·비열,2,ENV-B1-R62,inferred,X
+Q-017,ENV-B1-R82,자동 광학 검사(AOI) 또는 X-ray 검사,2,ENV-B1-R63,inferred,X
+Q-017,ENV-B1-R83,"솔더 재작업기(리플로우, 솔더 흡입기, 열풍기)",2,ENV-B1-R64,inferred,X
+Q-017,ENV-B1-R84,수리 작업자의 숙련도 및 작업 속도,2,ENV-B1-R65,inferred,X
+Q-017,ENV-B1-R85,불량률 통계 및 위치별 분석,2,ENV-B1-R66,explicit,O
+Q-017,ENV-B1-R86,파라미터별 불량 추세 모니터링,2,ENV-B1-R66,conditional,X
+Q-017,ENV-B1-R87,고객(유럽 시장) 요구 품질 기준,2,ENV-B1-R67,explicit,X
+Q-017,ENV-B1-R88,주석 브리지(bridging) 불량,2,ENV-B1-R68,explicit,O
+Q-017,ENV-B1-R89,홀 충진 부족(insufficient fill),2,ENV-B1-R68,explicit,O
+Q-017,ENV-B1-R90,재작업 비용,2,ENV-B1-R69,inferred,O
+Q-017,ENV-B1-R91,수리 인력 비용,2,ENV-B1-R69,explicit,O
+Q-017,ENV-B1-R92,기회 비용 및 고객 불만,2,ENV-B1-R69,inferred,?
+Q-017,ENV-S1-R1,웨이브 솔더링 공정,0,,explicit,O
+Q-017,ENV-S1-R2,"웨이브 솔더링 라인(컨베이어 속도 1.0 m/min, 솔더 온도 260°C, 플럭스 12 mL/min)",0,,explicit,O
+Q-017,ENV-S1-R3,전자식 계량기 회로기판(대형 커패시터·저항·트랜스포머 등 스루홀 부품 다수),0,,explicit,O
+Q-017,ENV-S1-R4,불량 검사·수리 설비 및 인력(교대당 30명),0,,explicit,?
+Q-017,ENV-S1-R5,베트남 현지 환경,0,,inferred,O
+Q-017,ENV-S1-R6,컨베이어,1,ENV-S1-R2,inferred,O
+Q-017,ENV-S1-R7,솔더 조,1,ENV-S1-R2,inferred,X
+Q-017,ENV-S1-R8,플럭스 분사기,1,ENV-S1-R2,inferred,X
+Q-017,ENV-S1-R9,예열기/프리히터,1,ENV-S1-R2,inferred,X
+Q-017,ENV-S1-R10,대형 커패시터,1,ENV-S1-R3,explicit,O
+Q-017,ENV-S1-R11,저항,1,ENV-S1-R3,explicit,O
+Q-017,ENV-S1-R12,트랜스포머,1,ENV-S1-R3,explicit,O
+Q-017,ENV-S1-R13,PCB 보드,1,ENV-S1-R3,explicit,O
+Q-017,ENV-S1-R14,스루홀,1,ENV-S1-R3,explicit,O
+Q-017,ENV-S1-R15,불량 검사 설비,1,ENV-S1-R4,explicit,X
+Q-017,ENV-S1-R16,수리 설비,1,ENV-S1-R4,explicit,X
+Q-017,ENV-S1-R17,수리 인력,1,ENV-S1-R4,explicit,O
+Q-017,ENV-S1-R18,현지 습도,1,ENV-S1-R5,conditional,X
+Q-017,ENV-S1-R19,현지 온도,1,ENV-S1-R5,conditional,X
+Q-017,ENV-S1-R20,전력 공급 안정성,1,ENV-S1-R5,conditional,X
+Q-017,ENV-S1-R21,"유럽 품질 기준(RoHS, IPC-A-610)",1,ENV-S1-R5,explicit,X
+Q-017,ENV-S1-R22,컨베이어 속도,2,ENV-S1-R6,explicit,O
+Q-017,ENV-S1-R23,컨베이어 각도,2,ENV-S1-R6,inferred,X
+Q-017,ENV-S1-R24,솔더 액체,2,ENV-S1-R7,explicit,O
+Q-017,ENV-S1-R25,솔더 온도,2,ENV-S1-R7,explicit,O
+Q-017,ENV-S1-R26,솔더 표면장력,2,ENV-S1-R7,inferred,X
+Q-017,ENV-S1-R27,웨이브 높이와 형태,2,ENV-S1-R7,inferred,X
+Q-017,ENV-S1-R28,플럭스,2,ENV-S1-R8,explicit,O
+Q-017,ENV-S1-R29,플럭스 분사 압력,2,ENV-S1-R8,inferred,X
+Q-017,ENV-S1-R30,플럭스 도포 패턴,2,ENV-S1-R8,inferred,X
+Q-017,ENV-S1-R31,기판 예열 온도,2,ENV-S1-R9,inferred,X
+Q-017,ENV-S1-R32,예열 시간,2,ENV-S1-R9,inferred,X
+Q-017,ENV-S1-R33,커패시터 스루홀 직경,2,ENV-S1-R10,explicit,X
+Q-017,ENV-S1-R34,커패시터 핀 굵기,2,ENV-S1-R10,explicit,X
+Q-017,ENV-S1-R35,커패시터 위치(특정 두 위치 반복),2,ENV-S1-R10,explicit,O
+Q-017,ENV-S1-R36,커패시터 주변 열 집중,2,ENV-S1-R10,inferred,X
+Q-017,ENV-S1-R37,저항 스루홀,2,ENV-S1-R11,explicit,O
+Q-017,ENV-S1-R38,트랜스포머 스루홀,2,ENV-S1-R12,explicit,O
+Q-017,ENV-S1-R39,PCB 열용량,2,ENV-S1-R13,inferred,X
+Q-017,ENV-S1-R40,PCB 구리 패턴 밀집도,2,ENV-S1-R13,explicit,X
+Q-017,ENV-S1-R41,PCB 표면 습도,2,ENV-S1-R13,conditional,X
+Q-017,ENV-S1-R42,홀 직경,2,ENV-S1-R14,explicit,X
+Q-017,ENV-S1-R43,홀 도금층 두께,2,ENV-S1-R14,inferred,X
+Q-017,ENV-S1-R44,홀 간격과 배치,2,ENV-S1-R14,explicit,X
+Q-017,ENV-S1-R45,홀 주변 구리 열 경로,2,ENV-S1-R14,inferred,X
+Q-017,ENV-S1-R46,검사 광학계 해상도,2,ENV-S1-R15,inferred,X
+Q-017,ENV-S1-R47,검사 알고리즘,2,ENV-S1-R15,inferred,X
+Q-017,ENV-S1-R48,재솔더링 장비,2,ENV-S1-R16,inferred,X
+Q-017,ENV-S1-R49,플럭스 제거 장비,2,ENV-S1-R16,inferred,X
+Q-017,ENV-S1-R50,작업자 숙련도,2,ENV-S1-R17,explicit,X
+Q-017,ENV-S1-R51,작업 시간(노동시간),2,ENV-S1-R17,explicit,X
+Q-019,ENV-B1-R1,세제 제품 개발 및 상용화,0,,explicit,O
+Q-019,ENV-B1-R2,"현재 세제 배합(SLES 28% 규격 원료, 코카마이드 DEA, 아민 옥사이드, EDTA, NaCl, 합성 향료)",0,,explicit,O
+Q-019,ENV-B1-R3,액체 세제 제조 설비,0,,explicit,X
+Q-019,ENV-B1-R4,협력 세제 업체의 배합 개발 역량,0,,explicit,?
+Q-019,ENV-B1-R5,환경 규제 체계,0,,explicit,O
+Q-019,ENV-B1-R6,소비자 요구사항 (세정력/안전성/환경성/경제성),0,,explicit,O
+Q-019,ENV-B1-R7,주 계면활성제 성분,1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R8,보조 계면활성제,1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R9,킬레이팅제,1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R10,무기염,1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R11,향료,1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R12,"인산염 성분 (부재, 규제 대상)",1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R13,혼합·배합 설비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R14,품질 검사 설비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R15,화학 배합 연구 역량,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R16,규제 적합성 평가 역량,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R17,프로젝트 관리 역량,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R18,인산염 사용 금지 규정,1,ENV-B1-R5,explicit,O
+Q-019,ENV-B1-R19,"생분해도 기준 (OECD 301, 28일)",1,ENV-B1-R5,explicit,O
+Q-019,ENV-B1-R20,세정력 요구,1,ENV-B1-R6,explicit,O
+Q-019,ENV-B1-R21,수생 저독성 (환경 안전성),1,ENV-B1-R6,explicit,O
+Q-019,ENV-B1-R22,피부 안전성,1,ENV-B1-R6,explicit,O
+Q-019,ENV-B1-R23,경제성 (가격 경쟁력),1,ENV-B1-R6,explicit,O
+Q-019,ENV-B1-R24,배합 개발 프로세스,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R25,비용·일정 제약 하의 최적화,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R26,SLES (Sodium Lauryl Ether Sulfate) 28% 규격,2,ENV-B1-R7,explicit,O
+Q-019,ENV-B1-R27,계면활성제의 세정 성능 (Oil-dirt 제거),2,ENV-B1-R7,inferred,?
+Q-019,ENV-B1-R28,코카마이드 DEA (거품 안정제),2,ENV-B1-R8,explicit,O
+Q-019,ENV-B1-R29,"아민 옥사이드 (거품력 증진, 세정력 보조)",2,ENV-B1-R8,explicit,O
+Q-019,ENV-B1-R30,"EDTA (에틸렌디아민테트라초산, 경수 완화)",2,ENV-B1-R9,explicit,?
+Q-019,ENV-B1-R31,경수 중 금속이온 처리 기능,2,ENV-B1-R9,inferred,X
+Q-019,ENV-B1-R32,"NaCl (염화나트륨, 점도 조절)",2,ENV-B1-R10,explicit,O
+Q-019,ENV-B1-R33,합성 향료,2,ENV-B1-R11,explicit,O
+Q-019,ENV-B1-R34,인산염의 경수 완화 역할,2,ENV-B1-R12,inferred,X
+Q-019,ENV-B1-R35,배출수 내 총인 농도,2,ENV-B1-R12,explicit,O
+Q-019,ENV-B1-R36,성분별 혼합 순서 및 조건,2,ENV-B1-R13,inferred,X
+Q-019,ENV-B1-R37,세정력 평가 장비 (ASTM/ISO 표준),2,ENV-B1-R14,inferred,X
+Q-019,ENV-B1-R38,OECD 301 생분해도 테스트 설비,2,ENV-B1-R14,inferred,X
+Q-019,ENV-B1-R39,"환경 독성 분석 (수계 독성, 인 함량)",2,ENV-B1-R14,inferred,?
+Q-019,ENV-B1-R40,친환경 계면활성제 성분 선정 경험,2,ENV-B1-R15,conditional,X
+Q-019,ENV-B1-R41,EDTA 대체 킬레이팅제 적용 경험,2,ENV-B1-R15,conditional,X
+Q-019,ENV-B1-R42,배합 비율 최적화 기술 (다변량 테스트),2,ENV-B1-R15,inferred,X
+Q-019,ENV-B1-R43,OECD 301 생분해도 테스트 경험,2,ENV-B1-R16,inferred,X
+Q-019,ENV-B1-R44,"국제 환경 규제 (인산염 금지, 생분해도 기준) 대응 경험",2,ENV-B1-R16,conditional,X
+Q-019,ENV-B1-R45,4개월 시제품 개발 일정 관리,2,ENV-B1-R17,inferred,O
+Q-019,ENV-B1-R46,원가 관리 (20% 이내 증가 목표),2,ENV-B1-R17,inferred,O
+Q-019,ENV-B1-R47,배출수 내 총인 농도 0 mg/L (또는 검출 한계 이하),2,ENV-B1-R18,explicit,O
+Q-019,ENV-B1-R48,OECD 301 기준 28일 생분해도 85%,2,ENV-B1-R19,explicit,O
+Q-019,ENV-B1-R49,기준 제품 대비 세정력 95% 이상,2,ENV-B1-R20,explicit,O
+Q-019,ENV-B1-R50,배출수 환경 영향 최소화,2,ENV-B1-R21,explicit,O
+Q-019,ENV-B1-R51,피부 자극성 평가,2,ENV-B1-R22,conditional,?
+Q-019,ENV-B1-R52,원가 상승 20% 이내 억제,2,ENV-B1-R23,explicit,O
+Q-019,ENV-B1-R53,"친환경 성분 선정 (문헌 조사, 샘플 수집)",2,ENV-B1-R24,inferred,?
+Q-019,ENV-B1-R54,배합 비율 최적화 테스트 (다변량 실험),2,ENV-B1-R24,inferred,X
+Q-019,ENV-B1-R55,"성능 평가 (세정력, 생분해도, 독성)",2,ENV-B1-R24,inferred,?
+Q-019,ENV-B1-R56,원료 단가 추적 및 대체품 발굴,2,ENV-B1-R25,inferred,X
+Q-019,ENV-B1-R57,"4개월 시제품, 12개월 상용화 일정",2,ENV-B1-R25,explicit,O
+Q-019,ENV-B1-R58,세제 제품 시장 및 규제 환경,0,,explicit,O
+Q-019,ENV-B1-R59,SLES 28% 규격 원료(주 계면활성제),1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R60,"코카마이드 DEA, 아민 옥사이드(보조 계면활성제)",1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R61,EDTA(킬레이트제),1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R62,NaCl(무기염) 및 합성 향료,1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R63,배합 설계 프로세스,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R64,성능 평가 프로세스,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R65,규제 준수 검증,1,ENV-B1-R1,inferred,X
+Q-019,ENV-B1-R66,상용화 준비 프로세스,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R67,혼합·교반 장비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R68,품질 검사 장비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R69,화학·배합 엔지니어 팀,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R70,비용 최적화 경험,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R71,테스트 및 규제 대응 역량,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R72,"규제(인산염 금지, 생분해성 기준 OECD 301)",1,ENV-B1-R58,explicit,O
+Q-019,ENV-B1-R73,"소비자 요구(친환경성, 세정력, 피부안전성)",1,ENV-B1-R58,explicit,O
+Q-019,ENV-B1-R74,SLES의 세정력 성능,2,ENV-B1-R59,inferred,X
+Q-019,ENV-B1-R75,SLES의 생분해도,2,ENV-B1-R59,inferred,X
+Q-019,ENV-B1-R76,거품 조절·안정화,2,ENV-B1-R60,inferred,X
+Q-019,ENV-B1-R77,세정력 보강,2,ENV-B1-R60,inferred,X
+Q-019,ENV-B1-R78,경수 이온 킬레이션(세정력 보조),2,ENV-B1-R61,inferred,X
+Q-019,ENV-B1-R79,EDTA의 생분해성,2,ENV-B1-R61,conditional,X
+Q-019,ENV-B1-R80,"증점, 향기 역할",2,ENV-B1-R62,inferred,X
+Q-019,ENV-B1-R81,"친환경 원료 옵션 개발(SLES 대체, EDTA 대체)",2,ENV-B1-R63,inferred,X
+Q-019,ENV-B1-R82,배합 비율 최적화,2,ENV-B1-R63,inferred,X
+Q-019,ENV-B1-R83,원가 추정,2,ENV-B1-R63,inferred,X
+Q-019,ENV-B1-R84,세정력 테스트(기준 대비 95% 이상 확인),2,ENV-B1-R64,inferred,?
+Q-019,ENV-B1-R85,OECD 301 생분해성 테스트(28일 소요),2,ENV-B1-R64,inferred,O
+Q-019,ENV-B1-R86,피부/수생 독성 테스트,2,ENV-B1-R64,inferred,?
+Q-019,ENV-B1-R87,개발 일정(4개월 내 시제품),2,ENV-B1-R64,inferred,O
+Q-019,ENV-B1-R88,인산염 유래 총인 0 mg/L 달성,2,ENV-B1-R65,inferred,O
+Q-019,ENV-B1-R89,"친환경 등급 인증(예: Ecolabel, Green Seal)",2,ENV-B1-R65,conditional,X
+Q-019,ENV-B1-R90,생산 설비 적응(기존 설비 호환성),2,ENV-B1-R66,inferred,X
+Q-019,ENV-B1-R91,품질 관리 체계 구축,2,ENV-B1-R66,inferred,X
+Q-019,ENV-B1-R92,"혼합 조건(온도, 시간, 속도)",2,ENV-B1-R67,inferred,X
+Q-019,ENV-B1-R93,"성분 분석(HPLC, GC 등)",2,ENV-B1-R68,inferred,X
+Q-019,ENV-B1-R94,성능 테스트 위탁(OECD 301 등),2,ENV-B1-R68,conditional,X
+Q-019,ENV-B1-R95,배합 최적화 경험(기존 세제 개발 사례),2,ENV-B1-R69,inferred,X
+Q-019,ENV-B1-R96,"친환경 원료 지식(SLES 대체, EDTA 대체 등)",2,ENV-B1-R69,conditional,X
+Q-019,ENV-B1-R97,원료 조달 및 가격 협상,2,ENV-B1-R70,inferred,X
+Q-019,ENV-B1-R98,배합 비율 최적화로 비용 절감,2,ENV-B1-R70,inferred,X
+Q-019,ENV-B1-R99,성능 테스트 계획·관리(OECD 301 병렬 처리),2,ENV-B1-R71,conditional,X
+Q-019,ENV-B1-R100,규제 인증 절차 경험,2,ENV-B1-R71,inferred,X
+Q-019,ENV-B1-R101,"규제 환경(인산염 금지, 생분해도 기준)",0,,explicit,O
+Q-019,ENV-B1-R102,"시장 환경(친환경 소비자 수요, 소비자 중요도 평가)",0,,explicit,?
+Q-019,ENV-B1-R103,원료 시장(친환경 대체 원료 가용성 및 가격),0,,explicit,X
+Q-019,ENV-B1-R104,주 계면활성제(SLES 28% 규격 원료),1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R105,"보조 계면활성제(코카마이드 DEA, 아민 옥사이드)",1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R106,킬레이트제(EDTA),1,ENV-B1-R2,inferred,?
+Q-019,ENV-B1-R107,"첨가제(NaCl, 합성 향료)",1,ENV-B1-R2,inferred,O
+Q-019,ENV-B1-R108,비용 분석 및 관리,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R109,일정 관리,1,ENV-B1-R1,inferred,?
+Q-019,ENV-B1-R110,배합 개발 기술 인력,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R111,시험·평가 역량,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R112,개발 프로세스 경험,1,ENV-B1-R4,inferred,X
+Q-019,ENV-B1-R113,혼합 장비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R114,품질 제어 장비,1,ENV-B1-R3,inferred,X
+Q-019,ENV-B1-R115,SLES의 세정력 기여도,2,ENV-B1-R104,inferred,X
+Q-019,ENV-B1-R116,SLES의 생분해도,2,ENV-B1-R104,inferred,X
+Q-019,ENV-B1-R117,거품 조절 및 세정력 보조,2,ENV-B1-R105,inferred,X
+Q-019,ENV-B1-R118,보조제의 생분해도,2,ENV-B1-R105,inferred,X
+Q-019,ENV-B1-R119,EDTA의 경수 연화 기능,2,ENV-B1-R106,inferred,X
+Q-019,ENV-B1-R120,EDTA의 생분해도 한계,2,ENV-B1-R106,inferred,X
+Q-019,ENV-B1-R121,NaCl의 증점 기능,2,ENV-B1-R107,inferred,X
+Q-019,ENV-B1-R122,합성 향료의 소비자 선호도,2,ENV-B1-R107,inferred,?
+Q-019,ENV-B1-R123,친환경 원료 선택 및 배치 결정,2,ENV-B1-R63,inferred,X
+Q-019,ENV-B1-R124,"성능 목표 설정(세정력 95%, 생분해도 85%, 총인 0 mg/L)",2,ENV-B1-R63,inferred,O
+Q-019,ENV-B1-R125,세정력 테스트(AOAC 등),2,ENV-B1-R64,inferred,X
+Q-019,ENV-B1-R126,생분해도 테스트(OECD 301),2,ENV-B1-R64,inferred,O
+Q-019,ENV-B1-R127,수생 독성 평가,2,ENV-B1-R64,inferred,?
+Q-019,ENV-B1-R128,피부 안전성 테스트,2,ENV-B1-R64,inferred,?
+Q-019,ENV-B1-R129,원료별 단가 조사,2,ENV-B1-R108,inferred,X
+Q-019,ENV-B1-R130,원가 목표 20% 제약,2,ENV-B1-R108,explicit,O
+Q-019,ENV-B1-R131,4개월 시제품 개발 마일스톤,2,ENV-B1-R109,explicit,O
+Q-019,ENV-B1-R132,12개월 상용화 목표,2,ENV-B1-R109,explicit,O
+Q-019,ENV-B1-R133,병렬 작업 계획(배합·테스트 동시 진행),2,ENV-B1-R109,inferred,X
+Q-019,ENV-B1-R134,계면활성제 화학 엔지니어,2,ENV-B1-R110,inferred,X
+Q-019,ENV-B1-R135,배합 최적화 경험,2,ENV-B1-R110,inferred,X
+Q-019,ENV-B1-R136,"내부 성능 테스트 설비(세정력, 초기 평가)",2,ENV-B1-R111,conditional,X
+Q-019,ENV-B1-R137,"외부 시험기관 협력(OECD 301, 독성평가)",2,ENV-B1-R111,inferred,X
+Q-019,ENV-B1-R138,배합 반복 개선 프로세스,2,ENV-B1-R112,inferred,X
+Q-019,ENV-B1-R139,"규제 대응 경험(수질 규제, 인산염 금지)",2,ENV-B1-R112,conditional,X
+Q-019,ENV-B1-R140,가열 혼합 용기(온도 제어),2,ENV-B1-R113,inferred,X
+Q-019,ENV-B1-R141,교반 시스템,2,ENV-B1-R113,inferred,X
+Q-019,ENV-B1-R142,pH 측정·조절,2,ENV-B1-R114,inferred,X
+Q-019,ENV-B1-R143,점도 측정,2,ENV-B1-R114,inferred,X
+Q-019,ENV-S1-R1,액체 세탁 세제 배합,0,,explicit,O
+Q-019,ENV-S1-R2,액체 세제 제조 설비,0,,explicit,X
+Q-019,ENV-S1-R3,협력 세제 업체의 배합 개발 역량,0,,explicit,?
+Q-019,ENV-S1-R4,세탁·헹굼 환경,0,,inferred,X
+Q-019,ENV-S1-R5,주 계면활성제,1,ENV-S1-R1,explicit,O
+Q-019,ENV-S1-R6,보조제·빌더,1,ENV-S1-R1,explicit,X
+Q-019,ENV-S1-R7,기타 성분,1,ENV-S1-R1,explicit,?
+Q-019,ENV-S1-R8,세정 작용 메커니즘,1,ENV-S1-R1,inferred,X
+Q-019,ENV-S1-R9,혼합·교반 장치,1,ENV-S1-R2,explicit,X
+Q-019,ENV-S1-R10,온도 제어부,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R11,품질 관리 측정부,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R12,배합 개발 경험,1,ENV-S1-R3,explicit,X
+Q-019,ENV-S1-R13,시설·장비 접근성,1,ENV-S1-R3,explicit,X
+Q-019,ENV-S1-R14,경수,1,ENV-S1-R4,explicit,X
+Q-019,ENV-S1-R15,오염물 조성,1,ENV-S1-R4,explicit,X
+Q-019,ENV-S1-R16,섬유 특성,1,ENV-S1-R4,explicit,X
+Q-019,ENV-S1-R17,배출수 환경 조건,1,ENV-S1-R4,inferred,?
+Q-019,ENV-S1-R18,SLES 28% 규격 원료,2,ENV-S1-R5,explicit,O
+Q-019,ENV-S1-R19,코카마이드 DEA,2,ENV-S1-R5,explicit,O
+Q-019,ENV-S1-R20,아민 옥사이드,2,ENV-S1-R5,explicit,O
+Q-019,ENV-S1-R21,EDTA,2,ENV-S1-R6,explicit,O
+Q-019,ENV-S1-R22,경도 완화제(대체),2,ENV-S1-R6,inferred,X
+Q-019,ENV-S1-R23,고분자 분산제,2,ENV-S1-R6,conditional,X
+Q-019,ENV-S1-R24,단백질분해효소(프로테아제),2,ENV-S1-R6,conditional,X
+Q-019,ENV-S1-R25,지방분해효소(리파제),2,ENV-S1-R6,conditional,X
+Q-019,ENV-S1-R26,NaCl,2,ENV-S1-R7,explicit,O
+Q-019,ENV-S1-R27,합성 향료,2,ENV-S1-R7,explicit,O
+Q-019,ENV-S1-R28,물,2,ENV-S1-R7,explicit,X
+Q-019,ENV-S1-R29,pH 조절제,2,ENV-S1-R7,inferred,X
+Q-019,ENV-S1-R30,미셀화,2,ENV-S1-R8,inferred,X
+Q-019,ENV-S1-R31,오염물 분산,2,ENV-S1-R8,inferred,X
+Q-019,ENV-S1-R32,경도 제어,2,ENV-S1-R8,inferred,X
+Q-019,ENV-S1-R33,혼합 모터,2,ENV-S1-R9,inferred,X
+Q-019,ENV-S1-R34,교반 임펠러,2,ENV-S1-R9,inferred,X
+Q-019,ENV-S1-R35,가열 시스템,2,ENV-S1-R10,inferred,X
+Q-019,ENV-S1-R36,냉각 시스템,2,ENV-S1-R10,inferred,X
+Q-019,ENV-S1-R37,점도 측정기,2,ENV-S1-R11,inferred,X
+Q-019,ENV-S1-R38,pH 측정기,2,ENV-S1-R11,inferred,X
+Q-019,ENV-S1-R39,계면활성제 선택·조합 경험,2,ENV-S1-R12,explicit,X
+Q-019,ENV-S1-R40,친환경 배합 최적화 경험,2,ENV-S1-R12,conditional,X
+Q-019,ENV-S1-R41,배합 실험실,2,ENV-S1-R13,explicit,?
+Q-019,ENV-S1-R42,OECD 301 생분해 시험 접근,2,ENV-S1-R13,conditional,X
+Q-019,ENV-S1-R43,세정력 시험 설비,2,ENV-S1-R13,explicit,X
+Q-019,ENV-S1-R44,칼슘 이온(Ca²⁺),2,ENV-S1-R14,explicit,X
+Q-019,ENV-S1-R45,마그네슘 이온(Mg²⁺),2,ENV-S1-R14,explicit,X
+Q-019,ENV-S1-R46,기름·지방(세제 불용성),2,ENV-S1-R15,explicit,X
+Q-019,ENV-S1-R47,단백질 오염(혈액·계란·풀),2,ENV-S1-R15,explicit,X
+Q-019,ENV-S1-R48,광물 입자(흙·모래·탈산화철),2,ENV-S1-R15,explicit,X
+Q-019,ENV-S1-R49,면(셀룰로오스),2,ENV-S1-R16,explicit,X
+Q-019,ENV-S1-R50,합성섬유(폴리에스터·나일론),2,ENV-S1-R16,explicit,X
+Q-019,ENV-S1-R51,수생태계 미생물(생분해 유도),2,ENV-S1-R17,inferred,X
+Q-019,ENV-S1-R52,배출수 내 도전금속·영양분,2,ENV-S1-R17,inferred,?
+Q-019,ENV-S1-R53,"현재 세제 배합(SLES 28% 규격 원료, 코카마이드 DEA, 아민 옥사이드, EDTA, NaCl, 합성 향료)",0,,explicit,O
+Q-019,ENV-S1-R54,수계 환경과 하수처리 시스템,0,,inferred,?
+Q-019,ENV-S1-R55,생분해 가능 계면활성제 군 (대체 원료),0,,conditional,X
+Q-019,ENV-S1-R56,생분해 가능 킬레이팅제 (EDTA 대체),0,,conditional,X
+Q-019,ENV-S1-R57,천연·친환경 향료 (합성 향료 대체),0,,conditional,X
+Q-019,ENV-S1-R58,4개월 내 개발 가능성,0,,explicit,O
+Q-019,ENV-S1-R59,12개월 내 상용화 조건,0,,explicit,O
+Q-019,ENV-S1-R60,세정력 95% 이상 유지 조건,0,,explicit,O
+Q-019,ENV-S1-R61,원가 20% 이내 증가 제약,0,,explicit,O
+Q-019,ENV-S1-R62,SLES (28% 규격 원료),1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R63,코카마이드 DEA,1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R64,아민 옥사이드,1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R65,EDTA,1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R66,NaCl,1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R67,합성 향료,1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R68,혼합·분산 장치,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R69,가열·냉각 조절 시스템,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R70,"품질 검사 장비(pH, 점도, 거품)",1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R71,배합 저장·공급 시스템,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R72,배합 화학자/공식가,1,ENV-S1-R3,explicit,X
+Q-019,ENV-S1-R73,OECD 301/생분해 테스트 역량,1,ENV-S1-R3,conditional,X
+Q-019,ENV-S1-R74,세정력·안전성 평가 시험 역량,1,ENV-S1-R3,conditional,X
+Q-019,ENV-S1-R75,원가 계산·공급망 역량,1,ENV-S1-R3,conditional,X
+Q-019,ENV-S1-R76,하수처리장 미생물 군집,1,ENV-S1-R54,inferred,X
+Q-019,ENV-S1-R77,"배출수 중 경수 이온(Ca²⁺, Mg²⁺)",1,ENV-S1-R54,inferred,X
+Q-019,ENV-S1-R78,배출수 중 인(P) 농도,1,ENV-S1-R54,inferred,O
+Q-019,ENV-S1-R79,LAS (Linear Alkylbenzene Sulfonate),1,ENV-S1-R55,conditional,X
+Q-019,ENV-S1-R80,"AES (Alkyl Ether Sulfate, 예: Sodium Lauryl Ether Sulfate)",1,ENV-S1-R55,conditional,X
+Q-019,ENV-S1-R81,"MES (Methyl Ester Sulfonate, 천연유 유래)",1,ENV-S1-R55,conditional,X
+Q-019,ENV-S1-R82,구연산 (Citric Acid),1,ENV-S1-R56,conditional,X
+Q-019,ENV-S1-R83,"카르복실산 중합체 (PAA, Polyacrylic Acid)",1,ENV-S1-R56,conditional,X
+Q-019,ENV-S1-R84,Sodium Citrate (Trisodium Citrate),1,ENV-S1-R56,conditional,X
+Q-019,ENV-S1-R85,정유(Essential Oil) 블렌드,1,ENV-S1-R57,conditional,X
+Q-019,ENV-S1-R86,Biodegradable synthetic fragrance (예: 무스크 대체),1,ENV-S1-R57,conditional,X
+Q-019,ENV-S1-R87,배합 설계·테스트 단계(1-2개월),1,ENV-S1-R58,inferred,X
+Q-019,ENV-S1-R88,OECD 301 생분해 테스트 외부 위탁(4-8주),1,ENV-S1-R58,inferred,X
+Q-019,ENV-S1-R89,안전성·독성 평가(2-3주),1,ENV-S1-R58,conditional,X
+Q-019,ENV-S1-R90,공정 스케일업(2-3개월),1,ENV-S1-R59,inferred,X
+Q-019,ENV-S1-R91,규제 승인 준비(1-2개월),1,ENV-S1-R59,inferred,X
+Q-019,ENV-S1-R92,시장 도입 및 소비자 테스트(1-2개월),1,ENV-S1-R59,inferred,X
+Q-019,ENV-S1-R93,주 계면활성제의 세정 성능,1,ENV-S1-R60,explicit,X
+Q-019,ENV-S1-R94,보조 계면활성제·거품 조절 성분,1,ENV-S1-R60,conditional,X
+Q-019,ENV-S1-R95,경수 완화 능력,1,ENV-S1-R60,conditional,X
+Q-019,ENV-S1-R96,SLES 현재 원가,1,ENV-S1-R61,conditional,X
+Q-019,ENV-S1-R97,대체 원료(LAS/AES/MES) 원가,1,ENV-S1-R61,conditional,X
+Q-019,ENV-S1-R98,EDTA 대체 원가,1,ENV-S1-R61,conditional,X
+Q-019,ENV-S1-R99,향료 대체 원가,1,ENV-S1-R61,conditional,X
+Q-019,ENV-S1-R100,SLES의 알킬 체인,2,ENV-S1-R62,inferred,X
+Q-019,ENV-S1-R101,SLES의 에톡시 그룹,2,ENV-S1-R62,inferred,X
+Q-019,ENV-S1-R102,SLES의 황산염 그룹,2,ENV-S1-R62,inferred,X
+Q-019,ENV-S1-R103,EDTA의 킬레이팅 작용기,2,ENV-S1-R65,inferred,X
+Q-019,ENV-S1-R104,EDTA 분해 필요 미생물 종,2,ENV-S1-R65,conditional,X
+Q-019,ENV-S1-R105,합성 향료 분자,2,ENV-S1-R67,inferred,X
+Q-019,ENV-S1-R106,질산화/탈질 미생물,2,ENV-S1-R76,conditional,X
+Q-019,ENV-S1-R107,EDTA 분해 능력 미생물 (Chelatobacter/Aminobacter 등),2,ENV-S1-R76,conditional,X
+Q-019,ENV-S1-R108,제올라이트 (인산염 대체 경수 연화제),0,,conditional,X
+Q-019,ENV-S1-R109,나트륨 카르보네이트/중탄산염(경수 연화·pH 완충),0,,conditional,X
+Q-019,ENV-S1-R110,시트레이트(유기산 킬레이팅제),0,,conditional,X
+Q-019,ENV-S1-R111,필로규산염(합성 계면활성제 빌더),0,,conditional,X
+Q-019,ENV-S1-R112,직쇄 계면활성제 (LAS 또는 개선 SLES),0,,conditional,X
+Q-019,ENV-S1-R113,"천연유래 계면활성제(사포닌, 과당 계면활성제 등)",0,,conditional,X
+Q-019,ENV-S1-R114,배출수 및 수계 환경,0,,inferred,O
+Q-019,ENV-S1-R115,세정 성능 테스트 환경,0,,inferred,X
+Q-019,ENV-S1-R116,원가 구조 및 시장 정보,0,,inferred,?
+Q-019,ENV-S1-R117,SLES 28% 규격 원료(주 계면활성제),1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R118,EDTA(에틸렌 디아민 테트라아세트산),1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R119,인산염(암묵적 함유),1,ENV-S1-R53,inferred,?
+Q-019,ENV-S1-R120,NaCl(염화나트륨),1,ENV-S1-R53,explicit,O
+Q-019,ENV-S1-R121,물(용매),1,ENV-S1-R53,inferred,X
+Q-019,ENV-S1-R122,혼합·교반 공정,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R123,가열·냉각 장치,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R124,여과·정제 장치,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R125,충진·포장 설비,1,ENV-S1-R2,inferred,X
+Q-019,ENV-S1-R126,배합 설계·최적화 역량,1,ENV-S1-R3,inferred,X
+Q-019,ENV-S1-R127,화학 분석 및 테스트 역량,1,ENV-S1-R3,inferred,X
+Q-019,ENV-S1-R128,규제·시장 정보 역량,1,ENV-S1-R3,inferred,X
+Q-019,ENV-S1-R129,원가 추적·관리 역량,1,ENV-S1-R3,inferred,X
+Q-019,ENV-S1-R130,제올라이트 입자 크기,1,ENV-S1-R108,conditional,X
+Q-019,ENV-S1-R131,경수 연화 용량,1,ENV-S1-R108,conditional,X
+Q-019,ENV-S1-R132,pH 완충 용량,1,ENV-S1-R109,conditional,X
+Q-019,ENV-S1-R133,시트레이트 킬레이팅 작용,1,ENV-S1-R110,conditional,X
+Q-019,ENV-S1-R134,생분해 경로,1,ENV-S1-R110,conditional,X
+Q-019,ENV-S1-R135,직쇄 구조의 생분해 용이성,1,ENV-S1-R112,conditional,X
+Q-019,ENV-S1-R136,생분해도 우수성,1,ENV-S1-R113,conditional,?
+Q-019,ENV-S1-R137,수계 질소·인 순환,1,ENV-S1-R114,inferred,X
+Q-019,ENV-S1-R138,폐수 처리 공정의 인 제거 효율,1,ENV-S1-R114,conditional,X
+Q-019,ENV-S1-R139,표준 오염물 모델,1,ENV-S1-R115,inferred,X
+Q-019,ENV-S1-R140,대체 성분 단가,1,ENV-S1-R116,conditional,X
+Q-019,ENV-S1-R141,규모의 경제(스케일 비용 절감),1,ENV-S1-R116,conditional,X
+Q-019,ENV-S1-R142,에테르 연쇄,2,ENV-S1-R117,inferred,X
+Q-019,ENV-S1-R143,황산염 그룹(음이온 그룹),2,ENV-S1-R117,inferred,X
+Q-019,ENV-S1-R144,킬레이팅 작용 메커니즘,2,ENV-S1-R118,inferred,X
+Q-019,ENV-S1-R145,정인산염(TPP) 또는 폴리인산염,2,ENV-S1-R119,conditional,?
+Q-019,ENV-S1-R146,배출수 내 총인(IP 측정값),2,ENV-S1-R119,inferred,O
+Q-030,ENV-S1-R1,모터사이클 전면 공력 부가물 윙렛,0,,explicit,O
+Q-030,ENV-S1-R2,기존 고정 형상 윙렛,0,,explicit,O
+Q-030,ENV-S1-R3,모터사이클 프레임·페어링,0,,explicit,?
+Q-030,ENV-S1-R4,냉각 덕트,0,,explicit,O
+Q-030,ENV-S1-R5,등화류,0,,explicit,O
+Q-030,ENV-S1-R6,운용 조건 데이터,0,,explicit,O
+Q-030,ENV-S1-R7,시위 길이 100 mm,0,,explicit,O
+Q-030,ENV-S1-R8,레이놀즈수 2.5×10⁵~6.0×10⁵,0,,explicit,O
+Q-030,ENV-S1-R9,주요 날개 단면 형상,1,ENV-S1-R1,inferred,?
+Q-030,ENV-S1-R10,받음각(설치각),1,ENV-S1-R1,explicit,X
+Q-030,ENV-S1-R11,표면 마감·텍스처,1,ENV-S1-R1,inferred,X
+Q-030,ENV-S1-R12,스팬 길이·형상비,1,ENV-S1-R1,explicit,X
+Q-030,ENV-S1-R13,끝단 형상·보조날개,1,ENV-S1-R1,inferred,X
+Q-030,ENV-S1-R14,마운팅 구조·브래킷,1,ENV-S1-R1,inferred,X
+Q-030,ENV-S1-R15,페어링 하부 곡면,1,ENV-S1-R3,explicit,X
+Q-030,ENV-S1-R16,페어링 하부 경계 에지,1,ENV-S1-R3,inferred,X
+Q-030,ENV-S1-R17,냉각 에어 흡입 위치,1,ENV-S1-R3,explicit,X
+Q-030,ENV-S1-R18,헤드라이트·위치 라이트 위치,1,ENV-S1-R3,explicit,X
+Q-030,ENV-S1-R19,페어링 외관 디자인 의도,1,ENV-S1-R3,explicit,O
+Q-030,ENV-S1-R20,냉각 에어 흡입구,1,ENV-S1-R4,explicit,X
+Q-030,ENV-S1-R21,덕트 채널,1,ENV-S1-R4,explicit,?
+Q-030,ENV-S1-R22,헤드라이트,1,ENV-S1-R5,explicit,?
+Q-030,ENV-S1-R23,포지션 라이트,1,ENV-S1-R5,explicit,?
+Q-030,ENV-S1-R24,직선 주행 조건(250 km/h),1,ENV-S1-R6,explicit,O
+Q-030,ENV-S1-R25,고속 제동 조건(250 km/h → 감속),1,ENV-S1-R6,explicit,O
+Q-030,ENV-S1-R26,코너링 조건(90 km/h·린각 50°),1,ENV-S1-R6,explicit,O
+Q-030,ENV-S1-R27,저Re 영역(2.5×10⁵),1,ENV-S1-R8,inferred,O
+Q-030,ENV-S1-R28,고Re 영역(6.0×10⁵),1,ENV-S1-R8,inferred,O
+Q-030,ENV-S1-R29,양력 계수(CL) 특성,2,ENV-S1-R9,inferred,X
+Q-030,ENV-S1-R30,항력 계수(CD) 특성,2,ENV-S1-R9,inferred,X
+Q-030,ENV-S1-R31,양항비(L/D),2,ENV-S1-R9,inferred,X
+Q-030,ENV-S1-R32,압력 분포·박리 특성,2,ENV-S1-R9,inferred,X
+Q-030,ENV-S1-R33,직선 주행 최적 받음각,2,ENV-S1-R10,inferred,X
+Q-030,ENV-S1-R34,제동 시 필요 받음각,2,ENV-S1-R10,inferred,X
+Q-030,ENV-S1-R35,코너링 조건 최적 받음각,2,ENV-S1-R10,inferred,X
+Q-030,ENV-S1-R36,표면 조도·미세 돌기,2,ENV-S1-R11,conditional,X
+Q-030,ENV-S1-R37,터뷸레이터·슬릿,2,ENV-S1-R11,conditional,X
+Q-030,ENV-S1-R38,끝단 보조날개(Winglet) 형상,2,ENV-S1-R13,inferred,?
+Q-030,ENV-S1-R39,쉬어 플로우 제어 엣지,2,ENV-S1-R13,conditional,X
+Q-030,ENV-S1-R40,최고 속도 달성 필요성,2,ENV-S1-R24,explicit,O
+Q-030,ENV-S1-R41,제동 거리 단축 필요성,2,ENV-S1-R25,inferred,X
+Q-030,ENV-S1-R42,측풍 저항·코너 진입 안정성,2,ENV-S1-R26,inferred,?
+Q-030,ENV-S1-R43,"운용 조건 데이터(직선 주행 250 km/h, 제동 250 km/h, 코너링 90 km/h 린각 50°)",0,,explicit,O
+Q-031,ENV-S1-R1,IoT 기반 지능형 신발장의 설계 및 제어 시스템,0,,explicit,O
+Q-031,ENV-S1-R2,"사용자 설문 데이터(유효 250부, 11개 요구사항 가중치)",0,,explicit,O
+Q-031,ENV-S1-R3,살균 효능 시험 방법 기준(GB 21551.3–2010),0,,explicit,O
+Q-031,ENV-S1-R4,전기 안전 기준(IEC 60335-2-80),0,,explicit,O
+Q-031,ENV-S1-R5,IoT 통신 규격(블루투스 5.0 이상),0,,explicit,O
+Q-031,ENV-S1-R6,환기·공기 순환 시스템,1,ENV-S1-R1,inferred,O
+Q-031,ENV-S1-R7,제습·냉각 모듈,1,ENV-S1-R1,inferred,?
+Q-031,ENV-S1-R8,살균·탈취 처리 모듈,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R9,센서 시스템,1,ENV-S1-R1,explicit,X
+Q-031,ENV-S1-R10,제어 및 인터페이스 시스템,1,ENV-S1-R1,explicit,?
+Q-031,ENV-S1-R11,전원 및 안전 시스템,1,ENV-S1-R1,explicit,?
+Q-031,ENV-S1-R12,무선 통신 모듈,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R13,구조·공간 설계,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R14,외부 환경 및 운영 조건,1,ENV-S1-R1,inferred,X
+Q-031,ENV-S1-R15,축류 팬 또는 소음 저감형 팬,2,ENV-S1-R6,inferred,X
+Q-031,ENV-S1-R16,입출구 덕트 및 필터,2,ENV-S1-R6,inferred,X
+Q-031,ENV-S1-R17,응축식 제습기 또는 흡착제 로터,2,ENV-S1-R7,conditional,X
+Q-031,ENV-S1-R18,히트펌프 또는 PTC 히터,2,ENV-S1-R7,conditional,?
+Q-031,ENV-S1-R19,응축수 배출·회수 시스템,2,ENV-S1-R7,inferred,X
+Q-031,ENV-S1-R20,자외선(UV-C) 광원,2,ENV-S1-R8,conditional,X
+Q-031,ENV-S1-R21,오존 발생기,2,ENV-S1-R8,conditional,X
+Q-031,ENV-S1-R22,광촉매(TiO2) 또는 활성탄 모듈,2,ENV-S1-R8,conditional,X
+Q-031,ENV-S1-R23,건식 열처리(60~70℃ 간헐 가열),2,ENV-S1-R8,conditional,X
+Q-031,ENV-S1-R24,습도 센서,2,ENV-S1-R9,explicit,X
+Q-031,ENV-S1-R25,온도 센서,2,ENV-S1-R9,explicit,X
+Q-031,ENV-S1-R26,신발 위치/근접 센서(PIR 또는 용량식),2,ENV-S1-R9,conditional,X
+Q-031,ENV-S1-R27,곰팡이/오염도 센서 또는 가상 센서,2,ENV-S1-R9,conditional,X
+Q-031,ENV-S1-R28,마이크로컨트롤러 또는 임베디드 보드,2,ENV-S1-R10,inferred,X
+Q-031,ENV-S1-R29,습도·온도 제어 알고리즘(PID 또는 머신러닝),2,ENV-S1-R10,inferred,X
+Q-031,ENV-S1-R30,로컬 디스플레이(LED/LCD),2,ENV-S1-R10,conditional,X
+Q-031,ENV-S1-R31,앱 기반 원격 제어 및 알림,2,ENV-S1-R10,conditional,O
+Q-031,ENV-S1-R32,과열 보호 회로 및 온도 차단,2,ENV-S1-R11,inferred,X
+Q-031,ENV-S1-R33,누전 차단 및 절연 등급,2,ENV-S1-R11,inferred,X
+Q-031,ENV-S1-R34,정격 전력 및 대기전력 최소화,2,ENV-S1-R11,inferred,X
+Q-031,ENV-S1-R35,블루투스 5.0 칩셋,2,ENV-S1-R12,explicit,?
+Q-031,ENV-S1-R36,보안 프로토콜(암호화·인증),2,ENV-S1-R12,inferred,X
+Q-031,ENV-S1-R37,모듈화된 선반/트레이,2,ENV-S1-R13,conditional,?
+Q-031,ENV-S1-R38,콤팩트 센서/액추에이터 배치,2,ENV-S1-R13,inferred,X
+Q-031,ENV-S1-R39,현관의 외부 습기 유입,2,ENV-S1-R14,explicit,X
+Q-031,ENV-S1-R40,사용자 신발 보관 시간(평균 8~16시간/일),2,ENV-S1-R14,conditional,X
+Q-031,ENV-S1-R41,사용자 조작 빈도(신발 꺼내기/넣기),2,ENV-S1-R14,explicit,X
+Q-031,ENV-S1-R42,외부 캐비닛 구조,1,ENV-S1-R1,inferred,X
+Q-031,ENV-S1-R43,환기·제습 시스템,1,ENV-S1-R1,inferred,O
+Q-031,ENV-S1-R44,가열·건조 시스템,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R45,살균·탈취 시스템,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R46,센싱·모니터링 모듈,1,ENV-S1-R1,inferred,?
+Q-031,ENV-S1-R47,제어·통신 시스템,1,ENV-S1-R1,inferred,O
+Q-031,ENV-S1-R48,전원부,1,ENV-S1-R1,inferred,X
+Q-031,ENV-S1-R49,사용자 인터페이스,1,ENV-S1-R1,inferred,?
+Q-031,ENV-S1-R50,환기 팬,2,ENV-S1-R43,explicit,X
+Q-031,ENV-S1-R51,에어 덕트 및 필터,2,ENV-S1-R43,inferred,X
+Q-031,ENV-S1-R52,습도 센서,2,ENV-S1-R43,inferred,X
+Q-031,ENV-S1-R53,습도 흡수제(실리카겔 등),2,ENV-S1-R43,conditional,X
+Q-031,ENV-S1-R54,PTC 히터,2,ENV-S1-R44,explicit,O
+Q-031,ENV-S1-R55,히터 제어 릴레이,2,ENV-S1-R44,inferred,X
+Q-031,ENV-S1-R56,배기 덕트,2,ENV-S1-R44,inferred,X
+Q-031,ENV-S1-R57,살균 열원(자외선/오존/광촉매 등),2,ENV-S1-R45,conditional,X
+Q-031,ENV-S1-R58,활성탄 필터,2,ENV-S1-R45,conditional,X
+Q-031,ENV-S1-R59,습도 센서,2,ENV-S1-R46,inferred,X
+Q-031,ENV-S1-R60,온도 센서,2,ENV-S1-R46,inferred,X
+Q-031,ENV-S1-R61,VOC/악취 센서,2,ENV-S1-R46,conditional,X
+Q-031,ENV-S1-R62,마이크로컨트롤러,2,ENV-S1-R47,inferred,X
+Q-031,ENV-S1-R63,블루투스 5.0 모듈,2,ENV-S1-R47,explicit,O
+Q-031,ENV-S1-R64,학습 알고리즘(사용 패턴),2,ENV-S1-R47,conditional,X
+Q-031,ENV-S1-R65,배터리 또는 AC 어댑터,2,ENV-S1-R48,inferred,X
+Q-031,ENV-S1-R66,전력 관리 회로,2,ENV-S1-R48,inferred,X
+Q-031,ENV-S1-R67,모바일 애플리케이션,2,ENV-S1-R49,conditional,O
+Q-031,ENV-S1-R68,음성/제스처 인식 센서,2,ENV-S1-R49,conditional,?
+Q-031,ENV-S1-R69,LED 상태 표시,2,ENV-S1-R49,inferred,X
+Q-031,ENV-S1-R70,현관 환경·사용자 패턴,0,,inferred,?
+Q-031,ENV-S1-R71,주택체·캐비닛,1,ENV-S1-R1,explicit,X
+Q-031,ENV-S1-R72,통풍 시스템,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R73,가열·건조 메커니즘,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R74,습도 제거·제습 시스템,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R75,살균·탈취 메커니즘,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R76,센싱·상태 감지 시스템,1,ENV-S1-R1,explicit,?
+Q-031,ENV-S1-R77,제어·통신 모듈,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R78,사용자 인터페이스·액추에이터,1,ENV-S1-R1,explicit,?
+Q-031,ENV-S1-R79,안전 보호 설계,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R80,에너지·소음 제약 조건,1,ENV-S1-R1,explicit,O
+Q-031,ENV-S1-R81,실내 온습도 변화,1,ENV-S1-R70,inferred,X
+Q-031,ENV-S1-R82,신발 습도·오염도 입력,1,ENV-S1-R70,explicit,X
+Q-031,ENV-S1-R83,사용자 작동 빈도·패턴,1,ENV-S1-R70,explicit,X
+Q-031,ENV-S1-R84,단열재·내부 용적,2,ENV-S1-R71,inferred,X
+Q-031,ENV-S1-R85,배기·흡기 포트,2,ENV-S1-R71,inferred,X
+Q-031,ENV-S1-R86,"송풍기(축류/원심팬, 저소음 BLDC)",2,ENV-S1-R72,inferred,X
+Q-031,ENV-S1-R87,덕트·배관,2,ENV-S1-R72,inferred,X
+Q-031,ENV-S1-R88,흡입/배기 필터,2,ENV-S1-R72,conditional,X
+Q-031,ENV-S1-R89,PTC 히터,2,ENV-S1-R73,explicit,O
+Q-031,ENV-S1-R90,펠티에 모듈(TEC),2,ENV-S1-R73,conditional,X
+Q-031,ENV-S1-R91,열교환기·ERV(열회수 환기),2,ENV-S1-R73,conditional,X
+Q-031,ENV-S1-R92,온도 센서·제어 회로,2,ENV-S1-R73,inferred,X
+Q-031,ENV-S1-R93,"흡습제(실리카겔, 활성탄 등)",2,ENV-S1-R74,inferred,X
+Q-031,ENV-S1-R94,전자식 제습(제습기 또는 펠티에 기반),2,ENV-S1-R74,conditional,X
+Q-031,ENV-S1-R95,습도 센서,2,ENV-S1-R74,inferred,X
+Q-031,ENV-S1-R96,UV-C 광원(254~270 nm),2,ENV-S1-R75,inferred,X
+Q-031,ENV-S1-R97,오존 발생기,2,ENV-S1-R75,conditional,X
+Q-031,ENV-S1-R98,광촉매(TiO2 등),2,ENV-S1-R75,conditional,X
+Q-031,ENV-S1-R99,활성탄·냄새 흡착제,2,ENV-S1-R75,inferred,X
+Q-031,ENV-S1-R100,자외선 조사 시간 제어,2,ENV-S1-R75,inferred,X
+Q-031,ENV-S1-R101,온습도 센서,2,ENV-S1-R76,explicit,X
+Q-031,ENV-S1-R102,신발 감지 센서(PIR/용량식/RFID),2,ENV-S1-R76,inferred,X
+Q-031,ENV-S1-R103,소음·에너지 모니터링 로직,2,ENV-S1-R76,inferred,X
+Q-031,ENV-S1-R104,마이크로컨트롤러(MCU),2,ENV-S1-R77,inferred,X
+Q-031,ENV-S1-R105,블루투스 5.0 모듈,2,ENV-S1-R77,explicit,O
+Q-031,ENV-S1-R106,"전원부(AC/DC 변압기, 배터리)",2,ENV-S1-R77,explicit,X
+Q-031,ENV-S1-R107,릴레이·전력 드라이버,2,ENV-S1-R77,inferred,X
+Q-031,ENV-S1-R108,LED/LCD 디스플레이,2,ENV-S1-R78,inferred,X
+Q-031,ENV-S1-R109,모터(신발 인출 기구),2,ENV-S1-R78,conditional,X
+Q-031,ENV-S1-R110,앱(모바일 애플리케이션),2,ENV-S1-R78,inferred,O
+Q-031,ENV-S1-R111,과열 방지·온도 차단 장치,2,ENV-S1-R79,inferred,X
+Q-031,ENV-S1-R112,감전 차단·누전 차단기(RCD/GFCI),2,ENV-S1-R79,inferred,X
+Q-031,ENV-S1-R113,절연·접지,2,ENV-S1-R79,inferred,X
+Q-031,ENV-S1-R114,COP(성능계수) 측정·모니터링,2,ENV-S1-R80,explicit,?
+Q-031,ENV-S1-R115,소음 측정·제어,2,ENV-S1-R80,explicit,?
+Q-032,ENV-B1-R1,컨베이어 라인 구조 및 운영비용,0,,explicit,?
+Q-032,ENV-B1-R2,현재 운영 중인 직선 벨트 컨베이어 2대,0,,explicit,O
+Q-032,ENV-B1-R3,180° 부채꼴 곡선 컨베이어 2대,0,,explicit,O
+Q-032,ENV-B1-R4,라인 양쪽의 포장 작업대,0,,explicit,O
+Q-032,ENV-B1-R5,현재 라인의 환형 구조,0,,explicit,O
+Q-032,ENV-B1-R6,양초(소형 물품),0,,explicit,O
+Q-032,ENV-B1-R7,포장 공정 요구사항,0,,explicit,?
+Q-032,ENV-B1-R8,라인 구조 설계,1,ENV-B1-R1,inferred,O
+Q-032,ENV-B1-R9,운영비용 구성,1,ENV-B1-R1,inferred,X
+Q-032,ENV-B1-R10,벨트 물성,1,ENV-B1-R2,inferred,?
+Q-032,ENV-B1-R11,직선 벨트의 작동 범위,1,ENV-B1-R2,inferred,X
+Q-032,ENV-B1-R12,벨트 운동 특성,1,ENV-B1-R2,inferred,?
+Q-032,ENV-B1-R13,곡선 벨트의 기하학적 특성,1,ENV-B1-R3,inferred,O
+Q-032,ENV-B1-R14,곡선 구간의 형태,1,ENV-B1-R3,inferred,O
+Q-032,ENV-B1-R15,이음부 특성,1,ENV-B1-R3,inferred,O
+Q-032,ENV-B1-R16,작업대의 배치,1,ENV-B1-R4,inferred,O
+Q-032,ENV-B1-R17,작업대의 기능,1,ENV-B1-R4,inferred,?
+Q-032,ENV-B1-R18,환형 순환 경로,1,ENV-B1-R5,explicit,O
+Q-032,ENV-B1-R19,구조 복잡도,1,ENV-B1-R5,inferred,O
+Q-032,ENV-B1-R20,양초의 형상·크기,1,ENV-B1-R6,explicit,O
+Q-032,ENV-B1-R21,운반 기능 조건,1,ENV-B1-R7,explicit,O
+Q-032,ENV-B1-R22,기술적 제약,1,ENV-B1-R7,explicit,O
+Q-032,ENV-B1-R23,이음부 개수 및 위치,2,ENV-B1-R8,inferred,?
+Q-032,ENV-B1-R24,각 구간의 길이와 형태,2,ENV-B1-R8,inferred,?
+Q-032,ENV-B1-R25,"초기 설치비(부품 수, 조립비)",2,ENV-B1-R9,explicit,?
+Q-032,ENV-B1-R26,유지보수 복잡도,2,ENV-B1-R9,inferred,O
+Q-032,ENV-B1-R27,벨트 인장 강도 허용값,2,ENV-B1-R10,explicit,O
+Q-032,ENV-B1-R28,벨트 굽힘 응력 허용값,2,ENV-B1-R10,explicit,O
+Q-032,ENV-B1-R29,왕복 주행 길이,2,ENV-B1-R11,inferred,X
+Q-032,ENV-B1-R30,벨트 주행 방향(반대 방향 순환),2,ENV-B1-R12,explicit,O
+Q-032,ENV-B1-R31,드럼 직경과 곡선 반경,2,ENV-B1-R13,explicit,?
+Q-032,ENV-B1-R32,180° 회전 범위,2,ENV-B1-R14,explicit,O
+Q-032,ENV-B1-R33,직선-곡선 이음부에서의 물품 거동,2,ENV-B1-R15,explicit,O
+Q-032,ENV-B1-R34,라인 양쪽 대칭 배치,2,ENV-B1-R16,explicit,?
+Q-032,ENV-B1-R35,양초 투입 지점,2,ENV-B1-R17,inferred,X
+Q-032,ENV-B1-R36,양초 회수 지점,2,ENV-B1-R17,inferred,X
+Q-032,ENV-B1-R37,필요 컴포넌트 개수,2,ENV-B1-R19,inferred,?
+Q-032,ENV-B1-R38,이음부를 통과할 때의 위치 불안정성,2,ENV-B1-R20,inferred,?
+Q-032,ENV-B1-R39,정상적인 순환 운반 기능 상실 금지,2,ENV-B1-R21,explicit,O
+Q-032,ENV-B1-R40,물품의 적체 발생 금지,2,ENV-B1-R21,explicit,O
+Q-032,ENV-B1-R41,물품의 비산 발생 금지,2,ENV-B1-R21,explicit,O
+Q-032,ENV-B1-R42,드럼 직경의 과도한 축소 불가,2,ENV-B1-R22,explicit,O
+Q-032,ENV-B1-R43,양초 완제품(Φ30 × 15 mm 블록형),0,,explicit,O
+Q-032,ENV-B1-R44,포장 공정의 필요성,0,,explicit,O
+Q-032,ENV-B1-R45,컨베이어 라인의 기하학적 구조,1,ENV-B1-R1,inferred,O
+Q-032,ENV-B1-R46,운영 및 제작 비용,1,ENV-B1-R1,inferred,?
+Q-032,ENV-B1-R47,직선 벨트의 물리적 특성,1,ENV-B1-R2,inferred,?
+Q-032,ENV-B1-R48,직선 구간의 드럼 쌍,1,ENV-B1-R2,inferred,?
+Q-032,ENV-B1-R49,주행 방향,1,ENV-B1-R2,inferred,O
+Q-032,ENV-B1-R50,곡선 벨트의 물리적 특성,1,ENV-B1-R3,inferred,?
+Q-032,ENV-B1-R51,곡선 구간의 드럼,1,ENV-B1-R3,inferred,?
+Q-032,ENV-B1-R52,직선-곡선 이음부,1,ENV-B1-R3,inferred,O
+Q-032,ENV-B1-R53,포장 작업대의 배치,1,ENV-B1-R4,inferred,O
+Q-032,ENV-B1-R54,포장 작업대의 기능,1,ENV-B1-R4,inferred,?
+Q-032,ENV-B1-R55,환형 순환 경로의 기하학적 특성,1,ENV-B1-R5,inferred,O
+Q-032,ENV-B1-R56,순환 거리와 속도,1,ENV-B1-R5,inferred,X
+Q-032,ENV-B1-R57,양초의 물리적 특성,1,ENV-B1-R43,inferred,?
+Q-032,ENV-B1-R58,양초 포장 흐름,1,ENV-B1-R44,inferred,?
+Q-032,ENV-B1-R59,환형 폐곡선 배치,2,ENV-B1-R45,inferred,O
+Q-032,ENV-B1-R60,투입 설비의 개수,2,ENV-B1-R46,inferred,O
+Q-032,ENV-B1-R61,이음부 관리의 복잡도,2,ENV-B1-R46,inferred,X
+Q-032,ENV-B1-R62,벨트 재질과 허용 인장강도,2,ENV-B1-R47,inferred,?
+Q-032,ENV-B1-R63,벨트 폭과 길이,2,ENV-B1-R47,inferred,X
+Q-032,ENV-B1-R64,드럼 직경의 하한값,2,ENV-B1-R48,inferred,O
+Q-032,ENV-B1-R65,드럼 간격,2,ENV-B1-R48,inferred,X
+Q-032,ENV-B1-R66,반대 방향 주행(2대 대칭),2,ENV-B1-R49,explicit,?
+Q-032,ENV-B1-R67,곡선 반지름,2,ENV-B1-R50,inferred,X
+Q-032,ENV-B1-R68,곡선부 벨트 장력 분포,2,ENV-B1-R50,inferred,X
+Q-032,ENV-B1-R69,곡선부 드럼의 직경과 간격,2,ENV-B1-R51,inferred,?
+Q-032,ENV-B1-R70,이음부의 갭 간격,2,ENV-B1-R52,inferred,X
+Q-032,ENV-B1-R71,이음부의 각도·높이 차이,2,ENV-B1-R52,inferred,X
+Q-032,ENV-B1-R72,양쪽 대칭 배치,2,ENV-B1-R53,explicit,?
+Q-032,ENV-B1-R73,작업대 간의 접근 거리,2,ENV-B1-R53,inferred,X
+Q-032,ENV-B1-R74,단위 시간당 처리량,2,ENV-B1-R54,inferred,X
+Q-032,ENV-B1-R75,폐곡선의 방향 전환 횟수(2회),2,ENV-B1-R55,inferred,O
+Q-032,ENV-B1-R76,환형 순환 거리,2,ENV-B1-R56,inferred,X
+Q-032,ENV-B1-R77,벨트 주행 속도,2,ENV-B1-R56,inferred,X
+Q-032,ENV-B1-R78,형태(원형 블록) 및 크기,2,ENV-B1-R57,explicit,O
+Q-032,ENV-B1-R79,질량 및 무게중심,2,ENV-B1-R57,inferred,X
+Q-032,ENV-B1-R80,표면 마찰력(벨트와의),2,ENV-B1-R57,inferred,X
+Q-032,ENV-B1-R81,투입에서 포장까지의 순환 시간,2,ENV-B1-R58,inferred,X
+Q-032,ENV-S1-R1,양초 순환 운반 컨베이어 라인,0,,explicit,O
+Q-032,ENV-S1-R2,현재 운영 중인 직선 벨트 컨베이어 2대,0,,explicit,O
+Q-032,ENV-S1-R3,180° 부채꼴 곡선 컨베이어 2대,0,,explicit,O
+Q-032,ENV-S1-R4,양초 완제품(Φ30 × 15 mm),0,,explicit,O
+Q-032,ENV-S1-R5,라인 양쪽의 포장 작업대,0,,explicit,O
+Q-032,ENV-S1-R6,벨트의 허용 강도 범위,0,,explicit,O
+Q-032,ENV-S1-R7,현재 드럼 직경의 물리적 제약 조건,0,,explicit,O
+Q-032,ENV-S1-R8,포장 작업 환경,0,,inferred,?
+Q-032,ENV-S1-R9,직선 벨트 표면,1,ENV-S1-R2,explicit,X
+Q-032,ENV-S1-R10,직선 벨트 드럼,1,ENV-S1-R2,explicit,?
+Q-032,ENV-S1-R11,벨트 텐션 조절 메커니즘,1,ENV-S1-R2,inferred,X
+Q-032,ENV-S1-R12,모터·감속기·전달축,1,ENV-S1-R2,inferred,X
+Q-032,ENV-S1-R13,곡선 벨트 표면,1,ENV-S1-R3,explicit,X
+Q-032,ENV-S1-R14,곡선 형상 드럼·롤러,1,ENV-S1-R3,explicit,X
+Q-032,ENV-S1-R15,횡 가이드 롤러,1,ENV-S1-R3,inferred,X
+Q-032,ENV-S1-R16,이음부 갭,1,ENV-S1-R3,explicit,X
+Q-032,ENV-S1-R17,원형 단면(Φ30 mm),1,ENV-S1-R4,explicit,O
+Q-032,ENV-S1-R18,높이(15 mm),1,ENV-S1-R4,explicit,O
+Q-032,ENV-S1-R19,질량,1,ENV-S1-R4,inferred,X
+Q-032,ENV-S1-R20,표면 마찰계수,1,ENV-S1-R4,inferred,X
+Q-032,ENV-S1-R21,질량 중심,1,ENV-S1-R4,inferred,X
+Q-032,ENV-S1-R22,직선 구간 (양쪽 2개),1,ENV-S1-R1,explicit,O
+Q-032,ENV-S1-R23,곡선 전환 구간 (양쪽 2개),1,ENV-S1-R1,explicit,O
+Q-032,ENV-S1-R24,직선↔곡선 이음부 (4개 지점),1,ENV-S1-R1,explicit,O
+Q-032,ENV-S1-R25,라인 점유 면적,1,ENV-S1-R1,explicit,O
+Q-032,ENV-S1-R26,드라이브 모터·감속기,1,ENV-S1-R1,inferred,X
+Q-032,ENV-S1-R27,최대 허용 인장력,1,ENV-S1-R6,explicit,O
+Q-032,ENV-S1-R28,허용 굽힘 응력,1,ENV-S1-R6,explicit,O
+Q-032,ENV-S1-R29,최소 드럼 직경,1,ENV-S1-R7,explicit,O
+Q-032,ENV-S1-R30,결과적 이음부 갭,1,ENV-S1-R7,inferred,X
+Q-032,ENV-S1-R31,드럼 직경,2,ENV-S1-R10,inferred,O
+Q-032,ENV-S1-R32,벨트 표면 마찰계수,2,ENV-S1-R9,inferred,X
+Q-032,ENV-S1-R33,곡선 반지름,2,ENV-S1-R14,inferred,X
+Q-032,ENV-S1-R34,가이드 롤러 간격,2,ENV-S1-R15,inferred,X

@@ -1,0 +1,219 @@
+﻿order_id,stage,helper,submitted_at,outcome,answer_chars,parse,repair,confirmed_by
+Q1~2lhn6,문제 재정의,sub-1,2027-01-01T09:56:23.225Z,accepted,864,strict,,reply
+Q1~1zlpc,읽는 사람이 찾을 것,sub-1,2027-01-01T09:57:44.970Z,accepted,3149,strict,,reply
+S-P1~kiykn,자원과 범위 분석,sub-1,2027-01-01T10:01:45.967Z,accepted,9078,strict,,reply
+S-P1~kiykn,자원과 범위 분석,sub-10,2027-01-01T10:02:03.319Z,not_used,12664,raw_decode,,
+S-P2~1ylfi,자원과 범위 분석,sub-1,2027-01-01T10:02:29.841Z,accepted,7528,strict,,reply
+S-P2~1ylfi,자원과 범위 분석,sub-6,2027-01-01T10:02:32.087Z,not_used,14329,repaired,outside,
+scopes4~1gjot,분석할 범위 고르기,sub-1,2027-01-01T10:03:37.116Z,accepted,35,strict,,reply
+S1~1r5av,문제 확장 분석,sub-1,2027-01-01T10:03:37.116Z,accepted,3401,strict,,reply
+S7~1xic9,문제 확장 분석,sub-10,2027-01-01T10:04:10.761Z,accepted,6135,raw_decode,,reply
+S11~2c2wp,문제 확장 분석,sub-1,2027-01-01T10:04:21.196Z,accepted,4021,strict,,reply
+S2~73pii,문제 확장 분석,sub-1,2027-01-01T10:05:07.930Z,accepted,4508,strict,,reply
+S9~2qa61,문제 확장 분석,sub-6,2027-01-01T10:05:08.006Z,accepted,4718,strict,,reply
+S3~1us2b,문제 확장 분석,sub-10,2027-01-01T10:05:28.324Z,accepted,5489,raw_decode,,reply
+S11-PC1~a7kox,물리적 모순 분류,sub-6,2027-01-01T10:06:30.878Z,accepted,459,strict,,reply
+S3-PC1~1z8o3,물리적 모순 분류,sub-6,2027-01-01T10:06:30.878Z,accepted,437,strict,,reply
+S11-IFR1-TC1~1cbfj,기술적 모순 분류,sub-6,2027-01-01T10:06:30.878Z,accepted,179,strict,,reply
+S9-PC1~1ita0,물리적 모순 분류,sub-6,2027-01-01T10:06:30.878Z,accepted,480,strict,,reply
+S3-TC2~gkc4e,기술적 모순 분류,sub-6,2027-01-01T10:06:30.878Z,accepted,186,strict,,reply
+S1~dle96,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,51,repaired,outside,reply
+S2~1qjyr,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,656,repaired,outside,reply
+S11-IFR1~8msdd,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,756,repaired,outside,reply
+S3~n3b0c,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,682,repaired,outside,reply
+S3-IFR1~m8e04,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,868,repaired,outside,reply
+S7-IFR1~3wfrs,진화경향 발상,sub-10,2027-01-01T10:07:17.899Z,accepted,911,repaired,outside,reply
+S1-IFR1~ohdas,진화경향 발상,sub-10,2027-01-01T10:07:32.182Z,accepted,809,raw_decode,,reply
+S11~1bem8,진화경향 발상,sub-10,2027-01-01T10:07:32.182Z,accepted,821,raw_decode,,reply
+S1-IFR1-TC1~148l1,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,167,strict,,reply
+S2-TC1~23fhr,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,162,strict,,reply
+S2-IFR1-TC1~234nj,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,167,strict,,reply
+S3-IFR1-TC1~15kwi,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,205,strict,,reply
+S7-TC1~1fikj,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,174,strict,,reply
+S7-TC2~m0tgh,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,185,strict,,reply
+S7-TC3~11rpl,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,168,strict,,reply
+S7-IFR1-TC1~1j3u8,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,187,strict,,reply
+S9-TC1~1asu6,기술적 모순 분류,sub-11,2027-01-01T10:09:01.867Z,accepted,177,strict,,reply
+S7~2spp7,기능 분석,sub-15,2027-01-01T10:09:06.434Z,returned,5365,strict,,
+S7-IFR1~1oz0r,기능 분석,sub-15,2027-01-01T10:09:06.434Z,returned,3494,strict,,
+S3~2cinm,기능 분석,sub-14,2027-01-01T10:09:16.491Z,returned,2112,failed,,
+S3-IFR1~1k3x5,기능 분석,sub-14,2027-01-01T10:09:16.491Z,returned,2432,failed,,
+S3~2cinm,기능 분석,sub-14,2027-01-01T10:09:39.920Z,accepted,2097,strict,,reply
+S3-IFR1~1k3x5,기능 분석,sub-14,2027-01-01T10:09:39.920Z,accepted,2432,strict,,reply
+S9-IFR1-TC1~pc163,기술적 모순 분류,sub-12,2027-01-01T10:10:05.385Z,accepted,181,strict,,reply
+S11-TC1~1yma2,기술적 모순 분류,sub-12,2027-01-01T10:10:05.385Z,accepted,178,strict,,reply
+S1-IFR1~rri45,기능 분석,sub-12,2027-01-01T10:10:05.385Z,accepted,2569,strict,,reply
+S11~28g9l,기능 분석,sub-17,2027-01-01T10:10:13.343Z,returned,2234,strict,,
+S11-IFR1~28pme,기능 분석,sub-17,2027-01-01T10:10:13.343Z,returned,3018,strict,,
+S9~2j64m,기능 분석,sub-16,2027-01-01T10:10:22.977Z,returned,2493,strict,,
+S9-IFR1~26z2e,기능 분석,sub-16,2027-01-01T10:10:22.977Z,accepted,2553,strict,,reply
+S2-PC1~10ujy,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,346,strict,,reply
+S3-IFR1-PC1~16d4h,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,346,strict,,reply
+S1-IFR1-PC1~h9ube,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,353,strict,,reply
+S2-IFR1-PC1~2kgbn,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,366,strict,,reply
+S7-IFR1-PC1~h22o1,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,398,strict,,reply
+S11-IFR1-PC1~2rbm8,물리적 모순 분류,sub-11,2027-01-01T10:10:24.712Z,accepted,382,strict,,reply
+S2-IFR1~3bz9d,기능 분석,sub-13,2027-01-01T10:10:47.733Z,accepted,2946,strict,,reply
+S11~28g9l,기능 분석,sub-17,2027-01-01T10:10:57.757Z,accepted,2353,strict,,reply
+S11-IFR1~28pme,기능 분석,sub-17,2027-01-01T10:10:57.757Z,accepted,2683,strict,,reply
+S7~2spp7,기능 분석,sub-15,2027-01-01T10:11:03.753Z,accepted,4987,strict,,reply
+S7-IFR1~1oz0r,기능 분석,sub-15,2027-01-01T10:11:03.753Z,accepted,3461,strict,,reply
+S3-TC1~1uetd,기술적 모순 분류,sub-11,2027-01-01T10:11:14.883Z,accepted,182,strict,,reply
+S7-PC1~aa8gu,물리적 모순 분류,sub-11,2027-01-01T10:11:14.883Z,accepted,405,strict,,reply
+S7-PC2~1v39h,물리적 모순 분류,sub-11,2027-01-01T10:11:14.883Z,accepted,388,strict,,reply
+S9-IFR1-PC1~1t5vp,물리적 모순 분류,sub-11,2027-01-01T10:11:14.883Z,accepted,432,strict,,reply
+S9~2j64m,기능 분석,sub-16,2027-01-01T10:11:37.106Z,accepted,2489,strict,,reply
+S9-IFR1~26z2e,기능 분석,sub-16,2027-01-01T10:11:37.106Z,not_used,2553,strict,,
+S1~2rbt3,알려진 해법 모으기,sub-14,2027-01-01T10:12:00.673Z,accepted,6752,strict,,reply
+S7~1rflj,알려진 해법 모으기,sub-12,2027-01-01T10:12:09.254Z,accepted,5551,strict,,reply
+S7-TC1~1zohq,모순행렬 발상,sub-11,2027-01-01T10:12:38.410Z,accepted,1053,strict,,reply
+S7-TC3~z5qcp,모순행렬 발상,sub-11,2027-01-01T10:12:38.410Z,accepted,1113,strict,,reply
+S3-TC2~13j7p,모순행렬 발상,sub-11,2027-01-01T10:12:38.410Z,accepted,1007,strict,,reply
+S2-TC1~f6sbt,모순행렬 발상,sub-11,2027-01-01T10:12:38.410Z,accepted,1148,strict,,reply
+S11-TC1~1be1s,모순행렬 발상,sub-17,2027-01-01T10:12:38.817Z,accepted,2099,strict,,reply
+S3-TC1~1sx5i,모순행렬 발상,sub-17,2027-01-01T10:12:38.817Z,accepted,2077,strict,,reply
+S1-IFR1-TC1~qcwlt,모순행렬 발상,sub-17,2027-01-01T10:12:38.817Z,accepted,2073,strict,,reply
+S2-IFR1-TC1~p3lks,모순행렬 발상,sub-13,2027-01-01T10:12:44.625Z,returned,1197,repaired,outside,
+S9-TC1~bwfxq,모순행렬 발상,sub-13,2027-01-01T10:12:44.625Z,not_recognised,1113,repaired,outside,
+S9-IFR1-TC1~7j7en,모순행렬 발상,sub-13,2027-01-01T10:12:44.625Z,not_recognised,1181,repaired,outside,
+S1~2edbp,기능 분석,sub-16,2027-01-01T10:12:47.815Z,accepted,1521,strict,,reply
+S2~1pfx5,기능 분석,sub-16,2027-01-01T10:12:47.815Z,accepted,2309,strict,,reply
+S7-TC2~16cxg,모순행렬 발상,sub-15,2027-01-01T10:13:05.031Z,accepted,1728,strict,,reply
+S7-IFR1-TC1~2rgqh,모순행렬 발상,sub-15,2027-01-01T10:13:05.031Z,accepted,2564,strict,,reply
+S3-IFR1-TC1~181r1,모순행렬 발상,sub-15,2027-01-01T10:13:05.031Z,accepted,2747,strict,,reply
+S1-IFR1-PC1-SEP-SPACE~4ouyf,분리원리 발상,sub-12,2027-01-01T10:13:14.142Z,returned,1273,repaired,outside,
+S1-IFR1-PC1-SEP-TIME~1r15e,분리원리 발상,sub-12,2027-01-01T10:13:14.142Z,not_recognised,692,repaired,outside,
+S11-PC1-SEP-TIME~1dh6n,분리원리 발상,sub-12,2027-01-01T10:13:14.142Z,not_recognised,637,repaired,outside,
+S11-PC1-SEP-CONDITION~z6vd6,분리원리 발상,sub-12,2027-01-01T10:13:14.142Z,not_recognised,689,repaired,outside,
+S2-IFR1-TC1~p3lks,모순행렬 발상,sub-13,2027-01-01T10:13:17.855Z,accepted,1197,raw_decode,,reply
+S9-TC1~bwfxq,모순행렬 발상,sub-13,2027-01-01T10:13:17.855Z,accepted,1113,raw_decode,,reply
+S9-IFR1-TC1~7j7en,모순행렬 발상,sub-13,2027-01-01T10:13:17.855Z,accepted,1181,raw_decode,,reply
+S3-PC1-SEP-SPACE~3f6wl,분리원리 발상,sub-14,2027-01-01T10:13:23.727Z,accepted,1095,strict,,reply
+S3-IFR1-PC1-SEP-TIME~j5a6o,분리원리 발상,sub-14,2027-01-01T10:13:23.727Z,accepted,1265,strict,,reply
+S3-IFR1-PC1-SEP-SYSTEM_LEVEL~1xca7,분리원리 발상,sub-14,2027-01-01T10:13:23.727Z,accepted,1327,strict,,reply
+S3-PC1-SEP-CONDITION~waw5b,분리원리 발상,sub-14,2027-01-01T10:13:23.727Z,accepted,1391,strict,,reply
+S1-IFR1-PC1-SEP-SPACE~4ouyf,분리원리 발상,sub-12,2027-01-01T10:13:40.172Z,accepted,1273,strict,,reply
+S1-IFR1-PC1-SEP-TIME~1r15e,분리원리 발상,sub-12,2027-01-01T10:13:40.172Z,accepted,692,strict,,reply
+S11-PC1-SEP-TIME~1dh6n,분리원리 발상,sub-12,2027-01-01T10:13:40.172Z,accepted,637,strict,,reply
+S11-PC1-SEP-CONDITION~z6vd6,분리원리 발상,sub-12,2027-01-01T10:13:40.172Z,accepted,689,strict,,reply
+S11-IFR1-PC1-SEP-TIME~1io30,분리원리 발상,sub-17,2027-01-01T10:13:44.053Z,accepted,1525,strict,,reply
+S11-IFR1-PC1-SEP-SYSTEM_LEVEL~24e7r,분리원리 발상,sub-17,2027-01-01T10:13:44.053Z,accepted,1489,strict,,reply
+S7-IFR1-PC1-SEP-BYPASS~14kdz,분리원리 발상,sub-17,2027-01-01T10:13:44.053Z,accepted,1488,strict,,reply
+S7-IFR1-PC1-SEP-CONDITION~228kx,분리원리 발상,sub-17,2027-01-01T10:13:44.053Z,accepted,1485,strict,,reply
+S2-PC1-SEP-SPACE~ng1qv,분리원리 발상,sub-11,2027-01-01T10:13:46.203Z,accepted,1214,strict,,reply
+S7-PC2-SEP-TIME~18a3q,분리원리 발상,sub-11,2027-01-01T10:13:46.203Z,accepted,1225,strict,,reply
+S2-PC1-SEP-TIME~1xr0b,분리원리 발상,sub-11,2027-01-01T10:13:46.203Z,accepted,1245,strict,,reply
+S7-PC1-SEP-BYPASS~4osc6,분리원리 발상,sub-11,2027-01-01T10:13:46.203Z,accepted,1294,strict,,reply
+S9-IFR1-PC1-SEP-BYPASS~h081a,분리원리 발상,sub-16,2027-01-01T10:13:54.202Z,accepted,1310,strict,,reply
+S9-PC1-SEP-TIME~u3pur,분리원리 발상,sub-16,2027-01-01T10:13:54.202Z,accepted,1269,strict,,reply
+S9-IFR1-PC1-SEP-CONDITION~1k600,분리원리 발상,sub-16,2027-01-01T10:13:54.202Z,accepted,1236,strict,,reply
+S2-IFR1~2dnw4,진화경향 발상,sub-13,2027-01-01T10:14:11.239Z,accepted,1099,raw_decode,,reply
+S9~jfhyw,진화경향 발상,sub-13,2027-01-01T10:14:11.239Z,accepted,613,raw_decode,,reply
+S9-IFR1~9t23l,진화경향 발상,sub-13,2027-01-01T10:14:11.239Z,accepted,659,raw_decode,,reply
+S7~lp284,진화경향 발상,sub-13,2027-01-01T10:14:11.239Z,accepted,1483,raw_decode,,reply
+S7~2my2e,트리밍 발상,sub-12,2027-01-01T10:14:14.539Z,accepted,2760,strict,,reply
+S1~2a8ru,트리밍 발상,sub-14,2027-01-01T10:14:19.443Z,accepted,892,strict,,reply
+S11-IFR1~1nzlb,트리밍 발상,sub-14,2027-01-01T10:14:19.443Z,accepted,868,strict,,reply
+S11~20n94,트리밍 발상,sub-14,2027-01-01T10:14:19.443Z,accepted,935,strict,,reply
+S9~o2tvg,트리밍 발상,sub-14,2027-01-01T10:14:19.443Z,accepted,1087,strict,,reply
+S1~kl0fs,표준해 발상,sub-17,2027-01-01T10:14:36.580Z,accepted,4108,repaired,inside,reply
+S2-IFR1~1tfjb,표준해 발상,sub-13,2027-01-01T10:14:54.199Z,accepted,2135,raw_decode,,reply
+S1-IFR1~20lnq,표준해 발상,sub-12,2027-01-01T10:15:06.748Z,accepted,3353,strict,,reply
+S9~2kdq7,표준해 발상,sub-14,2027-01-01T10:15:09.901Z,accepted,2867,raw_decode,,reply
+S7-IFR1~1z93q,표준해 발상,sub-20,2027-01-01T10:16:22.198Z,accepted,3132,strict,,reply
+S7~kkmnh,표준해 발상,sub-19,2027-01-01T10:16:41.255Z,accepted,4145,strict,,reply
+S2~1yaxw,표준해 발상,sub-18,2027-01-01T10:17:18.709Z,accepted,2935,strict,,reply
+S7-PC1-SEP-CONDITION~242p4,분리원리 발상,sub-19,2027-01-01T10:17:43.869Z,returned,1168,repaired,outside,
+S7-PC2-SEP-CONDITION~1nxfl,분리원리 발상,sub-19,2027-01-01T10:17:43.869Z,not_recognised,1249,repaired,outside,
+S11-IFR1-TC1~2c6d0,모순행렬 발상,sub-20,2027-01-01T10:17:55.732Z,accepted,2929,strict,,reply
+S7-PC1-SEP-CONDITION~242p4,분리원리 발상,sub-19,2027-01-01T10:18:06.589Z,accepted,1168,strict,,reply
+S7-PC2-SEP-CONDITION~1nxfl,분리원리 발상,sub-19,2027-01-01T10:18:06.589Z,accepted,1249,strict,,reply
+S2-IFR1-PC1-SEP-TIME~estg9,분리원리 발상,sub-20,2027-01-01T10:18:41.328Z,accepted,1377,strict,,reply
+S2-IFR1-PC1-SEP-DIRECTION~ttyiv,분리원리 발상,sub-20,2027-01-01T10:18:41.328Z,accepted,1306,strict,,reply
+S9-PC1-SEP-SYSTEM_LEVEL~1o4ws,분리원리 발상,sub-20,2027-01-01T10:18:41.328Z,accepted,1470,strict,,reply
+S3~10w62,표준해 발상,sub-18,2027-01-01T10:18:47.686Z,accepted,1684,strict,,reply
+S11~2g8v5,표준해 발상,sub-19,2027-01-01T10:19:13.309Z,accepted,2678,strict,,reply
+S11-IFR1~24e4w,표준해 발상,sub-19,2027-01-01T10:19:46.758Z,accepted,2629,strict,,reply
+S3-IFR1~t562u,표준해 발상,sub-20,2027-01-01T10:20:06.107Z,accepted,6388,strict,,reply
+S9-IFR1~fzmjd,표준해 발상,sub-18,2027-01-01T10:20:15.497Z,accepted,2508,strict,,reply
+group-all~9ssy2,같은 해법 묶기,sub-18,2027-01-01T10:21:23.176Z,accepted,4242,strict,,reply
+group-all~2igw0,같은 해법 묶기,sub-21,2027-01-01T10:27:57.484Z,accepted,7136,repaired,inside,reply
+review-all~bboi8,같은 해법 묶기,sub-24,2027-01-01T10:30:09.842Z,accepted,2362,strict,,reply
+pick8~ezuoo,연구할 해법 고르기,sub-24,2027-01-01T10:31:21.066Z,accepted,427,strict,,reply
+S1-IFR1-U1~22xgc,다른 분야 해법 찾기,sub-24,2027-01-01T10:32:55.019Z,accepted,3185,repaired,outside,orders still wanted
+S9-IFR1-U1~13qah,다른 분야 해법 찾기,sub-24,2027-01-01T10:32:55.019Z,not_recognised,3633,repaired,outside,
+S1-U1~2o1w9,다른 분야 해법 찾기,sub-21,2027-01-01T10:33:01.899Z,accepted,2900,strict,,reply
+S1-U2~orr4e,다른 분야 해법 찾기,sub-21,2027-01-01T10:33:01.899Z,accepted,3082,strict,,reply
+S1-U4~1xykz,다른 분야 해법 찾기,sub-21,2027-01-01T10:33:01.899Z,accepted,4261,strict,,reply
+S9-IFR1-U1~13qah,다른 분야 해법 찾기,sub-24,2027-01-01T10:33:28.408Z,accepted,3633,raw_decode,,reply
+S1-U1~2cdou,과학효과 적용,sub-21,2027-01-01T10:34:07.909Z,accepted,2170,strict,,reply
+S1-U2~2nbbk,과학효과 적용,sub-21,2027-01-01T10:34:07.909Z,accepted,2028,strict,,reply
+S1-U4~1qwg1,과학효과 적용,sub-21,2027-01-01T10:34:07.909Z,accepted,2572,strict,,reply
+S9-IFR1-U1~yq1ks,과학효과 적용,sub-24,2027-01-01T10:34:32.156Z,returned,2579,repaired,outside,
+S1-IFR1-U1~f93uy,과학효과 적용,sub-24,2027-01-01T10:34:32.156Z,not_recognised,3654,repaired,outside,
+S9-IFR1-U1~yq1ks,과학효과 적용,sub-24,2027-01-01T10:35:28.357Z,accepted,2579,raw_decode,,reply
+S1-IFR1-U1~f93uy,과학효과 적용,sub-24,2027-01-01T10:35:28.357Z,accepted,3654,raw_decode,,reply
+S7-U3~1c4ig,후보의 다른 분야 사례 찾기,sub-36,2027-01-01T10:37:49.506Z,accepted,953,repaired,outside,reply
+S7-U5~2kepe,후보의 다른 분야 사례 찾기,sub-36,2027-01-01T10:37:49.506Z,accepted,1057,repaired,outside,reply
+S1-IFR1-U3~3d3zu,후보의 다른 분야 사례 찾기,sub-36,2027-01-01T10:37:49.506Z,accepted,1215,repaired,outside,reply
+S1-IFR1-U2~1qsjd,후보의 다른 분야 사례 찾기,sub-34,2027-01-01T10:37:56.193Z,accepted,1020,strict,,reply
+S3-U2~212x6,후보의 다른 분야 사례 찾기,sub-34,2027-01-01T10:37:56.193Z,accepted,1018,strict,,reply
+S7-U2~2kyzu,후보의 다른 분야 사례 찾기,sub-34,2027-01-01T10:37:56.193Z,accepted,1079,strict,,reply
+S2-U1~1qn2k,후보의 다른 분야 사례 찾기,sub-33,2027-01-01T10:38:00.826Z,accepted,959,strict,,reply
+S3-U1~wrwmg,후보의 다른 분야 사례 찾기,sub-33,2027-01-01T10:38:00.826Z,accepted,1021,strict,,reply
+S3-IFR1-U1~1no4d,후보의 다른 분야 사례 찾기,sub-33,2027-01-01T10:38:00.826Z,accepted,1047,strict,,reply
+S9-U1~uiw8a,후보의 다른 분야 사례 찾기,sub-35,2027-01-01T10:38:08.242Z,accepted,889,strict,,reply
+S1-U3~1q410,후보의 다른 분야 사례 찾기,sub-35,2027-01-01T10:38:08.242Z,accepted,873,strict,,reply
+S9-IFR1-U2~ixa5k,후보의 다른 분야 사례 찾기,sub-35,2027-01-01T10:38:08.242Z,accepted,1039,strict,,reply
+S9-U2~sg4n5,후보의 다른 분야 사례 찾기,sub-37,2027-01-01T10:38:23.483Z,accepted,755,strict,,reply
+S7-U6~w9293,후보의 다른 분야 사례 찾기,sub-37,2027-01-01T10:38:23.483Z,accepted,724,strict,,reply
+S1-U5~qybwe,후보의 다른 분야 사례 찾기,sub-37,2027-01-01T10:38:23.483Z,accepted,764,strict,,reply
+S1-U6~2mjn6,후보의 다른 분야 사례 찾기,sub-37,2027-01-01T10:38:23.483Z,accepted,792,strict,,reply
+S7-U1~1sh5h,다른 분야 해법 찾기,sub-30,2027-01-01T10:38:27.945Z,accepted,13898,repaired,outside,reply
+S1-U2~2ipju,심층 연구,sub-33,2027-01-01T10:38:46.675Z,accepted,2335,strict,,reply
+S1-U1~17tf0,심층 연구,sub-34,2027-01-01T10:39:11.322Z,accepted,3917,strict,,reply
+S7-U4~1o5j3,다른 분야 해법 찾기,sub-32,2027-01-01T10:39:16.857Z,accepted,4458,strict,,reply
+S11-U1~10y18,다른 분야 해법 찾기,sub-31,2027-01-01T10:39:30.891Z,accepted,6315,strict,,reply
+S1-U4~7iqpw,심층 연구,sub-36,2027-01-01T10:39:34.022Z,accepted,3141,repaired,inside,reply
+S7-U1~1dit0,과학효과 적용,sub-30,2027-01-01T10:39:49.239Z,accepted,7796,repaired,outside,reply
+S9-IFR1-U1~tamjm,심층 연구,sub-33,2027-01-01T10:40:11.151Z,accepted,3699,strict,,reply
+S7-U4~qj1mc,과학효과 적용,sub-32,2027-01-01T10:40:20.089Z,accepted,2335,strict,,reply
+S1-IFR1-U1~pv0rv,심층 연구,sub-37,2027-01-01T10:40:55.470Z,accepted,3272,strict,,reply
+S11-U1~241my,과학효과 적용,sub-31,2027-01-01T10:40:58.187Z,accepted,3920,strict,,reply
+S7-U1~2lh58,심층 연구,sub-30,2027-01-01T10:41:16.143Z,accepted,7243,failed,,reply
+S7-U4~2lyoy,심층 연구,sub-32,2027-01-01T10:41:19.636Z,accepted,4813,strict,,reply
+S11-U1~43v05,심층 연구,sub-31,2027-01-01T10:42:01.659Z,accepted,3570,strict,,reply
+S9-IFR1-U1~zm8lx,실행안 검토,sub-35,2027-01-01T10:43:34.929Z,accepted,9197,repaired,inside,reply
+S1-U1~2bs92,실행안 검토,sub-34,2027-01-01T10:43:35.267Z,returned,9542,failed,,
+S7-U4~1pn4x,실행안 검토,sub-32,2027-01-01T10:43:37.876Z,returned,10960,repaired,inside,
+S1-U4~2mant,실행안 검토,sub-36,2027-01-01T10:43:59.497Z,returned,8013,repaired,inside,
+S1-IFR1-U1~11pqh,실행안 검토,sub-37,2027-01-01T10:44:14.651Z,returned,6590,repaired,inside,
+S1-U1~2bs92,실행안 검토,sub-34,2027-01-01T10:44:38.488Z,accepted,7384,repaired,inside,reply
+S1-U4~2mant,실행안 검토,sub-36,2027-01-01T10:44:39.872Z,returned,5112,strict,,
+S1-IFR1-U1~11pqh,실행안 검토,sub-37,2027-01-01T10:45:04.608Z,accepted,5642,raw_decode,,reply
+S7-U4~1pn4x,실행안 검토,sub-32,2027-01-01T10:45:07.924Z,accepted,10923,repaired,inside,reply
+S1-U2~19d5s,실행안 검토,sub-37,2027-01-01T10:46:49.271Z,accepted,5506,raw_decode,,reply
+S1-U4~2mant,실행안 검토,sub-37,2027-01-01T10:49:30.470Z,accepted,6078,raw_decode,,reply
+S7-U1~ncn7q,실행안 검토,sub-38,2027-01-01T10:52:58.182Z,returned,14701,failed,,
+S7-U1~ncn7q,실행안 검토,sub-38,2027-01-01T10:54:05.583Z,accepted,7813,strict,,reply
+S11-U1~5k0e8,실행안 검토,sub-41,2027-01-01T10:57:26.359Z,returned,8346,repaired,inside,
+S11-U1~5k0e8,실행안 검토,sub-41,2027-01-01T10:58:40.118Z,accepted,6720,raw_decode,,reply
+Q1~2i6x5,예상 질문과 답,sub-52,2027-01-01T11:00:42.045Z,accepted,4170,repaired,outside,reply
+proof~s63kz,잘못 쓴 낱말 찾기,sub-52,2027-01-01T11:01:33.554Z,accepted,76,strict,,reply
+Q1~dj88q,남은 중복 찾기,sub-48,2027-01-01T11:01:38.647Z,returned,5465,strict,,
+Q1~1xozn,남은 중복 찾기,sub-49,2027-01-01T11:01:45.052Z,returned,2952,strict,,
+Q1~2ljcg,예상 질문과 답,sub-51,2027-01-01T11:01:50.332Z,accepted,5850,repaired,outside,reply
+proof~wz4hc,잘못 쓴 낱말 찾기,sub-54,2027-01-01T11:02:27.244Z,accepted,83,strict,,reply
+Q1~1xozn,남은 중복 찾기,sub-49,2027-01-01T11:02:37.409Z,accepted,2213,strict,,reply
+Q1~2q44q,특허 방향,sub-47,2027-01-01T11:02:42.109Z,returned,8687,strict,,
+proof~101ae,잘못 쓴 낱말 찾기,sub-55,2027-01-01T11:02:56.296Z,accepted,43,strict,,reply
+Q1~a1k4p,예상 질문과 답,sub-53,2027-01-01T11:03:19.937Z,accepted,7043,strict,,reply
+Q1~dj88q,남은 중복 찾기,sub-48,2027-01-01T11:03:34.300Z,accepted,5428,strict,,reply
+Q1~1m8y7,예상 질문과 답,sub-50,2027-01-01T11:04:01.733Z,accepted,6880,repaired,outside,reply
+Q1~2q44q,특허 방향,sub-47,2027-01-01T11:04:04.475Z,accepted,8643,strict,,reply
+Q1~1oruj,핵심 요약,sub-47,2027-01-01T11:05:46.655Z,returned,7022,strict,,
+Q1~1m8y7,예상 질문과 답,sub-48,2027-01-01T11:06:06.656Z,not_used,6703,strict,,
+Q1~1oruj,핵심 요약,sub-47,2027-01-01T11:06:55.412Z,accepted,6652,strict,,reply
+sums~203pt,첫 장 검산,sub-47,2027-01-01T11:08:15.260Z,accepted,479,strict,,reply
+proof~187jp,잘못 쓴 낱말 찾기,sub-47,2027-01-01T11:08:49.888Z,accepted,158,strict,,reply
+proof~2jgpq,잘못 쓴 낱말 찾기,sub-47,2027-01-01T11:09:15.709Z,accepted,245,strict,,reply

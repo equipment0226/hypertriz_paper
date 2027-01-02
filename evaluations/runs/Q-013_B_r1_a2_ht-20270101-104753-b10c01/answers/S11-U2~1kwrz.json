@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U2",
+ "generalized_function": "필요 최소 성능 수준에 맞춘 저가·저전력 부품 선택으로 부품 원가 절감 및 배터리 수명 연장",
+ "cases": [
+  {
+   "leading_area": "스마트 시계",
+   "title": "Apple Watch, Wear OS의 저전력 GPS 칩(L76K, NEO-M9N 유사)",
+   "transferred_feature": "수신 민감도 -165dBm 수준 저전력 GPS 칩, 1회/분~1회/시간 단위 위치 갱신, 저전력 모드 자동 전환",
+   "adaptation_note": "GPS 정확도 10m 목표에는 충분, 도시 협곡 환경에서 신호 손실 확률 고려, 펌웨어 칩셀렉션(L76K vs NEO-M9N) 원가 차이 2-5 USD 확인 필요",
+   "source": ""
+  },
+  {
+   "leading_area": "피트니스 밴드",
+   "title": "Fitbit, Garmin 등의 저가 위치 추적 및 배터리 최적화",
+   "transferred_feature": "GPS 또는 WiFi 기반 위치 추적, 1회/시간 갱신이 기본값, 초저가 구현으로 RM100대 부품 원가 달성",
+   "adaptation_note": "자전거 스마트 잠금은 실시간 추적 필요 없으므로 1회/시간 갱신 적용 검토 가능, 태양광 충전 등 보조 에너지 옵션 추가 고려",
+   "source": ""
+  }
+ ],
+ "goal_change": "부품 원가 RM215 미만 유지(GPS 칩 선택으로 RM20-30 절감 가정)",
+ "obstacle": "저전력 GPS 칩의 수신 민감도 제약으로 도시 협곡 환경 신호 손실, 정확도 10m 달성 불확실"
+}

@@ -1,0 +1,174 @@
+{
+ "scope_id": "S13",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "TOOL",
+   "role": "300마력급 동력 출력",
+   "resource_basis": [
+    "ENV-S1-R4"
+   ]
+  },
+  {
+   "name": "엔진 출력축",
+   "type": "TOOL",
+   "role": "동력을 동력 전달 경로로 전달하며 회전 관성으로 부하 변동 에너지 일부 흡수",
+   "resource_basis": [
+    "ENV-S1-R32",
+    "[ENV-S1-R32][기계][추론] 엔진 출력축의 회전 관성, 토크 용량, 강성"
+   ]
+  },
+  {
+   "name": "동력 전달 경로",
+   "type": "TOOL",
+   "role": "엔진에서 로터리/쟁기까지 기계적 에너지 전달 및 동력 손실 최소화",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "PRODUCT",
+   "role": "작업 수행 및 토양 저항 변동으로 인한 부하 변동 특성 제공",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "[ENV-S1-R35][명시] 로터리 부하 변동 특성; 조건: 토양 조건 변화에 따라 발생"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "PRODUCT",
+   "role": "작업 수행 및 토양 저항 변동으로 인한 부하 변동 특성 제공",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][명시] 쟁기 부하 변동 특성; 조건: 토양 조건 변화에 따라 발생"
+   ]
+  },
+  {
+   "name": "엔진 회전수 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 변동으로 인한 엔진 회전수 급변을 감지하고 제어 시도 (제어 대역폭이 부하 변동 주파수의 3배 이상 요구사항 미충족)",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "[ENV-S1-R33][제어][추론] 엔진 회전수 제어 시스템의 제어 대역폭, 응답 지연 시간"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진 출력축",
+   "object": "로터리",
+   "effect": "MIXED",
+   "note": "필요한 동력 전달과 함께, 로터리 부하 변동이 엔진 출력축 토크 변동으로 반사되어 엔진 동역학에 영향"
+  },
+  {
+   "subject": "엔진 출력축",
+   "object": "쟁기",
+   "effect": "MIXED",
+   "note": "필요한 동력 전달과 함께, 쟁기 부하 변동이 엔진 출력축 토크 변동으로 반사되어 엔진 동역학에 영향"
+  },
+  {
+   "subject": "엔진 회전수 제어 시스템",
+   "object": "엔진",
+   "effect": "CORRECTIVE",
+   "note": "부하 변동으로 인한 엔진 회전수 급변을 제어하려 하지만, 제어 대역폭이 부하 변동 주파수(0.02~0.1 Hz)의 3배 이상을 만족하지 못해 불충분"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S13-F1",
+   "subject": "동력 전달 경로",
+   "object": "로터리",
+   "action": "엔진 동력을 로터리로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "로터리 구동 토크, 동력 전달 효율",
+   "problem_link": "부하 변동으로 인한 엔진 회전수 급변 제어 하에서 동력 전달 효율(4% 이상 손실 불허) 유지",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F2",
+   "subject": "동력 전달 경로",
+   "object": "쟁기",
+   "action": "엔진 동력을 쟁기로 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "쟁기 구동 토크, 동력 전달 효율",
+   "problem_link": "부하 변동으로 인한 엔진 회전수 급변 제어 하에서 동력 전달 효율 유지",
+   "resource_basis": [
+    "ENV-S1-R1"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F3",
+   "subject": "엔진 출력축",
+   "object": "엔진",
+   "action": "회전 관성으로 부하 변동 토크를 흡수하여 엔진 회전 속도 변동 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "엔진 회전 속도 안정성, 부하 흡수 용량",
+   "problem_link": "부하 변동으로 인한 엔진 회전수 급변 제어 (±10% 이내 제약)",
+   "resource_basis": [
+    "ENV-S1-R32"
+   ],
+   "physics_basis": [
+    "[기계][필연] ENV-S1-R4/ENV-S1-R35/ENV-S1-R37: 엔진 부하 동역학 J·dω/dt = τ_엔진 - τ_부하 - τ_손실"
+   ]
+  },
+  {
+   "function_id": "S13-F4",
+   "subject": "엔진 회전수 제어 시스템",
+   "object": "엔진",
+   "action": "엔진 회전수 변동 감지 및 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "엔진 회전수 변동폭 (±10% 이내 요구)",
+   "problem_link": "부하 변동으로 인한 엔진 회전수 급변 제어 (제어 대역폭 < 부하 변동 주파수의 3배로 불충분)",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[기계][필연] ENV-S1-R28/ENV-S1-R33: 엔진 회전수 제어 대역폭이 로터리/쟁기 부하 변동 주기(수십 초, 0.02~0.1 Hz)보다 낮으면, 부하 변동이 엔진 회전수 변동으로 직결"
+   ]
+  },
+  {
+   "function_id": "S13-F5",
+   "subject": "로터리",
+   "object": "엔진 출력축",
+   "action": "토양 저항 변동으로 인한 부하 변동 토크 반사",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "엔진 입력 토크 변동성, 엔진 회전수 변동",
+   "problem_link": "로터리 부하 변동으로 인한 엔진 회전수 급변",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S13-F6",
+   "subject": "쟁기",
+   "object": "엔진 출력축",
+   "action": "토양 저항 변동으로 인한 부하 변동 토크 반사",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "엔진 입력 토크 변동성, 엔진 회전수 변동",
+   "problem_link": "쟁기 부하 변동으로 인한 엔진 회전수 급변",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

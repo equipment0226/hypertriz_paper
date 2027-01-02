@@ -1,0 +1,18 @@
+﻿절,표,기록,원자료,측정 단위
+5.1,5.2,funnel/domains.csv,evaluations/MA/verdict_tables,"문항 20, 해석 63"
+5.2,5.3,funnel/source_counts.csv,evaluations/RAILWAY-STAGES,자원 · IFR · 원시안 · 대표
+5.2,5.4,funnel/tcpc_summary.csv,evaluations/RAILWAY-STAGES,TC와 PC의 진술 및 자원 번호
+5.2,5.5,funnel/matrices.csv,evaluations/MA/results/regular20/matrices.csv,범위 300
+5.3,5.6,funnel/source_counts.csv,evaluations/RAILWAY-STAGES/results/ifr.csv,IFR 순번
+5.3,5.7,funnel/depth_path.csv,evaluations/RAILWAY-STAGES,기본과 추가의 차집합. 함께 볼 표 source_counts
+5.4,5.8–9,funnel/track_attribution.csv,evaluations/RAILWAY-STAGES/results/tracks.csv,경로 6종
+5.5,5.10,funnel/reports_workers.csv,evaluations/RAILWAY-STAGES/results/questions.csv,정규 20문항
+5.5,그림 5.5,curves/accumulation.csv,evaluations/RAILWAY-STAGES,추가 IFR와 원시안 선택 비율
+5.5,5.11,funnel/matrices.csv,evaluations/MA/ma04b/results/matrices.csv,제목만 제시한 쌍
+5.6,5.12,funnel/rates.csv,evaluations/MA/results/regular20/precision.csv,사례와 효과
+5.6,서지 대조,funnel/reports_workers.csv,evaluations/E-13,"인용 469회, 고유 DOI 450개"
+5.7,추천,funnel/ranking.csv,evaluations/MA/results/regular20/ranking_summary.csv,"추천 60건, 비추천 표본 340건"
+5.8,5.13–19,funnel/contrasts.csv,evaluations/AB/_judging/all/analysis,"조건별 6문항, 계획 원리 수는 원자료 contrasts.csv"
+5.9,5.20–23,inputs/human.csv,evaluations/RAILWAY-STAGES/pairs.csv,"원안 210건, 대표 1644건"
+5.9,그림 5.15,curves/budget.csv,evaluations/RAILWAY-STAGES/pairs.csv,"채택 129건, 보고서 1565건"
+부록 K,모듈별 표,funnel/rates.csv,evaluations/MA,"72개 지표, 행렬은 matrices.csv"

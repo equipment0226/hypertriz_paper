@@ -1,0 +1,21 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "주차 중 저주기(6시간) GPS 기록과 도난 감지 후 고주기(1분) 기록으로 시점 분리하면, 저주기에서는 에너지 절감으로 배터리 30일 수명을 유지하고 고주기에서는 신호 적분 확대로 GPS 정확도 10m을 동시에 달성한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5,
+    15
+   ],
+   "reason": "펌웨어 수준에서 GPS 주기를 동적으로 조절하여 저주기 모드에서는 배터리 수명 우선, 고주기 모드에서는 정확도 우선으로 운영 방식을 전환하면 동일 에너지 예산에서 두 요구를 구분하여 충족한다."
+  }
+ ]
+}

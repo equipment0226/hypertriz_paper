@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-014", "verdicts": [
+  {"key": "kebd05c", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "오류 정정 관행은 3단계 수렴 설명에 주변적"},
+  {"key": "k5ebad8", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "상태 머신 절전의 핵심 원리, 적용 타당"},
+  {"key": "k952d09", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "천공 설계 자체이며 구멍은 응력집중을 키움"},
+  {"key": "kb4a806", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "수분 유지 기전 설명에 영양 교환은 불필요"},
+  {"key": "kc74dec", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "교육·감사 관행은 보고 체계 설명에 불필요"},
+  {"key": "kdc8811", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "복원 스프링의 중립 복귀를 설명함"},
+  {"key": "ke93d8f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "유도성 센서는 비금속 양초를 감지 못함"},
+  {"key": "k2fc58f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "0.1~0.2초 분사 조정으로 온도차 보상 불가"},
+  {"key": "k5c85b3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "공압 누설 감지 원리, 쓰임 타당"},
+  {"key": "kbab882", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핀·텐션 기구 설명에 클러치는 불필요"},
+  {"key": "k5cd17c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "습도 변화율 계산에 그대로 쓰임"},
+  {"key": "k444d6d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임펠러 강제 대류 설명에 필요"},
+  {"key": "kb1e386", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "필터 모래 포집의 핵심 원리"},
+  {"key": "k5cc319", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "도포막 평탄화가 표면 거칠기에 관여"},
+  {"key": "kd2a6b4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "다층 순차 흡수가 코팅 작동의 설명"},
+  {"key": "k4c5955", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "인장 부재 없는 클립에 기하 강성은 안 맞음"},
+  {"key": "k1452c5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발열 선제 보상의 핵심, 방향 맞음"},
+  {"key": "k1beb62", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "AGV 경로 알고리즘 없이도 설명이 같음"},
+  {"key": "k61ff67", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세립분 증가 후 건조 균열 한계 설명에 필요"},
+  {"key": "k048dcc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 임피던스 신호의 기반 원리"},
+  {"key": "k77b9d0", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "함수량 유지 멀칭 설명에 응집은 불필요"}
+]}

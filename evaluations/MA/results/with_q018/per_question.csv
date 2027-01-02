@@ -1,0 +1,1139 @@
+﻿module,group,kind,outcome,question,n,yes,precision_pct,wilson_low,wilson_high,low_agreement,note
+MA-01,exception,frame,goal kept,Q-018,1,1,100.0,20.7,100.0,,
+MA-01,exception,frame,fixed conditions kept,Q-018,1,1,100.0,20.7,100.0,,
+MA-01,exception,frame,nothing added,Q-018,1,1,100.0,20.7,100.0,,
+MA-01,exception,frame,all harms covered,Q-018,1,1,100.0,20.7,100.0,,
+MA-01,exception,problem,faithful,Q-018,12,9,75.0,46.8,91.1,,
+MA-01,exception,problem,lane = judge,Q-018,12,12,100.0,75.8,100.0,,
+MA-01,exception,problem,lane = judge or both,Q-018,12,12,100.0,75.8,100.0,,
+MA-01,exception,problem_pair,distinct,Q-018,66,64,97.0,89.6,99.2,,
+MA-01,regular,frame,goal kept,Q-001,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-002,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-003,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-004,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-005,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-006,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-007,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-008,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-009,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-011,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-012,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-013,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-014,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-016,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-017,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-019,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-031,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,goal kept,Q-032,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-001,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-002,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-003,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-004,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-005,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-006,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-007,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-008,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-009,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-011,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-012,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-013,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-014,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-016,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-017,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-019,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-030,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,fixed conditions kept,Q-031,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,fixed conditions kept,Q-032,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-001,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-002,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-003,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-004,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-005,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-006,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-007,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-008,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-009,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-011,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-012,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-013,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,nothing added,Q-014,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-016,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,nothing added,Q-017,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,nothing added,Q-019,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,nothing added,Q-031,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,nothing added,Q-032,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-001,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-002,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-003,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-004,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-005,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-006,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-007,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-008,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-009,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-010,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-011,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-012,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-013,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-014,1,0,0.0,0.0,79.3,,
+MA-01,regular,frame,all harms covered,Q-016,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-017,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-019,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-031,1,1,100.0,20.7,100.0,,
+MA-01,regular,frame,all harms covered,Q-032,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,faithful,Q-001,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,faithful,Q-002,4,4,100.0,51.0,100.0,,
+MA-01,regular,problem,faithful,Q-003,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,faithful,Q-004,6,6,100.0,61.0,100.0,,
+MA-01,regular,problem,faithful,Q-005,5,5,100.0,56.6,100.0,,
+MA-01,regular,problem,faithful,Q-006,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,faithful,Q-007,3,2,66.7,20.8,93.9,,
+MA-01,regular,problem,faithful,Q-008,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,faithful,Q-009,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,faithful,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,faithful,Q-011,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,faithful,Q-012,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,faithful,Q-013,5,1,20.0,3.6,62.4,,
+MA-01,regular,problem,faithful,Q-014,2,1,50.0,9.5,90.5,,
+MA-01,regular,problem,faithful,Q-016,2,0,0.0,0.0,65.8,,
+MA-01,regular,problem,faithful,Q-017,4,4,100.0,51.0,100.0,,
+MA-01,regular,problem,faithful,Q-019,6,5,83.3,43.6,97.0,,
+MA-01,regular,problem,faithful,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,faithful,Q-031,3,2,66.7,20.8,93.9,,
+MA-01,regular,problem,faithful,Q-032,4,4,100.0,51.0,100.0,,
+MA-01,regular,problem,lane = judge,Q-001,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge,Q-002,4,4,100.0,51.0,100.0,,
+MA-01,regular,problem,lane = judge,Q-003,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge,Q-004,6,4,66.7,30.0,90.3,,
+MA-01,regular,problem,lane = judge,Q-005,5,5,100.0,56.6,100.0,,
+MA-01,regular,problem,lane = judge,Q-006,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-007,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge,Q-008,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-009,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,lane = judge,Q-011,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge,Q-012,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-013,5,5,100.0,56.6,100.0,,
+MA-01,regular,problem,lane = judge,Q-014,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-016,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge,Q-017,4,2,50.0,15.0,85.0,,
+MA-01,regular,problem,lane = judge,Q-019,6,4,66.7,30.0,90.3,,
+MA-01,regular,problem,lane = judge,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,lane = judge,Q-031,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge,Q-032,4,1,25.0,4.6,69.9,,
+MA-01,regular,problem,lane = judge or both,Q-001,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-002,4,4,100.0,51.0,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-003,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-004,6,4,66.7,30.0,90.3,,
+MA-01,regular,problem,lane = judge or both,Q-005,5,5,100.0,56.6,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-006,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-007,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-008,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-009,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-010,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-011,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-012,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-013,5,5,100.0,56.6,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-014,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-016,2,2,100.0,34.2,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-017,4,2,50.0,15.0,85.0,,
+MA-01,regular,problem,lane = judge or both,Q-019,6,4,66.7,30.0,90.3,,
+MA-01,regular,problem,lane = judge or both,Q-030,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-031,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem,lane = judge or both,Q-032,4,1,25.0,4.6,69.9,,
+MA-01,regular,problem_pair,distinct,Q-001,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem_pair,distinct,Q-002,6,6,100.0,61.0,100.0,,
+MA-01,regular,problem_pair,distinct,Q-003,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem_pair,distinct,Q-004,15,15,100.0,79.6,100.0,,
+MA-01,regular,problem_pair,distinct,Q-005,10,10,100.0,72.2,100.0,,
+MA-01,regular,problem_pair,distinct,Q-006,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem_pair,distinct,Q-007,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem_pair,distinct,Q-008,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem_pair,distinct,Q-009,1,0,0.0,0.0,79.3,,
+MA-01,regular,problem_pair,distinct,Q-011,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem_pair,distinct,Q-012,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem_pair,distinct,Q-013,10,9,90.0,59.6,98.2,,
+MA-01,regular,problem_pair,distinct,Q-014,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem_pair,distinct,Q-016,1,1,100.0,20.7,100.0,,
+MA-01,regular,problem_pair,distinct,Q-017,6,6,100.0,61.0,100.0,,
+MA-01,regular,problem_pair,distinct,Q-019,15,13,86.7,62.1,96.3,,
+MA-01,regular,problem_pair,distinct,Q-031,3,3,100.0,43.9,100.0,,
+MA-01,regular,problem_pair,distinct,Q-032,6,6,100.0,61.0,100.0,,
+MA-02,exception,scope_label,coherent and relevant,Q-018,130,91,70.0,61.6,77.2,,
+MA-02,exception,scope_label,coherent region,Q-018,130,116,89.2,82.7,93.5,,
+MA-02,exception,scope_label,relevant,Q-018,130,101,77.7,69.8,84.0,,
+MA-02,exception,scope_label,level = judge,Q-018,130,72,55.4,46.8,63.7,,
+MA-02,exception,scope_label,level = judge or unclear,Q-018,130,72,55.4,46.8,63.7,,
+MA-02,regular,scope_label,coherent and relevant,Q-001,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-002,17,10,58.8,36.0,78.4,,
+MA-02,regular,scope_label,coherent and relevant,Q-003,14,12,85.7,60.1,96.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-004,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,coherent and relevant,Q-005,18,13,72.2,49.1,87.5,,
+MA-02,regular,scope_label,coherent and relevant,Q-006,18,18,100.0,82.4,100.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-007,12,10,83.3,55.2,95.3,,
+MA-02,regular,scope_label,coherent and relevant,Q-008,10,9,90.0,59.6,98.2,,
+MA-02,regular,scope_label,coherent and relevant,Q-009,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,coherent and relevant,Q-010,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-011,16,10,62.5,38.6,81.5,,
+MA-02,regular,scope_label,coherent and relevant,Q-012,9,6,66.7,35.4,87.9,,
+MA-02,regular,scope_label,coherent and relevant,Q-013,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,coherent and relevant,Q-014,13,13,100.0,77.2,100.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-016,11,11,100.0,74.1,100.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-017,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,coherent and relevant,Q-019,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,coherent and relevant,Q-030,9,7,77.8,45.3,93.7,,
+MA-02,regular,scope_label,coherent and relevant,Q-031,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,coherent and relevant,Q-032,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,coherent region,Q-001,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,coherent region,Q-002,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,coherent region,Q-003,14,13,92.9,68.5,98.7,,
+MA-02,regular,scope_label,coherent region,Q-004,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,coherent region,Q-005,18,17,94.4,74.2,99.0,,
+MA-02,regular,scope_label,coherent region,Q-006,18,18,100.0,82.4,100.0,,
+MA-02,regular,scope_label,coherent region,Q-007,12,12,100.0,75.8,100.0,,
+MA-02,regular,scope_label,coherent region,Q-008,10,10,100.0,72.2,100.0,,
+MA-02,regular,scope_label,coherent region,Q-009,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,coherent region,Q-010,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,coherent region,Q-011,16,13,81.2,57.0,93.4,,
+MA-02,regular,scope_label,coherent region,Q-012,9,9,100.0,70.1,100.0,,
+MA-02,regular,scope_label,coherent region,Q-013,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,coherent region,Q-014,13,13,100.0,77.2,100.0,,
+MA-02,regular,scope_label,coherent region,Q-016,11,11,100.0,74.1,100.0,,
+MA-02,regular,scope_label,coherent region,Q-017,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,coherent region,Q-019,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,coherent region,Q-030,9,9,100.0,70.1,100.0,,
+MA-02,regular,scope_label,coherent region,Q-031,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,coherent region,Q-032,17,15,88.2,65.7,96.7,,
+MA-02,regular,scope_label,relevant,Q-001,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,relevant,Q-002,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,relevant,Q-003,14,13,92.9,68.5,98.7,,
+MA-02,regular,scope_label,relevant,Q-004,17,13,76.5,52.7,90.4,,
+MA-02,regular,scope_label,relevant,Q-005,18,14,77.8,54.8,91.0,,
+MA-02,regular,scope_label,relevant,Q-006,18,18,100.0,82.4,100.0,,
+MA-02,regular,scope_label,relevant,Q-007,12,10,83.3,55.2,95.3,,
+MA-02,regular,scope_label,relevant,Q-008,10,9,90.0,59.6,98.2,,
+MA-02,regular,scope_label,relevant,Q-009,17,16,94.1,73.0,99.0,,
+MA-02,regular,scope_label,relevant,Q-010,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,relevant,Q-011,16,12,75.0,50.5,89.8,,
+MA-02,regular,scope_label,relevant,Q-012,9,6,66.7,35.4,87.9,,
+MA-02,regular,scope_label,relevant,Q-013,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,relevant,Q-014,13,13,100.0,77.2,100.0,,
+MA-02,regular,scope_label,relevant,Q-016,11,11,100.0,74.1,100.0,,
+MA-02,regular,scope_label,relevant,Q-017,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,relevant,Q-019,17,17,100.0,81.6,100.0,,
+MA-02,regular,scope_label,relevant,Q-030,9,7,77.8,45.3,93.7,,
+MA-02,regular,scope_label,relevant,Q-031,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,relevant,Q-032,17,12,70.6,46.9,86.7,,
+MA-02,regular,scope_label,level = judge,Q-001,16,12,75.0,50.5,89.8,,
+MA-02,regular,scope_label,level = judge,Q-002,17,9,52.9,31.0,73.8,,
+MA-02,regular,scope_label,level = judge,Q-003,14,9,64.3,38.8,83.7,,
+MA-02,regular,scope_label,level = judge,Q-004,17,8,47.1,26.2,69.0,,
+MA-02,regular,scope_label,level = judge,Q-005,18,13,72.2,49.1,87.5,,
+MA-02,regular,scope_label,level = judge,Q-006,18,5,27.8,12.5,50.9,,
+MA-02,regular,scope_label,level = judge,Q-007,11,4,36.4,15.2,64.6,,
+MA-02,regular,scope_label,level = judge,Q-008,10,6,60.0,31.3,83.2,,
+MA-02,regular,scope_label,level = judge,Q-009,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge,Q-010,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge,Q-011,16,10,62.5,38.6,81.5,,
+MA-02,regular,scope_label,level = judge,Q-012,9,5,55.6,26.7,81.1,,
+MA-02,regular,scope_label,level = judge,Q-013,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge,Q-014,13,7,53.8,29.1,76.8,,
+MA-02,regular,scope_label,level = judge,Q-016,11,6,54.5,28.0,78.7,,
+MA-02,regular,scope_label,level = judge,Q-017,17,12,70.6,46.9,86.7,,
+MA-02,regular,scope_label,level = judge,Q-019,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge,Q-030,9,2,22.2,6.3,54.7,,
+MA-02,regular,scope_label,level = judge,Q-031,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,level = judge,Q-032,17,8,47.1,26.2,69.0,,
+MA-02,regular,scope_label,level = judge or unclear,Q-001,16,12,75.0,50.5,89.8,,
+MA-02,regular,scope_label,level = judge or unclear,Q-002,17,9,52.9,31.0,73.8,,
+MA-02,regular,scope_label,level = judge or unclear,Q-003,14,9,64.3,38.8,83.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-004,17,8,47.1,26.2,69.0,,
+MA-02,regular,scope_label,level = judge or unclear,Q-005,18,13,72.2,49.1,87.5,,
+MA-02,regular,scope_label,level = judge or unclear,Q-006,18,5,27.8,12.5,50.9,,
+MA-02,regular,scope_label,level = judge or unclear,Q-007,11,4,36.4,15.2,64.6,,
+MA-02,regular,scope_label,level = judge or unclear,Q-008,10,6,60.0,31.3,83.2,,
+MA-02,regular,scope_label,level = judge or unclear,Q-009,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-010,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-011,16,10,62.5,38.6,81.5,,
+MA-02,regular,scope_label,level = judge or unclear,Q-012,9,5,55.6,26.7,81.1,,
+MA-02,regular,scope_label,level = judge or unclear,Q-013,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-014,13,7,53.8,29.1,76.8,,
+MA-02,regular,scope_label,level = judge or unclear,Q-016,11,6,54.5,28.0,78.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-017,17,12,70.6,46.9,86.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-019,17,11,64.7,41.3,82.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-030,9,2,22.2,6.3,54.7,,
+MA-02,regular,scope_label,level = judge or unclear,Q-031,17,14,82.4,59.0,93.8,,
+MA-02,regular,scope_label,level = judge or unclear,Q-032,17,8,47.1,26.2,69.0,,
+MA-03,exception,additional,grounded,Q-018,80,64,80.0,70.0,87.3,,
+MA-03,exception,additional,ideal fits problem,Q-018,80,61,76.2,65.9,84.2,,
+MA-03,exception,additional,both,Q-018,80,49,61.3,50.3,71.2,,
+MA-03,exception,original,grounded,Q-018,47,42,89.4,77.4,95.4,,
+MA-03,exception,original,ideal fits problem,Q-018,47,39,83.0,69.9,91.1,,
+MA-03,exception,original,both,Q-018,47,34,72.3,58.2,83.1,,
+MA-03,exception,additional_vs_original,distinct,Q-018,23,20,87.0,67.9,95.5,,
+MA-03,exception,same_row_control,distinct,Q-018,17,8,47.1,26.2,69.0,,
+MA-03,regular,additional,grounded,Q-001,10,8,80.0,49.0,94.3,,
+MA-03,regular,additional,grounded,Q-002,38,37,97.4,86.5,99.5,,
+MA-03,regular,additional,grounded,Q-003,3,1,33.3,6.1,79.2,,
+MA-03,regular,additional,grounded,Q-004,29,27,93.1,78.0,98.1,,
+MA-03,regular,additional,grounded,Q-005,45,38,84.4,71.2,92.3,,
+MA-03,regular,additional,grounded,Q-006,12,11,91.7,64.6,98.5,,
+MA-03,regular,additional,grounded,Q-007,5,4,80.0,37.6,96.4,,
+MA-03,regular,additional,grounded,Q-008,5,5,100.0,56.6,100.0,,
+MA-03,regular,additional,grounded,Q-009,15,15,100.0,79.6,100.0,,
+MA-03,regular,additional,grounded,Q-010,17,14,82.4,59.0,93.8,,
+MA-03,regular,additional,grounded,Q-011,8,8,100.0,67.6,100.0,,
+MA-03,regular,additional,grounded,Q-012,3,1,33.3,6.1,79.2,,
+MA-03,regular,additional,grounded,Q-013,19,16,84.2,62.4,94.5,,
+MA-03,regular,additional,grounded,Q-014,3,2,66.7,20.8,93.9,,
+MA-03,regular,additional,grounded,Q-016,5,3,60.0,23.1,88.2,,
+MA-03,regular,additional,grounded,Q-017,24,17,70.8,50.8,85.1,,
+MA-03,regular,additional,grounded,Q-019,35,23,65.7,49.2,79.2,,
+MA-03,regular,additional,grounded,Q-030,4,3,75.0,30.1,95.4,,
+MA-03,regular,additional,grounded,Q-031,58,53,91.4,81.4,96.3,,
+MA-03,regular,additional,grounded,Q-032,8,5,62.5,30.6,86.3,,
+MA-03,regular,additional,ideal fits problem,Q-001,10,8,80.0,49.0,94.3,,
+MA-03,regular,additional,ideal fits problem,Q-002,38,32,84.2,69.6,92.6,,
+MA-03,regular,additional,ideal fits problem,Q-003,3,3,100.0,43.9,100.0,,
+MA-03,regular,additional,ideal fits problem,Q-004,29,24,82.8,65.5,92.4,,
+MA-03,regular,additional,ideal fits problem,Q-005,45,38,84.4,71.2,92.3,,
+MA-03,regular,additional,ideal fits problem,Q-006,12,11,91.7,64.6,98.5,,
+MA-03,regular,additional,ideal fits problem,Q-007,5,4,80.0,37.6,96.4,,
+MA-03,regular,additional,ideal fits problem,Q-008,5,5,100.0,56.6,100.0,,
+MA-03,regular,additional,ideal fits problem,Q-009,15,13,86.7,62.1,96.3,,
+MA-03,regular,additional,ideal fits problem,Q-010,17,12,70.6,46.9,86.7,,
+MA-03,regular,additional,ideal fits problem,Q-011,8,6,75.0,40.9,92.9,,
+MA-03,regular,additional,ideal fits problem,Q-012,3,2,66.7,20.8,93.9,,
+MA-03,regular,additional,ideal fits problem,Q-013,19,13,68.4,46.0,84.6,,
+MA-03,regular,additional,ideal fits problem,Q-014,3,3,100.0,43.9,100.0,,
+MA-03,regular,additional,ideal fits problem,Q-016,5,5,100.0,56.6,100.0,,
+MA-03,regular,additional,ideal fits problem,Q-017,24,21,87.5,69.0,95.7,,
+MA-03,regular,additional,ideal fits problem,Q-019,35,27,77.1,61.0,87.9,,
+MA-03,regular,additional,ideal fits problem,Q-030,4,4,100.0,51.0,100.0,,
+MA-03,regular,additional,ideal fits problem,Q-031,58,50,86.2,75.1,92.8,,
+MA-03,regular,additional,ideal fits problem,Q-032,8,7,87.5,52.9,97.8,,
+MA-03,regular,additional,both,Q-001,10,7,70.0,39.7,89.2,,
+MA-03,regular,additional,both,Q-002,38,31,81.6,66.6,90.8,,
+MA-03,regular,additional,both,Q-003,3,1,33.3,6.1,79.2,,
+MA-03,regular,additional,both,Q-004,29,23,79.3,61.6,90.2,,
+MA-03,regular,additional,both,Q-005,45,31,68.9,54.3,80.5,,
+MA-03,regular,additional,both,Q-006,12,11,91.7,64.6,98.5,,
+MA-03,regular,additional,both,Q-007,5,3,60.0,23.1,88.2,,
+MA-03,regular,additional,both,Q-008,5,5,100.0,56.6,100.0,,
+MA-03,regular,additional,both,Q-009,15,13,86.7,62.1,96.3,,
+MA-03,regular,additional,both,Q-010,17,10,58.8,36.0,78.4,,
+MA-03,regular,additional,both,Q-011,8,6,75.0,40.9,92.9,,
+MA-03,regular,additional,both,Q-012,3,1,33.3,6.1,79.2,,
+MA-03,regular,additional,both,Q-013,19,11,57.9,36.3,76.9,,
+MA-03,regular,additional,both,Q-014,3,2,66.7,20.8,93.9,,
+MA-03,regular,additional,both,Q-016,5,3,60.0,23.1,88.2,,
+MA-03,regular,additional,both,Q-017,24,15,62.5,42.7,78.8,,
+MA-03,regular,additional,both,Q-019,35,17,48.6,33.0,64.4,,
+MA-03,regular,additional,both,Q-030,4,3,75.0,30.1,95.4,,
+MA-03,regular,additional,both,Q-031,58,47,81.0,69.1,89.1,,
+MA-03,regular,additional,both,Q-032,8,4,50.0,21.5,78.5,,
+MA-03,regular,original,grounded,Q-001,9,9,100.0,70.1,100.0,,
+MA-03,regular,original,grounded,Q-002,24,24,100.0,86.2,100.0,,
+MA-03,regular,original,grounded,Q-003,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,grounded,Q-004,15,13,86.7,62.1,96.3,,
+MA-03,regular,original,grounded,Q-005,18,15,83.3,60.8,94.2,,
+MA-03,regular,original,grounded,Q-006,7,7,100.0,64.6,100.0,,
+MA-03,regular,original,grounded,Q-007,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,grounded,Q-009,5,4,80.0,37.6,96.4,,
+MA-03,regular,original,grounded,Q-010,9,8,88.9,56.5,98.0,,
+MA-03,regular,original,grounded,Q-011,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,grounded,Q-012,1,1,100.0,20.7,100.0,,
+MA-03,regular,original,grounded,Q-013,6,6,100.0,61.0,100.0,,
+MA-03,regular,original,grounded,Q-014,3,3,100.0,43.9,100.0,,
+MA-03,regular,original,grounded,Q-016,3,0,0.0,0.0,56.1,,
+MA-03,regular,original,grounded,Q-017,12,11,91.7,64.6,98.5,,
+MA-03,regular,original,grounded,Q-019,20,15,75.0,53.1,88.8,,
+MA-03,regular,original,grounded,Q-030,2,2,100.0,34.2,100.0,,
+MA-03,regular,original,grounded,Q-031,27,24,88.9,71.9,96.1,,
+MA-03,regular,original,grounded,Q-032,2,2,100.0,34.2,100.0,,
+MA-03,regular,original,ideal fits problem,Q-001,9,7,77.8,45.3,93.7,,
+MA-03,regular,original,ideal fits problem,Q-002,24,21,87.5,69.0,95.7,,
+MA-03,regular,original,ideal fits problem,Q-003,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,ideal fits problem,Q-004,15,12,80.0,54.8,93.0,,
+MA-03,regular,original,ideal fits problem,Q-005,18,17,94.4,74.2,99.0,,
+MA-03,regular,original,ideal fits problem,Q-006,7,7,100.0,64.6,100.0,,
+MA-03,regular,original,ideal fits problem,Q-007,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,ideal fits problem,Q-009,5,5,100.0,56.6,100.0,,
+MA-03,regular,original,ideal fits problem,Q-010,9,8,88.9,56.5,98.0,,
+MA-03,regular,original,ideal fits problem,Q-011,4,3,75.0,30.1,95.4,,
+MA-03,regular,original,ideal fits problem,Q-012,1,1,100.0,20.7,100.0,,
+MA-03,regular,original,ideal fits problem,Q-013,6,5,83.3,43.6,97.0,,
+MA-03,regular,original,ideal fits problem,Q-014,3,3,100.0,43.9,100.0,,
+MA-03,regular,original,ideal fits problem,Q-016,3,3,100.0,43.9,100.0,,
+MA-03,regular,original,ideal fits problem,Q-017,12,9,75.0,46.8,91.1,,
+MA-03,regular,original,ideal fits problem,Q-019,20,19,95.0,76.4,99.1,,
+MA-03,regular,original,ideal fits problem,Q-030,2,2,100.0,34.2,100.0,,
+MA-03,regular,original,ideal fits problem,Q-031,27,23,85.2,67.5,94.1,,
+MA-03,regular,original,ideal fits problem,Q-032,2,1,50.0,9.5,90.5,,
+MA-03,regular,original,both,Q-001,9,7,77.8,45.3,93.7,,
+MA-03,regular,original,both,Q-002,24,21,87.5,69.0,95.7,,
+MA-03,regular,original,both,Q-003,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,both,Q-004,15,10,66.7,41.7,84.8,,
+MA-03,regular,original,both,Q-005,18,14,77.8,54.8,91.0,,
+MA-03,regular,original,both,Q-006,7,7,100.0,64.6,100.0,,
+MA-03,regular,original,both,Q-007,4,4,100.0,51.0,100.0,,
+MA-03,regular,original,both,Q-009,5,4,80.0,37.6,96.4,,
+MA-03,regular,original,both,Q-010,9,7,77.8,45.3,93.7,,
+MA-03,regular,original,both,Q-011,4,3,75.0,30.1,95.4,,
+MA-03,regular,original,both,Q-012,1,1,100.0,20.7,100.0,,
+MA-03,regular,original,both,Q-013,6,5,83.3,43.6,97.0,,
+MA-03,regular,original,both,Q-014,3,3,100.0,43.9,100.0,,
+MA-03,regular,original,both,Q-016,3,0,0.0,0.0,56.1,,
+MA-03,regular,original,both,Q-017,12,9,75.0,46.8,91.1,,
+MA-03,regular,original,both,Q-019,20,14,70.0,48.1,85.5,,
+MA-03,regular,original,both,Q-030,2,2,100.0,34.2,100.0,,
+MA-03,regular,original,both,Q-031,27,20,74.1,55.3,86.8,,
+MA-03,regular,original,both,Q-032,2,1,50.0,9.5,90.5,,
+MA-03,regular,additional_vs_original,distinct,Q-001,1,1,100.0,20.7,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-002,23,19,82.6,62.9,93.0,,
+MA-03,regular,additional_vs_original,distinct,Q-004,5,5,100.0,56.6,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-005,17,16,94.1,73.0,99.0,,
+MA-03,regular,additional_vs_original,distinct,Q-006,3,3,100.0,43.9,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-007,2,1,50.0,9.5,90.5,,
+MA-03,regular,additional_vs_original,distinct,Q-009,4,1,25.0,4.6,69.9,,
+MA-03,regular,additional_vs_original,distinct,Q-010,3,2,66.7,20.8,93.9,,
+MA-03,regular,additional_vs_original,distinct,Q-011,3,3,100.0,43.9,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-012,1,1,100.0,20.7,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-013,2,1,50.0,9.5,90.5,,
+MA-03,regular,additional_vs_original,distinct,Q-016,2,2,100.0,34.2,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-017,10,9,90.0,59.6,98.2,,
+MA-03,regular,additional_vs_original,distinct,Q-019,17,13,76.5,52.7,90.4,,
+MA-03,regular,additional_vs_original,distinct,Q-030,1,1,100.0,20.7,100.0,,
+MA-03,regular,additional_vs_original,distinct,Q-031,24,13,54.2,35.1,72.1,,
+MA-03,regular,same_row_control,distinct,Q-002,25,11,44.0,26.7,62.9,,
+MA-03,regular,same_row_control,distinct,Q-004,9,4,44.4,18.9,73.3,,
+MA-03,regular,same_row_control,distinct,Q-005,15,8,53.3,30.1,75.2,,
+MA-03,regular,same_row_control,distinct,Q-006,3,3,100.0,43.9,100.0,,
+MA-03,regular,same_row_control,distinct,Q-007,3,2,66.7,20.8,93.9,,
+MA-03,regular,same_row_control,distinct,Q-008,1,0,0.0,0.0,79.3,,
+MA-03,regular,same_row_control,distinct,Q-009,5,2,40.0,11.8,76.9,,
+MA-03,regular,same_row_control,distinct,Q-010,9,5,55.6,26.7,81.1,,
+MA-03,regular,same_row_control,distinct,Q-011,2,2,100.0,34.2,100.0,,
+MA-03,regular,same_row_control,distinct,Q-013,2,2,100.0,34.2,100.0,,
+MA-03,regular,same_row_control,distinct,Q-016,1,1,100.0,20.7,100.0,,
+MA-03,regular,same_row_control,distinct,Q-017,11,7,63.6,35.4,84.8,,
+MA-03,regular,same_row_control,distinct,Q-019,15,10,66.7,41.7,84.8,,
+MA-03,regular,same_row_control,distinct,Q-031,39,20,51.3,36.2,66.1,,
+MA-03,regular,same_row_control,distinct,Q-032,2,2,100.0,34.2,100.0,,
+MA-04,exception,also_covers,same solution,Q-018,100,6,6.0,2.8,12.5,,"unmasked layout, not final"
+MA-04,exception,also_covers,same or overlapping,Q-018,100,43,43.0,33.7,52.8,,"unmasked layout, not final"
+MA-04,exception,also_covers,different,Q-018,100,57,57.0,47.2,66.3,,"unmasked layout, not final"
+MA-04,exception,also_covers,different or overlapping,Q-018,100,94,94.0,87.5,97.2,,"unmasked layout, not final"
+MA-04,exception,nearest_neighbour,same solution,Q-018,150,7,4.7,2.3,9.3,,"unmasked layout, not final"
+MA-04,exception,nearest_neighbour,same or overlapping,Q-018,150,80,53.3,45.4,61.1,,"unmasked layout, not final"
+MA-04,exception,nearest_neighbour,different,Q-018,150,70,46.7,38.9,54.6,,"unmasked layout, not final"
+MA-04,exception,nearest_neighbour,different or overlapping,Q-018,150,143,95.3,90.7,97.7,,"unmasked layout, not final"
+MA-04,exception,other_version,same solution,Q-018,150,7,4.7,2.3,9.3,,"unmasked layout, not final"
+MA-04,exception,other_version,same or overlapping,Q-018,150,76,50.7,42.7,58.6,,"unmasked layout, not final"
+MA-04,exception,other_version,different,Q-018,150,74,49.3,41.4,57.3,,"unmasked layout, not final"
+MA-04,exception,other_version,different or overlapping,Q-018,150,143,95.3,90.7,97.7,,"unmasked layout, not final"
+MA-04,exception,random_control,same solution,Q-018,60,0,0.0,0.0,6.0,,"unmasked layout, not final"
+MA-04,exception,random_control,same or overlapping,Q-018,60,3,5.0,1.7,13.7,,"unmasked layout, not final"
+MA-04,exception,random_control,different,Q-018,60,57,95.0,86.3,98.3,,"unmasked layout, not final"
+MA-04,exception,random_control,different or overlapping,Q-018,60,60,100.0,94.0,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-001,19,5,26.3,11.8,48.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-002,19,1,5.3,0.9,24.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-003,19,2,10.5,2.9,31.4,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-004,19,2,10.5,2.9,31.4,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-005,19,1,5.3,0.9,24.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-006,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-007,19,6,31.6,15.4,54.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-009,19,1,5.3,0.9,24.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-010,14,0,0.0,0.0,21.5,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-011,19,0,0.0,0.0,16.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-012,19,4,21.1,8.5,43.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-013,19,4,21.1,8.5,43.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-017,19,4,21.1,8.5,43.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-019,19,2,10.5,2.9,31.4,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-031,19,0,0.0,0.0,16.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,same solution,Q-032,19,1,5.3,0.9,24.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-001,19,13,68.4,46.0,84.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-002,19,10,52.6,31.7,72.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-003,19,12,63.2,41.0,80.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-004,19,14,73.7,51.2,88.2,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-005,19,9,47.4,27.3,68.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-006,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-007,19,13,68.4,46.0,84.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-009,19,10,52.6,31.7,72.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-010,14,5,35.7,16.3,61.2,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-011,19,9,47.4,27.3,68.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-012,19,14,73.7,51.2,88.2,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-013,19,11,57.9,36.3,76.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-017,19,11,57.9,36.3,76.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-019,19,6,31.6,15.4,54.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-031,19,8,42.1,23.1,63.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,same or overlapping,Q-032,19,7,36.8,19.1,59.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-001,19,6,31.6,15.4,54.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-002,19,9,47.4,27.3,68.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-003,19,7,36.8,19.1,59.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-004,19,5,26.3,11.8,48.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-005,19,10,52.6,31.7,72.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-006,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-007,19,6,31.6,15.4,54.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-009,19,9,47.4,27.3,68.3,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-010,14,9,64.3,38.8,83.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-011,19,10,52.6,31.7,72.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-012,19,5,26.3,11.8,48.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-013,19,8,42.1,23.1,63.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-017,19,8,42.1,23.1,63.7,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-019,19,13,68.4,46.0,84.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-031,19,11,57.9,36.3,76.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,different,Q-032,19,12,63.2,41.0,80.9,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-001,19,14,73.7,51.2,88.2,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-002,19,18,94.7,75.4,99.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-003,19,17,89.5,68.6,97.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-004,19,17,89.5,68.6,97.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-005,19,18,94.7,75.4,99.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-006,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-007,19,13,68.4,46.0,84.6,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-009,19,18,94.7,75.4,99.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-010,14,14,100.0,78.5,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-011,19,19,100.0,83.2,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-012,19,15,78.9,56.7,91.5,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-013,19,15,78.9,56.7,91.5,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-017,19,15,78.9,56.7,91.5,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-019,19,17,89.5,68.6,97.1,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-031,19,19,100.0,83.2,100.0,,"unmasked layout, not final"
+MA-04,regular,also_covers,different or overlapping,Q-032,19,18,94.7,75.4,99.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-001,21,2,9.5,2.7,28.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-002,21,2,9.5,2.7,28.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-003,22,3,13.6,4.7,33.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-004,22,4,18.2,7.3,38.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-005,22,1,4.5,0.8,21.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-006,21,2,9.5,2.7,28.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-007,18,0,0.0,0.0,17.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-008,14,3,21.4,7.6,47.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-009,22,1,4.5,0.8,21.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-010,21,0,0.0,-0.0,15.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-011,22,0,0.0,0.0,14.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-012,16,1,6.2,1.1,28.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-013,21,2,9.5,2.7,28.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-014,19,1,5.3,0.9,24.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-016,19,4,21.1,8.5,43.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-017,21,1,4.8,0.8,22.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-019,21,5,23.8,10.6,45.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-030,14,0,0.0,0.0,21.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-031,21,4,19.0,7.7,40.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same solution,Q-032,22,2,9.1,2.5,27.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-001,21,10,47.6,28.3,67.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-002,21,14,66.7,45.4,82.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-003,22,18,81.8,61.5,92.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-004,22,20,90.9,72.2,97.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-005,22,12,54.5,34.7,73.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-006,21,9,42.9,24.5,63.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-007,18,7,38.9,20.3,61.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-008,14,12,85.7,60.1,96.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-009,22,11,50.0,30.7,69.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-010,21,15,71.4,50.0,86.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-011,22,8,36.4,19.7,57.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-012,16,6,37.5,18.5,61.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-013,21,9,42.9,24.5,63.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-014,19,11,57.9,36.3,76.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-016,19,13,68.4,46.0,84.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-017,21,13,61.9,40.9,79.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-019,21,15,71.4,50.0,86.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-030,14,6,42.9,21.4,67.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-031,21,15,71.4,50.0,86.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,same or overlapping,Q-032,22,9,40.9,23.3,61.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-001,21,11,52.4,32.4,71.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-002,21,7,33.3,17.2,54.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-003,22,4,18.2,7.3,38.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-004,22,2,9.1,2.5,27.8,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-005,22,10,45.5,26.9,65.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-006,21,12,57.1,36.5,75.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-007,18,11,61.1,38.6,79.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-008,14,2,14.3,4.0,39.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-009,22,11,50.0,30.7,69.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-010,21,6,28.6,13.8,50.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-011,22,14,63.6,43.0,80.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-012,16,10,62.5,38.6,81.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-013,21,12,57.1,36.5,75.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-014,19,8,42.1,23.1,63.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-016,19,6,31.6,15.4,54.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-017,21,8,38.1,20.8,59.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-019,21,6,28.6,13.8,50.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-030,14,8,57.1,32.6,78.6,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-031,21,6,28.6,13.8,50.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different,Q-032,22,13,59.1,38.7,76.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-001,21,19,90.5,71.1,97.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-002,21,19,90.5,71.1,97.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-003,22,19,86.4,66.7,95.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-004,22,18,81.8,61.5,92.7,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-005,22,21,95.5,78.2,99.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-006,21,19,90.5,71.1,97.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-007,18,18,100.0,82.4,100.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-008,14,11,78.6,52.4,92.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-009,22,21,95.5,78.2,99.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-010,21,21,100.0,84.5,100.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-011,22,22,100.0,85.1,100.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-012,16,15,93.8,71.7,98.9,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-013,21,19,90.5,71.1,97.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-014,19,18,94.7,75.4,99.1,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-016,19,15,78.9,56.7,91.5,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-017,21,20,95.2,77.3,99.2,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-019,21,16,76.2,54.9,89.4,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-030,14,14,100.0,78.5,100.0,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-031,21,17,81.0,60.0,92.3,,"unmasked layout, not final"
+MA-04,regular,nearest_neighbour,different or overlapping,Q-032,22,20,90.9,72.2,97.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-001,20,2,10.0,2.8,30.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-002,20,2,10.0,2.8,30.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-003,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-004,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-005,20,2,10.0,2.8,30.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-006,20,6,30.0,14.5,51.9,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-007,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-008,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-009,20,0,0.0,0.0,16.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-010,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-011,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-012,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-013,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-014,20,2,10.0,2.8,30.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-016,20,0,0.0,0.0,16.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-017,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-019,20,3,15.0,5.2,36.0,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-030,20,2,10.0,2.8,30.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-031,20,1,5.0,0.9,23.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same solution,Q-032,20,4,20.0,8.1,41.6,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-001,20,8,40.0,21.9,61.3,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-002,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-003,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-004,20,10,50.0,29.9,70.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-005,20,8,40.0,21.9,61.3,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-006,20,14,70.0,48.1,85.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-007,20,12,60.0,38.7,78.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-008,20,15,75.0,53.1,88.8,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-009,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-010,20,15,75.0,53.1,88.8,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-011,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-012,20,7,35.0,18.1,56.7,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-013,20,14,70.0,48.1,85.5,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-014,20,7,35.0,18.1,56.7,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-016,20,5,25.0,11.2,46.9,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-017,20,16,80.0,58.4,91.9,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-019,20,12,60.0,38.7,78.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-030,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-031,20,10,50.0,29.9,70.1,,"unmasked layout, not final"
+MA-04,regular,other_version,same or overlapping,Q-032,20,13,65.0,43.3,81.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-001,20,12,60.0,38.7,78.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-002,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-003,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-004,20,10,50.0,29.9,70.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-005,20,12,60.0,38.7,78.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-006,20,6,30.0,14.5,51.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-007,20,8,40.0,21.9,61.3,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-008,20,5,25.0,11.2,46.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-009,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-010,20,5,25.0,11.2,46.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-011,20,11,55.0,34.2,74.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-012,20,13,65.0,43.3,81.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-013,20,6,30.0,14.5,51.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-014,20,13,65.0,43.3,81.9,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-016,20,15,75.0,53.1,88.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-017,20,4,20.0,8.1,41.6,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-019,20,8,40.0,21.9,61.3,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-030,20,9,45.0,25.8,65.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-031,20,10,50.0,29.9,70.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different,Q-032,20,7,35.0,18.1,56.7,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-001,20,18,90.0,69.9,97.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-002,20,18,90.0,69.9,97.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-003,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-004,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-005,20,18,90.0,69.9,97.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-006,20,14,70.0,48.1,85.5,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-007,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-008,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-009,20,20,100.0,83.9,100.0,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-010,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-011,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-012,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-013,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-014,20,18,90.0,69.9,97.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-016,20,20,100.0,83.9,100.0,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-017,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-019,20,17,85.0,64.0,94.8,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-030,20,18,90.0,69.9,97.2,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-031,20,19,95.0,76.4,99.1,,"unmasked layout, not final"
+MA-04,regular,other_version,different or overlapping,Q-032,20,16,80.0,58.4,91.9,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-001,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-002,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-003,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-004,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-005,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-006,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-007,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-008,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-009,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-010,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-011,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-012,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-013,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-014,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-016,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-017,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-019,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-030,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-031,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same solution,Q-032,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-001,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-002,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-003,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-004,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-005,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-006,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-007,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-008,3,1,33.3,6.1,79.2,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-009,3,2,66.7,20.8,93.9,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-010,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-011,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-012,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-013,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-014,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-016,3,1,33.3,6.1,79.2,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-017,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-019,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-030,3,1,33.3,6.1,79.2,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-031,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,same or overlapping,Q-032,3,0,0.0,0.0,56.1,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-001,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-002,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-003,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-004,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-005,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-006,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-007,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-008,3,2,66.7,20.8,93.9,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-009,3,1,33.3,6.1,79.2,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-010,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-011,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-012,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-013,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-014,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-016,3,2,66.7,20.8,93.9,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-017,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-019,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-030,3,2,66.7,20.8,93.9,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-031,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different,Q-032,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-001,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-002,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-003,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-004,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-005,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-006,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-007,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-008,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-009,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-010,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-011,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-012,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-013,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-014,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-016,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-017,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-019,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-030,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-031,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-04,regular,random_control,different or overlapping,Q-032,3,3,100.0,43.9,100.0,,"unmasked layout, not final"
+MA-05,exception,case,relevant and transfer sound,Q-018,150,113,75.3,67.9,81.5,,
+MA-05,exception,case,relevant,Q-018,150,143,95.3,90.7,97.7,,
+MA-05,exception,case,transfer sound,Q-018,150,113,75.3,67.9,81.5,,
+MA-05,exception,case,really another field,Q-018,150,88,58.7,50.7,66.2,,
+MA-05,exception,case,all three,Q-018,150,64,42.7,35.0,50.7,,
+MA-05,exception,effect,relevant and used consistently,Q-018,149,71,47.7,39.8,55.6,,
+MA-05,exception,effect,"a general effect, not a design step",Q-018,149,104,69.8,62.0,76.6,,
+MA-05,exception,effect,relevant,Q-018,149,96,64.4,56.5,71.7,,
+MA-05,exception,effect,used consistently,Q-018,149,83,55.7,47.7,63.4,,
+MA-05,exception,effect,principle stated correctly,Q-018,150,129,86.0,79.5,90.7,,
+MA-05,exception,effect,all three,Q-018,149,67,45.0,37.2,53.0,,
+MA-05,regular,case,relevant and transfer sound,Q-001,20,5,25.0,11.2,46.9,,
+MA-05,regular,case,relevant and transfer sound,Q-002,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,relevant and transfer sound,Q-003,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,relevant and transfer sound,Q-004,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,relevant and transfer sound,Q-005,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant and transfer sound,Q-006,20,10,50.0,29.9,70.1,,
+MA-05,regular,case,relevant and transfer sound,Q-007,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,relevant and transfer sound,Q-008,20,17,85.0,64.0,94.8,,
+MA-05,regular,case,relevant and transfer sound,Q-009,20,3,15.0,5.2,36.0,,
+MA-05,regular,case,relevant and transfer sound,Q-010,19,16,84.2,62.4,94.5,,
+MA-05,regular,case,relevant and transfer sound,Q-011,20,13,65.0,43.3,81.9,,
+MA-05,regular,case,relevant and transfer sound,Q-012,18,8,44.4,24.6,66.3,,
+MA-05,regular,case,relevant and transfer sound,Q-013,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant and transfer sound,Q-014,19,11,57.9,36.3,76.9,,
+MA-05,regular,case,relevant and transfer sound,Q-016,19,6,31.6,15.4,54.0,,
+MA-05,regular,case,relevant and transfer sound,Q-017,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,relevant and transfer sound,Q-019,18,15,83.3,60.8,94.2,,
+MA-05,regular,case,relevant and transfer sound,Q-030,19,8,42.1,23.1,63.7,,
+MA-05,regular,case,relevant and transfer sound,Q-031,19,15,78.9,56.7,91.5,,
+MA-05,regular,case,relevant and transfer sound,Q-032,20,10,50.0,29.9,70.1,,
+MA-05,regular,case,relevant,Q-001,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,relevant,Q-002,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,relevant,Q-003,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant,Q-004,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-005,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-006,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant,Q-007,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,relevant,Q-008,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-009,20,17,85.0,64.0,94.8,,
+MA-05,regular,case,relevant,Q-010,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-011,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant,Q-012,19,16,84.2,62.4,94.5,,
+MA-05,regular,case,relevant,Q-013,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-014,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,relevant,Q-016,19,18,94.7,75.4,99.1,,
+MA-05,regular,case,relevant,Q-017,20,19,95.0,76.4,99.1,,
+MA-05,regular,case,relevant,Q-019,18,17,94.4,74.2,99.0,,
+MA-05,regular,case,relevant,Q-030,18,16,88.9,67.2,96.9,,
+MA-05,regular,case,relevant,Q-031,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,relevant,Q-032,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,transfer sound,Q-001,20,5,25.0,11.2,46.9,,
+MA-05,regular,case,transfer sound,Q-002,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,transfer sound,Q-003,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,transfer sound,Q-004,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,transfer sound,Q-005,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,transfer sound,Q-006,20,10,50.0,29.9,70.1,,
+MA-05,regular,case,transfer sound,Q-007,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,transfer sound,Q-008,20,17,85.0,64.0,94.8,,
+MA-05,regular,case,transfer sound,Q-009,20,4,20.0,8.1,41.6,,
+MA-05,regular,case,transfer sound,Q-010,19,16,84.2,62.4,94.5,,
+MA-05,regular,case,transfer sound,Q-011,20,13,65.0,43.3,81.9,,
+MA-05,regular,case,transfer sound,Q-012,18,8,44.4,24.6,66.3,,
+MA-05,regular,case,transfer sound,Q-013,20,18,90.0,69.9,97.2,,
+MA-05,regular,case,transfer sound,Q-014,19,11,57.9,36.3,76.9,,
+MA-05,regular,case,transfer sound,Q-016,19,6,31.6,15.4,54.0,,
+MA-05,regular,case,transfer sound,Q-017,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,transfer sound,Q-019,18,15,83.3,60.8,94.2,,
+MA-05,regular,case,transfer sound,Q-030,19,8,42.1,23.1,63.7,,
+MA-05,regular,case,transfer sound,Q-031,19,15,78.9,56.7,91.5,,
+MA-05,regular,case,transfer sound,Q-032,20,10,50.0,29.9,70.1,,
+MA-05,regular,case,really another field,Q-001,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,really another field,Q-002,20,9,45.0,25.8,65.8,,
+MA-05,regular,case,really another field,Q-003,19,16,84.2,62.4,94.5,,
+MA-05,regular,case,really another field,Q-004,20,13,65.0,43.3,81.9,,
+MA-05,regular,case,really another field,Q-005,20,11,55.0,34.2,74.2,,
+MA-05,regular,case,really another field,Q-006,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,really another field,Q-007,20,14,70.0,48.1,85.5,,
+MA-05,regular,case,really another field,Q-008,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,really another field,Q-009,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,really another field,Q-010,20,14,70.0,48.1,85.5,,
+MA-05,regular,case,really another field,Q-011,20,19,95.0,76.4,99.1,,
+MA-05,regular,case,really another field,Q-012,19,16,84.2,62.4,94.5,,
+MA-05,regular,case,really another field,Q-013,19,15,78.9,56.7,91.5,,
+MA-05,regular,case,really another field,Q-014,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,really another field,Q-016,20,9,45.0,25.8,65.8,,
+MA-05,regular,case,really another field,Q-017,20,20,100.0,83.9,100.0,,
+MA-05,regular,case,really another field,Q-019,18,13,72.2,49.1,87.5,,
+MA-05,regular,case,really another field,Q-030,20,11,55.0,34.2,74.2,,
+MA-05,regular,case,really another field,Q-031,20,17,85.0,64.0,94.8,,
+MA-05,regular,case,really another field,Q-032,20,16,80.0,58.4,91.9,,
+MA-05,regular,case,all three,Q-001,20,2,10.0,2.8,30.1,,
+MA-05,regular,case,all three,Q-002,20,7,35.0,18.1,56.7,,
+MA-05,regular,case,all three,Q-003,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,all three,Q-004,20,9,45.0,25.8,65.8,,
+MA-05,regular,case,all three,Q-005,20,9,45.0,25.8,65.8,,
+MA-05,regular,case,all three,Q-006,20,5,25.0,11.2,46.9,,
+MA-05,regular,case,all three,Q-007,20,8,40.0,21.9,61.3,,
+MA-05,regular,case,all three,Q-008,20,17,85.0,64.0,94.8,,
+MA-05,regular,case,all three,Q-009,20,2,10.0,2.8,30.1,,
+MA-05,regular,case,all three,Q-010,19,11,57.9,36.3,76.9,,
+MA-05,regular,case,all three,Q-011,20,12,60.0,38.7,78.1,,
+MA-05,regular,case,all three,Q-012,18,7,38.9,20.3,61.4,,
+MA-05,regular,case,all three,Q-013,19,13,68.4,46.0,84.6,,
+MA-05,regular,case,all three,Q-014,19,7,36.8,19.1,59.0,,
+MA-05,regular,case,all three,Q-016,20,1,5.0,0.9,23.6,,
+MA-05,regular,case,all three,Q-017,20,15,75.0,53.1,88.8,,
+MA-05,regular,case,all three,Q-019,18,11,61.1,38.6,79.7,,
+MA-05,regular,case,all three,Q-030,20,5,25.0,11.2,46.9,,
+MA-05,regular,case,all three,Q-031,19,12,63.2,41.0,80.9,,
+MA-05,regular,case,all three,Q-032,20,8,40.0,21.9,61.3,,
+MA-05,regular,effect,relevant and used consistently,Q-001,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,relevant and used consistently,Q-002,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,relevant and used consistently,Q-003,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,relevant and used consistently,Q-004,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,relevant and used consistently,Q-005,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,relevant and used consistently,Q-006,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,relevant and used consistently,Q-007,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,relevant and used consistently,Q-008,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,relevant and used consistently,Q-009,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,relevant and used consistently,Q-010,20,5,25.0,11.2,46.9,,
+MA-05,regular,effect,relevant and used consistently,Q-011,20,8,40.0,21.9,61.3,,
+MA-05,regular,effect,relevant and used consistently,Q-012,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,relevant and used consistently,Q-013,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,relevant and used consistently,Q-014,20,8,40.0,21.9,61.3,,
+MA-05,regular,effect,relevant and used consistently,Q-016,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,relevant and used consistently,Q-017,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,relevant and used consistently,Q-019,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,relevant and used consistently,Q-030,20,5,25.0,11.2,46.9,,
+MA-05,regular,effect,relevant and used consistently,Q-031,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,relevant and used consistently,Q-032,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,"a general effect, not a design step",Q-001,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,"a general effect, not a design step",Q-002,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,"a general effect, not a design step",Q-003,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-004,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,"a general effect, not a design step",Q-005,20,18,90.0,69.9,97.2,,
+MA-05,regular,effect,"a general effect, not a design step",Q-006,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-007,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,"a general effect, not a design step",Q-008,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-009,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,"a general effect, not a design step",Q-010,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,"a general effect, not a design step",Q-011,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,"a general effect, not a design step",Q-012,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,"a general effect, not a design step",Q-013,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,"a general effect, not a design step",Q-014,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-016,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,"a general effect, not a design step",Q-017,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-019,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,"a general effect, not a design step",Q-030,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-031,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,"a general effect, not a design step",Q-032,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,relevant,Q-001,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,relevant,Q-002,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,relevant,Q-003,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,relevant,Q-004,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,relevant,Q-005,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,relevant,Q-006,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,relevant,Q-007,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,relevant,Q-008,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,relevant,Q-009,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,relevant,Q-010,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,relevant,Q-011,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,relevant,Q-012,20,18,90.0,69.9,97.2,,
+MA-05,regular,effect,relevant,Q-013,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,relevant,Q-014,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,relevant,Q-016,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,relevant,Q-017,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,relevant,Q-019,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,relevant,Q-030,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,relevant,Q-031,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,relevant,Q-032,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,used consistently,Q-001,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,used consistently,Q-002,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,used consistently,Q-003,20,18,90.0,69.9,97.2,,
+MA-05,regular,effect,used consistently,Q-004,20,12,60.0,38.7,78.1,,
+MA-05,regular,effect,used consistently,Q-005,20,8,40.0,21.9,61.3,,
+MA-05,regular,effect,used consistently,Q-006,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,used consistently,Q-007,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,used consistently,Q-008,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,used consistently,Q-009,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,used consistently,Q-010,20,6,30.0,14.5,51.9,,
+MA-05,regular,effect,used consistently,Q-011,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,used consistently,Q-012,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,used consistently,Q-013,20,14,70.0,48.1,85.5,,
+MA-05,regular,effect,used consistently,Q-014,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,used consistently,Q-016,19,7,36.8,19.1,59.0,,
+MA-05,regular,effect,used consistently,Q-017,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,used consistently,Q-019,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,used consistently,Q-030,20,6,30.0,14.5,51.9,,
+MA-05,regular,effect,used consistently,Q-031,20,10,50.0,29.9,70.1,,
+MA-05,regular,effect,used consistently,Q-032,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,principle stated correctly,Q-001,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,principle stated correctly,Q-002,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,principle stated correctly,Q-003,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-004,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,principle stated correctly,Q-005,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,principle stated correctly,Q-006,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-007,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-008,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-009,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,principle stated correctly,Q-010,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,principle stated correctly,Q-011,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,principle stated correctly,Q-012,20,18,90.0,69.9,97.2,,
+MA-05,regular,effect,principle stated correctly,Q-013,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,principle stated correctly,Q-014,20,16,80.0,58.4,91.9,,
+MA-05,regular,effect,principle stated correctly,Q-016,20,18,90.0,69.9,97.2,,
+MA-05,regular,effect,principle stated correctly,Q-017,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,principle stated correctly,Q-019,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-030,20,19,95.0,76.4,99.1,,
+MA-05,regular,effect,principle stated correctly,Q-031,20,20,100.0,83.9,100.0,,
+MA-05,regular,effect,principle stated correctly,Q-032,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,all three,Q-001,20,6,30.0,14.5,51.9,,
+MA-05,regular,effect,all three,Q-002,20,8,40.0,21.9,61.3,,
+MA-05,regular,effect,all three,Q-003,20,17,85.0,64.0,94.8,,
+MA-05,regular,effect,all three,Q-004,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,all three,Q-005,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,all three,Q-006,20,15,75.0,53.1,88.8,,
+MA-05,regular,effect,all three,Q-007,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,all three,Q-008,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,all three,Q-009,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,all three,Q-010,20,5,25.0,11.2,46.9,,
+MA-05,regular,effect,all three,Q-011,20,6,30.0,14.5,51.9,,
+MA-05,regular,effect,all three,Q-012,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,all three,Q-013,20,11,55.0,34.2,74.2,,
+MA-05,regular,effect,all three,Q-014,20,7,35.0,18.1,56.7,,
+MA-05,regular,effect,all three,Q-016,20,6,30.0,14.5,51.9,,
+MA-05,regular,effect,all three,Q-017,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,all three,Q-019,20,13,65.0,43.3,81.9,,
+MA-05,regular,effect,all three,Q-030,20,5,25.0,11.2,46.9,,
+MA-05,regular,effect,all three,Q-031,20,9,45.0,25.8,65.8,,
+MA-05,regular,effect,all three,Q-032,20,7,35.0,18.1,56.7,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-001,3,1,33.3,6.1,79.2,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-002,3,1,33.3,6.1,79.2,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-003,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-004,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-005,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-006,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-007,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-008,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-009,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-010,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-011,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-012,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-013,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-014,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-016,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-017,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-019,5,0,0.0,0.0,43.4,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-030,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-031,1,0,0.0,0.0,79.3,,
+MA-06,regular,key_pick,useful (G1 C1 M2),Q-032,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,goal,Q-001,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-002,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-003,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-004,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-005,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-006,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-007,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-008,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-009,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-010,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-011,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,goal,Q-012,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-013,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-014,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-016,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-017,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,goal,Q-019,5,5,100.0,56.6,100.0,,
+MA-06,regular,key_pick,goal,Q-030,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,goal,Q-031,1,1,100.0,20.7,100.0,,
+MA-06,regular,key_pick,goal,Q-032,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-001,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-002,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-003,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-004,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-005,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-006,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-007,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-008,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-009,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-010,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-011,3,1,33.3,6.1,79.2,,
+MA-06,regular,key_pick,conditions,Q-012,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-013,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,conditions,Q-014,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-016,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,conditions,Q-017,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,conditions,Q-019,5,4,80.0,37.6,96.4,,
+MA-06,regular,key_pick,conditions,Q-030,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,conditions,Q-031,1,1,100.0,20.7,100.0,,
+MA-06,regular,key_pick,conditions,Q-032,3,3,100.0,43.9,100.0,,
+MA-06,regular,key_pick,mechanism sound,Q-001,3,1,33.3,6.1,79.2,,
+MA-06,regular,key_pick,mechanism sound,Q-002,3,1,33.3,6.1,79.2,,
+MA-06,regular,key_pick,mechanism sound,Q-003,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-004,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-005,3,2,66.7,20.8,93.9,,
+MA-06,regular,key_pick,mechanism sound,Q-006,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-007,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-008,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-009,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-010,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-011,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-012,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-013,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-014,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-016,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-017,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-019,5,0,0.0,0.0,43.4,,
+MA-06,regular,key_pick,mechanism sound,Q-030,3,0,0.0,0.0,56.1,,
+MA-06,regular,key_pick,mechanism sound,Q-031,1,0,0.0,0.0,79.3,,
+MA-06,regular,key_pick,mechanism sound,Q-032,3,0,0.0,0.0,56.1,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-001,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-002,17,2,11.8,3.3,34.3,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-003,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-004,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-005,17,3,17.6,6.2,41.0,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-006,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-007,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-008,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-009,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-010,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-011,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-012,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-013,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-014,17,2,11.8,3.3,34.3,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-016,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-017,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-019,18,4,22.2,9.0,45.2,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-030,16,0,0.0,0.0,19.4,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-031,17,4,23.5,9.6,47.3,,
+MA-06,regular,not_picked,useful (G1 C1 M2),Q-032,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,goal,Q-001,17,14,82.4,59.0,93.8,,
+MA-06,regular,not_picked,goal,Q-002,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-003,17,15,88.2,65.7,96.7,,
+MA-06,regular,not_picked,goal,Q-004,17,12,70.6,46.9,86.7,,
+MA-06,regular,not_picked,goal,Q-005,17,13,76.5,52.7,90.4,,
+MA-06,regular,not_picked,goal,Q-006,17,16,94.1,73.0,99.0,,
+MA-06,regular,not_picked,goal,Q-007,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-008,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-009,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-010,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-011,17,15,88.2,65.7,96.7,,
+MA-06,regular,not_picked,goal,Q-012,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-013,17,14,82.4,59.0,93.8,,
+MA-06,regular,not_picked,goal,Q-014,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-016,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,goal,Q-017,17,9,52.9,31.0,73.8,,
+MA-06,regular,not_picked,goal,Q-019,18,16,88.9,67.2,96.9,,
+MA-06,regular,not_picked,goal,Q-030,16,16,100.0,80.6,100.0,,
+MA-06,regular,not_picked,goal,Q-031,17,15,88.2,65.7,96.7,,
+MA-06,regular,not_picked,goal,Q-032,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-001,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-002,17,16,94.1,73.0,99.0,,
+MA-06,regular,not_picked,conditions,Q-003,17,14,82.4,59.0,93.8,,
+MA-06,regular,not_picked,conditions,Q-004,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-005,17,15,88.2,65.7,96.7,,
+MA-06,regular,not_picked,conditions,Q-006,17,13,76.5,52.7,90.4,,
+MA-06,regular,not_picked,conditions,Q-007,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-008,17,16,94.1,73.0,99.0,,
+MA-06,regular,not_picked,conditions,Q-009,17,13,76.5,52.7,90.4,,
+MA-06,regular,not_picked,conditions,Q-010,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-011,17,4,23.5,9.6,47.3,,
+MA-06,regular,not_picked,conditions,Q-012,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-013,17,11,64.7,41.3,82.7,,
+MA-06,regular,not_picked,conditions,Q-014,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-016,17,14,82.4,59.0,93.8,,
+MA-06,regular,not_picked,conditions,Q-017,17,17,100.0,81.6,100.0,,
+MA-06,regular,not_picked,conditions,Q-019,18,18,100.0,82.4,100.0,,
+MA-06,regular,not_picked,conditions,Q-030,16,14,87.5,64.0,96.5,,
+MA-06,regular,not_picked,conditions,Q-031,17,16,94.1,73.0,99.0,,
+MA-06,regular,not_picked,conditions,Q-032,17,14,82.4,59.0,93.8,,
+MA-06,regular,not_picked,mechanism sound,Q-001,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-002,17,2,11.8,3.3,34.3,,
+MA-06,regular,not_picked,mechanism sound,Q-003,17,2,11.8,3.3,34.3,,
+MA-06,regular,not_picked,mechanism sound,Q-004,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-005,17,3,17.6,6.2,41.0,,
+MA-06,regular,not_picked,mechanism sound,Q-006,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,mechanism sound,Q-007,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-008,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-009,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-010,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,mechanism sound,Q-011,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-012,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-013,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-014,17,2,11.8,3.3,34.3,,
+MA-06,regular,not_picked,mechanism sound,Q-016,17,0,0.0,0.0,18.4,,
+MA-06,regular,not_picked,mechanism sound,Q-017,17,1,5.9,1.0,27.0,,
+MA-06,regular,not_picked,mechanism sound,Q-019,18,4,22.2,9.0,45.2,,
+MA-06,regular,not_picked,mechanism sound,Q-030,16,1,6.2,1.1,28.3,,
+MA-06,regular,not_picked,mechanism sound,Q-031,17,4,23.5,9.6,47.3,,
+MA-06,regular,not_picked,mechanism sound,Q-032,17,0,0.0,0.0,18.4,,

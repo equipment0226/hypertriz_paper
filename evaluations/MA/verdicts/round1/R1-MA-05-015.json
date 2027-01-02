@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-015", "verdicts": [
+  {"key": "k8fe5cf", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "조직 간 전략 틀은 사내 회의 설명에 불필요"},
+  {"key": "k7de1e2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "가열 공기의 온도 유지에 쓰는 단열 원리"},
+  {"key": "k263ee7", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "TS파 없이도 간격 압력 간섭 설명은 같음"},
+  {"key": "k169d55", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접촉 마찰로 미끄럼 억제하는 쓰임과 맞음"},
+  {"key": "kab626e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "교차훈련 배치는 범주별 인력 배정에 필요"},
+  {"key": "k849276", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "급랭 강화로 마르텐사이트 감소를 기대해 반대"},
+  {"key": "kde3428", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 측정 평균 원리를 그대로 적용"},
+  {"key": "kf0ae4f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세립분 늘린 층의 건조수축 한계에 해당"},
+  {"key": "k689dff", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 원가 추적 업무에 이름만 붙임"},
+  {"key": "k744360", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "FIFO 큐는 부수 기능, 핵심 설명에 불필요"},
+  {"key": "k49c616", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지역격차 연관은 해법의 대상·목표와 어긋남"},
+  {"key": "kdd36e0", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일인 비교표를 효과로 적음"},
+  {"key": "kd2b8ae", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "삽입·탈리 범위를 제한해 열화 줄이는 바탕"},
+  {"key": "k6e268d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "슬리브의 진동 감쇠를 설명하는 원리"},
+  {"key": "kf97e63", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "체크밸브가 축압기 방출 막는데 보상 기대"},
+  {"key": "k8d2927", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "서냉으로 콜드크랙 저감, 방향 맞음"},
+  {"key": "k771b70", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법 구성품의 2단 대응에 이름만 붙임"},
+  {"key": "k6b9aa3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "예비 바이어스로 기동 충전 단축, 쓰임 맞음"},
+  {"key": "k50eae1", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "섬유 필터의 모래·먼지 포집 원리 그대로"},
+  {"key": "kb2e522", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "다짐으로 색 밀도 형광 추적은 근거 없음"},
+  {"key": "k2b3061", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "입도 배합 충전은 구간 분할 설명에 안 쓰임"}
+]}

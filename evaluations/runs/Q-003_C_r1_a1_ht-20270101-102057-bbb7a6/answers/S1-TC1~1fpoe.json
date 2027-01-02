@@ -1,0 +1,11 @@
+{
+ "tc_id": "S1-TC1",
+ "improve_parameter": {
+  "parameter_number": 30,
+  "parameter_name": "External harm affects the object"
+ },
+ "worsen_parameter": {
+  "parameter_number": 12,
+  "parameter_name": "Shape"
+ }
+}

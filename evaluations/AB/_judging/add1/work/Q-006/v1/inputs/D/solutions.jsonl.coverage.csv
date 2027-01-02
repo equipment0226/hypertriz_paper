@@ -1,0 +1,71 @@
+﻿ref,track,row,status,solutions
+U1,표준해 발상,S1,merged,S1-U1
+U2,표준해 발상,S1,merged,S1-U2
+U3,표준해 발상,S2,merged,S2-U1
+U4,표준해 발상,S2,merged,S2-U1
+U5,표준해 발상,S2,merged,S2-U1
+U6,표준해 발상,S4,merged,S4-U1
+U7,표준해 발상,S4,excluded in grouping,
+U8,표준해 발상,S4,merged,S4-U1
+U9,표준해 발상,S4,merged,S1-U7
+U10,표준해 발상,S4,merged,S4-U1
+U11,표준해 발상,S5,merged,S5-U1
+U12,표준해 발상,S5,merged,S1-U3
+U13,표준해 발상,S5,merged,S5-U1
+U14,분리원리 발상,S1,merged,S1-U1
+U15,분리원리 발상,S1,merged,S1-U1
+U16,분리원리 발상,S1,merged,S1-U2
+U17,분리원리 발상,S1,merged,S1-U2
+U18,분리원리 발상,S2,merged,S2-U1
+U19,분리원리 발상,S2,merged,S2-U1
+U20,분리원리 발상,S4,merged,S1-U4
+U21,분리원리 발상,S4,not grouped,S4-U2
+U22,분리원리 발상,S5,merged,S5-U1
+U23,분리원리 발상,S5,merged,S5-U1
+U24,분리원리 발상,S5,merged,S5-U1
+U25,분리원리 발상,S5,merged,S5-U1
+U26,모순행렬 발상,S1,merged,S1-U1
+U27,모순행렬 발상,S1,merged,S1-U1
+U28,모순행렬 발상,S1,merged,S1-U1
+U29,모순행렬 발상,S1,merged,S1-U6
+U30,모순행렬 발상,S1,merged,S1-U7
+U31,모순행렬 발상,S1,not grouped,S1-U12
+U32,모순행렬 발상,S1,merged,S1-U5
+U33,모순행렬 발상,S1,merged,S1-U7
+U34,모순행렬 발상,S1,merged,S1-U8
+U35,모순행렬 발상,S1,merged,S1-U9
+U36,모순행렬 발상,S2,not grouped,S2-U2
+U37,모순행렬 발상,S2,merged,S2-U1
+U38,모순행렬 발상,S2,merged,S2-U1
+U39,모순행렬 발상,S2,merged,S2-U1
+U40,모순행렬 발상,S2,merged,S2-U1
+U41,모순행렬 발상,S2,merged,S2-U1
+U42,모순행렬 발상,S4,merged,S4-U1
+U43,모순행렬 발상,S4,merged,S4-U1
+U44,모순행렬 발상,S4,merged,S1-U7
+U45,모순행렬 발상,S5,merged,S5-U1
+U46,모순행렬 발상,S5,merged,S1-U3
+U47,모순행렬 발상,S5,merged,S5-U2
+U48,진화경향 발상,S1,merged,S1-U2
+U49,진화경향 발상,S1,not grouped,S1-U1
+U50,진화경향 발상,S1,not grouped,S1-U13
+U51,진화경향 발상,S2,merged,S2-U1
+U52,진화경향 발상,S2,merged,S2-U1
+U53,진화경향 발상,S2,merged,S2-U1
+U54,진화경향 발상,S5,merged,S5-U1
+U55,진화경향 발상,S5,merged,S5-U1
+U56,진화경향 발상,S5,merged,S5-U1
+U57,알려진 해법 모으기,S1,merged,S1-U2
+U58,알려진 해법 모으기,S1,merged,S5-U1
+U59,알려진 해법 모으기,S1,merged,S1-U4
+U60,알려진 해법 모으기,S1,merged,S1-U1
+U61,알려진 해법 모으기,S1,merged,S1-U5
+U62,알려진 해법 모으기,S1,merged,S1-U5
+U63,알려진 해법 모으기,S1,merged,S1-U2
+U64,알려진 해법 모으기,S1,merged,S1-U6
+U65,알려진 해법 모으기,S1,merged,S1-U5
+U66,알려진 해법 모으기,S1,merged,S1-U1
+U67,알려진 해법 모으기,S1,merged,S1-U3
+U68,알려진 해법 모으기,S1,merged,S1-U11
+U69,알려진 해법 모으기,S1,merged,S1-U6
+U70,알려진 해법 모으기,S1,merged,S1-U10

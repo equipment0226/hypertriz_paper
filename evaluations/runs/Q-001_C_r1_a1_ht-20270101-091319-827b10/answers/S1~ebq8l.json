@@ -1,0 +1,98 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "곡관을 통해 흐르면서 방향이 변환되고 원심력으로 인해 외측으로 쏠리는 유동",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 이송되며 원심력으로 인해 외측으로 쏠리는 대상",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "외측 관벽",
+   "type": "TOOL",
+   "role": "입자 충돌에 노출되는 표면",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 입자를 곡관을 통해 이송하고, 원심력으로 인한 방향 편향도 함께 발생"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "effect": "HARMFUL",
+   "note": "입자가 외측 고속 흐름에 의해 외측 벽에 고속 충돌하여 침식 야기"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관을 통해 기-고 2상 유동을 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송 거리 및 처리량",
+   "problem_link": "기류가 흐르는 동안 곡관 내에서 기-고 2상 유동의 이송 기능을 유지",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "기류",
+   "object": "외측 관벽",
+   "action": "속도 분포 불균형으로 인해 외측 고속 흐름 형성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "외측 기류 속도 및 충돌 에너지",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R24"
+   ],
+   "physics_basis": [
+    "[기류 역학][필연] ENV-S1-R10/ENV-S1-R24: 곡관의 급격한 방향 전환(곡률 반지름 1D=200mm)에서 기류는 원심력으로 인해 외측으로 쏠리고, 원심 가속도는 a_c = V²/R = (30)²/0.2 ≈ 4500 m/s²(중력의 약 450배, 가정)로 외측 속도는 30m/s 이상으로 증가할 가능성"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "석탄 입자",
+   "object": "외측 관벽",
+   "action": "고속 충돌하여 침식 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "침식 깊이 및 마모량",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[침식 역학][필연] ENV-S1-R11/ENV-S1-R13: 입자-벽 충돌에서 침식 깊이 = k × (충돌 속도)^n, n=2~3 범위; 외측 속도가 내측보다 1.5배 높으면 침식량은 2.25~3.375배 증가(설정값 3~5배 범위 포함)"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

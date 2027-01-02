@@ -1,0 +1,431 @@
+{
+ "doi": "10.1186/s12909-026-09333-1",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:12Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1186/s12909-026-09333-1",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1186/s12909-026-09333-1"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-04-29T00:14:52Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20260615005656145"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-06-15T00:57:04Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1186",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-04-29T00:14:52Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:13Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       15
+      ]
+     ],
+     "date-time": "2026-06-15T01:52:15Z",
+     "timestamp": 1781488335417,
+     "version": "3.54.1"
+    },
+    "reference-count": 40,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         4,
+         29
+        ]
+       ],
+       "date-time": "2026-04-29T00:00:00Z",
+       "timestamp": 1777420800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         6,
+         15
+        ]
+       ],
+       "date-time": "2026-06-15T00:00:00Z",
+       "timestamp": 1781481600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 47,
+      "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "name": "self-funded research project of The Health Committee of Guangxi Zhuang Autonomous Regions",
+      "award": [
+       "Z20210500"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "Z20210500"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "BMC Med Educ"
+    ],
+    "DOI": "10.1186/s12909-026-09333-1",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ],
+     "date-time": "2026-04-29T00:14:52Z",
+     "timestamp": 1777421692000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "The effect of web-based learning with peer-facilitated discussion on nursing students’ knowledge and practices in work-related biological exposure: a quasi-experimental study"
+    ],
+    "prefix": "10.1186",
+    "volume": "26",
+    "author": [
+     {
+      "given": "Lulin",
+      "family": "Chen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Danyan",
+      "family": "Liang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuhuan",
+      "family": "Zhu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Weihong",
+      "family": "Huang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Chenglin",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiong",
+      "family": "Liang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yutao",
+      "family": "Liang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yunyun",
+      "family": "Lu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yongjiang",
+      "family": "Gan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yao",
+      "family": "Zhong",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ]
+    },
+    "container-title": [
+     "BMC Medical Education"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/article/10.1186/s12909-026-09333-1",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s12909-026-09333-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1186/s12909-026-09333-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       15
+      ]
+     ],
+     "date-time": "2026-06-15T00:57:08Z",
+     "timestamp": 1781485028000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1186/s12909-026-09333-1"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ]
+    },
+    "references-count": 40,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "9333"
+    ],
+    "URL": "https://doi.org/10.1186/s12909-026-09333-1",
+    "relation": {},
+    "ISSN": [
+     "1472-6920"
+    ],
+    "issn-type": [
+     {
+      "value": "1472-6920",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "17 April 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "24 April 2026",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "29 April 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "The study was approved by the institutional review board of The Second Nanning People’s Hospital (No.Y2021060). Electronic informed consents were obtained from all participants.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Ethics approval and consent to participate"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Consent for publication"
+      }
+     },
+     {
+      "value": "The authors declare no competing interests.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "967"
+   }
+  }
+ }
+}

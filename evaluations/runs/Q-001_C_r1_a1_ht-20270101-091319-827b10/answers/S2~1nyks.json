@@ -1,0 +1,120 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "송풍기",
+   "type": "TOOL",
+   "role": "기류를 생성하고 속도·유량을 설정하여 이송 처리 수행",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "송풍기에서 생성되어 곡관을 통해 흐르면서 석탄 입자 운송 및 속도 초과로 침식 야기",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류를 방향 변경하여 이송 경로 유도; 기하학적 특성으로 외측 고속 흐름 형성",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "TOOL",
+   "role": "곡관의 기류 흐름 경계면; 고속 기류 침식의 대상",
+   "resource_basis": [
+    "ENV-S1-R2"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운송되는 이송 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "송풍기",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "송풍기가 기류를 생성하고 속도·유량을 설정하여 이송 처리 가능하게 함"
+  },
+  {
+   "subject": "곡관",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "곡관이 기류를 방향 변경하여 이송 경로 유도"
+  },
+  {
+   "subject": "기류",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "고속 기류가 곡관 외측 벽에 충돌하여 침식 가속; 설정 속도 30m/s로 인한 국부 속도 초과"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 석탄 입자를 운송하여 이송 처리 수행"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "송풍기",
+   "object": "기류",
+   "action": "기류를 생성하고 속도 30m/s로 설정 및 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "기류 속도·유량",
+   "problem_link": "이송 처리량 유지 필요; 동시에 국부 속도 초과 야기",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "기류",
+   "object": "관벽",
+   "action": "곡관 부위에서 고속으로 흐르며 외측 벽에 충돌",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식 속도",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모 야기",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "이송 경로에 따라 석탄 입자 운송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "이송 처리량",
+   "problem_link": "이송 처리량 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R2"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

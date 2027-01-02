@@ -1,0 +1,126 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "송풍기",
+   "type": "TOOL",
+   "role": "기류를 가속하여 곡관 입구로 공급",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "PRODUCT",
+   "role": "곡관을 통해 흐르는 이송 매체",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자의 경로를 제공하고 방향을 전환",
+   "resource_basis": [
+    "기존 공압 이송 시스템; 곡관"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "곡관을 통해 이송되는 물질",
+   "resource_basis": [
+    "기존 공압 이송 시스템; 석탄 입자"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "송풍기",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "송풍기가 기류를 가속하여 곡관으로 공급한다"
+  },
+  {
+   "subject": "기류",
+   "object": "곡관",
+   "effect": "MIXED",
+   "note": "기류가 곡관을 통과하며 방향을 전환하지만 동시에 곡관 부위의 외측 속도가 초과되어 침식을 가속한다"
+  },
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 석탄 입자를 운반하며 곡관을 통해 이송한다"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "고속으로 이송되는 입자가 곡관의 외측 관벽과 충돌하여 침식을 야기한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "송풍기",
+   "object": "기류",
+   "action": "기류를 가속",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기류 속도",
+   "problem_link": "이송 처리량 유지에 필요한 기류 속도",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "기류",
+   "object": "곡관",
+   "action": "곡관 부위에서 외측 속도 초과 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 부위의 기류 속도",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "곡관을 통해 입자를 이송",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "이송 처리량",
+   "problem_link": "이송 처리량 유지",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "action": "곡관 외측 관벽과 충돌하여 침식",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "관벽 침식",
+   "problem_link": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "resource_basis": [
+    "기존 공압 이송 시스템; 석탄 입자"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

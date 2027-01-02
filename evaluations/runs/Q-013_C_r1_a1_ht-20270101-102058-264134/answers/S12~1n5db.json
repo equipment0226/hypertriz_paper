@@ -1,0 +1,167 @@
+{
+ "scope_id": "S12",
+ "components": [
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "물리적 침입/절단을 즉각 감지하여 MCU 하드웨어 인터럽트 발동",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "전자 제어부(MCU)",
+   "type": "TOOL",
+   "role": "센서 신호 처리 및 무선 통신 모듈 제어",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "무선 통신 모듈",
+   "type": "TOOL",
+   "role": "MCU 명령에 따라 저전력 대기에서 활성화되어 원격 알림 전송",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "배터리 셀",
+   "type": "TOOL",
+   "role": "모든 시스템에 필요한 전력 공급하며 30일 운영 목표 달성 필요",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "모바일 기기",
+   "type": "SUPERSYSTEM",
+   "role": "원격 알림 수신 및 사용자 확인 대상",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "탐퍼 센서",
+   "object": "전자 제어부(MCU)",
+   "effect": "USEFUL",
+   "note": "센서가 침입 감지 시 즉시 하드웨어 인터럽트 발동, 2초 이내 응답 요구의 신호 체인 시작"
+  },
+  {
+   "subject": "전자 제어부(MCU)",
+   "object": "무선 통신 모듈",
+   "effect": "MIXED",
+   "note": "신호 처리 후 무선 모듈을 깨워 알림 전송(필요), 모듈의 항상 켜기는 배터리 과다 소비(유해)"
+  },
+  {
+   "subject": "무선 통신 모듈",
+   "object": "배터리 셀",
+   "effect": "HARMFUL",
+   "note": "항상 켜기 모드에서 약 100mA 고전류 소비로 배터리 3-5일 운영(30일 목표 불달성)"
+  },
+  {
+   "subject": "전자 제어부(MCU)",
+   "object": "배터리 셀",
+   "effect": "MIXED",
+   "note": "필터 차수 증가는 정확도 향상(필요)이나 처리 지연 50-100ms 증가로 2초 요구 악화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-F1",
+   "subject": "탐퍼 센서",
+   "object": "전자 제어부(MCU)",
+   "action": "물리적 침입 및 절단 즉각 감지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "감지 반응 시간",
+   "problem_link": "2초 이내 도난 감지 및 알림 전달",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[센서][필연] 센서 출력 = 물리량(가속도, 진동) → 아날로그 전압 신호 → ADC 변환 → 디지털 값; 총 지연 = 센서 내부 처리(1-10ms) + 신호 필터링(10-50ms) + MCU 처리(1-100ms)"
+   ]
+  },
+  {
+   "function_id": "S12-F2",
+   "subject": "전자 제어부(MCU)",
+   "object": "무선 통신 모듈",
+   "action": "신호 처리 후 무선 모듈 즉시 활성화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 처리 속도 및 모듈 깨어나기 지연",
+   "problem_link": "2초 이내 원격 알림 전달 요구",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[신호처리][필연] 저가형 MCU의 처리 속도 제한: 16 MHz MCU에서 단순 임계값은 1ms 이내 가능하나, 강화된 필터(4차 이상)는 50-100ms 소요"
+   ]
+  },
+  {
+   "function_id": "S12-F3",
+   "subject": "무선 통신 모듈",
+   "object": "배터리 셀",
+   "action": "고전류 소비",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 방전 속도",
+   "problem_link": "항상 켜기 모드로 인한 배터리 30일 목표 달성 불가능(물리적 모순)",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[전력][필연] 배터리 소비 = 전류(mA) × 시간(h) ÷ 용량(mAh); 항상 켜기 100mA × 24h = 하루 2400mAh(1000mAh 배터리는 3-5일)"
+   ]
+  },
+  {
+   "function_id": "S12-F4",
+   "subject": "전자 제어부(MCU)",
+   "object": "신호 필터",
+   "action": "신호 필터링으로 노이즈 감소 및 오경보 억제",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "신호 정확도 및 처리 지연",
+   "problem_link": "강화된 필터(4차 이상)로 인한 50-100ms 지연으로 2초 요구와 배터리 간 트레이드오프",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[신호처리][필연] 저역 필터는 노이즈 제거 목적이나 고주파 성분 감쇠로 인한 시간 지연 발생; 필터 차수(order)가 높을수록 지연 증가(1차 ~10ms, 4차 ~50ms)"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S12-TR1",
+   "target_component": "무선 통신 모듈",
+   "function_id": "S12-F3",
+   "rule": "D",
+   "reason": "무선 모듈을 저전력 대기 모드(wake-on-interrupt)로 운영하거나 저전력 호출 프로토콜(예: BLE advertisement 최소 주기)을 도입하여 필요 순간에만 활성화, 불필요한 항상 켜기 모드를 제거하고 배터리 소비를 ~100mA에서 ~5mA로 감소",
+   "replacement_component": "저전력 인터럽트 기반 무선 통신 모듈",
+   "uses_resources": [
+    "ENV-S1-R13",
+    "[통신][필연] 무선 모듈 깨어나기: 저전력 대기 모드 → 활성화 신호 → 초기화(수십ms) → 네트워크 접속(수십~수백ms); 2초 내 알림 목표 달성 시 대부분의 지연을 무선 통신이 차지"
+   ]
+  },
+  {
+   "candidate_id": "S12-TR2",
+   "target_component": "전자 제어부(MCU)",
+   "function_id": "S12-F4",
+   "rule": "C",
+   "reason": "복잡한 필터(4차 이상)를 저가형 MCU에서 구현하는 대신 하드웨어 수준의 간단한 비교 또는 펌웨어 최적화(예: 단순 임계값 ~1ms)로 처리 지연을 단축하되, 센서 민감도 조절로 오경보 억제",
+   "replacement_component": "최적화된 신호 처리 알고리즘(단순 임계값 비교)",
+   "uses_resources": [
+    "ENV-S1-R36",
+    "[신호처리][필연] 저가형 MCU의 처리 속도 제한: 16 MHz MCU에서 단순 임계값은 1ms 이내 가능하나, 강화된 필터(4차 이상)는 50-100ms 소요"
+   ]
+  }
+ ]
+}

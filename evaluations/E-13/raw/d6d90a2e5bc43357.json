@@ -1,0 +1,488 @@
+{
+ "doi": "10.1007/s10551-026-06327-3",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:36Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s10551-026-06327-3",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/article/10.1007/s10551-026-06327-3"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-03T11:23:08Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20261203112250367"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-03T11:23:08Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-04-28T17:19:23Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:40Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       27
+      ]
+     ],
+     "date-time": "2026-12-27T00:24:51Z",
+     "timestamp": 1798331091651,
+     "version": "4.11.3"
+    },
+    "reference-count": 82,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         4,
+         28
+        ]
+       ],
+       "date-time": "2026-04-28T00:00:00Z",
+       "timestamp": 1777334400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2026,
+         4,
+         28
+        ]
+       ],
+       "date-time": "2026-04-28T00:00:00Z",
+       "timestamp": 1777334400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100009047",
+      "name": "Strategic Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "327296/FINIX"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "327296/FINIX"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100009047",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100009047",
+      "name": "Strategic Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "365756/GloWater"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "365756/GloWater"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100009047",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "Aalto University",
+      "id": [
+       {
+        "id": "https://ror.org/020hwjq30",
+        "id-type": "ROR",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "J Bus Ethics"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2026,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1007/s10551-026-06327-3",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       28
+      ]
+     ],
+     "date-time": "2026-04-28T17:19:23Z",
+     "timestamp": 1777396763000
+    },
+    "page": "713-740",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 4,
+    "title": [
+     "Moral Legitimacy Struggles in Purpose-Driven Ecosystems: Interplay of Collective Narratives and Meta-organizational Architectures"
+    ],
+    "prefix": "10.1007",
+    "volume": "209",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0001-6009-748X",
+      "authenticated-orcid": false,
+      "given": "Samuli",
+      "family": "Patala",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       },
+       {
+        "role": "corresponding-author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Paavo",
+      "family": "Ritala",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       28
+      ]
+     ]
+    },
+    "updated-by": [
+     {
+      "DOI": "10.1007/s10551-026-06351-3",
+      "type": "correction",
+      "label": "Correction",
+      "source": "publisher",
+      "updated": {
+       "date-parts": [
+        [
+         2026,
+         5,
+         18
+        ]
+       ],
+       "date-time": "2026-05-18T00:00:00Z",
+       "timestamp": 1779062400000
+      }
+     }
+    ],
+    "container-title": [
+     "Journal of Business Ethics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10551-026-06327-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s10551-026-06327-3",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10551-026-06327-3.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       3
+      ]
+     ],
+     "date-time": "2026-12-03T11:23:11Z",
+     "timestamp": 1796296991000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/article/10.1007/s10551-026-06327-3"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       28
+      ]
+     ]
+    },
+    "references-count": 82,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "6327"
+    ],
+    "URL": "https://doi.org/10.1007/s10551-026-06327-3",
+    "relation": {},
+    "ISSN": [
+     "0167-4544",
+     "1573-0697"
+    ],
+    "issn-type": [
+     {
+      "value": "0167-4544",
+      "type": "print"
+     },
+     {
+      "value": "1573-0697",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       28
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "28 March 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "8 April 2026",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "28 April 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "17 May 2026",
+      "order": 5,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "Update",
+      "order": 6,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The original version of this article was revised: The keywords were corrected.",
+      "order": 7,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "18 May 2026",
+      "order": 8,
+      "name": "change_date",
+      "label": "Change Date",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "Correction",
+      "order": 9,
+      "name": "change_type",
+      "label": "Change Type",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "A Correction to this paper has been published:",
+      "order": 10,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "https://doi.org/10.1007/s10551-026-06351-3",
+      "URL": "https://doi.org/10.1007/s10551-026-06351-3",
+      "order": 11,
+      "name": "change_details",
+      "label": "Change Details",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors have no relevant financial or non-financial interests to disclose.",
+      "order": 1,
+      "name": "Ethics",
+      "label": "Conflict of interest",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "All procedures performed in studies involving human participants were in accordance with the ethical standards of the institution’s research committee and with the 1964 Helsinki Declaration and its later amendments or comparable ethical standards.",
+      "order": 2,
+      "name": "Ethics",
+      "label": "Ethical approval",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "Informed consent was obtained from all individual participants included in the study.",
+      "order": 3,
+      "name": "Ethics",
+      "label": "Informed consent",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

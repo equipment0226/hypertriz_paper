@@ -1,0 +1,340 @@
+{
+ "doi": "10.1016/j.agwat.2015.04.019",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:30Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.agwat.2015.04.019",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0378377415001444"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-22T07:04:16Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025100706554000000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-08T00:52:09Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-05-30T12:49:42Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-08T00:52:09Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:31Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       24
+      ]
+     ],
+     "date-time": "2026-09-24T06:10:47Z",
+     "timestamp": 1790230247849,
+     "version": "4.1.0"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2015-08-01T00:00:00Z",
+       "timestamp": 1438387200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2015-08-01T00:00:00Z",
+       "timestamp": 1438387200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "name": "Spanish Ministry of Economy and Competitiveness—Feder-EU Funds",
+      "award": [
+       "CGL2012-32395"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "CGL2012-32395"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Spanish Ministry of Economy and Competitiveness",
+      "award": [
+       "BES2010-034124"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "BES2010-034124"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "PROMETEO"
+     },
+     {
+      "name": "SENESCYT-Ecuador"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Agricultural Water Management"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.agwat.2015.04.019",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       30
+      ]
+     ],
+     "date-time": "2015-05-30T08:49:38Z",
+     "timestamp": 1432975778000
+    },
+    "page": "288-296",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 20,
+    "special_numbering": "C",
+    "title": [
+     "Assessment of a newly implemented irrigated area (Lerma Basin, Spain) over a 10-year period. II: Salts and nitrate exported"
+    ],
+    "prefix": "10.1016",
+    "volume": "158",
+    "author": [
+     {
+      "given": "D.",
+      "family": "Merchán",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.",
+      "family": "Causapé",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "R.",
+      "family": "Abrahão",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "I.",
+      "family": "García-Garizábal",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Agricultural Water Management"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0378377415001444?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0378377415001444?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2025-10-08T00:52:16Z",
+     "timestamp": 1759884736000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378377415001444"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    },
+    "references-count": 48,
+    "alternative-id": [
+     "S0378377415001444"
+    ],
+    "URL": "https://doi.org/10.1016/j.agwat.2015.04.019",
+    "relation": {},
+    "ISSN": [
+     "0378-3774"
+    ],
+    "issn-type": [
+     {
+      "value": "0378-3774",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Assessment of a newly implemented irrigated area (Lerma Basin, Spain) over a 10-year period. II: Salts and nitrate exported",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Agricultural Water Management",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.agwat.2015.04.019",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S1-IFR1-U4",
+ "generalized_function": "태양전지 또는 압전 소자로 환경 에너지 수확(일일 ~100-200mAh), 배터리 외부 에너지 보충",
+ "cases": [
+  {
+   "leading_area": "우주항공",
+   "title": "국제우주정거장(ISS) 태양전지 패널 및 저손실 충전 회로",
+   "transferred_feature": "태양 에너지를 전기로 변환하고 저손실 MPPT(Maximum Power Point Tracking) 회로로 충전 효율 최대화(85-90%)",
+   "adaptation_note": "ISS는 고가의 우주급 태양전지를 사용하지만 스마트락은 저비용 상용 태양전지(실리콘 5-10%, 비용 RM10-20) + 저가 충전 IC 사용; 흐린 날씨나 실내 주차 시 충전 불가능",
+   "source": ""
+  },
+  {
+   "leading_area": "웨어러블 IoT",
+   "title": "스마트워치, 스마트 팔찌의 압전/열전 에너지 하베스팅(Kinetic Energy Harvesting)",
+   "transferred_feature": "사용자의 신체 움직임 또는 체온을 에너지로 수확하여 배터리 용량 보충(일일 ~50mAh 이상)",
+   "adaptation_note": "웨어러블은 사용자 신체 접촉으로 연속 진동/열을 수집하지만 자전거 스마트락은 주로 정지 상태이므로 태양광이 주요 수원; 자전거 프레임 미세 진동 활용 검토 필요",
+   "source": ""
+  }
+ ],
+ "goal_change": "30일 배터리 수명 달성(태양광 수확으로 일일 소비량 ~40-60mAh의 30-50% 보충 기여, 칼만 필터+저전력 GPS로 나머지 커버)",
+ "obstacle": "태양전지 또는 압전 소자의 케이싱 내장 공간(500g 제약에 추가 50-100g 우려) + 흐린 날씨/실내 주차 시 충전 불가능"
+}

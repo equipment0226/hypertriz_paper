@@ -1,0 +1,150 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "혼합물",
+   "type": "PRODUCT",
+   "role": "온도가 제어·균일화되는 대상",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R22"
+   ]
+  },
+  {
+   "name": "교반 프로펠러",
+   "type": "TOOL",
+   "role": "혼합물의 서로 다른 부위들을 섞어 온도 분포 차이 감소",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "외부 히터 요소",
+   "type": "TOOL",
+   "role": "반응기 벽으로 열 입력하여 목표 온도 도달 및 2시간 유지",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "반응기 벽",
+   "type": "TOOL",
+   "role": "외부 히터와 내부 혼합물 사이의 열 전달 경로",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  },
+  {
+   "name": "초기 반응부",
+   "type": "TOOL",
+   "role": "초기 단량체 중합 반응으로 국부 고온 영역 생성",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  },
+  {
+   "name": "벽 근처 혼합물",
+   "type": "TOOL",
+   "role": "[조건부] 외부 히터에서 반응기 벽을 통해 국부 가열받는 혼합물 영역",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R12"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "초기 반응부",
+   "object": "혼합물",
+   "effect": "HARMFUL",
+   "note": "초기 단량체 중합 반응에서 수초 내 260 kJ 발열되어 국부 고온 영역 생성, 열 불균일 악화"
+  },
+  {
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "effect": "USEFUL",
+   "note": "교반으로 혼합물의 서로 다른 부위들을 섞어 온도 차이 감소 및 불균일 완화"
+  },
+  {
+   "subject": "외부 히터 요소",
+   "object": "벽 근처 혼합물",
+   "effect": "MIXED",
+   "note": "목표 온도 도달에는 유용하나, 벽 근처 국부 영역에 온도 구배 형성으로 국부 과열 유발 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "교반 프로펠러",
+   "object": "혼합물",
+   "action": "혼합물을 교반하여 온도 분포 불균일 완화",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "온도 분포 편차",
+   "problem_link": "반응기 내 온도 분포 불균일을 완화하는 주기능이나, 초기 반응발열 속도 대비 교반 혼합 속도 부족으로 국부 불균일 문제 지속",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R13][유동][조건부] 교반 프로펠러 300 rpm: 혼합 시간 τ_m ~ 20-30초; 반응 시간 (2시간) 대비 Fo ~ 288"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "초기 반응부",
+   "object": "혼합물",
+   "action": "단량체 중합 반응 발열로 국부 고온 영역 생성",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "국부 온도, 온도 분포 편차",
+   "problem_link": "반응기 내 온도 분포 불균일 및 국부 과열의 근본 원인",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R23][열전달][필연] 단량체 단위 발열 52 kJ/mol; 초기 모두 투입 시 최대 260 kJ 급증; 수용매 열용량 (물) 4.18 J/g·K로 열변동 완충되나 80 mL 소규모 용기에서 냉각 경로 제한으로 국부 체류 가능"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "외부 히터 요소",
+   "object": "혼합물",
+   "action": "반응기 벽으로 열 입력하여 목표 온도 도달 및 2시간 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "평균 온도",
+   "problem_link": "목표 온도 (35°C) 도달 및 2시간 유지를 위해 필요한 외부 열원 제어",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "[ENV-S1-R23][열전달·에너지][조건부] 승온 단계에서 외부 히터 에너지 입력과 반응 발열의 합; 반응 발열이 외부 히터 제어 편차보다 크므로 초기 반응 발열이 최종 불균일의 주 원인"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "외부 히터 요소",
+   "object": "벽 근처 혼합물",
+   "action": "반응기 벽에서의 열 입력 강도 증가로 벽-내부 온도 구배 형성, 벽 근처 국부 가열",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "벽 근처 국부 온도, 온도 분포 편차",
+   "problem_link": "외부 히터 출력 증가 시 벽-혼합물 온도 구배 증가로 벽 근처 국부 가열 심화, 온도 불균일 악화",
+   "resource_basis": [
+    "ENV-S1-R16",
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "외부 히터 출력 (Q_ext)↑ → 벽-혼합물 온도 구배 (ΔT_wall) ↑ → 벽 근처 국부 가열 심화 → 불균일 악화"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

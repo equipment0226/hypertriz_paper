@@ -1,0 +1,223 @@
+{
+ "note": "USD per million tokens (MTok). as_shown is the figure as printed on the page; null means not shown or not recorded.",
+ "tier_rule": {
+  "as_shown": "A request's prompt length counts all of its input tokens, including cache reads and cache writes.",
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "read_on": "2027-01-01",
+  "meaning": "Claude Haiku 5.5 only: each request is priced on its own; over 100,000 prompt tokens the higher row applies to every kind, output included."
+ },
+ "price_sets": {
+  "claude-haiku-5-5": {
+   "tiers": [
+    {
+     "row_as_shown": "Claude Haiku 5.5 (for prompts up to 100,000 tokens)",
+     "max_prompt_tokens": 100000,
+     "base_input": {
+      "usd_per_mtok": 0.1,
+      "as_shown": "$0.10 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_5m": {
+      "usd_per_mtok": 0.125,
+      "as_shown": "$0.125 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_1h": {
+      "usd_per_mtok": 0.2,
+      "as_shown": "$0.20 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_read": {
+      "usd_per_mtok": 0.01,
+      "as_shown": "$0.01 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "output": {
+      "usd_per_mtok": 0.5,
+      "as_shown": "$0.50 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     }
+    },
+    {
+     "row_as_shown": "Claude Haiku 5.5 (for prompts over 100,000 tokens)",
+     "max_prompt_tokens": null,
+     "base_input": {
+      "usd_per_mtok": 0.5,
+      "as_shown": "$0.50 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_5m": {
+      "usd_per_mtok": 0.625,
+      "as_shown": "$0.625 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_1h": {
+      "usd_per_mtok": 1.0,
+      "as_shown": "$1 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_read": {
+      "usd_per_mtok": 0.05,
+      "as_shown": "$0.05 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "output": {
+      "usd_per_mtok": 2.5,
+      "as_shown": "$2.50 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     }
+    }
+   ]
+  },
+  "claude-haiku-4-5-20251001": {
+   "tiers": [
+    {
+     "row_as_shown": "Claude Haiku 4.5",
+     "max_prompt_tokens": null,
+     "base_input": {
+      "usd_per_mtok": 1.0,
+      "as_shown": "$1 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_5m": {
+      "usd_per_mtok": 1.25,
+      "as_shown": "$1.25 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_1h": {
+      "usd_per_mtok": 2.0,
+      "as_shown": "$2 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "cache_read": {
+      "usd_per_mtok": 0.1,
+      "as_shown": "$0.10 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     },
+     "output": {
+      "usd_per_mtok": 5.0,
+      "as_shown": "$5 / MTok",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_on": "2027-01-01"
+     }
+    }
+   ]
+  },
+  "gpt-6-luna": {
+   "copied_from": "eval/cost_case/run_usage.json (price); not fetched again",
+   "tier_as_recorded": "Standard, short context (<=272K input tokens per request)",
+   "cache_write_note": "The record gives one cache-write price; it is used for both cache-write lifetimes.",
+   "over_limit_note": "The price above 272K prompt tokens was not recorded. A run with such a request gets no cost for this price set.",
+   "web_search_usd_per_1000_calls": 10.0,
+   "tiers": [
+    {
+     "row_as_shown": "Standard, short context (<=272K input tokens per request)",
+     "max_prompt_tokens": 272000,
+     "base_input": {
+      "usd_per_mtok": 0.1,
+      "as_shown": null,
+      "url": "https://developers.openai.com/api/docs/pricing and https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_5m": {
+      "usd_per_mtok": 0.125,
+      "as_shown": null,
+      "url": "https://developers.openai.com/api/docs/pricing and https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "read_on": "2027-01-01"
+     },
+     "cache_write_1h": {
+      "usd_per_mtok": 0.125,
+      "as_shown": null,
+      "url": "https://developers.openai.com/api/docs/pricing and https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "read_on": "2027-01-01"
+     },
+     "cache_read": {
+      "usd_per_mtok": 0.01,
+      "as_shown": null,
+      "url": "https://developers.openai.com/api/docs/pricing and https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "read_on": "2027-01-01"
+     },
+     "output": {
+      "usd_per_mtok": 0.5,
+      "as_shown": null,
+      "url": "https://developers.openai.com/api/docs/pricing and https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "read_on": "2027-01-01"
+     }
+    }
+   ]
+  }
+ },
+ "model_facts": {
+  "claude-haiku-5-5": {
+   "api_model_id": {
+    "as_shown": "claude-haiku-5-5",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+    "read_on": "2027-01-01"
+   },
+   "reliable_knowledge_cutoff": {
+    "as_shown": "Jun 2026",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+    "read_on": "2027-01-01"
+   },
+   "training_data_cutoff": {
+    "as_shown": "Jun 2026",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+    "read_on": "2027-01-01"
+   },
+   "release_date": {
+    "as_shown": "October 7, 2026",
+    "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "read_on": "2027-01-01",
+    "note": "Not given on the models overview page; taken from the model page it links to."
+   }
+  },
+  "claude-haiku-4-5-20251001": {
+   "note": "The models overview page lists Haiku 4.5 only with its context window, output limit and price; the facts below are from the model page it links to.",
+   "api_model_id": {
+    "as_shown": "claude-haiku-4-5-20251001",
+    "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "read_on": "2027-01-01"
+   },
+   "api_alias": {
+    "as_shown": "claude-haiku-4-5",
+    "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "read_on": "2027-01-01"
+   },
+   "reliable_knowledge_cutoff": {
+    "as_shown": "Feb 2025",
+    "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "read_on": "2027-01-01"
+   },
+   "training_data_cutoff": {
+    "as_shown": "Jul 2025",
+    "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "read_on": "2027-01-01"
+   },
+   "release_date": {
+    "as_shown": "October 15, 2025",
+    "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "read_on": "2027-01-01"
+   }
+  }
+ },
+ "tokenizer_note": {
+  "as_shown": "the same text counts as approximately 30 percent more tokens than on Claude Haiku 4.5",
+  "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+  "read_on": "2027-01-01",
+  "meaning": "Token counts measured on Haiku 4.5 cannot simply be priced at Haiku 5.5 rates to predict a Haiku 5.5 run."
+ }
+}

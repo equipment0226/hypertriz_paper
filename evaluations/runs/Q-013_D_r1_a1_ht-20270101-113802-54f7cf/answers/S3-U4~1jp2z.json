@@ -1,0 +1,22 @@
+{
+ "unique_id": "S3-U4",
+ "generalized_function": "시스템 상태(MCU 부하, 네트워크 신호 강도, 배터리 잔량)를 실시간 모니터링하여 MCU·GPS·센서의 부품별 전력 공급을 동적으로 조절함으로써 에너지 소비를 30배 이상 차등화",
+ "cases": [
+  {
+   "leading_area": "스마트폰 및 모바일 기기 전력 관리",
+   "title": "DVFS (Dynamic Voltage and Frequency Scaling) 및 배터리 절감 모드",
+   "transferred_feature": "CPU/GPU 클럭, 전압, 화면 밝기를 배터리 잔량과 부하에 따라 동적 조절하여 배터리 수명 2-3배 연장",
+   "adaptation_note": "스마트폰은 사용자 체감 성능이 중요하므로 성능/균형/절전 모드를 선택 가능하게 함; IoT 자전거는 배터리 수명 최우선이므로 GPS는 필요시에만 고주기 활성화, 센서는 저주기 유지하다 비정상 감지 시만 전환 구조; 스마트폰은 항상 네트워크 신호 확인 가능, 자전거는 연결 없을 때도 대비(Coulomb counting 사용)",
+   "source": ""
+  },
+  {
+   "leading_area": "전기자동차 및 배터리 관리 시스템 (BMS)",
+   "title": "전기자동차 BMS의 SOC (State of Charge) 기반 토크 제어",
+   "transferred_feature": "배터리 SOC 수준에 따라 모터 최대 토크를 동적으로 제한하여 배터리 수명 연장 및 긴급 주행거리 확보",
+   "adaptation_note": "자동차는 운전자 요청 토크와 배터리 SOC 간 타협으로 동적 제어, 자전거는 도난 감지 우선이므로 GPS 고주기/센서 우선 활성화 필수; 자동차 BMS는 복잡한 셀 밸런싱 알고리즘 포함, 자전거는 단순 Coulomb counting/voltage monitoring 선택; 말레이시아 NB-IoT/LoRa 네트워크 커버리지 검증 필요, 월간 통신료 5-10 RM 추가 발생",
+   "source": ""
+  }
+ ],
+ "goal_change": "배터리 30일 이상 → 저전력 모드 60일, 고주기 모드 7일, 도난 감지 시 자동 전환하여 운영비 최적화",
+ "obstacle": "NB-IoT 모듈 추가로 부품 원가 30-50 RM 증가 → RM215 원가 제약 초과 위험 + 월 5-10 RM 통신료 추가 (40자)"
+}

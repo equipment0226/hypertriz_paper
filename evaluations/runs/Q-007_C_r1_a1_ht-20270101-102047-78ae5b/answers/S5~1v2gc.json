@@ -1,0 +1,97 @@
+{
+ "scope_id": "S5",
+ "components": [
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "절삭 대상인 박벽 부품으로서 탄성 변형의 대상",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "절삭력",
+   "type": "TOOL",
+   "role": "절삭을 수행하며 부품에 탄성 변형을 일으키는 작용",
+   "resource_basis": [
+    "ENV-S1-R21"
+   ]
+  },
+  {
+   "name": "공차 기준",
+   "type": "SUPERSYSTEM",
+   "role": "절삭으로 완성된 부품의 형상 오차를 판정하는 최종 검수 기준",
+   "resource_basis": [
+    "ENV-S1-R24"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "절삭력",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "절삭이 이루어지는 동시에 부품에 탄성 변형을 일으켜 형상 오차 누적"
+  },
+  {
+   "subject": "부품",
+   "object": "공차 기준",
+   "effect": "MIXED",
+   "note": "절삭으로 완성된 부품이 공차 기준과 비교되어 합격·불합격 결정"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-F1",
+   "subject": "절삭력",
+   "object": "부품",
+   "action": "재료 절삭",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "부품 치수",
+   "problem_link": "부품 절삭 프로세스의 기본 기능 수행",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-F2",
+   "subject": "절삭력",
+   "object": "부품",
+   "action": "탄성 변형 유도",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "형상 오차 수준",
+   "problem_link": "고정구 변형으로 인한 부품의 형상 오차가 항공우주 산업의 엄격한 공차 요구를 초과",
+   "resource_basis": [
+    "ENV-S1-R21",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[절삭 공정][필연] ENV-S1-R21/ENV-S1-R13/ENV-S1-R33: 박벽 부품에 절삭력 F가 작용하면 탄성 변형 δ ∝ F·L²/(E·I); 절삭 기간 동안 누적되면 최종 형상 오차는 Δgeom ∝ Σδ(t)"
+   ]
+  },
+  {
+   "function_id": "S5-F3",
+   "subject": "부품",
+   "object": "공차 기준",
+   "action": "형상 오차 누적",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "형상 오차 누적도",
+   "problem_link": "절삭 중 누적 변형으로 인한 형상 오차가 공차 범위를 초과할 가능성",
+   "resource_basis": [
+    "ENV-S1-R24",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

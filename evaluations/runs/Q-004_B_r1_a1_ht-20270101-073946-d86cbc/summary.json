@@ -1,0 +1,235 @@
+{
+ "problems": {
+  "total": 1,
+  "resource_analyses": 3,
+  "by_category": {
+   "eng": 1
+  }
+ },
+ "resources": {
+  "total": 109,
+  "depth_0": 24,
+  "depth_1": 46,
+  "depth_2": 39,
+  "deeper_or_missing_depth": 0
+ },
+ "scopes": {
+  "problem_sets": 10,
+  "total": 18,
+  "in_original_problem_set": 7,
+  "by_level": {
+   "TARGET": 10,
+   "SUB": 5,
+   "SUPER": 3
+  },
+  "citing_depth_2_resource": 15,
+  "resource_references_not_in_catalog": 0,
+  "selected_for_analysis": 6
+ },
+ "expansion": {
+  "scopes_analysed": 9,
+  "local_problems": 13,
+  "local_problems_base": 9,
+  "local_problems_added": 4,
+  "local_problems_per_scope": {
+   "S13": 2,
+   "S6": 1,
+   "S18": 1,
+   "S4": 1,
+   "S12": 2,
+   "S8": 2,
+   "S1": 2,
+   "S15": 1,
+   "S2": 1
+  },
+  "trade_offs": 16,
+  "paradoxes": 12,
+  "trade_offs_in_added_pairs": 4,
+  "paradoxes_in_added_pairs": 2,
+  "resource_mappings": 21,
+  "added_resources": 46
+ },
+ "function_analysis": {
+  "components": 75,
+  "function_edges": 51,
+  "trimming_candidates": 4
+ },
+ "contradiction_classification": {
+  "technical": 15,
+  "physical": 12,
+  "separation_selections": 16
+ },
+ "raw_ideas": {
+  "by_stage": {
+   "모순행렬 발상": 37,
+   "분리원리 발상": 28,
+   "표준해 발상": 47,
+   "진화경향 발상": 32,
+   "트리밍 발상": 3,
+   "알려진 해법 모으기": 31
+  },
+  "total": 178,
+  "elements_without_text": 0,
+  "closing_line": null
+ },
+ "merging": {
+  "grouping_orders": 2,
+  "groups": 49,
+  "group_variants_entries": 162,
+  "raw_ideas_referenced": 169,
+  "raw_ideas_referenced_twice_or_more": 2,
+  "excluded": 0,
+  "unassigned": 0,
+  "review_orders": 2,
+  "review_levels": 1,
+  "families_per_level": {
+   "1": 48
+  },
+  "families_final_level": 48,
+  "closing_line_unique_solutions": null,
+  "ids_offered_for_selection": 59,
+  "unique_solutions": 48,
+  "versions": 59,
+  "entries_judged_same": 99,
+  "other_merge_orders": [
+   "index-all~1vqtv"
+  ]
+ },
+ "solutions_selected_for_research": 8,
+ "later_stages": {
+  "other_field_orders": 2,
+  "other_field_cases": 0,
+  "other_field_child_orders": 0,
+  "effect_orders": 0,
+  "effects_applied": 0,
+  "research_orders": 0,
+  "researched_versions": 0,
+  "review_orders": 0,
+  "reviewed_versions": 0,
+  "review_status": {},
+  "key_solutions": 0,
+  "high_value_ideas": 0,
+  "patent_directions": 0
+ },
+ "all_stages": {
+  "문제 재정의": {
+   "answers": 1,
+   "list_items": {
+    "problems": 1,
+    "baseline": 8
+   }
+  },
+  "자원과 범위 분석": {
+   "answers": 3,
+   "list_items": {
+    "resource_catalog": 109,
+    "problem_sets": 10
+   }
+  },
+  "읽는 사람이 찾을 것": {
+   "answers": 1,
+   "list_items": {
+    "people": 9,
+    "needs": 28
+   }
+  },
+  "분석할 범위 고르기": {
+   "answers": 1,
+   "list_items": {
+    "selected": 6
+   }
+  },
+  "문제 확장 분석": {
+   "answers": 9,
+   "list_items": {
+    "added_resources": 46,
+    "added_physics": 36,
+    "added_constraints": 37,
+    "resource_mappings": 21,
+    "local_problems": 13
+   }
+  },
+  "기술적 모순 분류": {
+   "answers": 15,
+   "list_items": {}
+  },
+  "물리적 모순 분류": {
+   "answers": 12,
+   "list_items": {
+    "selections": 16
+   }
+  },
+  "진화경향 발상": {
+   "answers": 12,
+   "list_items": {
+    "applications": 32
+   }
+  },
+  "기능 분석": {
+   "answers": 11,
+   "list_items": {
+    "components": 75,
+    "interaction_cells": 48,
+    "function_edges": 51,
+    "trimming_candidates": 4
+   }
+  },
+  "알려진 해법 모으기": {
+   "answers": 3,
+   "list_items": {
+    "goal_terms": 12,
+    "kinds": 36,
+    "solutions": 31
+   }
+  },
+  "모순행렬 발상": {
+   "answers": 15,
+   "list_items": {
+    "ideas": 37
+   }
+  },
+  "분리원리 발상": {
+   "answers": 16,
+   "list_items": {
+    "ideas": 28
+   }
+  },
+  "표준해 발상": {
+   "answers": 11,
+   "list_items": {
+    "applications": 47
+   }
+  },
+  "트리밍 발상": {
+   "answers": 3,
+   "list_items": {
+    "applications": 3
+   }
+  },
+  "같은 해법 묶기": {
+   "answers": 5,
+   "list_items": {
+    "groups": 49,
+    "excluded": 0,
+    "unassigned": 0,
+    "sets": 31,
+    "families": 48
+   }
+  },
+  "연구할 해법 고르기": {
+   "answers": 1,
+   "list_items": {
+    "direct": 4,
+    "selected": 8
+   }
+  },
+  "다른 분야 해법 찾기": {
+   "answers": 2,
+   "list_items": {
+    "candidates": 0,
+    "not_used": 0,
+    "child_reviews": 2
+   }
+  }
+ }
+}

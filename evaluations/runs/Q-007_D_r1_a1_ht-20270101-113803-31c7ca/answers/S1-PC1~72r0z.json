@@ -1,0 +1,12 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "절삭 중 높은 클램핑 응력으로 절삭력에 저항하고, 절삭 후 낮은 응력으로 부품 손상을 피하며, 절삭 초기 단계별 응력 조절로 두 요구를 시점에 따라 충족한다."
+  }
+ ]
+}

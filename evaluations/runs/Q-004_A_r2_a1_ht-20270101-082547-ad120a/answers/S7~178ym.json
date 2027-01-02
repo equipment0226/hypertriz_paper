@@ -1,0 +1,148 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "총 300마력의 동력을 로터리와 주행에 분배",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "[ENV-S1-R44][추론] 크랭크축 출력; 조건: 엔진 동력 공급의 필수 요소"
+   ]
+  },
+  {
+   "name": "로터리 부하",
+   "type": "SUPERSYSTEM",
+   "role": "엔진 출력의 70~80%를 요구하는 외부 작업 부하",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "[ENV-S1-R34][명시] 로터리 동력 소비량; 조건: 전체 동력의 70~80% 소비"
+   ]
+  },
+  {
+   "name": "주행 요구",
+   "type": "SUPERSYSTEM",
+   "role": "엔진 출력의 20~30%를 요구하는 주행 속도 유지",
+   "resource_basis": [
+    "[주행 동력 요구][필연] ENV-S1-R44/ENV-S1-R34: 로터리가 70~80% 소비하면 주행에 할당되는 동력은 20~30%로 제한됨"
+   ]
+  },
+  {
+   "name": "동력 분배 제어 시스템",
+   "type": "TOOL",
+   "role": "로터리 부하와 주행 속도 요구에 따라 엔진 출력을 분배 비율 결정",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "[ENV-S1-R29][추론] 엔진 부하 제어 신호"
+   ]
+  },
+  {
+   "name": "로터리 PTO",
+   "type": "PRODUCT",
+   "role": "엔진으로부터 할당받은 동력으로 로터리 구동",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "메인 변속기",
+   "type": "PRODUCT",
+   "role": "엔진으로부터 할당받은 동력으로 주행 구동",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진",
+   "object": "로터리 부하",
+   "effect": "USEFUL",
+   "note": "엔진이 로터리 부하를 수용할 동력을 공급하여 작업 수행 가능"
+  },
+  {
+   "subject": "엔진",
+   "object": "주행 요구",
+   "effect": "USEFUL",
+   "note": "엔진이 주행을 위한 동력을 공급하여 작업장 이동 가능"
+  },
+  {
+   "subject": "동력 분배 제어 시스템",
+   "object": "로터리 PTO",
+   "effect": "USEFUL",
+   "note": "제어 시스템이 로터리 부하에 따라 필요 동력을 PTO로 할당"
+  },
+  {
+   "subject": "동력 분배 제어 시스템",
+   "object": "메인 변속기",
+   "effect": "MIXED",
+   "note": "제어 시스템이 남은 동력을 주행에 할당하지만, 로터리 부하 증가 시 주행 동력 제약으로 속도 저하"
+  },
+  {
+   "subject": "로터리 부하",
+   "object": "주행 요구",
+   "effect": "HARMFUL",
+   "note": "로터리 부하 증가가 주행에 할당되는 동력을 감소시켜 주행 속도를 불안정하게 함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "동력 분배 제어 시스템",
+   "object": "로터리 PTO",
+   "action": "로터리 부하 수준에 따라 필요 동력을 PTO로 할당",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "로터리에 할당되는 동력",
+   "problem_link": "로터리 부하 변동 시 필요 동력 공급",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "[동력학][필연] ENV-S1-R44/ENV-S1-R3/ENV-S1-R34: 엔진의 총 출력 P_max = P_rotary + P_driving이 고정되고 로터리가 70~80%를 소비하면, 로터리 부하 증가 시 필요한 P_rotary ↑은 P_driving ↓을 초래"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "동력 분배 제어 시스템",
+   "object": "메인 변속기",
+   "action": "남은 동력을 주행 속도 유지를 위해 메인 변속기로 할당",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "메인 변속기에 할당되는 동력",
+   "problem_link": "엔진 출력 제약 조건에서 주행 속도 유지 불가능",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R44",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[동력학][필연] ENV-S1-R44/ENV-S1-R3/ENV-S1-R34: 엔진의 총 출력 P_max = P_rotary + P_driving이 고정되고 로터리가 70~80%를 소비하면, 로터리 부하 증가 시 필요한 P_rotary ↑은 P_driving ↓을 초래"
+   ]
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "로터리 부하",
+   "object": "메인 변속기",
+   "action": "로터리 부하 증가로 주행 동력 감소 야기",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "주행 속도",
+   "problem_link": "로터리 부하 증가로 인한 주행 속도 저하",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R44",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[동력학][필연] ENV-S1-R44/ENV-S1-R3/ENV-S1-R34: 엔진의 총 출력 P_max = P_rotary + P_driving이 고정되고 로터리가 70~80%를 소비하면, 로터리 부하 증가 시 필요한 P_rotary ↑은 P_driving ↓을 초래"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

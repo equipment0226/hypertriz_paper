@@ -1,0 +1,22 @@
+{"batch_id": "R3-MA-05-040", "verdicts": [
+  {"key": "k785393", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "간섭 받음각을 사전 오프셋으로 상쇄, 차량 공력 인접"},
+  {"key": "kaed284", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "덕트 고속류 전제가 개방 저수지엔 성립 안 함"},
+  {"key": "k69c24f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "배치 조합별 무게중심 계산 선별, 비행체 인접"},
+  {"key": "k59464f", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "대전·바인더는 같으나 개방 강풍 성벽엔 부적합"},
+  {"key": "kd165a6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "외부 단열로 열손실 편차 완화, 원리 성립"},
+  {"key": "k4e06ff", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "타이머 다단 압력 프로필 동일, 타 산업"},
+  {"key": "k1cc741", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "셔틀 대체 작용 반영, 관광지 교통관리 인접"},
+  {"key": "k692fd1", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "ECU 부하 제어는 같으나 모터 배분 전제 없음"},
+  {"key": "k6aca0f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "공정 분리 병렬 흐름 동일, 금속 가공 인접"},
+  {"key": "kd2e4a8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "부하 판정 후 모드·토크 한계 설정, 타 분야"},
+  {"key": "k9f613e", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "일체형 고경도 주물은 적층 흡수 작용과 다름"},
+  {"key": "k97a525", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "적재 조합별 무게중심 선별 동일, 항공 계열"},
+  {"key": "k805bb5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "로프·식생 복원 작용 동일, 보호지 관리 인접"},
+  {"key": "k2c7fee", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "2단 압력 전환은 해법에 없음, 같은 가공 고정"},
+  {"key": "k134228", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "반경 확대는 같으나 저속 이음부 적체엔 안 맞음"},
+  {"key": "k80e351", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기술 담당과 판매 담당 분리 동일, 타 산업"},
+  {"key": "k165224", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "신호 순서·타이밍 감시 동일, 같은 자동화"},
+  {"key": "k9baa03", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "아날로그 비례밸브 압력 조절이 해법에 쓰임"},
+  {"key": "k8dcba7", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "축압 완충은 같으나 로터리 유압로 전제가 어긋남"},
+  {"key": "kbfa685", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "현장 인력 겸용 관찰·집계 체계 동일, 타 분야"}
+]}

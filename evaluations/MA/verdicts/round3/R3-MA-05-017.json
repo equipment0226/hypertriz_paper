@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-017", "verdicts": [
+  {"key": "k14647a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "블래더 팽창으로 접촉압을 만드는 핵심 원리"},
+  {"key": "k5b412d", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "비수용성 절삭유는 접촉부에서 거의 증발 안 함"},
+  {"key": "k1f38c3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "발열 시점 엇갈림은 전송 자원 시분할과 무관"},
+  {"key": "ka193c7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고무층의 점탄성 소산으로 진동 감쇠, 방향 일치"},
+  {"key": "kcab825", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계에 이름 붙임. 주의 분산이 접촉 분산은 못 함"},
+  {"key": "kfc5d89", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "대시보드 설계 자체. 정보 공개 방향은 타당"},
+  {"key": "kec3b75", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "하중 미분 신호와 PID 피드백 설명에 필요"},
+  {"key": "ke65b77", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고정 경사축 설계에 지레 작용이 없음"},
+  {"key": "k609f3e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "사전 공개 배분 규칙은 두루 쓰는 관행"},
+  {"key": "k5242dc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "오목 곡면 밀착으로 접촉면 넓혀 압력 분산"},
+  {"key": "k69dcd4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "임계값 on/off 제어일 뿐 LQR 설계가 아님"},
+  {"key": "k0c8f4a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계적 감속 냉각으로 열응력 잔류 저감"},
+  {"key": "k49c9bf", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 받음각 배치, 공진 회피와 무관"},
+  {"key": "kac34d9", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "패드 교체라는 정비 할 일에 이름 붙임"},
+  {"key": "k073ca1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "10-30 Hz는 초음파가 아니라 조건 불일치"},
+  {"key": "ka9a0c4", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 고정 사양에 이름 붙인 것"},
+  {"key": "k993daf", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 임시 경로 운영 할 일을 적은 것"},
+  {"key": "k6ac531", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "돌기는 접촉압을 집중시켜 분산 기대와 어긋남"},
+  {"key": "kcaad1a", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "급경사 슈트는 가속함. 간격 균등화 안 됨"},
+  {"key": "k046d2e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "백업 후 초기화는 캐시 재사용이 아님"},
+  {"key": "kddf0c9", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "설계 명명. 조립 단순화 설명에 불필요"}
+]}

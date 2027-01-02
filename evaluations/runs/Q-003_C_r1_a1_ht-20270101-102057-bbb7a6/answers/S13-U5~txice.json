@@ -1,0 +1,22 @@
+{
+ "unique_id": "S13-U5",
+ "generalized_function": "통계적 샘플링으로 검사 부하 경감 및 비용 단축",
+ "cases": [
+  {
+   "leading_area": "국제 무역 및 수입검사",
+   "title": "ISO 2859 AQL 샘플링 검사 절차",
+   "transferred_feature": "모든 롤 검사 대신 통계적 기준(AQL 1.5%)에 따른 부분 샘플링으로 검사 시간 단축",
+   "adaptation_note": "롤 거칠기 검사에 AQL 기준 적용 시 불합격 롤 출시 확률 약 1.5% 수용 필요. 합격/불합격 판정의 신뢰도와 검사 비용 간 트레이드오프",
+   "source": ""
+  },
+  {
+   "leading_area": "제약 및 의료 부품 제조",
+   "title": "제약 부품 샘플링 검사 시스템",
+   "transferred_feature": "전수 검사 대신 통계적 샘플 기반 검사로 시간 절감",
+   "adaptation_note": "롤 거칠기 편차 범위 설정 후 AQL 기준 적용. 비합격 롤 누락 시 고객 클레임 위험",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로(AQL 1.5% 불합격 수용 시 검사 효율 향상)",
+ "obstacle": "샘플링 검사로 불합격 롤 출시 시 고객 만족도 저하 및 품질 신뢰도 감소"
+}

@@ -1,0 +1,430 @@
+{
+ "doi": "10.1016/j.jmapro.2018.06.011",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:43Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jmapro.2018.06.011",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1526612518307023"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-23T01:00:26Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102607253200000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-26T20:19:19Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-06-23T01:00:26Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-11-29T08:30:50Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:44Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       23
+      ]
+     ],
+     "date-time": "2026-06-23T08:24:23Z",
+     "timestamp": 1782203063775,
+     "version": "3.54.5"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2018-08-01T00:00:00Z",
+       "timestamp": 1533081600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2018-08-01T00:00:00Z",
+       "timestamp": 1533081600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100011409",
+      "name": "State Key Laboratory of Solidification Processing",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100011409",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100013314",
+      "name": "Higher Education Discipline Innovation Project",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "B08040"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "B08040"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100013314",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002663",
+      "name": "Northwestern Polytechnical University",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "122-QZ-2015"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "122-QZ-2015"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100002663",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012166",
+      "name": "National Basic Research Program of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2016YFB1100104"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2016YFB1100104"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100012166",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "51675435"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "51675435"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Manufacturing Processes"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jmapro.2018.06.011",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       6,
+       22
+      ]
+     ],
+     "date-time": "2018-06-22T21:00:23Z",
+     "timestamp": 1529701223000
+    },
+    "page": "442-450",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 35,
+    "special_numbering": "PA",
+    "title": [
+     "Linear friction welding of a solid-solution strengthened Ni-based superalloy: Microstructure evolution and mechanical properties studies"
+    ],
+    "prefix": "10.1016",
+    "volume": "34",
+    "author": [
+     {
+      "given": "T.J.",
+      "family": "Ma",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "L.F.",
+      "family": "Tang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "W.Y.",
+      "family": "Li",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Xiao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "A.",
+      "family": "Vairis",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Manufacturing Processes"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1526612518307023?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1526612518307023?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       26
+      ]
+     ],
+     "date-time": "2025-10-26T20:19:22Z",
+     "timestamp": 1761509962000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1526612518307023"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       8
+      ]
+     ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+     "S1526612518307023"
+    ],
+    "URL": "https://doi.org/10.1016/j.jmapro.2018.06.011",
+    "relation": {},
+    "ISSN": [
+     "1526-6125"
+    ],
+    "issn-type": [
+     {
+      "value": "1526-6125",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       8
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Linear friction welding of a solid-solution strengthened Ni-based superalloy: Microstructure evolution and mechanical properties studies",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Manufacturing Processes",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jmapro.2018.06.011",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 The Society of Manufacturing Engineers. Published by Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

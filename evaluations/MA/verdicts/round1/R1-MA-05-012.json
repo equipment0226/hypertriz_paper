@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-012", "verdicts": [
+  {"key": "k459040", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "유량 아닌 로드 변위 적분으로 누출 추정은 불성립"},
+  {"key": "ka30cc6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계면 측방력은 충격으로 액교 깨는 작동과 무관"},
+  {"key": "kb4baf7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "간격 오차를 되먹이는 PI 제어로 쓰임이 맞음"},
+  {"key": "k9c3c0a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "분말 흡입 제거는 분압 순환 흡탈착이 아님"},
+  {"key": "keb598b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "침투·진입 장벽은 분진 응집 필터와 맞지 않음"},
+  {"key": "ka9aa98", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "도웨 핀 설계에 이름 붙인 것, 논리는 맞음"},
+  {"key": "kceccda", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 슬롯 예약 설계에 이름 붙인 것"},
+  {"key": "k286db7", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "스티로폼 단열은 부수 요소, 용법은 맞음"},
+  {"key": "k56871e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "히터 하나의 사전 보정에 공간 불균일 해소 기대"},
+  {"key": "k5f9ba6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "두 번의 깊이 변경은 반복 늘림·접기가 아님"},
+  {"key": "k301e8c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고정 기어 경로의 속도비·동력 전달에 맞게 씀"},
+  {"key": "k4a8b8e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 공압 실린더라 막·주머니 구동이 아님"},
+  {"key": "kb0f1a5", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일(월 검증·선택 기준표)을 적은 것"},
+  {"key": "k03af29", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "착공 전 할 일 나열, 작동 설명에는 불필요"},
+  {"key": "ke3ca0a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 필드 데이터 분석이며 쌍대비교를 안 씀"},
+  {"key": "k8e4e49", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "성긴 모래층·균열의 침투 기대가 모세관과 어긋남"},
+  {"key": "kef8126", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "CRC 오류 시 재전송이 원리와 일치"},
+  {"key": "kf9da1a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가치 맞춤 브랜드 비난 반응은 안내 해법과 어긋남"},
+  {"key": "k0c82bf", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "월초 슬롯 예약이라는 할 일을 적은 것"},
+  {"key": "ke2de14", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거품 유지·붕괴 설계를 액막 파열로 설명"},
+  {"key": "k1d6681", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "방향 반전 없는 단차 보상에 예압은 무관"}
+]}

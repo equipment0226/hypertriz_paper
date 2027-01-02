@@ -1,0 +1,31 @@
+{
+ "pc_id": "S14-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    10,
+    15
+   ],
+   "reason": "연마를 단계별로 진행(거칠 연마는 높은 가압력 → 미세 연마는 낮은 가압력)하여 초기에 빠른 제거를 하고 후기에는 표면 손상 방지를 위해 가압력을 낮춘다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    36,
+    37,
+    39
+   ],
+   "reason": "냉각 및 윤활 시스템을 강화하여 동일한 높은 가압력에서도 연마열을 제거하고 표면 손상을 방지하므로, 두 요구를 동시에 충족한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    3,
+    35
+   ],
+   "reason": "연마 휠의 입자 크기, 경도, 포러시티를 변경하거나 초음파 연마 등 다른 연마 기술을 적용하면, 동일 가압력에서도 더 효율적이고 안전한 제거가 가능하여 모순이 불필요해진다."
+  }
+ ]
+}

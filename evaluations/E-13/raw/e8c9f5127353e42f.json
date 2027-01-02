@@ -1,0 +1,354 @@
+{
+ "doi": "10.1016/j.bios.2019.111623",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:46Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.bios.2019.111623",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S095656631930702X"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-23T00:21:41Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101605455200000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-17T01:02:14Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-23T00:21:41Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-08-23T00:21:41Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:47Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       14
+      ]
+     ],
+     "date-time": "2026-07-14T02:14:50Z",
+     "timestamp": 1783995290829,
+     "version": "3.55.0"
+    },
+    "reference-count": 31,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2019-10-01T00:00:00Z",
+       "timestamp": 1569888000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2019-10-01T00:00:00Z",
+       "timestamp": 1569888000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100003621",
+      "name": "Ministry of Science, ICT and Future Planning",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003621",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Biosensors and Bioelectronics"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.bios.2019.111623",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       8,
+       22
+      ]
+     ],
+     "date-time": "2019-08-22T20:21:33Z",
+     "timestamp": 1566505293000
+    },
+    "page": "111623",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "special_numbering": "C",
+    "title": [
+     "Vertical capacitance aptasensors for real-time monitoring of bacterial growth and antibiotic susceptibility in blood"
+    ],
+    "prefix": "10.1016",
+    "volume": "143",
+    "author": [
+     {
+      "given": "Jun Ho",
+      "family": "Song",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sun-Mi",
+      "family": "Lee",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "In Ho",
+      "family": "Park",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dongeun",
+      "family": "Yong",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kyo-Seok",
+      "family": "Lee",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jeon-Soo",
+      "family": "Shin",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Kyung-Hwa",
+      "family": "Yoo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Biosensors and Bioelectronics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S095656631930702X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S095656631930702X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       17
+      ]
+     ],
+     "date-time": "2025-10-17T01:02:18Z",
+     "timestamp": 1760662938000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S095656631930702X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "references-count": 31,
+    "alternative-id": [
+     "S095656631930702X"
+    ],
+    "URL": "https://doi.org/10.1016/j.bios.2019.111623",
+    "relation": {},
+    "ISSN": [
+     "0956-5663"
+    ],
+    "issn-type": [
+     {
+      "value": "0956-5663",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Vertical capacitance aptasensors for real-time monitoring of bacterial growth and antibiotic susceptibility in blood",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Biosensors and Bioelectronics",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.bios.2019.111623",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2019 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "111623"
+   }
+  }
+ }
+}

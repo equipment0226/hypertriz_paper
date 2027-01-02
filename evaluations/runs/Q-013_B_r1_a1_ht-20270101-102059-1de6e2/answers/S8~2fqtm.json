@@ -1,0 +1,127 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "GNSS 수신부",
+   "type": "TOOL",
+   "role": "위성 신호로 위치를 계산한다",
+   "resource_basis": [
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "원거리 통신부",
+   "type": "TOOL",
+   "role": "(조건부) 위치를 주인 화면에 보낸다",
+   "resource_basis": [
+    "ENV-S1-R54"
+   ]
+  },
+  {
+   "name": "전지",
+   "type": "TOOL",
+   "role": "수신과 송신에 전하를 준다",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "자전거",
+   "type": "PRODUCT",
+   "role": "위치가 알려져야 하는 대상",
+   "resource_basis": []
+  },
+  {
+   "name": "휴대전화",
+   "type": "SUPERSYSTEM",
+   "role": "위치를 화면에 보인다",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  },
+  {
+   "name": "위성",
+   "type": "SUPERSYSTEM",
+   "role": "측위 신호를 보낸다",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "위성",
+   "object": "GNSS 수신부",
+   "effect": "USEFUL",
+   "note": "실내에서는 약해진다"
+  },
+  {
+   "subject": "GNSS 수신부",
+   "object": "전지",
+   "effect": "HARMFUL",
+   "note": "켜진 시간만큼 전하를 쓴다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "원거리 통신부",
+   "object": "휴대전화",
+   "action": "자전거 위치를 전달한다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "위치 소식",
+   "problem_link": "행방을 모름",
+   "resource_basis": [
+    "ENV-S1-R54",
+    "ENV-S1-R57"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "GNSS 수신부",
+   "object": "자전거",
+   "action": "위치를 잰다",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "위치 정확도",
+   "problem_link": "회수에 쓸 위치가 없음",
+   "resource_basis": [
+    "ENV-S1-R25",
+    "ENV-S1-R45"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "GNSS 수신부",
+   "object": "전지",
+   "action": "전하를 소모한다",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "남은 전하",
+   "problem_link": "추적 지속 시간",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-TR1",
+   "target_component": "GNSS 수신부",
+   "function_id": "S8-F2",
+   "rule": "D",
+   "reason": "주인 전화나 중계 전화가 근거리에 있는 조건에서는 그 전화의 위치가 자전거 위치를 대신할 수 있으나 10 m 목표의 실외 판정은 수신부가 계속 맡아야 하므로 사용 빈도를 줄이는 조건부 후보이다.",
+   "replacement_component": "휴대전화",
+   "uses_resources": [
+    "ENV-S1-R57"
+   ]
+  }
+ ]
+}

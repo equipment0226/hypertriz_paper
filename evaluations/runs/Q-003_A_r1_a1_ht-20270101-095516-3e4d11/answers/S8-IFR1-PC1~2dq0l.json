@@ -1,0 +1,31 @@
+{
+ "pc_id": "S8-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    9,
+    10,
+    15
+   ],
+   "reason": "연마를 여러 단계로 나누어(거칠 연마 → 중간 연마 → 미세 연마), 초기 단계에서는 빠른 속도로 기본 거칠기를 달성하고 후기에는 느린 속도와 일관된 제어로 피로를 최소화하며 편차를 제거한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5,
+    12
+   ],
+   "reason": "전체 연마 프로세스는 자동화된 일정 속도로 일관성 유지, 특정 구간은 수작업 미세 조정으로 제어하되, 자동화 비중을 높여 작업자 피로 누적을 최소화한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    28,
+    6
+   ],
+   "reason": "작업자의 수작업 제어 자체를 자동화 시스템으로 대체하면, 피로 누적과 편차 발생이 근본적으로 제거되어 모순이 소멸한다."
+  }
+ ]
+}

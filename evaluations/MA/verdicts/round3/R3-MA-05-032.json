@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-032", "verdicts": [
+  {"key": "k67d4be", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "복사 발열만 쓰고 유도 가열은 쓰지 않음"},
+  {"key": "ka7d744", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저장한 오프셋을 다음 셋업 입력에 반영함"},
+  {"key": "k15d699", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "효과가 아니라 해법의 절차를 다시 적은 것"},
+  {"key": "kc61652", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "출구 막힘 해제는 보행로 평탄화와 무관"},
+  {"key": "kacaa35", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "배출구 이온은 흡입류를 거슬러 필터에 못 감"},
+  {"key": "ke82880", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기에 따른 산란 명도 차로 판정함"},
+  {"key": "k7d736e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "멀칭을 보습·표면 보호 용도로 맞게 씀"},
+  {"key": "ke5a5d0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "탄성 감쇠를 쓸 뿐 소성 붕괴 구조는 없음"},
+  {"key": "kf417f2", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "공개 기준 점검표로 현장 평가를 함"},
+  {"key": "k40f799", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "공기 중 윙렛이라 수중 기체층과 무관"},
+  {"key": "kd92bda", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "협상·검증 병렬화에 멘토 방문은 없음"},
+  {"key": "k99e146", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "체 분리라 유체 속 침강을 쓰지 않음"},
+  {"key": "kcf1279", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "석탄 충돌은 마모를 낳아 피닝 기대가 어긋남"},
+  {"key": "k9862f7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "용액 결정화·다형·결정압은 쓰이지 않음"},
+  {"key": "k4a59be", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "근계 발달에 맞춰 관수를 단계적으로 줄임"},
+  {"key": "kfabc5e", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "해법은 50-100Hz 진동이라 초음파와 다름"},
+  {"key": "k14abdb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "차단주파수와 위상 지연을 맞게 설계함"},
+  {"key": "ka8d87f", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "수십 m 오차는 공통 성분이 아니라 못 없앰"},
+  {"key": "k62edb8", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "의사결정 위임은 해법 작동에 필요 없음"},
+  {"key": "kd89387", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "융점 아래 가열로 페이스트 용융을 기대함"},
+  {"key": "k5fa21f", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "지지 영역 정적 안정은 비행체에 안 맞음"}
+]}

@@ -1,0 +1,111 @@
+{
+ "parts": [],
+ "pairs": [
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "냉각 성능 개선으로 변속기 습식 클러치의 열안정성 향상",
+   "relation": "other",
+   "difference": "S1-U2-C1은 냉각 하드웨어로 근본적 열 방산 능력 증대, S1-U1-C1은 변속 명령 필터링으로 슬립 빈도 자체 감소. 부하 변동이 심한 환경에서는 S1-U2-C1의 냉각 강화가 필수"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "변속 명령 빈도 감소로 습식 클러치 동력 손실 및 신뢰성 개선",
+   "relation": "other",
+   "difference": "S1-IFR1-U1-C1은 갱신 주기 제한(시간 영역)으로 명령 빈도 자체 제한, S1-U1-C1은 필터링(주파수 영역)으로 고주파 노이즈 제거. 부하가 천천히 변하는 구간에서는 S1-IFR1-U1-C1이 더 효과적"
+  },
+  {
+   "child_id": "S8-IFR1-U1-C1",
+   "closest": "S8-U1-C1",
+   "shared": "부하 특성 인식 기반 제어 파라미터 동적 최적화",
+   "relation": "other",
+   "difference": "S8-IFR1-U1-C1은 부하 수준별 파라미터 세트 사전 구성으로 계산 복잡도 절감, S8-U1-C1은 FFT/자기상관으로 부하 주기성 실시간 추출. 계산 리소스 제약이 있으면 S8-IFR1-U1-C1 권장"
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "closest": "S7-U2-C1",
+   "shared": "부하 센서 신호 기반 선제적 동력 제어",
+   "relation": "other",
+   "difference": "S7-U1-C1은 변화율·가속도로 부하 증가를 30~50ms 선행 예측, S7-U2-C1은 부하 수준에 따른 실시간 피드백. 급격한 부하 변화가 많으면 S7-U1-C1의 선제 예측이 더 효과적"
+  },
+  {
+   "child_id": "S1-IFR1-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "부하 변동 단계 또는 특성에 따른 필터 강도·기준 동적 조정",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S14-IFR1-U2-C1",
+   "closest": "S14-IFR1-U1-C1",
+   "shared": "피드백 센서로 특정 값(깊이/RPM)을 일정 범위 내 자동 유지하는 PID 제어",
+   "relation": "same",
+   "difference": "S14-IFR1-U2-C1의 RPM 안정화는 로터리 회전 주기를 주기화하여 부하 변동 패턴을 흙 특성에만 의존시키므로, S8-U1-C1의 부하 주기성 인식과 시너지 가능"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "필터링 후 변동 신호의 연속성·기울기 검증으로 거짓 명령 차단",
+   "relation": "part",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U3-C1",
+   "closest": "S7-U2-C1",
+   "shared": "부하 신호 소스 다양화를 통해 제어 입력 제공",
+   "relation": "other",
+   "difference": "S1-IFR1-U3-C1은 엔진·변속기 신호로 부하를 간접 추정하여 센서 지연 우회 및 빠른 응답성 확보, S7-U2-C1은 부하 센서 직접 사용. 센서 지연이 문제인 경우 S1-IFR1-U3-C1 권장"
+  },
+  {
+   "child_id": "S12-U1-C1",
+   "closest": "S14-U1-C1",
+   "shared": "변속 과정의 슬립 에너지 또는 토크 변동 제어로 동력 손실 및 신뢰성 개선",
+   "relation": "other",
+   "difference": "S12-U1-C1은 제어 기반 슬립 최적화로 부하 변동 패턴에 적응적 대응, S14-U1-C1은 기계적 댐핑으로 항상 일정한 에너지 소산. 부하 변동이 불규칙하면 S12-U1-C1이 더 유연"
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S1-U1-C1",
+   "shared": "변속 과정 중 필요한 토크 변화량 감소로 슬립 에너지 및 변속 명령 빈도 감소",
+   "relation": "other",
+   "difference": "S1-U4-C1은 하드웨어 단수 증가로 기어비 격차 감소, S1-U1-C1은 제어 알고리즘으로 변속 명령 필터링. 비용 대비 효과는 높지만 기존 변속기 교체 비용 증대"
+  },
+  {
+   "child_id": "S12-U2-C1",
+   "closest": "S14-U1-C1",
+   "shared": "유압 시스템 특성 최적화로 토크 변동 완화 및 슬립 에너지 최소화",
+   "relation": "other",
+   "difference": "S12-U2-C1은 액추에이터 내 설계 변경으로 접근 제한(토크 변화율 완화) + 복귀 확대(슬립 에너지 최소화) 동시 달성, S14-U1-C1은 외부 댐퍼로 에너지 소산. S12-U2-C1이 기존 구조에서 더 효율적"
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S14-U1-C1",
+   "shared": "토크 용량 증대 또는 에너지 소산으로 슬립 시간 단축 및 동력 손실 감소",
+   "relation": "other",
+   "difference": "S1-U3-C1은 하드웨어 토크 용량 증대, S14-U1-C1은 기계적 에너지 소산. S1-U3-C1은 슬립 자체를 줄이는 근본 방식, S14-U1-C1은 불가피한 슬립의 에너지 손실 완화"
+  },
+  {
+   "child_id": "S1-IFR1-U5-C1",
+   "closest": "S1-U1-C1",
+   "shared": "제어 시스템의 오류 감지 및 연속성 보장",
+   "relation": "other",
+   "difference": "S1-IFR1-U5-C1은 알고리즘 오류에 대한 방어 메커니즘(Main + Backup 구조), S1-U1-C1은 부하 신호 필터링. 복잡도 증가로 인한 신뢰성 우려 시 S1-IFR1-U5-C1의 계층화 구조 필요"
+  },
+  {
+   "child_id": "S10-U2-C1",
+   "closest": "S14-U1-C1",
+   "shared": "부하 급증으로 인한 급격한 토크 변동 제한으로 과도 슬립 방지",
+   "relation": "other",
+   "difference": "S10-U2-C1은 출력단 토크 리미터로 최대값 명확 제한(즉각적), S14-U1-C1은 기계적 에너지 소산으로 점진적 감소. 급격한 부하 스파이크에는 S10-U2-C1이 더 효과적"
+  },
+  {
+   "child_id": "S14-U2-C1",
+   "closest": "S14-IFR1-U1-C1",
+   "shared": "센서 피드백으로 작업 조건 인식 및 제어 시스템에 피드백",
+   "relation": "other",
+   "difference": "S14-U2-C1은 흙 특성 변동을 선제 인식하여 깊이/회전 속도 조정, S14-IFR1-U1-C1은 깊이만 피드백 제어. S14-U2-C1이 부하 변동 근본 원인에 더 접근"
+  }
+ ],
+ "versions": []
+}

@@ -1,0 +1,389 @@
+{
+ "doi": "10.1016/j.culher.2018.03.009",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:07Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.culher.2018.03.009",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S1296207417305976"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-08-22T22:50:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102123593600000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-22T16:14:14Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-03-29T04:20:20Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-22T16:14:14Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:46:08Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2026-09-01T04:41:41Z",
+     "timestamp": 1788237701339,
+     "version": "build-2803163510"
+    },
+    "reference-count": 33,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2018-09-01T00:00:00Z",
+       "timestamp": 1535760000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2018,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2018-09-01T00:00:00Z",
+       "timestamp": 1535760000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100005902",
+      "name": "University of Pisa",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/100005902",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "Italian MIUR Cooperlink project",
+      "award": [
+       "CII118NLTZ"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "CII118NLTZ"
+        ]
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "em-consulte.com",
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Cultural Heritage"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.culher.2018.03.009",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2018,
+       3,
+       29
+      ]
+     ],
+     "date-time": "2018-03-29T00:20:16Z",
+     "timestamp": 1522282816000
+    },
+    "page": "213-221",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 7,
+    "special_numbering": "C",
+    "title": [
+     "Characterization of the artist's palette from the polychrome decorations of the El Bahia Palace doors (Marrakesh, Morocco)"
+    ],
+    "prefix": "10.1016",
+    "volume": "33",
+    "author": [
+     {
+      "given": "Anna",
+      "family": "Lluveras-Tenorio",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alessia",
+      "family": "Andreotti",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Azzouz",
+      "family": "Boujamid",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Valter",
+      "family": "Castelvetro",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mounsif",
+      "family": "Ibnoussina",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Giulia",
+      "family": "Lorenzetti",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mustapha",
+      "family": "Raihane",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Barbara",
+      "family": "Salvadori",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Maria Perla",
+      "family": "Colombini",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Cultural Heritage"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1296207417305976?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S1296207417305976?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2025-10-22T16:14:19Z",
+     "timestamp": 1761149659000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1296207417305976"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "references-count": 33,
+    "alternative-id": [
+     "S1296207417305976"
+    ],
+    "URL": "https://doi.org/10.1016/j.culher.2018.03.009",
+    "relation": {},
+    "ISSN": [
+     "1296-2074"
+    ],
+    "issn-type": [
+     {
+      "value": "1296-2074",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2018,
+       9
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Characterization of the artist's palette from the polychrome decorations of the El Bahia Palace doors (Marrakesh, Morocco)",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Cultural Heritage",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.culher.2018.03.009",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "simple-article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2018 Elsevier Masson SAS. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "doi": "10.1016/j.microrel.2020.113633",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:23Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.microrel.2020.113633",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0026271419310303"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-03-27T16:41:15Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2026042821533900000"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-04-29T01:31:33Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-03-27T16:41:15Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-03-27T16:41:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:24Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2026-12-17T06:07:35Z",
+     "timestamp": 1797487655507,
+     "version": "4.11.3"
+    },
+    "reference-count": 35,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2020-05-01T00:00:00Z",
+       "timestamp": 1588291200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2020-05-01T00:00:00Z",
+       "timestamp": 1588291200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11902009"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11902009"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11672009"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11672009"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100005089",
+      "name": "Beijing Municipal Natural Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2204074"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2204074"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100005089",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002888",
+      "name": "Beijing Municipal Commission of Education",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "KM202010005034"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "KM202010005034"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100002888",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100004826",
+      "name": "Natural Science Foundation of Beijing Municipality",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100004826",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100002858",
+      "name": "China Postdoctoral Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "2019M650403"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "2019M650403"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100002858",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Microelectronics Reliability"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.microrel.2020.113633",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       3,
+       27
+      ]
+     ],
+     "date-time": "2020-03-27T12:41:11Z",
+     "timestamp": 1585312871000
+    },
+    "page": "113633",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 32,
+    "special_numbering": "C",
+    "title": [
+     "Evaluation of thermal conductivity for sintered silver considering aging effect with microstructure based model"
+    ],
+    "prefix": "10.1016",
+    "volume": "108",
+    "author": [
+     {
+      "given": "Fei",
+      "family": "Qin",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuankun",
+      "family": "Hu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yanwei",
+      "family": "Dai",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tong",
+      "family": "An",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Pei",
+      "family": "Chen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Microelectronics Reliability"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0026271419310303?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0026271419310303?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       29
+      ]
+     ],
+     "date-time": "2026-04-29T01:31:37Z",
+     "timestamp": 1777426297000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0026271419310303"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "references-count": 35,
+    "alternative-id": [
+     "S0026271419310303"
+    ],
+    "URL": "https://doi.org/10.1016/j.microrel.2020.113633",
+    "relation": {},
+    "ISSN": [
+     "0026-2714"
+    ],
+    "issn-type": [
+     {
+      "value": "0026-2714",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Evaluation of thermal conductivity for sintered silver considering aging effect with microstructure based model",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Microelectronics Reliability",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.microrel.2020.113633",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "113633"
+   }
+  }
+ }
+}

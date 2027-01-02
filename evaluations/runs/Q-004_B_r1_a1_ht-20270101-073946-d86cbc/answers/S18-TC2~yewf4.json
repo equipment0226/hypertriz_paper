@@ -1,0 +1,11 @@
+{
+ "tc_id": "S18-TC2",
+ "improve_parameter": {
+  "parameter_number": 9,
+  "parameter_name": "Speed"
+ },
+ "worsen_parameter": {
+  "parameter_number": 36,
+  "parameter_name": "Device complexity"
+ }
+}

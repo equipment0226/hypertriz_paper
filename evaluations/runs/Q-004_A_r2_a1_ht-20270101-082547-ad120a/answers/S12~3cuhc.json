@@ -1,0 +1,155 @@
+{
+ "scope_id": "S12",
+ "components": [
+  {
+   "name": "마찰 플레이트",
+   "type": "TOOL",
+   "role": "드라이브 축과 드리븐 축의 회전 속도 차이를 제어하며 토크를 전달",
+   "resource_basis": [
+    "ENV-S1-R52"
+   ]
+  },
+  {
+   "name": "유압 액추에이터",
+   "type": "TOOL",
+   "role": "제어 신호를 받아 마찰 플레이트에 작용하는 법선력을 결정",
+   "resource_basis": [
+    "ENV-S1-R53"
+   ]
+  },
+  {
+   "name": "클러치 유체",
+   "type": "TOOL",
+   "role": "마찰 계수를 제공하고 슬립 중 마찰열을 흡수하는 작동 매체",
+   "resource_basis": [
+    "ENV-S1-R54"
+   ]
+  },
+  {
+   "name": "엔진 축",
+   "type": "PRODUCT",
+   "role": "엔진 회전력을 수신하여 마찰 플레이트에 제공하는 입력",
+   "resource_basis": [
+    "S12"
+   ]
+  },
+  {
+   "name": "변속 축",
+   "type": "PRODUCT",
+   "role": "마찰 플레이트에서 제어된 토크를 수신하여 변속기로 출력하는 대상",
+   "resource_basis": [
+    "S12"
+   ]
+  },
+  {
+   "name": "제어 밸브",
+   "type": "TOOL",
+   "role": "변속 신호를 유압 신호로 변환하여 액추에이터 응답 속도 제어",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "유압 액추에이터",
+   "object": "마찰 플레이트",
+   "effect": "USEFUL",
+   "note": "법선력 N = P_hydraulic × A_piston으로 제어되어 토크 전달 수준을 결정"
+  },
+  {
+   "subject": "마찰 플레이트",
+   "object": "엔진 축",
+   "effect": "MIXED",
+   "note": "엔진 동력을 수신하며 슬립을 제어(USEFUL)하고 동시에 슬립 에너지 손실(HARMFUL) 발생; ΔE = τ × Δω × t"
+  },
+  {
+   "subject": "마찰 플레이트",
+   "object": "변속 축",
+   "effect": "MIXED",
+   "note": "제어된 토크를 전달하며 필요한 동력 흐름 유지(USEFUL)하고 동시에 슬립으로 인한 에너지 손실(HARMFUL) 발생"
+  },
+  {
+   "subject": "마찰 플레이트",
+   "object": "클러치 유체",
+   "effect": "HARMFUL",
+   "note": "슬립 중 마찰열 발생(Q = μ × N × v_slip × t); 냉각능력 < 발열속도일 때 누적 발열로 점도 악화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-F1",
+   "subject": "마찰 플레이트",
+   "object": "변속 축",
+   "action": "엔진 동력을 슬립 제어하며 수신하고 토크로 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "토크 전달율, 변속 부드러움",
+   "problem_link": "클러치 결합/분리 시 슬립으로 인한 동력 손실 및 변속 불안정",
+   "resource_basis": [
+    "ENV-S1-R52",
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": [
+    "[마찰동역학][필연] ENV-S1-R65: 클러치 슬립 중 토크 = μ(ω_slip) × N × r; 부하 급변 → ω_slip↑ → 유막형성(hydrodynamic) → μ↓ → 토크↓"
+   ]
+  },
+  {
+   "function_id": "S12-F2",
+   "subject": "마찰 플레이트",
+   "object": "클러치 유체",
+   "action": "슬립 중 마찰열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "유체 온도, 점도",
+   "problem_link": "슬립 에너지 손실 및 열 발생으로 제어 특성 악화",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R66"
+   ],
+   "physics_basis": [
+    "[에너지보존][필연] ENV-S1-R65, ENV-S1-R66: 슬립 중 동력손실 = τ × Δω; 이 에너지가 모두 열로 변환되어 Q = τ × Δω × t_slip"
+   ]
+  },
+  {
+   "function_id": "S12-F3",
+   "subject": "유압 액추에이터",
+   "object": "마찰 플레이트",
+   "action": "제어 신호에 따라 법선력 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "법선력(N), 토크 변화율",
+   "problem_link": "변속 타이밍 제어로 쇼크 흡수 및 슬립 에너지 최소화 선택",
+   "resource_basis": [
+    "ENV-S1-R53",
+    "ENV-S1-R63",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": [
+    "[유압응답특성][필연] ENV-S1-R63, ENV-S1-R64: 액추에이터 속도 = (제어밸브 유량)/(액추에이터면적); 제어밸브 응답지연으로 인해 부하 변동을 t_delay만큼 뒤따라감"
+   ]
+  },
+  {
+   "function_id": "S12-F4",
+   "subject": "제어 밸브",
+   "object": "유압 액추에이터",
+   "action": "응답 한계 내에서 제어 신호를 유압 유량으로 변환",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "유압 응답성, 제어 정확도",
+   "problem_link": "유압 응답 한계로 인한 제어 불가능 구간 방지",
+   "resource_basis": [
+    "ENV-S1-R57"
+   ],
+   "physics_basis": [
+    "[유압응답한계][필연] ENV-S1-R57: 제어밸브는 스풀 기계속도, 펌프유량, 액추에이터면적으로 인해 물리적 응답한계를 가짐"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

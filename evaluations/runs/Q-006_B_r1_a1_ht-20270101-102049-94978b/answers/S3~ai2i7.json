@@ -1,0 +1,121 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "교반기",
+   "type": "TOOL",
+   "role": "운동 에너지를 액체에 전달하여 위치별로 다른 속도의 유동 생성",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R29",
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "반응 용액",
+   "type": "PRODUCT",
+   "role": "교반기로부터 운동 에너지를 받아 유동하며 벽면까지 열을 교환하는 대상",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R40"
+   ]
+  },
+  {
+   "name": "반응기 벽면",
+   "type": "SUPERSYSTEM",
+   "role": "외부 열매체와 내부 액체 사이의 열 교환 경계",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "반응 발열",
+   "type": "SUPERSYSTEM",
+   "role": "반응 중 발생하는 열원으로 국부 온도 상승 유발",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반기",
+   "object": "반응 용액",
+   "effect": "USEFUL",
+   "note": "운동 에너지 전달로 유동을 생성하지만 국소적 유동으로 인해 구역별 속도 분포가 불균등"
+  },
+  {
+   "subject": "반응 용액",
+   "object": "반응기 벽면",
+   "effect": "MIXED",
+   "note": "불균등한 유동으로 벽면까지 접촉하지만 모든 영역이 고르게 도달하지 못하여 열 제거 효율 제한"
+  },
+  {
+   "subject": "반응 발열",
+   "object": "반응 용액",
+   "effect": "HARMFUL",
+   "note": "반응 발열로 인한 국부 온도 상승이 온도 편차를 악화시키고 국부 과열 및 오버슈트 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "교반기",
+   "object": "반응 용액",
+   "action": "300 rpm에서 운동 에너지를 전달하여 액체를 순환시키되 국소적인 유동만 생성",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "유동 속도 분포, 혼합 시간",
+   "problem_link": "국소적 유동으로 인한 고온역과 저온역 사이의 열 확산·혼합 불충분으로 온도 불균일 발생",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R29",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "교반 난류 유동 범위 1000 < Re < 10000; 점도 증가 시 Re 감소 → 난류 강도 약화; 반응 후기 높은 점도에서 Re < 1000이 되면 층류 유동 전환 가능",
+    "반응 초기(저점도) t < t₁에서는 혼합 양호, 반응 후기(고점도) t > t₁에서는 혼합 악화; 같은 300 rpm에서도 불균일한 혼합; 점도 변화율과 반응 발열 동시 진행"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "반응 용액",
+   "object": "반응기 벽면",
+   "action": "불균등한 유동으로 반응기 벽면까지 도달하여 외부 열매체를 통한 열 교환 수행",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "벽면을 통한 열 유출량",
+   "problem_link": "불충분한 벽면 열 교환으로 반응 발열로 인한 국부 과열 완화 부족",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R40",
+    "ENV-S1-R15",
+    "ENV-S1-R27"
+   ],
+   "physics_basis": [
+    "열 수송 = 전도 + 대류; 대류 우세 조건은 Pe > 1 (v가 클 때); Pe < 1에서는 열 전도 우세로 혼합 느림; 300 rpm 교반에서 구역별 유동 속도 v가 크게 차이나므로 국부적으로 Pe가 작은 구역 존재"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "반응 발열",
+   "object": "반응 용액",
+   "action": "반응 열 방출로 인한 국부 온도 상승",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "온도 편차",
+   "problem_link": "반응 발열로 인한 국부 과열 및 오버슈트로 온도 불균일 악화",
+   "resource_basis": [
+    "ENV-S1-R12"
+   ],
+   "physics_basis": [
+    "반응 초기(저점도) t < t₁에서는 혼합 양호, 반응 후기(고점도) t > t₁에서는 혼합 악화; 같은 300 rpm에서도 불균일한 혼합; 점도 변화율과 반응 발열 동시 진행"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

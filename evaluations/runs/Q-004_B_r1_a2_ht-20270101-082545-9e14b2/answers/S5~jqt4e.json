@@ -1,0 +1,166 @@
+{
+ "scope_id": "S5",
+ "components": [
+  {
+   "name": "엔진",
+   "type": "SUPERSYSTEM",
+   "role": "동력 원천으로 일정한 토크 출력",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "입력축",
+   "type": "TOOL",
+   "role": "엔진의 토크를 변속기로 전달",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "습식 클러치",
+   "type": "TOOL",
+   "role": "입력축의 토크를 제어 신호에 따라 출력축에 전달",
+   "resource_basis": [
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "출력축",
+   "type": "TOOL",
+   "role": "변속기에서 로터리·쟁기로 토크 전달",
+   "resource_basis": [
+    "ENV-S1-R31"
+   ]
+  },
+  {
+   "name": "클러치 제어 밸브",
+   "type": "TOOL",
+   "role": "클러치의 결합도를 조절하는 제어 신호 생성",
+   "resource_basis": [
+    "ENV-S1-R44"
+   ]
+  },
+  {
+   "name": "로터리·쟁기",
+   "type": "SUPERSYSTEM",
+   "role": "작업 부하를 발생시켜 출력축에 저항으로 작용",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R40"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진",
+   "object": "입력축",
+   "effect": "USEFUL",
+   "note": "엔진이 일정한 토크를 입력축에 공급"
+  },
+  {
+   "subject": "입력축",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "입력축의 회전이 클러치에 토크 입력"
+  },
+  {
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "effect": "USEFUL",
+   "note": "제어 신호로 클러치 결합도를 조절"
+  },
+  {
+   "subject": "습식 클러치",
+   "object": "출력축",
+   "effect": "MIXED",
+   "note": "완전 결합 시 일정한 토크 전달하지만, 부하 급증 시 RPM 저하에 따른 슬립으로 인한 동력 손실 발생"
+  },
+  {
+   "subject": "출력축",
+   "object": "로터리·쟁기",
+   "effect": "USEFUL",
+   "note": "출력축이 로터리·쟁기에 동력 전달"
+  },
+  {
+   "subject": "로터리·쟁기",
+   "object": "입력축",
+   "effect": "HARMFUL",
+   "note": "로터리·쟁기의 부하 토크 급증으로 출력축 저항이 증가하여 입력축 RPM 즉시 저하"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-F1",
+   "subject": "습식 클러치",
+   "object": "출력축",
+   "action": "토크를 일정하게 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "출력축 회전 토크 및 회전속도",
+   "problem_link": "부하 변동으로 인한 속도 흔들림을 줄여야 하는 주기능",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "동력평형: 부하 급증 시 입력축 RPM 저하는 불가피(완전 결합 하에서 엔진의 즉각적 토크 증가 없이는)"
+   ]
+  },
+  {
+   "function_id": "S5-F2",
+   "subject": "로터리·쟁기",
+   "object": "입력축",
+   "action": "부하 토크로 인해 RPM을 저하시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입력축 회전속도 및 출력축 속도",
+   "problem_link": "부하 변동으로 인한 작업 속도 불안정",
+   "resource_basis": [
+    "ENV-S1-R38",
+    "ENV-S1-R40",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "동력평형 법칙: 부하 급증(τ_load↑) → 출력축 저항↑ → 입력축 RPM 급하락(ω_eng↓)"
+   ]
+  },
+  {
+   "function_id": "S5-F3",
+   "subject": "습식 클러치",
+   "object": "출력축",
+   "action": "슬립으로 인한 동력 손실 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실률",
+   "problem_link": "제어 신호 빠른 응답 시 슬립 구간 단축 필요 vs 동력 손실 최소화 필요의 모순",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "슬립 동력손실: ΔP=τ_eng·(ω_eng-ω_load)"
+   ]
+  },
+  {
+   "function_id": "S5-F4",
+   "subject": "클러치 제어 밸브",
+   "object": "습식 클러치",
+   "action": "제어 신호로 클러치 결합도를 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "클러치 결합도(0~1)",
+   "problem_link": "제어 신호 타이밍의 양립 불가능: 일정한 동력 전달 유지(완전 결합 필요, 느린 제어) vs 부하 급증 즉시 대응(빠른 제어)",
+   "resource_basis": [
+    "ENV-S1-R44",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

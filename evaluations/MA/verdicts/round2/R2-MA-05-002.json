@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-002", "verdicts": [
+  {"key": "k206e45", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "TDM은 전송 자원 분할, 발열 시차와 대상이 다름"},
+  {"key": "k9a11fb", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "원리란이 해법의 판정 회의 절차를 그대로 적음"},
+  {"key": "k4fe815", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "체크밸브가 축적기 방출을 막아 압력 보상 불가"},
+  {"key": "k1b058a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "벨트 속도 동기화는 제어기 상태 정합이 아님"},
+  {"key": "k1d71a3", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "말단부 설계를 이름 붙여 적음, 방향은 맞음"},
+  {"key": "k4d0c4c", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "변화율 계산은 부수 구현, 쓰임 자체는 맞음"},
+  {"key": "k8208e3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "능동 피드백 방식이라 원심력 구동을 안 씀"},
+  {"key": "k81a19d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "조립 진도 추적은 유산 모니터링과 무관"},
+  {"key": "kb82d2a", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 복사 발열체를 씀, 유도 가열이 아님"},
+  {"key": "k0a03fc", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "상태 머신 절전의 핵심 원리, 쓰임 맞음"},
+  {"key": "kb0f043", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "묻은 성긴 메시는 섬유 여과 조건이 아님"},
+  {"key": "k70542b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "저장값 단순 조회, 오차 기반 갱신이 없음"},
+  {"key": "ka78aa2", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 2단계 대응 설계를 이름 붙인 것"},
+  {"key": "k09837c", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "치밀한 GFRP 복합재는 다공성 흡음재가 아님"},
+  {"key": "k502b17", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "석탄 입자 침식에서 피닝 강화를 기대함"},
+  {"key": "k2370f8", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "작업기억 부하를 늘려 명확해진다는 것은 오류"},
+  {"key": "kae758d", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이 문제의 인력 배치 할 일을 적은 것"},
+  {"key": "kaa001e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "생분해 바인더 표면 안정화를 그대로 활용"},
+  {"key": "kd77dee", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "상부 적외선 히터 가열을 설명, 쓰임 맞음"},
+  {"key": "k6092dd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "콜백으로 획득과 필터링 분리, 해법과 맞음"},
+  {"key": "ke9ae03", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "해법에 초음파 없음, 기체에선 공동화 안 생김"}
+]}

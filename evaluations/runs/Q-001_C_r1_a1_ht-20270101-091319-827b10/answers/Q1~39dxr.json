@@ -1,0 +1,137 @@
+{
+ "parts": [
+  {
+   "child_id": "S7-U2-C1",
+   "has": [
+    "나선형 블레이드가 기류에 스왈(회전) 유동 형성",
+    "스왈 유동의 원심력이 속도 재분배하여 내측 저속도 구간 속도 상승",
+    "블레이드 간격이 ≥5mm로 0.1~10mm 입자 통과 허용"
+   ]
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "has": [
+    "곡관 기하학 1.5~2D 완만한 곡률 반지름으로 속도 분포 균등화",
+    "확대각 α≤7~8도로 점진적 확대",
+    "90도 방향 전환을 2~3도씩 3~4단계로 분산"
+   ]
+  },
+  {
+   "child_id": "S7-U1-C1",
+   "has": [
+    "전자식 펄스 제어 밸브가 역압 펄스 또는 역흐름 인가",
+    "타이머 기반 또는 압력 센서 기반 피드백 제어",
+    "역흐름(5~10초) 또는 역압 펄스(0.5~2초)로 침전층 유동화"
+   ]
+  },
+  {
+   "child_id": "S3-U2-C1",
+   "has": [
+    "우레탄 또는 탄소 펠트 라이닝이 기류 에너지 30~50% 흡수",
+    "강재/알루미늄 케이싱이 라이닝 부착 및 고정"
+   ]
+  },
+  {
+   "child_id": "S7-U5-C1",
+   "has": [
+    "습도/온도 센서·히터·살수·PLC 제어 시스템이 입자 수분 5~8% 유지",
+    "체류 5~10초 설계로 수분 제어 시간 확보"
+   ]
+  },
+  {
+   "child_id": "S7-U7-C1",
+   "has": [
+    "저속 확대 침전실(2.5배 단면)이 기류 속도 30→15m/s 감소 및 2~3초 체류",
+    "상부 배출구(기류), 하부 배출구(침전) 분리",
+    "자동 에어 제트로 침전 제거(하루 2회 2분)"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S2-U1-C1",
+   "closest": "S7-U1-C1",
+   "shared": "곡관 입구에서 센서·피드백 제어로 기류 관리",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "closest": "S3-U2-C1",
+   "shared": "외측 벽의 충돌 에너지 흡수로 침식 저감",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S10-U1-C1",
+   "closest": "S7-U5-C1",
+   "shared": "곡관 진입 전 입자 특성 조절로 침전 방지",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "closest": "S3-U2-C1",
+   "shared": "외측 벽의 다공질 구조로 충돌 에너지 분산",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C1",
+   "closest": "S7-U1-C1",
+   "shared": "곡관 내부 주기적 에어 제어로 침전층 유동화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S3-U2-C1",
+   "shared": "외측 벽 표면 처리로 침식 저감",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U3-C1",
+   "closest": "S7-U2-C1",
+   "shared": "곡관 내측 저속 구간 속도 상승으로 침전 방지",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U6-C1",
+   "closest": "S7-U5-C1",
+   "shared": "입자 특성 변경으로 벽과의 점착력 감소",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S1-IFR1-U1-C1",
+   "shared": "곡관 설계 변경으로 침식 저항성 향상",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "closest": "S7-U1-C1",
+   "shared": "곡관 모니터링과 피드백 제어로 운영 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S7-U1-C1",
+   "shared": "센서로 곡관 내부 상태 모니터링",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-IFR1-U3-C1",
+   "closest": "S3-U2-C1",
+   "shared": "외측 벽 침식 저감",
+   "relation": "other",
+   "difference": ""
+  }
+ ],
+ "versions": []
+}

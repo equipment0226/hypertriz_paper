@@ -1,0 +1,287 @@
+{
+ "parts": [
+  {
+   "child_id": "S2-U1-C1",
+   "has": [
+    "점진적 확대부(디퓨저)로 기류 속도 30m/s → 27-28m/s로 저감",
+    "에어포일 유도날개로 외측 고속 기류를 내측으로 유도",
+    "기류 속도 분포 균등화로 외측-내측 비 1.3 → 1.12-1.15로 완화"
+   ]
+  },
+  {
+   "child_id": "S10-U1-C1",
+   "has": [
+    "곡률 반지름 1D → 3D(또는 비대칭 1.5~2D) 확대로 기하 완화",
+    "곡관 내 원심 가속도 감소 및 딘 이차 유동 약화",
+    "속도 분포 불균일성 약 33% 완화"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "곡관 외측 벽(90~180도)에만 선택적 고경도 코팅(WC-Co 또는 Al₂O₃) 1~1.5mm 부착",
+    "HVOF 열 용사, 냉각 속도 제어(<150°C/시간), 열처리(300~400°C)로 계면 응력 관리",
+    "초음파 및 비파괴 검사로 코팅 벗겨짐 모니터링(월 1회) 및 주기적 교체"
+   ]
+  },
+  {
+   "child_id": "S2-IFR1-U2-C1",
+   "has": [
+    "채널 하단 벽면 천공(간격 15mm, 구경 3mm, 약 40개) 및 보조 기류 라인 설치",
+    "비례 제어 밸브로 Q_up = 0.045 m³/s 상향 기류 주입",
+    "상향 기류로 침강 입자의 침강 속도 부분 상쇄 및 침착층 형성 억제"
+   ]
+  },
+  {
+   "child_id": "S1-U11-C1",
+   "has": [
+    "고용량 피더(225 kg/h 급) 또는 병렬 피더로 교체, 송풍기 용량 30~40% 증가",
+    "PLC 제어로 부유 밀도 1.35배(±10% 편차 허용) 유지",
+    "역압 센서(>20% 증가 감시) 및 음향 방출 센서(선택사항)로 침착층 형성 징후 감지"
+   ]
+  },
+  {
+   "child_id": "S2-U2-C1",
+   "has": [
+    "곡관 입구에 피토관 배열 5개(또는 열선 풍속계)로 기류 속도 프로파일 센싱",
+    "PLC 내 1Hz 저주파 필터 + 3점 이동 평균, PID 제어기(Kp=0.6, Ki=0.04, Kd=0.05)",
+    "VFD 인버터로 송풍기 회전수를 동적 제어하여 기류 속도 분포 실시간 균등화"
+   ]
+  },
+  {
+   "child_id": "S2-IFR1-U3-C1",
+   "has": [
+    "피더 출구 직후 기포제 외부 코팅 스테이션(스프레이), 저온/저압 처리 챔버(선택사항)",
+    "저밀도 입자 제조(밀도 800±50 kg/m³), 모든 입자 크기 0.1~10mm 균일 유지",
+    "입자 침강 속도 약 43% 감소(8m/s → 4.5m/s 환산)로 침착 완화"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "child_id": "S1-U8-C1",
+   "closest": "S2-U2-C1",
+   "shared": "기류 속도를 제어하여 입자 운동 에너지 저감",
+   "relation": "part",
+   "difference": "S2-U2-C1이 기류 속도를 피드백으로 동적 제어하면 S1-U8-C1의 기류 속도 30→20~25m/s 감속이 자동으로 구현 가능하므로 일부 포함됨"
+  },
+  {
+   "child_id": "S2-IFR1-U4-C1",
+   "closest": "S2-IFR1-U3-C1",
+   "shared": "입자 특성 변경으로 운반 효율 최적화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U10-C1",
+   "closest": "S2-IFR1-U3-C1",
+   "shared": "입자 물성 변경(수분 또는 저밀도 코팅)으로 침강 속도 감소",
+   "relation": "part",
+   "difference": "S2-IFR1-U3-C1이 입자에 코팅을 하면 S1-U10-C1의 수분 함유 효과와 유사한 물성 변화를 포함 가능"
+  },
+  {
+   "child_id": "S1-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "외측 구간 표면 강화(경도 증가)로 침식 저항성 강화",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-U1-C1",
+   "closest": "S2-U1-C1",
+   "shared": "기류와 입자 유도로 속도 분포 균등화",
+   "relation": "other",
+   "difference": "S2-U1-C1은 곡관 입구 전 에어포일, S6-U1-C1은 곡관 내 나선형 핀으로 적용 위치와 원리가 다름"
+  },
+  {
+   "child_id": "S8-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "복합 구조 코팅으로 에너지 흡수 및 침식 저항성 강화",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-IFR1-U1-C1",
+   "closest": "S10-U1-C1",
+   "shared": "기류-입자 상호작용 시간 연장으로 속도 분포 균등화 및 침착 억제",
+   "relation": "part",
+   "difference": "S10-U1-C1의 곡관 기하 완화 설계와 유사한 효과이나 경로 구조화 차원의 변형"
+  },
+  {
+   "child_id": "S1-IFR1-U2-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 내 기류 구조화로 속도 분포 균등화",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "외측 벽에 탄성 또는 에너지 흡수층 부착으로 충돌 에너지 완화",
+   "relation": "other",
+   "difference": "S1-U1-C1은 고경도 열 용사 코팅, S1-U2-C1은 탄성 완충층으로 에너지 흡수 메커니즘 다름"
+  },
+  {
+   "child_id": "S8-IFR1-U1-C1",
+   "closest": "S1-U1-C1",
+   "shared": "코팅 계면 응력 관리로 벗겨짐 방지",
+   "relation": "part",
+   "difference": "S8-IFR1-U1-C1은 3층 구조의 응력 완화층 추가이므로 S1-U1-C1의 열응력 제어 보완 구성"
+  },
+  {
+   "child_id": "S8-U2-C1",
+   "closest": "S1-U1-C1",
+   "shared": "표면층 구조로 침식 저항성 강화",
+   "relation": "other",
+   "difference": "S1-U1-C1은 코팅, S8-U2-C1은 제조 단계 기하 설계로 구현 방식 다름"
+  },
+  {
+   "child_id": "S1-IFR1-U1-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 기하 완화(급곡 → 완곡)로 원심력 약화 및 속도 분포 균등화",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U4-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "국부 에어 제트 또는 기류 제어로 침착 억제",
+   "relation": "part",
+   "difference": "S1-U4-C1의 에어 제트 노즐은 S2-IFR1-U2-C1의 상향 기류 주입과 유사한 침착 억제 원리"
+  },
+  {
+   "child_id": "S6-IFR1-U3-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 곡률 제어로 속도 분포 균등화",
+   "relation": "other",
+   "difference": "S10-U1-C1은 정적 설계, S6-IFR1-U3-C1은 형상기억 합금으로 동적 곡률 조정"
+  },
+  {
+   "child_id": "S10-IFR1-U2-C1",
+   "closest": "S2-IFR1-U3-C1",
+   "shared": "입자 특성 변경(코팅/강자성화)으로 유효 밀도 또는 부유 특성 개선",
+   "relation": "other",
+   "difference": ""
+  },
+  {
+   "child_id": "S8-IFR1-U2-C1",
+   "closest": "S1-U3-C1",
+   "shared": "기질 또는 표면층 강화 입자 첨가로 침식 저항성 강화",
+   "relation": "part",
+   "difference": "S8-IFR1-U2-C1은 기질 내부 입자 분산, S1-U3-C1은 표면 경화이므로 강화 위치 다름"
+  },
+  {
+   "child_id": "S6-IFR1-U1-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 내부 구조 추가로 기류 에너지 분산 및 속도 제어",
+   "relation": "part",
+   "difference": "S6-IFR1-U1-C1의 수직 리브는 곡관 기하 완화(S10-U1-C1)와 유사하게 유동 에너지를 분산시키는 구현 방식"
+  },
+  {
+   "child_id": "S1-U5-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 단면 또는 기하 변경으로 외측 기류 감속 및 속도 분포 균등화",
+   "relation": "part",
+   "difference": "S1-U5-C1의 단면 수렴은 S10-U1-C1의 곡률 완화와 유사한 기하 최적화의 변형"
+  },
+  {
+   "child_id": "S1-U6-C1",
+   "closest": "S1-U1-C1",
+   "shared": "외측 침식 구간에만 선택적 코팅 또는 라이닝 부착",
+   "relation": "same",
+   "difference": ""
+  },
+  {
+   "child_id": "S6-IFR1-U2-C1",
+   "closest": "S10-U1-C1",
+   "shared": "곡관 기하 확대(곡률 완화)로 속도 분포 개선",
+   "relation": "part",
+   "difference": "S6-IFR1-U2-C1은 특정 침식 부위만 선택적 확장 모듈 적용이므로 부분 적용 변형"
+  },
+  {
+   "child_id": "S8-IFR1-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "코팅으로 침식 저항성 강화",
+   "relation": "other",
+   "difference": "S1-U1-C1은 일반 열 용사 코팅, S8-IFR1-U3-C1은 자가 치유 스마트 코팅으로 기능 다름"
+  },
+  {
+   "child_id": "S8-IFR1-U4-C1",
+   "closest": "S1-U3-C1",
+   "shared": "기질 또는 외벽 강도를 선택적으로 강화하여 침식 저항성 증가",
+   "relation": "part",
+   "difference": "S8-IFR1-U4-C1은 기질의 외벽을 내벽보다 강화하는 설계이므로 S1-U3-C1의 표면 경화의 변형"
+  },
+  {
+   "child_id": "S4-IFR1-U2-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "외부 에너지(진동 또는 상향 기류)로 침강 억제",
+   "relation": "part",
+   "difference": "S4-IFR1-U2-C1의 저주파 진동은 S2-IFR1-U2-C1의 상향 기류 주입과 유사한 침착 억제 효과"
+  },
+  {
+   "child_id": "S1-U9-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "기류 방향 또는 구간별 제어로 침착 억제",
+   "relation": "other",
+   "difference": "S1-U9-C1은 역흐름으로 침착 제거, S2-IFR1-U2-C1은 상향 기류로 침착 방지로 원리 다름"
+  },
+  {
+   "child_id": "S1-U12-C1",
+   "closest": "S10-U1-C1",
+   "shared": "시스템 설계 최적화로 누적 마모 저감",
+   "relation": "other",
+   "difference": "S1-U12-C1은 곡관 개수 감소(시스템 레벨), S10-U1-C1은 단일 곡관 기하 개선으로 대상 레벨 다름"
+  },
+  {
+   "child_id": "S4-U1-C1",
+   "closest": "S2-U2-C1",
+   "shared": "기류 특성(속도 또는 압력) 제어로 부유 완성과 에너지 효율 양립",
+   "relation": "part",
+   "difference": "S4-U1-C1은 구간별 압력 제어, S2-U2-C1은 기류 속도 프로파일 제어이므로 제어 수단 다름"
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "closest": "S1-U1-C1",
+   "shared": "기하 설계와 코팅 병합으로 침식 저감",
+   "relation": "other",
+   "difference": "S1-U1-C1은 외측 코팅, S1-U7-C1은 기하 최적화+에너지 흡수 계수 높은 코팅으로 복합 설계"
+  },
+  {
+   "child_id": "S8-U3-C1",
+   "closest": "S1-U1-C1",
+   "shared": "코팅으로 침식 저항성 강화",
+   "relation": "other",
+   "difference": "S1-U1-C1은 일반 열 용사 코팅, S8-U3-C1은 동적 특성 스마트 코팅으로 재료 특성 다름"
+  },
+  {
+   "child_id": "S4-IFR1-U1-C1",
+   "closest": "S2-IFR1-U3-C1",
+   "shared": "입자 표면 또는 물성 변경으로 기류 상호작용 특성 개선",
+   "relation": "part",
+   "difference": "S4-IFR1-U1-C1의 소수성 코팅은 S2-IFR1-U3-C1의 저밀도 코팅과 유사한 입자 물성 변경 효과"
+  },
+  {
+   "child_id": "S10-IFR1-U1-C1",
+   "closest": "S1-U11-C1",
+   "shared": "입자 간 상호작용 제어로 부유 밀도 증가 제약 완화",
+   "relation": "other",
+   "difference": "S1-U11-C1은 부유 밀도 물리적 증가, S10-IFR1-U1-C1은 정전기장으로 응집 억제이므로 메커니즘 다름"
+  },
+  {
+   "child_id": "S4-U2-C1",
+   "closest": "S2-U2-C1",
+   "shared": "송풍기 제어로 기류 특성 최적화",
+   "relation": "part",
+   "difference": "S4-U2-C1은 송풍기 기종 교체(하드웨어), S2-U2-C1은 동적 회전수 제어(소프트웨어)이므로 수단 다름"
+  },
+  {
+   "child_id": "S4-IFR1-U3-C1",
+   "closest": "S2-IFR1-U2-C1",
+   "shared": "국부 고속 기류로 침강 입자 선택적 부유",
+   "relation": "part",
+   "difference": "S4-IFR1-U3-C1의 국부 고속 노즐은 S2-IFR1-U2-C1의 상향 기류와 유사하게 침강 억제하나 위치와 구성 차등화"
+  }
+ ],
+ "versions": []
+}

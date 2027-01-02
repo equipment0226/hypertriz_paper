@@ -1,0 +1,28 @@
+{
+ "doi": "10.1016/s1478-4092(03)00008-4",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:53:13Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1016/s1478-4092(03)00008-4"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:53:14Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T08:53:23Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

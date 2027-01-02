@@ -1,0 +1,343 @@
+{
+ "doi": "10.1007/s12063-023-00371-2",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:11Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s12063-023-00371-2",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s12063-023-00371-2"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-04-19T21:05:57Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20231005100107759"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-10-05T08:19:33Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2023-04-19T21:05:57Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:12Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       28
+      ]
+     ],
+     "date-time": "2026-10-28T23:43:49Z",
+     "timestamp": 1793231029341,
+     "version": "4.5.0"
+    },
+    "reference-count": 70,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         4,
+         19
+        ]
+       ],
+       "date-time": "2023-04-19T00:00:00Z",
+       "timestamp": 1681862400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2023,
+         4,
+         19
+        ]
+       ],
+       "date-time": "2023-04-19T00:00:00Z",
+       "timestamp": 1681862400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100006690",
+      "name": "Politecnico di Milano",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100006690",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Oper Manag Res"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2023,
+       9
+      ]
+     ]
+    },
+    "DOI": "10.1007/s12063-023-00371-2",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       19
+      ]
+     ],
+     "date-time": "2023-04-19T21:02:18Z",
+     "timestamp": 1681938138000
+    },
+    "page": "1476-1489",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 19,
+    "title": [
+     "Heterogeneous worker multi-functionality and efficiency in dual resource constrained manufacturing lines: an assessment by simulation"
+    ],
+    "prefix": "10.1007",
+    "volume": "16",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-2031-7163",
+      "authenticated-orcid": false,
+      "given": "Federica",
+      "family": "Costa",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Matthias",
+      "family": "Thürer",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alberto",
+      "family": "Portioli-Staudacher",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       19
+      ]
+     ]
+    },
+    "container-title": [
+     "Operations Management Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s12063-023-00371-2.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s12063-023-00371-2/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s12063-023-00371-2.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       5
+      ]
+     ],
+     "date-time": "2023-10-05T08:19:38Z",
+     "timestamp": 1696493978000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s12063-023-00371-2"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       19
+      ]
+     ]
+    },
+    "references-count": 70,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        9
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "371"
+    ],
+    "URL": "https://doi.org/10.1007/s12063-023-00371-2",
+    "relation": {},
+    "ISSN": [
+     "1936-9735",
+     "1936-9743"
+    ],
+    "issn-type": [
+     {
+      "value": "1936-9735",
+      "type": "print"
+     },
+     {
+      "value": "1936-9743",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       19
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "16 June 2022",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "1 February 2023",
+      "order": 2,
+      "name": "revised",
+      "label": "Revised",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "9 April 2023",
+      "order": 3,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "19 April 2023",
+      "order": 4,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "scope_id": "S10",
+ "components": [
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "공압 이송에 의해 입자를 운반하고 분산시키는 에너지",
+   "resource_basis": [
+    "기존 공압 이송 시스템",
+    "기-고 2상 유동"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되면서 곡관을 통과하며, 크기(0.1~10mm)와 수분 특성으로 인해 침전될 수 있는 대상",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R30",
+    "석탄 입자",
+    "[ENV-S1-R22][입자 크기][명시] 0.1~10mm 범위; 불균형한 분포",
+    "[ENV-S1-R30][입자 수분][추론] 석탄 입자의 수분 함량 변화; 침전 특성 영향"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "기류와 입자가 통과하는 채널이며 내측 표면에서 입자 침전이 발생할 수 있음",
+   "resource_basis": [
+    "곡관",
+    "관벽"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "기류",
+   "object": "석탄 입자",
+   "effect": "USEFUL",
+   "note": "기류가 입자를 운반하고 분산시키는 기능"
+  },
+  {
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "effect": "HARMFUL",
+   "note": "크기와 수분 불균합한 입자가 곡관 내측에 침전되어 국부적 막힘을 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S10-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "입자 운반 및 균등 분산",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "입자의 운반 속도와 분포의 균일성",
+   "problem_link": "입자 크기와 수분 불균합으로 인한 침전을 방지하기 위해 유지·개선해야 할 주기능",
+   "resource_basis": [
+    "기존 공압 이송 시스템",
+    "기-고 2상 유동"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S10-F2",
+   "subject": "석탄 입자",
+   "object": "곡관",
+   "action": "입자 침전",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 내측 표면의 입자 축적",
+   "problem_link": "입자 크기와 수분 불균합이 내측 침전을 유발할 가능성",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "ENV-S1-R30",
+    "곡관",
+    "[ENV-S1-R22][입자 크기][명시] 0.1~10mm 범위; 불균형한 분포",
+    "[ENV-S1-R30][입자 수분][추론] 석탄 입자의 수분 함량 변화; 침전 특성 영향"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

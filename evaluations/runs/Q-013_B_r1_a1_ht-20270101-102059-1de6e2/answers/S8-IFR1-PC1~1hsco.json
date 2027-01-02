@@ -1,0 +1,28 @@
+{
+ "pc_id": "S8-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    9
+   ],
+   "reason": "움직임 즉시 위치를 단말에 먼저 기록하고 도난 판정과 알림은 긴 확인 뒤에 하면 초기 행적과 오판 억제가 시점으로 나뉜다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    19
+   ],
+   "reason": "주인 전화가 곁에 있는 이동에는 긴 확인을, 주인이 없는 이동에는 짧은 확인을 적용한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5
+   ],
+   "reason": "여러 단서(잠금 상태, 주인 근접, 지속 이동)를 결합하면 각 확인은 짧아도 전체 판정은 신중해진다."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unique_id": "S4-U1",
+ "generalized_function": "부품 특성에 따라 여러 고정 기술을 선택적으로 조합하여 최적 고정",
+ "cases": [
+  {
+   "leading_area": "항공우주 부품 조립",
+   "title": "부품 형상 분석 기반 고정 기술 선택적 조합(Hybrid Clamping)",
+   "transferred_feature": "부품의 기하학적 특성을 자동 분석하여 최적 고정 기술 조합 선택",
+   "adaptation_note": "돌출부·오목부·경사면별로 기계적 고정 + 상변화식/자기/접착 기술 중 최적 조합 선택, 범용 고정구에 모듈식 추가 기술 부착",
+   "source": ""
+  },
+  {
+   "leading_area": "산업 로봇/유연 조립",
+   "title": "다중 기술 모듈식 고정 시스템(Modular Multi-Technology Clamping)",
+   "transferred_feature": "기계, 자기, 점탄성 쿠션, 접착 등 다양한 기술을 모듈화하여 부품별로 조합",
+   "adaptation_note": "부품 특성 판정으로 자동 기술 조합 선택, 범용 고정구에 선택적 기술 모듈 부착, 기술 교체 시간 단축(5-10분)",
+   "source": ""
+  }
+ ],
+ "goal_change": "고정 기술 선택 자동화로 부품별 설정 시간 20-30% 개선, 정밀도 ±0.1mm → ±0.075mm 향상",
+ "obstacle": "부품 형상별 최적 기술 조합 알고리즘 개발 및 신뢰도 90% 이상 검증"
+}

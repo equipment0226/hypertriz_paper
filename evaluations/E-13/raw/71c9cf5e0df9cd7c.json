@@ -1,0 +1,240 @@
+{
+ "doi": "10.1038/nmat956",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:54:57Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1038/nmat956",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.nature.com/articles/nmat956"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-07-06T19:09:39Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20250410130919994"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-04-10T13:28:54Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1038",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-12-02T10:00:55Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:54:58Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       11
+      ]
+     ],
+     "date-time": "2025-04-11T04:12:04Z",
+     "timestamp": 1744344724948,
+     "version": "3.40.4"
+    },
+    "reference-count": 0,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "8",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2003,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2003-08-01T00:00:00Z",
+       "timestamp": 1059696000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2003,
+         8,
+         1
+        ]
+       ],
+       "date-time": "2003-08-01T00:00:00Z",
+       "timestamp": 1059696000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nature Mater"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2003,
+       8,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1038/nmat956",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2003,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2003-08-01T10:11:54Z",
+     "timestamp": 1059732714000
+    },
+    "page": "560-560",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Software galore and high-resolution diffraction"
+    ],
+    "prefix": "10.1038",
+    "volume": "2",
+    "member": "297",
+    "container-title": [
+     "Nature Materials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/nmat956.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/nmat956",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/nmat956.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       10
+      ]
+     ],
+     "date-time": "2025-04-10T13:28:54Z",
+     "timestamp": 1744291734000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/nmat956"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2003,
+       8,
+       1
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "8",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        8,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "BFnmat956"
+    ],
+    "URL": "https://doi.org/10.1038/nmat956",
+    "relation": {},
+    "ISSN": [
+     "1476-1122",
+     "1476-4660"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "1476-1122"
+     },
+     {
+      "type": "electronic",
+      "value": "1476-4660"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       8,
+       1
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

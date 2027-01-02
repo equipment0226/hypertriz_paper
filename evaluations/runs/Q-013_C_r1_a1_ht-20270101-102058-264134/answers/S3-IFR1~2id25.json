@@ -1,0 +1,141 @@
+{
+ "scope_id": "S3-IFR1",
+ "components": [
+  {
+   "name": "GPS 수신기 모듈",
+   "type": "TOOL",
+   "role": "저가 칩셋(RM15-25)의 기본 정확도 15-20m을 소프트웨어 알고리즘으로 10m 목표에 근접하게 보정하며, 부품 비용 제약 내에서 성능을 달성해야 함",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "[ENV-S1-R10][추론] GPS 수신기 모듈; 조건: GPS 정확도 10m 목표 달성 필수",
+    "[ENV-S1-R10][통신][추론] 저가 GPS 칩셋 선택과 10m 정확도 달성의 소프트웨어 보정 방법"
+   ]
+  },
+  {
+   "name": "탐퍼 센서",
+   "type": "TOOL",
+   "role": "침입·절단 감지를 저가 MCU의 인터럽트 레이턴시로 2초 응답 목표 달성",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][추론] 탐퍼 센서; 조건: 침입/절단 감지, 2초 응답 목표",
+    "[ENV-S1-R14][센서][필연] 탐퍼 센서 민감도와 저가 MCU의 인터럽트 레이턴시 조합으로 2초 응답 달성"
+   ]
+  },
+  {
+   "name": "전력 관리 회로",
+   "type": "TOOL",
+   "role": "저가 부품의 편차(품질 산포)로 인한 배터리 수명·응답 속도 산포를 보정하고 복잡도 증가를 최소화",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "[ENV-S1-R18][추론] 전력 관리 회로; 조건: 배터리 수명 연장 필수",
+    "[ENV-S1-R18][에너지][필연] 저가 구성요소의 비용 선택이 전력 관리 회로의 복잡도와 신뢰성에 미치는 영향"
+   ]
+  },
+  {
+   "name": "저전력 통신 프로토콜",
+   "type": "TOOL",
+   "role": "GPS 칩셋과 MCU의 소프트웨어 알고리즘 복잡도를 제어하여, 저가 MCU 메모리(32-64 KB) 제약 내에서 칼만 필터·AGPS·신호 평균화 구현",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][추론] 저전력 통신 프로토콜; 조건: 배터리 수명 30일 목표에 기여"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "GPS 수신기 모듈",
+   "object": "저전력 통신 프로토콜",
+   "effect": "MIXED",
+   "note": "저가 GPS 칩셋의 정확도 보정(칼만 필터 등 알고리즘)으로 펌웨어 용량 증가 → 저가 MCU 메모리 부족 → 프로토콜 복잡도 증가 필요 또는 기능 포기의 딜레마"
+  },
+  {
+   "subject": "탐퍼 센서",
+   "object": "전력 관리 회로",
+   "effect": "MIXED",
+   "note": "저가 부품 조합의 신뢰성 편차로 인한 탐퍼 응답 속도 불균일을 보정하기 위해 회로 복잡도 증가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-IFR1-F1",
+   "subject": "GPS 수신기 모듈",
+   "object": "저전력 통신 프로토콜",
+   "action": "알고리즘 복잡도 증가 강제",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "펌웨어 용량 및 MCU 메모리",
+   "problem_link": "저가 GPS 칩셋의 정확도 보정 알고리즘이 저가 MCU 메모리 부족을 초래",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[비용][필연] ENV-S1-R10/ENV-S1-R14/ENV-S1-R18: 저가 GPS 칩셋(RM15-25)은 정확도 15-20m이 기본이고 10m 달성을 위해 칼만 필터, AGPS, 신호 평균화 등 알고리즘 필요 → 저가 MCU 메모리(32-64 KB) 부족 → 고급 MCU 필요 → 비용 증가 또는 기능 포기"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F2",
+   "subject": "저전력 통신 프로토콜",
+   "object": "GPS 수신기 모듈",
+   "action": "알고리즘 복잡도 최적화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "펌웨어 용량 및 MCU 메모리 사용률",
+   "problem_link": "저가 MCU 메모리 부족으로 인한 알고리즘 기능 제약 완화",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S3-IFR1-F3",
+   "subject": "탐퍼 센서",
+   "object": "전력 관리 회로",
+   "action": "응답 속도 편차 요구",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "감지 응답 시간 안정성",
+   "problem_link": "저가 부품의 신뢰성 편차로 인한 응답 속도 산포",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R18"
+   ],
+   "physics_basis": [
+    "[신뢰성][조건부] ENV-S1-R18: 부품 구성 선택에서 비용 우선 최적화는 에러 수정, 테스트, 검증 비용 증가 유도; 저가 부품의 편차(품질 산포)는 배터리 수명, 응답 속도의 산포 증가 → 신뢰성 저하"
+   ]
+  },
+  {
+   "function_id": "S3-IFR1-F4",
+   "subject": "전력 관리 회로",
+   "object": "GPS 수신기 모듈",
+   "action": "저가 부품의 신뢰성 편차 보정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "GPS 정확도 산포 및 신뢰성",
+   "problem_link": "저가 부품 비용 우선 선택으로 인한 품질 산포",
+   "resource_basis": [
+    "ENV-S1-R18",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S3-IFR1-TR1",
+   "target_component": "전력 관리 회로",
+   "function_id": "S3-IFR1-F4",
+   "rule": "C",
+   "reason": "저전력 통신 프로토콜과 MCU의 소프트웨어 제어로 저가 부품의 신뢰성 편차를 주로 보정할 수 있다면, 별도 전력 관리 회로의 복잡도 감소로 비용 절감 가능.",
+   "replacement_component": "저전력 통신 프로토콜",
+   "uses_resources": [
+    "ENV-S1-R28"
+   ]
+  }
+ ]
+}

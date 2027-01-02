@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-029", "verdicts": [
+  {"key": "kcc9776", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "구연산의 금속 착화가 같고 세탁수에도 성립"},
+  {"key": "kd124e3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정전 여과의 저압손 원리를 그대로 활용"},
+  {"key": "kb29796", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "PSM 대기 원리 동일, 같은 IoT 통신 분야"},
+  {"key": "kc64973", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "열처리 선택지와 작용 동일, 건축 목재 분야"},
+  {"key": "k24ac1d", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "층별 다짐은 같으나 파동 반사 전제가 어긋남"},
+  {"key": "kdae5bf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "좌표 사전 저장·호출이 같고 정위 시 성립"},
+  {"key": "kd1a256", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "단계 분급은 같으나 기류 속 고정망은 막힘"},
+  {"key": "k85e60d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "동시 견적·비교 작용이 같고 조달에 성립"},
+  {"key": "k2d2292", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "과도 반경은 같으나 소형 분리 벨트엔 부적합"},
+  {"key": "k833c13", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "동선 열지도 겹침 분석 동일, 유산 분야"},
+  {"key": "k68bb91", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "절삭면을 주기적으로 복원하는 작용 동일"},
+  {"key": "k718b1e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 반경 압박 고정이 동일하게 쓰임"},
+  {"key": "kcc8f03", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "오염 측정 후 연마 조건을 정하는 작용 동일"},
+  {"key": "k95d0ed", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "혼잡 센싱·표시로 분산하는 작용 동일"},
+  {"key": "k46b704", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "흡습제 투입 작용은 해법에 쓰이지 않음"},
+  {"key": "k259c33", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "짧은 라벨과 사진 병용 동일, 전시 분야"},
+  {"key": "k4a7f57", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슬롯·조정나사로 공차 흡수하는 작용 동일"},
+  {"key": "kddc093", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "대입열은 냉각이 이미 느려 전제가 어긋남"},
+  {"key": "k1c4270", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "외부 압박은 같으나 열수축 원리는 안 씀"},
+  {"key": "k3949d3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "힘 피드백 압력제어 활용, 같은 연삭 공정"},
+  {"key": "k9087d8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "규산염 침투 작용 동일, 목재 보존 분야"}
+]}

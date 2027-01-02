@@ -1,0 +1,49 @@
+{
+ "questions": {
+  "Q-004": {
+   "work": "work/Q-004/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "A_r2",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-001": {
+   "work": "work/Q-001/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "A_r2",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-003": {
+   "work": "work/Q-003/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  }
+ },
+ "held": {
+  "Q-007": "D: raw ideas not traced to solutions, see coverage.csv",
+  "Q-006": "D: completion (1 orders not settled)",
+  "Q-013": "A: raw ideas not traced to solutions, see coverage.csv; C: raw ideas not traced to solutions, see coverage.csv; D: raw ideas not traced to solutions, see coverage.csv"
+ },
+ "notes": {
+  "Q-004": "",
+  "Q-001": "",
+  "Q-003": ""
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "신호 필터링 알고리즘",
+   "type": "TOOL",
+   "role": "센서 신호의 노이즈를 제거하고 필터 차수와 차단 주파수를 동적 조절",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][신호처리][추론] 변속 제어 시스템의 신호 필터링 알고리즘: 필터 차수, 차단 주파수(cut-off frequency) 등의 파라미터를 동적으로 조절 가능"
+   ]
+  },
+  {
+   "name": "센서 신호",
+   "type": "SUPERSYSTEM",
+   "role": "로터리 부하 변동 신호를 변속 제어 시스템에 입력",
+   "resource_basis": []
+  },
+  {
+   "name": "부하 변동 검출 알고리즘",
+   "type": "TOOL",
+   "role": "필터링된 신호의 1차 미분으로 변화율을 계산하고 임계값과 비교하여 부하 변동 감지",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][알고리즘][추론] 부하 변동 검출 알고리즘: 토크 신호의 1차 미분(dT/dt) 계산으로 변화율 기준 설정, 임계값 초과 시 부하 변동 검출"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "신호 필터링 알고리즘",
+   "object": "센서 신호",
+   "effect": "MIXED",
+   "note": "필터링으로 노이즈는 제거(유용)하지만 필터 차수 증가에 따른 군 지연으로 신호 처리 지연 발생(유해)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "신호 필터링 알고리즘",
+   "object": "센서 신호",
+   "action": "센서 신호의 노이즈 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "노이즈 억제율",
+   "problem_link": "거짓 신호 및 부하 변동 감지 신뢰성",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][신호처리][추론] 변속 제어 시스템의 신호 필터링 알고리즘: 필터 차수, 차단 주파수(cut-off frequency) 등의 파라미터를 동적으로 조절 가능"
+   ],
+   "physics_basis": [
+    "[필터링][필연] ENV-S1-R8: 필터 차수 n ↑ → 차단 특성 향상, 노이즈 억제율(attenuation) ↑ → 거짓 신호 확률↓"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F2",
+   "subject": "신호 필터링 알고리즘",
+   "object": "센서 신호",
+   "action": "필터 차수 동적 조절로 거짓 신호 확률 감소",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "거짓 신호 확률",
+   "problem_link": "필터 강화-속도 트레이드오프 완화",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][신호처리][추론] 변속 제어 시스템의 신호 필터링 알고리즘: 필터 차수, 차단 주파수(cut-off frequency) 등의 파라미터를 동적으로 조절 가능"
+   ],
+   "physics_basis": [
+    "[필터링][필연] ENV-S1-R8: 필터 차수 n ↑ → 차단 특성 향상, 노이즈 억제율(attenuation) ↑ → 거짓 신호 확률↓"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F3",
+   "subject": "부하 변동 검출 알고리즘",
+   "object": "센서 신호",
+   "action": "검출 임계값 동적 조절로 부하 변동 감지 지연 최소화",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부하 변동 감지 지연",
+   "problem_link": "필터링의 강화-속도 트레이드오프 완화",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][알고리즘][추론] 부하 변동 검출 알고리즘: 토크 신호의 1차 미분(dT/dt) 계산으로 변화율 기준 설정, 임계값 초과 시 부하 변동 검출"
+   ],
+   "physics_basis": [
+    "[신호검출][필연] ENV-S1-R8: 부하 변동 검출 기준 설정(신호 변화율 임계값) ↑ → 거짓 신호 거르기 강화 → 필터 약화 가능; 동시에 임계값↑ → 실제 소량 변동 감지 불가 → 감지 정확도↓"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F4",
+   "subject": "신호 필터링 알고리즘",
+   "object": "센서 신호",
+   "action": "필터 차수 증가로 인한 신호 처리 지연",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "군 지연 및 신호 처리 지연",
+   "problem_link": "필터 차수-지연 트레이드오프로 인한 부하 변동 감지 지연",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][신호처리][추론] 변속 제어 시스템의 신호 필터링 알고리즘: 필터 차수, 차단 주파수(cut-off frequency) 등의 파라미터를 동적으로 조절 가능"
+   ],
+   "physics_basis": [
+    "[필터링][필연] ENV-S1-R8: 필터 차수 n ↑ → 군 지연(group delay) ∝ n ↑ → 신호 처리 지연↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

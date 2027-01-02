@@ -1,0 +1,28 @@
+{
+ "pc_id": "S9-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    32,
+    31
+   ],
+   "reason": "열쇠를 가진 주인에게는 식별되고 중계자와 제3자에게는 의미 없는 회전 식별자로 보이게 하면 대상별로 상태가 나뉜다."
+  },
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "식별자를 시간마다 바꾸고 버리면 긴 시간에 걸친 추적은 못 하고 주인은 순서를 따라 이어 본다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    24
+   ],
+   "reason": "신뢰할 수 있는 매개 서버가 암호화된 보고를 주인에게만 풀어 주면 신호 자체가 신원을 드러낼 필요가 없다."
+  }
+ ]
+}

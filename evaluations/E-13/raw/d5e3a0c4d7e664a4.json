@@ -1,0 +1,334 @@
+{
+ "doi": "10.1115/1.4051234",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:56Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1115/1.4051234",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://asme.onlinelibrary.wiley.com/doi/10.1115/1.4051234"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-20T06:57:09Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2026121922564000420"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-12-20T06:57:09Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1002",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2026-10-28T09:56:23Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:56Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       20
+      ]
+     ],
+     "date-time": "2026-12-20T07:01:59Z",
+     "timestamp": 1797750119549,
+     "version": "4.11.3"
+    },
+    "reference-count": 48,
+    "publisher": "Wiley",
+    "issue": "8",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         6,
+         28
+        ]
+       ],
+       "date-time": "2021-06-28T00:00:00Z",
+       "timestamp": 1624838400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         6,
+         28
+        ]
+       ],
+       "date-time": "2021-06-28T00:00:00Z",
+       "timestamp": 1624838400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2021,
+         6,
+         28
+        ]
+       ],
+       "date-time": "2021-06-28T00:00:00Z",
+       "timestamp": 1624838400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.asme.org/publications-submissions/publishing-information/legal-policies"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "asmedigitalcollection.asme.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "ASME J. Heat Mass Transf."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2021,
+       8,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1115/1.4051234",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       19
+      ]
+     ],
+     "date-time": "2021-05-19T08:13:57Z",
+     "timestamp": 1621412037000
+    },
+    "update-policy": "https://doi.org/10.1115/crossmarkpolicy-asme",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "title": [
+     "The Role of Secondary Flows and Separation in Convective Heat Transfer in a Rotating Radial Vane Brake Disk"
+    ],
+    "prefix": "10.1002",
+    "volume": "143",
+    "author": [
+     {
+      "given": "Michael D.",
+      "family": "Atkins",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Frank W.",
+      "family": "Kienhöfer",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tian Jian",
+      "family": "Lu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Se‐Myong",
+      "family": "Chang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tongbeum",
+      "family": "Kim",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       28
+      ]
+     ]
+    },
+    "container-title": [
+     "ASME Journal of Heat and Mass Transfer"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/pdf/10.1115/1.4051234",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/full-xml/10.1115/1.4051234",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "http://asmedigitalcollection.asme.org/heattransfer/article-pdf/143/8/081801/6724691/ht_143_08_081801.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+     },
+     {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/pdf/10.1115/1.4051234",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       20
+      ]
+     ],
+     "date-time": "2026-12-20T06:57:16Z",
+     "timestamp": 1797749836000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://asme.onlinelibrary.wiley.com/doi/10.1115/1.4051234"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       28
+      ]
+     ]
+    },
+    "references-count": 48,
+    "journal-issue": {
+     "issue": "8",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        8,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1115/1.4051234"
+    ],
+    "URL": "https://doi.org/10.1115/1.4051234",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+     "2832-8450",
+     "2832-8469"
+    ],
+    "issn-type": [
+     {
+      "value": "2832-8450",
+      "type": "print"
+     },
+     {
+      "value": "2832-8469",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       28
+      ]
+     ]
+    },
+    "article-number": "081801"
+   }
+  }
+ }
+}

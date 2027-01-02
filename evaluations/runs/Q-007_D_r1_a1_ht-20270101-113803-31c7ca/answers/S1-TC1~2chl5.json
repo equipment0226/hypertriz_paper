@@ -1,0 +1,11 @@
+{
+ "tc_id": "S1-TC1",
+ "improve_parameter": {
+  "parameter_number": "12",
+  "parameter_name": "Shape"
+ },
+ "worsen_parameter": {
+  "parameter_number": "11",
+  "parameter_name": "Stress or pressure"
+ }
+}

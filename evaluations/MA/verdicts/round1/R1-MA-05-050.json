@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-050", "verdicts": [
+  {"key": "k1b1cca", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "접촉 패드 압박이며 비접촉 유체막은 없음"},
+  {"key": "kccf698", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가중평균 PID일 뿐 비선형 상쇄는 없음"},
+  {"key": "k1e4667", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "텐션·위상 폐루프 피드백이 작동의 핵심"},
+  {"key": "k016a08", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "벨트 속도 동기화이지 제어기 상태 정합 아님"},
+  {"key": "k037e5c", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "임시 보행로 운영 계획에 이름 붙인 것"},
+  {"key": "k194466", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "사일로 설계 서술, 고습이 곰팡이 방지라 틀림"},
+  {"key": "k7bc2ea", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "산학협력 분석틀로 주민 지도 체계와 무관"},
+  {"key": "k0515b4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "접착 계면의 열사이클 박리 위험과 맞닿음"},
+  {"key": "kaa7d67", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "결정립 미세화의 이점을 설명하는 원리"},
+  {"key": "k88c513", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "절연 에폭시와 거리 분리뿐, 차폐 작용 없음"},
+  {"key": "k69ad8b", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 경계 차폐층 설계를 이름 붙인 것"},
+  {"key": "k95f163", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "정지마찰은 미끄럼을 막는데 흘러내림 기대"},
+  {"key": "kdeb0b3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "실명 인증·평판 기반 신뢰가 직거래의 핵심"},
+  {"key": "k68df54", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "이온 중화로 정전 부착을 줄이는 작동 핵심"},
+  {"key": "k85bab1", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "센서·피드백 없는 기계식 토크 클러치임"},
+  {"key": "k0361f5", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "협의 위원회에는 변경속도 불일치 탐지 없음"},
+  {"key": "k2ccc8c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "비틀림으로 받음각을 바꿔 다운포스 조절"},
+  {"key": "k0b8b59", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "UT·현미경·SEM만 쓰고 회절 분석은 없음"},
+  {"key": "k297ee3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거리차로 도착 위상을 맞추는 방식과 일치"},
+  {"key": "k9852bb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전 전류 관리에 탄성파 감지는 쓰이지 않음"},
+  {"key": "k2386a4", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 단계별 인력 계획에 이름 붙인 것"}
+]}

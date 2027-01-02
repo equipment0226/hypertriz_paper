@@ -1,0 +1,280 @@
+{
+ "doi": "10.1016/j.wasman.2013.10.002",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:37Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.wasman.2013.10.002",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0956053X1300487X"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-08T22:50:38Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20150322155810000"
+     },
+     "ttl": 86400,
+     "timestamp": "2015-04-24T05:33:37Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2014-10-05T00:22:42Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:38Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       12
+      ]
+     ],
+     "date-time": "2026-09-12T07:22:54Z",
+     "timestamp": 1789197774145,
+     "version": "build-2803163510"
+    },
+    "reference-count": 19,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2014,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2014-02-01T00:00:00Z",
+       "timestamp": 1391212800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Waste Management"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2014,
+       2
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.wasman.2013.10.002",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       11,
+       21
+      ]
+     ],
+     "date-time": "2013-11-21T04:45:15Z",
+     "timestamp": 1385009115000
+    },
+    "page": "553-561",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 49,
+    "title": [
+     "A multi-echelon supply chain model for municipal solid waste management system"
+    ],
+    "prefix": "10.1016",
+    "volume": "34",
+    "author": [
+     {
+      "given": "Yimei",
+      "family": "Zhang",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Guo He",
+      "family": "Huang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Li",
+      "family": "He",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Waste Management"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0956053X1300487X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0956053X1300487X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2018-10-08T18:50:38Z",
+     "timestamp": 1539024638000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0956053X1300487X"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2014,
+       2
+      ]
+     ]
+    },
+    "references-count": 19,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        2
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0956053X1300487X"
+    ],
+    "URL": "https://doi.org/10.1016/j.wasman.2013.10.002",
+    "relation": {},
+    "ISSN": [
+     "0956-053X"
+    ],
+    "issn-type": [
+     {
+      "value": "0956-053X",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2014,
+       2
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "A multi-echelon supply chain model for municipal solid waste management system",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Waste Management",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.wasman.2013.10.002",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2013 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

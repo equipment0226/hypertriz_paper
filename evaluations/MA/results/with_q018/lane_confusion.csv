@@ -1,0 +1,6 @@
+﻿group,system_lane,judge_lane,n,low_agreement
+exception,biz,biz,5,
+exception,eng,eng,7,
+regular,biz,biz,1,
+regular,biz,eng,9,
+regular,eng,eng,53,

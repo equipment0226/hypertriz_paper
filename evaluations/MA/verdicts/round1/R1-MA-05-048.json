@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-048", "verdicts": [
+{"key": "k8fbc0f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "세정력 과다설계 여유가 완충 설계와 같음"},
+{"key": "ke3280d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표면 측정 기울기 문턱으로 종료 판정 동일"},
+{"key": "kb900bf", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "습도별 조건표로 열조건을 고르는 작용 동일"},
+{"key": "ke96814", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "진동 기준선 학습 후 임계값 설정이 동일"},
+{"key": "k9ee937", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "상방 분사로는 블록형 양초를 띄울 수 없음"},
+{"key": "k3b2ff1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "고무 완충 라이닝 동일, 벌크 이송 이웃 분야"},
+{"key": "ka13bb0", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "응고 순서와 절삭 순서는 목적만 비슷함"},
+{"key": "kdcb9c3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "침강·여과 다단 처리는 소규모 집수에도 성립"},
+{"key": "k432c8e", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "긴 모멘트암 균형추 동일, 같은 항공 분야"},
+{"key": "kb623fc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "한 동작으로 여러 조인트 동시 고정이 같음"},
+{"key": "kce238d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간대별 순차 배분으로 관로 공유가 동일"},
+{"key": "k66fee8", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "2단 필터 동일, 공기청정 가전은 이웃 제품군"},
+{"key": "k77fe0a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "조건 반응 붕괴만 같고 고농도 세제선 불성립"},
+{"key": "k1a1e17", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "동선 열지도 겹침 분석 동일, 유산 관리 분야"},
+{"key": "k7a9b1b", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "오염은 접촉 부착이라 먼지 차단과 안 이어짐"},
+{"key": "kb2e668", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "교정 후 저장 임계값 판정이 그대로 성립"},
+{"key": "kf70e16", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "전용 연속 라인이라 기판별 감속이 성립 안 됨"},
+{"key": "kcb6bf4", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡률반경 확대로 와류·침식 완화 동일"},
+{"key": "kde4524", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공 울타리 감풍은 건조 풍식지에도 성립"},
+{"key": "k290fba", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "동선형 상점 집중 동일, 같은 고촌 관광 분야"},
+{"key": "kf5802a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "겔·폼 층의 압력 분산이 띠 패드에도 성립"}
+]}

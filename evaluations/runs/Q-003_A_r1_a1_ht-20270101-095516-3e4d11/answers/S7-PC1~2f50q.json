@@ -1,0 +1,22 @@
+{
+ "pc_id": "S7-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    10,
+    11
+   ],
+   "reason": "연마 초기 노이즈가 많은 구간에서는 민감도를 낮추어 필터링하고, 거칠기가 목표에 가까워지는 후기에는 민감도를 높여 미세한 변화를 감지한다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    23,
+    28
+   ],
+   "reason": "신호 처리 알고리즘으로 노이즈 특성과 유효 신호를 구분하여, 동일 민감도 설정에서도 선택적 필터링으로 두 요구를 양립한다."
+  }
+ ]
+}

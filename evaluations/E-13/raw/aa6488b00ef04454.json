@@ -1,0 +1,352 @@
+{
+ "doi": "10.1111/arcm.12577",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:31Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1111/arcm.12577",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://onlinelibrary.wiley.com/doi/10.1111/arcm.12577"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-04T17:31:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023090406452300141"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-09-06T00:11:55Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1111",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-04T17:31:14Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:02:31Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       27
+      ]
+     ],
+     "date-time": "2026-02-27T02:39:55Z",
+     "timestamp": 1772159995098,
+     "version": "3.50.1"
+    },
+    "reference-count": 41,
+    "publisher": "Wiley",
+    "issue": "5",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         6,
+         13
+        ]
+       ],
+       "date-time": "2020-06-13T00:00:00Z",
+       "timestamp": 1592006400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100004569",
+      "name": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100004569",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "onlinelibrary.wiley.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Archaeometry"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1111/arcm.12577",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       5,
+       8
+      ]
+     ],
+     "date-time": "2020-05-08T09:20:10Z",
+     "timestamp": 1588929610000
+    },
+    "page": "1028-1041",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+     "Identifying food provenience using Sr/Ca ratio in human enamel"
+    ],
+    "prefix": "10.1111",
+    "volume": "62",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0002-9040-5022",
+      "authenticated-orcid": false,
+      "given": "Arkadiusz",
+      "family": "Sołtysiak",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2020,
+       6,
+       13
+      ]
+     ]
+    },
+    "container-title": [
+     "Archaeometry"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Farcm.12577",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/arcm.12577",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/arcm.12577",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/arcm.12577",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       5
+      ]
+     ],
+     "date-time": "2023-09-05T20:11:59Z",
+     "timestamp": 1693944719000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1111/arcm.12577"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       6,
+       13
+      ]
+     ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        10
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1111/arcm.12577"
+    ],
+    "URL": "https://doi.org/10.1111/arcm.12577",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {
+     "has-review": [
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v2/decision1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v1/review1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v1/review2",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v2/review1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v2/review2",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v2/response1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v3/decision1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v3/response1",
+       "asserted-by": "object"
+      },
+      {
+       "id-type": "doi",
+       "id": "10.1111/ARCM.12577/v1/decision1",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "ISSN": [
+     "0003-813X",
+     "1475-4754"
+    ],
+    "issn-type": [
+     {
+      "value": "0003-813X",
+      "type": "print"
+     },
+     {
+      "value": "1475-4754",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       6,
+       13
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "2019-09-24",
+      "order": 0,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2020-05-05",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     },
+     {
+      "value": "2020-06-13",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+       "name": "publication_history",
+       "label": "Publication History"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

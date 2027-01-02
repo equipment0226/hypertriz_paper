@@ -1,0 +1,11 @@
+{
+ "tc_id": "S2-IFR1-TC1",
+ "improve_parameter": {
+  "parameter_number": 38,
+  "parameter_name": "Extent of automation"
+ },
+ "worsen_parameter": {
+  "parameter_number": 20,
+  "parameter_name": "Use of energy by stationary object"
+ }
+}

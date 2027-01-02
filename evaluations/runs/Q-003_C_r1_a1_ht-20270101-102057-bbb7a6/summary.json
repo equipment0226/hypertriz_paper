@@ -1,0 +1,302 @@
+{
+ "problems": {
+  "total": 1,
+  "resource_analyses": 3,
+  "by_category": {
+   "eng": 1
+  }
+ },
+ "resources": {
+  "total": 53,
+  "depth_0": 17,
+  "depth_1": 36,
+  "depth_2": 0,
+  "deeper_or_missing_depth": 0
+ },
+ "scopes": {
+  "problem_sets": 11,
+  "total": 19,
+  "in_original_problem_set": 9,
+  "by_level": {
+   "SUPER": 3,
+   "TARGET": 11,
+   "SUB": 5
+  },
+  "citing_depth_2_resource": 0,
+  "resource_references_not_in_catalog": 0,
+  "selected_for_analysis": 6
+ },
+ "expansion": {
+  "scopes_analysed": 9,
+  "local_problems": 12,
+  "local_problems_base": 9,
+  "local_problems_added": 3,
+  "local_problems_per_scope": {
+   "S16": 1,
+   "S13": 2,
+   "S9": 1,
+   "S10": 1,
+   "S19": 1,
+   "S7": 2,
+   "S8": 1,
+   "S12": 1,
+   "S1": 2
+  },
+  "trade_offs": 13,
+  "paradoxes": 13,
+  "trade_offs_in_added_pairs": 2,
+  "paradoxes_in_added_pairs": 2,
+  "resource_mappings": 18,
+  "added_resources": 41
+ },
+ "function_analysis": {
+  "components": 51,
+  "function_edges": 47,
+  "trimming_candidates": 7
+ },
+ "contradiction_classification": {
+  "technical": 13,
+  "physical": 13,
+  "separation_selections": 19
+ },
+ "raw_ideas": {
+  "by_stage": {
+   "모순행렬 발상": 38,
+   "분리원리 발상": 38,
+   "표준해 발상": 43,
+   "진화경향 발상": 28,
+   "트리밍 발상": 6,
+   "알려진 해법 모으기": 46
+  },
+  "total": 199,
+  "elements_without_text": 0,
+  "closing_line": 199
+ },
+ "merging": {
+  "grouping_orders": 2,
+  "groups": 33,
+  "group_variants_entries": 79,
+  "raw_ideas_referenced": 175,
+  "raw_ideas_referenced_twice_or_more": 4,
+  "excluded": 6,
+  "unassigned": 9,
+  "review_orders": 1,
+  "review_levels": 1,
+  "families_per_level": {
+   "1": 38
+  },
+  "families_final_level": 38,
+  "closing_line_unique_solutions": 18,
+  "ids_offered_for_selection": 42,
+  "unique_solutions": 38,
+  "versions": 65,
+  "entries_judged_same": 25,
+  "other_merge_orders": []
+ },
+ "solutions_selected_for_research": 8,
+ "later_stages": {
+  "other_field_orders": 8,
+  "other_field_cases": 39,
+  "other_field_child_orders": 34,
+  "effect_orders": 8,
+  "effects_applied": 19,
+  "research_orders": 7,
+  "researched_versions": 7,
+  "review_orders": 5,
+  "reviewed_versions": 5,
+  "review_status": {
+   "keep": 5
+  },
+  "key_solutions": 3,
+  "high_value_ideas": 4,
+  "patent_directions": 3
+ },
+ "all_stages": {
+  "문제 재정의": {
+   "answers": 1,
+   "list_items": {
+    "problems": 1,
+    "baseline": 9
+   }
+  },
+  "읽는 사람이 찾을 것": {
+   "answers": 1,
+   "list_items": {
+    "people": 9,
+    "needs": 28
+   }
+  },
+  "자원과 범위 분석": {
+   "answers": 3,
+   "list_items": {
+    "resource_catalog": 53,
+    "problem_sets": 11
+   }
+  },
+  "분석할 범위 고르기": {
+   "answers": 1,
+   "list_items": {
+    "selected": 6
+   }
+  },
+  "문제 확장 분석": {
+   "answers": 9,
+   "list_items": {
+    "added_resources": 41,
+    "added_physics": 34,
+    "added_constraints": 30,
+    "resource_mappings": 18,
+    "local_problems": 12
+   }
+  },
+  "알려진 해법 모으기": {
+   "answers": 3,
+   "list_items": {
+    "goal_terms": 12,
+    "kinds": 36,
+    "solutions": 46
+   }
+  },
+  "기능 분석": {
+   "answers": 12,
+   "list_items": {
+    "components": 51,
+    "interaction_cells": 35,
+    "function_edges": 47,
+    "trimming_candidates": 7
+   }
+  },
+  "진화경향 발상": {
+   "answers": 12,
+   "list_items": {
+    "applications": 28
+   }
+  },
+  "기술적 모순 분류": {
+   "answers": 13,
+   "list_items": {}
+  },
+  "모순행렬 발상": {
+   "answers": 13,
+   "list_items": {
+    "ideas": 38
+   }
+  },
+  "물리적 모순 분류": {
+   "answers": 13,
+   "list_items": {
+    "selections": 19
+   }
+  },
+  "분리원리 발상": {
+   "answers": 19,
+   "list_items": {
+    "ideas": 38
+   }
+  },
+  "트리밍 발상": {
+   "answers": 5,
+   "list_items": {
+    "applications": 6
+   }
+  },
+  "표준해 발상": {
+   "answers": 12,
+   "list_items": {
+    "applications": 43
+   }
+  },
+  "같은 해법 묶기": {
+   "answers": 3,
+   "list_items": {
+    "groups": 33,
+    "excluded": 6,
+    "unassigned": 9,
+    "families": 38
+   }
+  },
+  "연구할 해법 고르기": {
+   "answers": 1,
+   "list_items": {
+    "direct": 4,
+    "selected": 8
+   }
+  },
+  "다른 분야 해법 찾기": {
+   "answers": 8,
+   "list_items": {
+    "candidates": 39,
+    "not_used": 26,
+    "child_reviews": 10
+   }
+  },
+  "과학효과 적용": {
+   "answers": 8,
+   "list_items": {
+    "effects": 19,
+    "child_reviews": 10
+   }
+  },
+  "후보의 다른 분야 사례 찾기": {
+   "answers": 34,
+   "list_items": {
+    "cases": 68
+   }
+  },
+  "심층 연구": {
+   "answers": 7,
+   "list_items": {
+    "child_research": 7
+   }
+  },
+  "실행안 검토": {
+   "answers": 5,
+   "list_items": {
+    "child_results": 5
+   }
+  },
+  "예상 질문과 답": {
+   "answers": 4,
+   "list_items": {
+    "people": 13,
+    "answers": 24,
+    "alternatives": 4
+   }
+  },
+  "잘못 쓴 낱말 찾기": {
+   "answers": 6,
+   "list_items": {
+    "fixes": 13
+   }
+  },
+  "남은 중복 찾기": {
+   "answers": 2,
+   "list_items": {
+    "parts": 10,
+    "pairs": 37,
+    "versions": 26
+   }
+  },
+  "특허 방향": {
+   "answers": 1,
+   "list_items": {
+    "patent_opportunities": 3
+   }
+  },
+  "핵심 요약": {
+   "answers": 1,
+   "list_items": {
+    "assumptions": 3,
+    "key_solutions": 3,
+    "high_value_ideas": 4
+   }
+  },
+  "첫 장 검산": {
+   "answers": 1,
+   "list_items": {
+    "sums": 3,
+    "fixes": 1
+   }
+  }
+ }
+}

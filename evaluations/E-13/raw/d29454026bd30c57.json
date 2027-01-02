@@ -1,0 +1,348 @@
+{
+ "doi": "10.1016/j.jcrysgro.2015.07.010",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:24Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jcrysgro.2015.07.010",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0022024815004674"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-20T21:29:16Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20160425094508000"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-04-27T18:03:44Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-07-18T00:44:24Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:25Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2026-05-01T08:36:11Z",
+     "timestamp": 1777624571175,
+     "version": "3.51.4"
+    },
+    "reference-count": 28,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2015-10-01T00:00:00Z",
+       "timestamp": 1443657600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "11174261"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "11174261"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100001809",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100003995",
+      "name": "Natural Science Foundation of Anhui Province",
+      "doi-asserted-by": "crossref",
+      "award": [
+       "1408085me91"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "1408085me91"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100003995",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Crystal Growth"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jcrysgro.2015.07.010",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       7,
+       17
+      ]
+     ],
+     "date-time": "2015-07-17T20:44:21Z",
+     "timestamp": 1437165861000
+    },
+    "page": "36-41",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 15,
+    "special_numbering": "C",
+    "title": [
+     "Preparation of SrCoOx thin films on LaAlO3 substrate and their reversible redox process at moderate temperatures"
+    ],
+    "prefix": "10.1016",
+    "volume": "427",
+    "author": [
+     {
+      "given": "L.",
+      "family": "Hao",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Z.F.",
+      "family": "Zhang",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "X.N.",
+      "family": "Xie",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "H.R.",
+      "family": "Wang",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Q.X.",
+      "family": "Yu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "H.",
+      "family": "Zhu",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Crystal Growth"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0022024815004674?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0022024815004674?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       9,
+       20
+      ]
+     ],
+     "date-time": "2018-09-20T17:29:16Z",
+     "timestamp": 1537464556000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0022024815004674"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "references-count": 28,
+    "alternative-id": [
+     "S0022024815004674"
+    ],
+    "URL": "https://doi.org/10.1016/j.jcrysgro.2015.07.010",
+    "relation": {},
+    "ISSN": [
+     "0022-0248"
+    ],
+    "issn-type": [
+     {
+      "value": "0022-0248",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Preparation of SrCoOx thin films on LaAlO3 substrate and their reversible redox process at moderate temperatures",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Crystal Growth",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jcrysgro.2015.07.010",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

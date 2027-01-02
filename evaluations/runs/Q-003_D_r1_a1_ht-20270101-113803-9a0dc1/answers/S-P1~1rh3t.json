@@ -1,0 +1,313 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "알루미늄 스트립 생산 라인의 교정 롤 연마 공정",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "알루미늄 스트립 생산 라인",
+   "resource_type": "상위시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "교정 롤(100Cr6 강, 직경 40–80 mm, 길이 2500–4000 mm, 무게 25–157 kg)",
+   "resource_type": "금속부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "휴대용 앵글 그라인더(100메시 휠)",
+   "resource_type": "공구",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "작업자",
+   "resource_type": "인력",
+   "basis": "explicit",
+   "condition": "5년 이상 경력"
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "롤 표면",
+   "resource_type": "구성요소",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "달라붙은 금속 입자와 미세 부스러기",
+   "resource_type": "오염물",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "100메시 연마 휠",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "모터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "전원 공급부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "작업자의 경험과 숙련도",
+   "resource_type": "능력",
+   "basis": "explicit",
+   "condition": "5년 이상 경력"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "육안 검사 판단",
+   "resource_type": "인지능력",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "작업 공간",
+   "resource_type": "환경",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "냉각/윤활 유체",
+   "resource_type": "매체",
+   "basis": "conditional",
+   "condition": "필요 시 공급 가능"
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "롤 리프팅/로딩 설비",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "롤 회전 설비",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "교정 롤",
+   "key_problem": "수작업 연마로 인한 오염물 제거 불완전, 표면 거칠기 불만족(Ra 0.73–1.23 μm > 기준 0.6 μm), 처리 시간 초과(롤당 120분)",
+   "ifr": "달라붙은 금속 입자와 미세 부스러기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중 롤이 회전하는 동안 롤의 물리적 강도를 유지하면서 롤 표면에서 스스로 완전히 제거된다. 그때 롤 표면은 Ra ≤ 0.6 μm 기준을 만족하고 길이 방향과 롤 간 편차가 최소화되며 작업 시간은 120분 이내로 단축된다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "알루미늄 스트립 생산 라인과 교정 롤",
+     "key_problem": "생산 라인에서 스트립과의 접촉으로 인한 오염물 재부착 가능성",
+     "ifr": "알루미늄 스트립 생산 라인이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 스트립이 롤을 지나가는 동안 스트립의 품질을 유지하면서 롤이 오염물로 인한 스트립 흠집이 생기는 것을 스스로 방지한다. 그때 롤 표면은 깨끗하게 유지되고 스트립은 손상 없이 통과한다",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R6",
+      "R7",
+      "R16"
+     ],
+     "operative_zone": "스트립과 롤이 접촉하는 영역",
+     "operative_time": {
+      "before": "롤 연마 완료 후 생산 재개 전",
+      "during": "스트립이 롤 위를 지나가는 동안",
+      "after": "스트립 통과 후 롤 재검사 시"
+     },
+     "co_workers": [
+      "금속 스트립 표면 처리 전문가",
+      "연속 생산 공정 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "교정 롤과 연마 휠의 접촉",
+     "key_problem": "수작업으로 인한 오염물 제거 불완전과 표면 거칠기 편차",
+     "ifr": "연마 휠이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 롤이 회전하는 동안 롤의 구조적 일체성을 유지하면서 오염물이 롤 표면에서 스스로 균일하게 제거된다. 그때 제거된 표면은 Ra ≤ 0.6 μm 거칠기를 만족하고 롤 길이 전체와 롤 간에 편차가 최소화된다",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+     ],
+     "operative_zone": "연마 휠과 롤 표면이 접촉하는 영역",
+     "operative_time": {
+      "before": "연마 작업 시작 전 롤 설치 및 휠 준비",
+      "during": "연마 휠이 롤과 접촉하는 동안",
+      "after": "연마 종료 후 표면 검사 단계"
+     },
+     "co_workers": [
+      "금속 표면 연마 공정 엔지니어",
+      "미소 거칠기 측정 및 제어 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "작업자의 판단과 연마 종료 시점",
+     "key_problem": "육안 검사 기준의 주관성으로 인한 표면 거칠기 편차와 처리 시간 불균일",
+     "ifr": "작업자의 판단이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중 작업자의 안전과 휴식을 보장하면서 롤 표면이 객관적 기준에 부합되는 상태를 스스로 나타낸다. 그때 연마 종료 시점은 명확하게 인식되고 표면 거칠기는 기준을 만족한다",
+     "resource_ids": [
+      "R5",
+      "R11",
+      "R12",
+      "R6"
+     ],
+     "operative_zone": "작업자의 검사 영역과 롤 표면",
+     "operative_time": {
+      "before": "연마 작업 시작 전 기준값 설정",
+      "during": "연마 진행 중 주기적 검사",
+      "after": "연마 종료 판단 및 최종 검증"
+     },
+     "co_workers": [
+      "인간공학 및 작업 안정성 전문가",
+      "표면 검사 자동화 기술 개발자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "연마 휠과 롤 표면의 접촉 경계",
+   "key_problem": "오염물의 물리적 제거 메커니즘 불완전",
+   "ifr": "연마 휠이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 롤이 회전하는 동안 롤의 모양을 유지하면서 오염물이 연마 휠의 접촉면에서 스스로 박리된다. 그때 오염물은 휠에 부착되거나 비산되며 롤은 깨끗한 표면을 노출한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "연마 휠과 롤 표면의 접촉 경계",
+     "key_problem": "오염물이 롤 표면에 단단히 부착되어 물리적 제거 저항",
+     "ifr": "연마 휠이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 롤이 회전하는 동안 롤의 모양을 보존하면서 달라붙은 금속 입자와 미세 부스러기가 휠의 연마립과의 상호작용으로 스스로 떨어진다. 그때 오염물은 휠에 제거되고 롤 표면은 노출된다",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R6",
+      "R7",
+      "R8"
+     ],
+     "operative_zone": "연마 휠이 롤 표면을 접촉하는 선 또는 면",
+     "operative_time": {
+      "before": "연마 작업 개시 직전",
+      "during": "휠과 롤이 상대운동하는 전체 시간",
+      "after": "연마 종료 후 휠 자동 분리"
+     },
+     "co_workers": [
+      "금속 연마 기술 전문가",
+      "입자 접착 기전 연구자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "제거된 오염물과 연마 휠의 관계",
+     "key_problem": "제거된 입자가 휠에 쌓여 연마 효율 저하 가능성",
+     "ifr": "제거된 금속 입자와 미세 부스러기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중 휠이 회전하는 동안 연마 휠의 거칠기를 유지하면서 입자가 휠에 쌓이는 것을 스스로 방지한다. 그때 연마 휠은 항상 유효한 연마 능력을 유지한다",
+     "resource_ids": [
+      "R7",
+      "R8",
+      "R9"
+     ],
+     "operative_zone": "연마 휠의 표면",
+     "operative_time": {
+      "before": "연마 시작 전 휠 상태 확인",
+      "during": "연마 휠이 회전하는 동안",
+      "after": "연마 완료 후 휠 자동 세정 또는 교체"
+     },
+     "co_workers": [
+      "연마 휠 수명 및 성능 분석가",
+      "입자 운반 물리학 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "작업자의 검사 기준과 연마 종료 판단",
+   "key_problem": "육안 검사의 주관성으로 인한 품질 편차와 처리 시간 불균형",
+   "ifr": "작업자의 검사 판단이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중 작업자의 피로도와 주의력을 유지하면서 롤 표면 상태가 객관적 기준에 맞는지 스스로 명시된다. 그때 연마 종료 시점이 명확하고 표면 거칠기는 기준을 만족한다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "작업자의 판단과 표면 거칠기 기준의 경계",
+     "key_problem": "육안 판단과 실제 거칠기 측정치의 불일치로 인한 재작업 또는 부적합 롤 발생",
+     "ifr": "작업자의 육안 검사 판단이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 연마 작업 중 작업자의 역할을 유지하면서 롤 표면의 거칠기 상태가 기준 내인지 여부를 스스로 명확히 표현한다. 그때 판단 오류가 최소화되고 기준 만족 여부가 확실해진다",
+     "resource_ids": [
+      "R5",
+      "R6",
+      "R11",
+      "R12"
+     ],
+     "operative_zone": "작업자의 관찰 영역과 롤 표면",
+     "operative_time": {
+      "before": "연마 시작 전 기준 값 제시",
+      "during": "연마 진행 중 주기적 또는 연속 검사",
+      "after": "연마 종료 후 최종 검증"
+     },
+     "co_workers": [
+      "표면 계측 및 검사 자동화 엔지니어",
+      "산업용 비파괴 검사 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

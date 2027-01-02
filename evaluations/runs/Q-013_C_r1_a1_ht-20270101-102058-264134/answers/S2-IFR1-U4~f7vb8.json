@@ -1,0 +1,22 @@
+{
+ "unique_id": "S2-IFR1-U4",
+ "generalized_function": "클라우드 서버가 GPS 좌표 기반 이동 거리(>1km) 독립 감지, 앱 비활성 시 SMS/이메일 직접 알림",
+ "cases": [
+  {
+   "leading_area": "자동차 안보",
+   "title": "GM OnStar 또는 LoJack의 도난 자동차 추적 및 원격 제어 시스템",
+   "transferred_feature": "자동차 GPS 신호를 서버에서 실시간 모니터링하고 비정상적 위치 변화(도난 의심) 감지 시 차주에게 직접 SMS/이메일 알림",
+   "adaptation_note": "OnStar/LoJack은 전용 네트워크(LTE, 위성)와 서버 인프라를 갖춘 전문 서비스이고 초고가이지만 원리(서버 기반 GPS 모니터링+다채널 알림)는 스마트락 적용 가능",
+   "source": ""
+  },
+  {
+   "leading_area": "IoT 자산 추적",
+   "title": "Tile 또는 Chipolo의 스마트 추적 태그 + 클라우드 모니터링 시스템",
+   "transferred_feature": "태그의 GPS/Bluetooth 신호를 수신하고 서버에서 위치 변화 감지 → 비정상 이동(도난 의심) 시 사용자 알림 + 커뮤니티 기반 위치 복구",
+   "adaptation_note": "Tile/Chipolo는 저가 서비스(연 RM20-50)로 초기 인프라 구축 비용이 낮지만 스마트락 초기 단계에서 클라우드 서버 구축 비용 및 운영 비용 검토 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "앱 비활성 상황에서도 알림 전달(서버 기반 독립 모니터링으로 기기 연결성에 무관한 감시 확보)",
+ "obstacle": "클라우드 서버 인프라 구축 및 운영 비용(월 RM50-200 추정) + RM215 부품 원가 제약과 수익성 양립 검토 필수"
+}

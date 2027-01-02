@@ -1,0 +1,11 @@
+{
+ "tc_id": "S14-TC1",
+ "improve_parameter": {
+  "parameter_number": 25,
+  "parameter_name": "Loss of time"
+ },
+ "worsen_parameter": {
+  "parameter_number": 23,
+  "parameter_name": "Loss of substance"
+ }
+}

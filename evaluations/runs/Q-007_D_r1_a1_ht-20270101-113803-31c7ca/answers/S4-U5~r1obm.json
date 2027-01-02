@@ -1,0 +1,22 @@
+{
+ "unique_id": "S4-U5",
+ "generalized_function": "동적 쿠션 패드로 불규칙 형상 부품에 균등한 고정 압력 분배",
+ "cases": [
+  {
+   "leading_area": "반도체 웨이퍼 연마 및 청소",
+   "title": "에어 스프링 기반 적응형 웨이퍼 홀더 및 백플레이트 설계",
+   "transferred_feature": "웨이퍼 뒷면에 세라믹 에어 스프링 패드 여러 개 배치하여 비뚤어진 웨이퍼도 균등 압력으로 고정",
+   "adaptation_note": "항공우주 박벽 알루미늄 부품의 경우 에어 응답 시간(< 100ms) 확보 필수. 누설 없는 밀폐 설계",
+   "source": ""
+  },
+  {
+   "leading_area": "정밀 광학 부품 연마",
+   "title": "유압 쿠션 고정 블록 및 탄성 제어(Schunk, Röhm)",
+   "transferred_feature": "부품 뒷면 유압 쿠션으로 동적 접촉 면적 확대하고 국부 응력 분산",
+   "adaptation_note": "유압 누설 방지 및 일정한 응답 시간 유지. 접촉 면 거칠기 관리 필수",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.08mm(동적 패드로 부품 변형 약 20% 감소, 가정)",
+ "obstacle": "에어/유압 시스템 누설 및 응답 속도 불균일"
+}

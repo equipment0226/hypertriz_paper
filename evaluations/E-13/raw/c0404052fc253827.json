@@ -1,0 +1,280 @@
+{
+ "doi": "10.1016/j.jhydrol.2017.03.028",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:38Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jhydrol.2017.03.028",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0022169417301749"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-05T16:00:30Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20180705070716000"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-07-05T16:00:30Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2017-03-16T21:15:24Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:39Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2026-09-22T04:54:26Z",
+     "timestamp": 1790052866135,
+     "version": "4.0.1"
+    },
+    "reference-count": 37,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         5,
+         1
+        ]
+       ],
+       "date-time": "2017-05-01T00:00:00Z",
+       "timestamp": 1493596800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Hydrology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jhydrol.2017.03.028",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2017,
+       3,
+       16
+      ]
+     ],
+     "date-time": "2017-03-16T17:15:23Z",
+     "timestamp": 1489684523000
+    },
+    "page": "508-523",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 27,
+    "special_numbering": "C",
+    "title": [
+     "A new estimation of equivalent matrix block sizes in fractured media with two-phase flow applications in dual porosity models"
+    ],
+    "prefix": "10.1016",
+    "volume": "548",
+    "author": [
+     {
+      "given": "Chahir",
+      "family": "Jerbi",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "André",
+      "family": "Fourno",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Benoit",
+      "family": "Noetinger",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Frederick",
+      "family": "Delay",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Hydrology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0022169417301749?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0022169417301749?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       9,
+       19
+      ]
+     ],
+     "date-time": "2019-09-19T17:14:40Z",
+     "timestamp": 1568913280000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0022169417301749"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "references-count": 37,
+    "alternative-id": [
+     "S0022169417301749"
+    ],
+    "URL": "https://doi.org/10.1016/j.jhydrol.2017.03.028",
+    "relation": {},
+    "ISSN": [
+     "0022-1694"
+    ],
+    "issn-type": [
+     {
+      "value": "0022-1694",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       5
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "A new estimation of equivalent matrix block sizes in fractured media with two-phase flow applications in dual porosity models",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Hydrology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jhydrol.2017.03.028",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2017 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

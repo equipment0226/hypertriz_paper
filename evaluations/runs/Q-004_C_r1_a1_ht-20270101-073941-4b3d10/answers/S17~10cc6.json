@@ -1,0 +1,152 @@
+{
+ "scope_id": "S17",
+ "components": [
+  {
+   "name": "파워시프트 변속기",
+   "type": "TOOL",
+   "role": "엔진 출력을 로터리/쟁기 속도로 변환하고 토크를 조절하며, 변속기 출력 토크의 리플이 로터리 속도 변동의 직접 원인",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "로터리 회전축",
+   "type": "PRODUCT",
+   "role": "변속기 출력을 받아 부하 토크에 저항하며 회전하는 대상으로, 토크 차이(ΔT)에 따라 회전 가속도가 결정됨",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "로터리 부하",
+   "type": "SUPERSYSTEM",
+   "role": "토양 경도·습도 변화로 부하 토크 변동(±20%, 주기 수십 초)을 야기하는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "쟁기 부하",
+   "type": "SUPERSYSTEM",
+   "role": "토양 조건 변화로 부하 토크 변동을 야기하는 환경 요소",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "쟁기 부착점",
+   "type": "TOOL",
+   "role": "쟁기 부하를 수신하고 동력을 쟁기로 전달하는 인터페이스",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "윤활 및 냉각 시스템",
+   "type": "TOOL",
+   "role": "습식 클러치 운영 중 발생 열을 제거하고, 부하 흡수 기구 추가 시 댐핑 열을 제거해야 함",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "파워시프트 변속기",
+   "object": "로터리 회전축",
+   "effect": "USEFUL",
+   "note": "기계적 에너지 전달이 필수 기본 기능이나, 변속기 출력의 토크 리플이 로터리 속도 변동으로 직결됨"
+  },
+  {
+   "subject": "로터리 부하",
+   "object": "로터리 회전축",
+   "effect": "HARMFUL",
+   "note": "부하 토크 변동(±20%)이 출력 토크와 불일치할 때 회전 가속도를 유발하여 속도 변동 발생"
+  },
+  {
+   "subject": "쟁기 부하",
+   "object": "쟁기 부착점",
+   "effect": "HARMFUL",
+   "note": "부하 토크 변동이 쟁기 회전축 속도 변동을 야기함"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S17-F1",
+   "subject": "파워시프트 변속기",
+   "object": "로터리 회전축",
+   "action": "기계적 에너지 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "회전 토크 및 속도",
+   "problem_link": "부하 변동 중 출력 속도 리플이 로터리 속도 변동으로 직결되는 원인",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R28",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[기계][필연] 변속기 출력 토크와 로터리 부하 토크의 차이(ΔT)가 로터리 회전축의 회전 가속도를 결정(J·dω/dt = τ_out - τ_load)"
+   ]
+  },
+  {
+   "function_id": "S17-F2",
+   "subject": "파워시프트 변속기",
+   "object": "로터리 회전축",
+   "action": "출력 토크 리플에 의한 속도 변동 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전 속도 변동",
+   "problem_link": "변속기 출력 토크 리플(부하 변동 주파수와 변속기 출력 주파수의 합성)이 로터리 속도 변동으로 직결",
+   "resource_basis": [
+    "ENV-S1-R2",
+    "ENV-S1-R28",
+    "ENV-S1-R34",
+    "ENV-S1-R35",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[기계][필연] 변속기 출력 토크의 리플은 부하 변동 주파수와 변속기 출력 주파수의 합성으로 결정되며, 출력이 일정하지 않으면 로터리 속도도 일정하지 않음"
+   ]
+  },
+  {
+   "function_id": "S17-F3",
+   "subject": "로터리 부하",
+   "object": "로터리 회전축",
+   "action": "부하 토크 변동으로 인한 회전 가속도 변화",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전 속도",
+   "problem_link": "로터리 부하 변동(±20%, 주기 수십 초)이 출력 토크 변동과 불일치할 때 속도 변동 발생",
+   "resource_basis": [
+    "ENV-S1-R34",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[기계][필연] 출력 토크와 부하 토크의 차이가 회전 가속도 결정, 부하 변동이 즉시 추종되지 못할 때 속도 변동 발생"
+   ]
+  },
+  {
+   "function_id": "S17-F4",
+   "subject": "윤활 및 냉각 시스템",
+   "object": "파워시프트 변속기",
+   "action": "습식 클러치 및 부하 흡수 기구의 열 제거",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "윤활유 온도",
+   "problem_link": "부하 변동 흡수 기구 추가 시 마찰·유압 손실로 발생한 열을 제거해야 부품 수명과 윤활 특성 유지",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ],
+   "physics_basis": [
+    "[열][필연] 부하 변동 흡수 기구에서 발생하는 열 Q = (에너지 손실률) × (동력 전달량) × (시간)이며, 흡수 기구의 댐핑이 강할수록 열 발생량 증가"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

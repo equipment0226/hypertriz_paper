@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-022", "verdicts": [
+  {"key": "ka305d5", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열원 위치로 냉각차 공통, 용접선 국부제어는 불가"},
+  {"key": "k63cafd", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "비활성 계절에 토양개량하는 작용이 같음"},
+  {"key": "k8551f2", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계별 급수 감량과 함수량 판정이 동일"},
+  {"key": "kbdc68d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "규산염 침투 그대로, 가옥 목재에도 성립"},
+  {"key": "k890c23", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "댄서롤러·LVDT 장력제어 동일, 권취에 적용"},
+  {"key": "k6997f9", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "선형화는 같으나 순환 필수 조건과 어긋남"},
+  {"key": "k740dd5", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 고용·분산·관측 동일, 같은 관광 분야"},
+  {"key": "k7c49f7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "오염 측정 후 연마조건 사전 선정이 동일"},
+  {"key": "k5e9043", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "슬립 과부하 보호는 능동 PID 조절과 다름"},
+  {"key": "k3d1109", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "표층 선택 건조가 동일, 생형에도 성립"},
+  {"key": "k14119b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공 탄성체의 압축·복원 작용을 활용"},
+  {"key": "k440190", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "부위별 열차등은 유사, 냉각채널 조건 없음"},
+  {"key": "kcdca87", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "모세관 습윤 유지는 건조 노출벽에서 불성립"},
+  {"key": "k64691e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고습 시 필터 교환 단축, 분사계에 성립"},
+  {"key": "k035743", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초기 집중 보정 후 주기 갱신 구조가 동일"},
+  {"key": "ke64234", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "거리별 단계 안내 동일, 진입로에도 성립"},
+  {"key": "ka5ef7e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고강도재 국소 배치로 경량화하는 점 공통"},
+  {"key": "kaeefbb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "위치별 무게중심 계산 동일, 항공우주 이웃"},
+  {"key": "kf75888", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 완충층으로 하중·변형 흡수가 동일"},
+  {"key": "kb46d0c", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분산 센서 융합이 동일, 강체에도 성립"},
+  {"key": "kc7fbac", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "프레임 내 부품 보관 동일, 같은 침대 제품"}
+]}

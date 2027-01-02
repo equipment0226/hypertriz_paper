@@ -1,0 +1,166 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "밭의 흙",
+   "type": "SUPERSYSTEM",
+   "role": "로터리와 쟁기의 저항 토크 특성(크기, 변동 주기)을 결정",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ]
+  },
+  {
+   "name": "로터리",
+   "type": "TOOL",
+   "role": "흙을 뒤집으며 깊이 설정에 따라 저항 토크를 발생",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "쟁기",
+   "type": "TOOL",
+   "role": "흙을 자르며 깊이 설정에 따라 저항 토크를 발생",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  },
+  {
+   "name": "동력 입력부",
+   "type": "TOOL",
+   "role": "로터리와 쟁기로부터 받은 저항 토크 변동을 흡수·완충하여 동력전달계에 전달",
+   "resource_basis": [
+    "ENV-S1-R9"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "밭의 흙",
+   "object": "로터리",
+   "effect": "HARMFUL",
+   "note": "흙의 함수량, 점착력 변동으로 인한 저항 토크 스파이크(peak load)가 발생하며, 이는 로터리 깊이와 함께 부하 변동의 크기와 주기를 결정한다."
+  },
+  {
+   "subject": "밭의 흙",
+   "object": "쟁기",
+   "effect": "HARMFUL",
+   "note": "흙의 함수량, 점착력 변동으로 인한 저항 토크 스파이크가 발생하며, 이는 쟁기 깊이와 함께 부하 변동의 크기와 주기를 결정한다."
+  },
+  {
+   "subject": "로터리",
+   "object": "동력 입력부",
+   "effect": "MIXED",
+   "note": "필요한 작업 토크 전달(USEFUL) 동시에 흙의 특성 변동으로 인한 급격한 토크 스파이크(HARMFUL)가 함께 전달되어 동력 입력부 용량을 초과할 수 있다."
+  },
+  {
+   "subject": "쟁기",
+   "object": "동력 입력부",
+   "effect": "MIXED",
+   "note": "필요한 작업 토크 전달(USEFUL) 동시에 흙의 특성 변동으로 인한 급격한 토크 스파이크(HARMFUL)가 함께 전달되어 동력 입력부 용량을 초과할 수 있다."
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "로터리",
+   "object": "밭의 흙",
+   "action": "흙을 뒤집으며 경작",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "작업 깊이, 단위 시간당 작업량",
+   "problem_link": "작업 기능을 수행하기 위한 기본 필수 기능",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "쟁기",
+   "object": "밭의 흙",
+   "action": "흙을 자르며 경작",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "작업 깊이, 단위 시간당 작업량",
+   "problem_link": "작업 기능을 수행하기 위한 기본 필수 기능",
+   "resource_basis": [
+    "ENV-S1-R7",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "동력 입력부",
+   "object": "로터리",
+   "action": "저항 토크 변동을 흡수하여 토크 완충",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "동력 입력부 토크 완충 용량",
+   "problem_link": "부하 변동으로 인한 과도한 토크 요구에 대한 완충 부족",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F4",
+   "subject": "동력 입력부",
+   "object": "쟁기",
+   "action": "저항 토크 변동을 흡수하여 토크 완충",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "동력 입력부 토크 완충 용량",
+   "problem_link": "부하 변동으로 인한 과도한 토크 요구에 대한 완충 부족",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R7"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S2-F5",
+   "subject": "밭의 흙",
+   "object": "로터리",
+   "action": "함수량과 점착력 변화에 따른 저항 토크 스파이크 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "로터리 저항 토크의 크기와 변동 주기",
+   "problem_link": "로터리 부하 변동으로 동력전달계에 과도한 토크 요구 발생",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R6"
+   ],
+   "physics_basis": [
+    "ENV-S1-R8/R6/R7: 흙의 점착력-마찰력 모델에서 저항 토크 T_resist = (f + c·A) × r (f: 마찰 저항, c: 점착력, A: 접촉 면적, r: 모멘트 팔)이며, 흙의 함수량 변화 → 점착력 c 변화 → T_resist 스파이크 크기와 주기 변화; 스파이크 크기 변동폭 ΔT는 점착력 변화에 비례"
+   ]
+  },
+  {
+   "function_id": "S2-F6",
+   "subject": "밭의 흙",
+   "object": "쟁기",
+   "action": "함수량과 점착력 변화에 따른 저항 토크 스파이크 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "쟁기 저항 토크의 크기와 변동 주기",
+   "problem_link": "쟁기 부하 변동으로 동력전달계에 과도한 토크 요구 발생",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R7"
+   ],
+   "physics_basis": [
+    "ENV-S1-R8/R6/R7: 흙의 점착력-마찰력 모델에서 저항 토크 T_resist = (f + c·A) × r (f: 마찰 저항, c: 점착력, A: 접촉 면적, r: 모멘트 팔)이며, 흙의 함수량 변화 → 점착력 c 변화 → T_resist 스파이크 크기와 주기 변화; 스파이크 크기 변동폭 ΔT는 점착력 변화에 비례"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

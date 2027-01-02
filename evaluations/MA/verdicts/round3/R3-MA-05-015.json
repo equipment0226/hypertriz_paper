@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-015", "verdicts": [
+{"key": "k0c7970", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "의심 시 임계값 하향·신호 증대 동일, 같은 스마트 잠금 제품군"},
+{"key": "k8c011a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "반복 재가열은 같으나 합금·입열·패스 조건 어긋남"},
+{"key": "k9918ed", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "받음각 사전 보정 동일, 경주차 공력은 이웃 분야"},
+{"key": "kbe51ec", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "DSC 기반 가열 계획은 같으나 묽은 수계는 발열 미미"},
+{"key": "kc6317a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열용량 차를 가열존 연장으로 보정, 원리 성립"},
+{"key": "kb9c032", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계적 감수와 함수량 기준 전환 동일"},
+{"key": "kf4d971", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 패드 순응으로 접촉 응력 분산, 원리 성립"},
+{"key": "k1dd357", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "접촉력·각도 센서 피드백 제어 동일, 다른 산업"},
+{"key": "k333b39", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "프레임 내 부품 사전 보관, 같은 침대 프레임 제품군"},
+{"key": "k355794", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세 홈은 같으나 공구 마찰과 모래 침식은 조건 다름"},
+{"key": "k2b1e00", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "다점 분산은 같으나 나사 고정·맞춤 성형 조건 없음"},
+{"key": "kdf2f92", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "건조·노출 성벽은 모세관 수분 유지 불가, 같은 보존 분야"},
+{"key": "k5602a3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "EDTA 대체 아미노산 킬레이트 동일, 이웃 배합 화학"},
+{"key": "k39f5d3", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "공구강 뜨임 석출과 압연 DRX·냉각은 다른 작용"},
+{"key": "kfd9754", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "완충층 있는 착탈식 타격 헤드 원리는 옮길 수 있음"},
+{"key": "k0acea7", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "제전 작용은 같으나 배기 미분 부착은 정전기 비지배"},
+{"key": "k10e7cb", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "차압 연동 펄스 청소 동일, 같은 반도체 산업"},
+{"key": "k453b1d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "황토고원 조건의 단계적 감수가 해법과 일치"},
+{"key": "k193922", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "곡면 밀착 돌출과 위치결정 돌기는 작용이 다름"},
+{"key": "k826d96", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "명시 기준·절차로 개인차 축소, 수리 작업에도 성립"},
+{"key": "k25a2f1", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "앞전 돌기는 같으나 크기 척도가 크게 달라 불성립"}
+]}

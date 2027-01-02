@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-030", "verdicts": [
+{"key": "k8263f3", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "짧은 설명+사진 병치 작용 동일, 유산 해설은 이웃 분야"},
+{"key": "k9b1cbc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "배치 조합별 무게중심 계산 선택 동일, 비행체 이웃"},
+{"key": "k54b6e5", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "리블렛은 마찰저감 홈, 천이·와류 유발과 작용 다름"},
+{"key": "kdb8e08", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "혼잡 정보 제공으로 자발 분산 동일, 음식업 사례"},
+{"key": "k768ebf", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "테마별 선택지로 분산 동일, 박물관 동선은 이웃"},
+{"key": "ka74c89", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "습한 염류점토선 정전반발 불가, 양전하는 흡착"},
+{"key": "k008d6d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서 패턴 추론·적응제어 동일, 교반계도 가능"},
+{"key": "kbd8596", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저속·모래 막힘 조건서 진동 저감 효과 불성립"},
+{"key": "k8c6134", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "가정 침대는 전원식 자력 체결 유지 조건 안 맞음"},
+{"key": "kf13669", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계 식생·제한 채취 작용 동일, 산림경영 분야"},
+{"key": "k868e90", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "분무 흡열은 같으나 주형 수분은 핀홀 유발"},
+{"key": "k5a6610", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가이드 슬리브 동심 정렬 작용 공통, 자동차 사례"},
+{"key": "k861fff", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "TiN 피닝 작용 공유, 같은 미세합금강 야금"},
+{"key": "k200304", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "탄성 커플링 충격 흡수 동일, 디젤 구동계에 성립"},
+{"key": "kf68348", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "발생원 국소 흡입 동일, 연삭에도 성립, 광학 분야"},
+{"key": "k4a0bde", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "센서별 파라미터 표 관리 동일, 자동차 ECU 분야"},
+{"key": "k448250", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "홀 보강 슬리브로 응력 분담 동일, 자동차 사례"},
+{"key": "k713c08", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "기록 공개·정기회의 환류 동일, 제조업 사례"},
+{"key": "k92c02a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "경계 결과 대응 사전 설계 동일, 제약 분야"},
+{"key": "k981bc6", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "액상 단백질 부착과 건식 분말 퇴적은 조건 다름"}
+]}

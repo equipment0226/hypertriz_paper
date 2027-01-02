@@ -1,0 +1,23 @@
+{"batch_id": "R1-MA-05-021", "verdicts": [
+  {"key": "ke6d680", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "설계 재진술. 길을 닫으면 열린 길에 더 몰림"},
+  {"key": "k14e163", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "천연섬유 덮개는 확립된 임시 침식 방호"},
+  {"key": "k4f2682", "is_effect": 0, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "해법의 할 일을 적음. 협상 작동엔 부차적"},
+  {"key": "k42ce69", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "침강실의 굵은 입자 분리를 설명"},
+  {"key": "ka364ae", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "모의훈련은 계약 체계 설명에 부차적"},
+  {"key": "ka89294", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "협업로봇 음성명령은 가이드 안내와 무관"},
+  {"key": "k13dee1", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "설계 재진술. 초기 감속은 후기 플래시압과 어긋남"},
+  {"key": "k0641ae", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "안티와인드업은 핵심 요소이고 용법이 맞음"},
+  {"key": "k5cc27c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "멘토 방문은 병렬 협상·검증에 쓰이지 않음"},
+  {"key": "kde4c70", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "설계에 감속시키는 확대 유로가 없음"},
+  {"key": "k5a8b46", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 공개 절차를 그대로 효과로 적음"},
+  {"key": "ka0a73e", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "해당 표준에는 색차·치수 임계값이 없음"},
+  {"key": "k7f98b2", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "연마 자체는 그대로라 병렬화 설명에 불필요"},
+  {"key": "k31390b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "3차원 경계층 난류에 역전달은 맞지 않음"},
+  {"key": "k6a3902", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 평가 절차를 그대로 효과로 적음"},
+  {"key": "k7a05bb", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표면장력 저하로 모세관 부착 약화가 핵심"},
+  {"key": "k927ff6", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "무각운동량 자세변경은 플랩 공력과 무관"},
+  {"key": "kfe85b7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "하중셀 압력제어의 피드백을 설명"},
+  {"key": "k2a0252", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 전문화라 교차훈련·재배치 규칙이 없음"},
+  {"key": "k67ec14", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "접합 구속은 관련되나 자유팽창을 기대함"},
+  {"key": "k1a77d7", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "벤젤은 친수면을 더 젖게 해 90도와 반대"}
+]}

@@ -1,0 +1,735 @@
+{
+ "condition": "C",
+ "depth_2_off": {
+  "required": true,
+  "depth_2_resources": 0,
+  "deeper_or_missing_depth": 0,
+  "resources_deeper_than_1": 0,
+  "scopes_citing_depth_2_resource": 0,
+  "problems": [],
+  "verdict": "pass"
+ },
+ "one_local_problem_per_scope": {
+  "required": false,
+  "scopes_analysed": 9,
+  "missing_scopes": [],
+  "scopes_with_more_than_one": 3,
+  "which": {
+   "S13": 2,
+   "S7": 2,
+   "S1": 2
+  },
+  "original_pairs": {
+   "S1": 1,
+   "S10": 1,
+   "S12": 1,
+   "S13": 1,
+   "S16": 1,
+   "S19": 1,
+   "S7": 1,
+   "S8": 1,
+   "S9": 1
+  },
+  "added_pairs": [
+   "S1-IFR1",
+   "S13-IFR1",
+   "S7-IFR1"
+  ],
+  "orders_spent_on_added_pairs": 34,
+  "orders_on_added_pairs": [
+   "S1-IFR1-U1~25kwx",
+   "S1-IFR1-U1~2m1oy",
+   "S1-IFR1-U1~3f2qw",
+   "S1-IFR1-U1~3s4so",
+   "S1-IFR1-U2~4sdfc",
+   "S1-IFR1~1yieg",
+   "S1-IFR1~279a0",
+   "S1-IFR1~2n6b3",
+   "S1-IFR1~sgry8",
+   "S13-IFR1-PC1-SEP-CONDITION~t2rjs",
+   "S13-IFR1-PC1-SEP-SYSTEM_LEVEL~6nag9",
+   "S13-IFR1-PC1~1hggw",
+   "S13-IFR1-TC1~25l27",
+   "S13-IFR1-TC1~8yrmz",
+   "S13-IFR1~17ys7",
+   "S13-IFR1~1dci1",
+   "S13-IFR1~1ogd4",
+   "S13-IFR1~1t72i",
+   "S7-IFR1-PC1~jz72r",
+   "S7-IFR1-PC1~uohon",
+   "S7-IFR1-TC1~19uoj",
+   "S7-IFR1-TC1~1kxq1",
+   "S7-IFR1-U1~27j28",
+   "S7-IFR1-U2~2lre4",
+   "S7-IFR1-U3~1jqmf",
+   "S7-IFR1-U4~pl8z4",
+   "S7-IFR1-U5~3dq0z",
+   "S7-IFR1-U6~1k7bq",
+   "S7-IFR1-U6~1uz5d",
+   "S7-IFR1-U6~2k277",
+   "S7-IFR1-U6~cwpeq",
+   "S7-IFR1~1kswl",
+   "S7-IFR1~2mpvg",
+   "S7-IFR1~2qqo9"
+  ],
+  "problems": [],
+  "verdict": "not applicable"
+ },
+ "helper_tools": {
+  "allowed": [
+   "mcp__hypertriz__triz_lookup",
+   "mcp__hypertriz__triz_next",
+   "mcp__hypertriz__triz_search_effects",
+   "mcp__hypertriz__triz_status",
+   "mcp__hypertriz__triz_submit"
+  ],
+  "outside_allowed": {},
+  "verdict": "pass"
+ },
+ "input": {
+  "input_code_matches_question": true,
+  "question_identical": true,
+  "constraints_expected": true,
+  "constraints_identical": true,
+  "verdict": "pass"
+ },
+ "settings": {
+  "problems": [],
+  "verdict": "pass"
+ },
+ "models": {
+  "lead_models": [
+   "claude-haiku-4-5-20251001"
+  ],
+  "registered_replay_agent": "triz-replay-q003-c",
+  "helpers": [
+   {
+    "name": "sub-1",
+    "agent_type": "triz-replay-q003-c",
+    "models": [
+     "claude-sonnet-5-6"
+    ],
+    "role": "replay",
+    "accepted_inside_list": 2,
+    "identical_to_list": 2,
+    "accepted_outside_list": 0,
+    "transcription_only": true
+   },
+   {
+    "name": "sub-11",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-12",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-13",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-14",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-15",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-16",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 6
+   },
+   {
+    "name": "sub-17",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 17
+   },
+   {
+    "name": "sub-18",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 5
+   },
+   {
+    "name": "sub-19",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 12
+   },
+   {
+    "name": "sub-20",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-21",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 11
+   },
+   {
+    "name": "sub-22",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 12
+   },
+   {
+    "name": "sub-23",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 5
+   },
+   {
+    "name": "sub-24",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 6
+   },
+   {
+    "name": "sub-25",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-26",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-27",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 6
+   },
+   {
+    "name": "sub-28",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 7
+   },
+   {
+    "name": "sub-29",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-30",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-31",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-32",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-33",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-34",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-35",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-36",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-37",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-38",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-39",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-40",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-41",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-42",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-43",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-44",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-45",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-46",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-47",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-48",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 3
+   },
+   {
+    "name": "sub-49",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 18
+   },
+   {
+    "name": "sub-50",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 17
+   },
+   {
+    "name": "sub-51",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-52",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-53",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 2
+   },
+   {
+    "name": "sub-54",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   },
+   {
+    "name": "sub-55",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-56",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-57",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-58",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 0
+   },
+   {
+    "name": "sub-59",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-60",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 1
+   },
+   {
+    "name": "sub-61",
+    "agent_type": "triz-worker-h45-c",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "role": "generate",
+    "accepted_inside_list": 0,
+    "identical_to_list": 0,
+    "accepted_outside_list": 4
+   }
+  ],
+  "problems": [],
+  "verdict": "pass"
+ },
+ "completion": {
+  "server_completion_response": true,
+  "closing_line": {
+   "raw_ideas": 199,
+   "unique_solutions": 18,
+   "researched": 5
+  },
+  "orders_not_settled": {},
+  "submissions_without_reply": 0,
+  "one_run_id": true,
+  "complete": true,
+  "why_not": [],
+  "verdict": "pass"
+ },
+ "replay": {
+  "source_run": "ht-20270101-095516-3e4d11",
+  "source_condition": "A",
+  "kind": "stage1",
+  "question": "Q-003",
+  "stages": [
+   "문제 재정의",
+   "읽는 사람이 찾을 것"
+  ],
+  "entries": [
+   {
+    "stage": "문제 재정의",
+    "label": "Q1",
+    "order_ids": [
+     "Q1~oqj92"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   },
+   {
+    "stage": "읽는 사람이 찾을 것",
+    "label": "Q1",
+    "order_ids": [
+     "Q1~2ln0r"
+    ],
+    "identical": true,
+    "parse": [
+     "strict"
+    ]
+   }
+  ],
+  "identical": 2,
+  "compared": 2,
+  "orders_of_replayed_stages_outside_list": [],
+  "verdict": "pass"
+ }
+}

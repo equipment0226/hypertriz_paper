@@ -1,0 +1,204 @@
+{
+ "doi": "10.3386/w26346",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:32Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3386/w26346",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://www.nber.org/papers/w26346.pdf"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-09T01:59:51Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20261019123804"
+     },
+     "ttl": 86400,
+     "timestamp": "2026-10-19T12:38:05Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3386",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-09T01:59:51Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:32Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "institution": [
+     {
+      "name": "National Bureau of Economic Research",
+      "acronym": [
+       "NBER"
+      ],
+      "place": [
+       "Cambridge, MA"
+      ]
+     }
+    ],
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       6
+      ]
+     ],
+     "date-time": "2026-12-06T02:31:13Z",
+     "timestamp": 1796524273768,
+     "version": "4.11.3"
+    },
+    "publisher-location": "Cambridge, MA",
+    "reference-count": 0,
+    "publisher": "National Bureau of Economic Research",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "DOI": "10.3386/w26346",
+    "type": "report",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2019-10-08T21:54:05Z",
+     "timestamp": 1570571645000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 94,
+    "title": [
+     "Can Microfinance Unlock a Poverty Trap for Some Entrepreneurs?"
+    ],
+    "prefix": "10.3386",
+    "author": [
+     {
+      "given": "Abhijit",
+      "family": "Banerjee",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Emily",
+      "family": "Breza",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Esther",
+      "family": "Duflo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Cynthia",
+      "family": "Kinnan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1960",
+    "published-online": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       19
+      ]
+     ],
+     "date-time": "2026-10-19T12:38:06Z",
+     "timestamp": 1792413486000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://www.nber.org/papers/w26346.pdf"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.3386/w26346",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2019,
+       10
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

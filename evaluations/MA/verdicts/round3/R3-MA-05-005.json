@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-005", "verdicts": [
+  {"key": "k7c0062", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "속도 단계제어는 같으나 연속 투입이라 덩어리별 단계 불가"},
+  {"key": "k369fb9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "체크리스트·평가 환류가 같음, 같은 관광·숙박업"},
+  {"key": "kfdcb60", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간 제한과 회복 주기가 같고 토굴에도 성립"},
+  {"key": "k099377", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "세포 접착 제어와 홈 긁기는 다름, 점질토·마모 불일치"},
+  {"key": "k7541b9", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "다단 선별은 같으나 점착 덩어리엔 불성립, 농업"},
+  {"key": "k9a119a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상충 비용 함수의 최적값 도출이 같음"},
+  {"key": "kd5de63", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "받음각 분담은 유사하나 고정 섹션은 상시 항력"},
+  {"key": "k42c462", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "열 분담은 같으나 두 클러치는 교대 대체 불가"},
+  {"key": "k5efc83", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "공진 대역 노치 사전 설정이 장력 신호에 유효"},
+  {"key": "ke9a84f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "시간대 분리 운영이 같음, 같은 관광·숙박업"},
+  {"key": "kfbd93a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "누르며 돌리기 잠금을 아동 조작 차단에 활용"},
+  {"key": "kad3e0b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "용수 현황 공개로 절감 유도, 마을에도 성립"},
+  {"key": "k878f6e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "천공 피복의 수분 보존·발아·근계 안정이 같음"},
+  {"key": "k9956fe", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "정보 밀도 차등과 경로 분산은 다른 작용"},
+  {"key": "k0e1327", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "압력 간섭은 같으나 규모·유동상 선택 효과 불성립"},
+  {"key": "k7f0c20", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "분기별 압력 균등화가 같음, 같은 클램프류"},
+  {"key": "k8bd763", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "역할·이익 분담 협약이 같음, 유산·관광 관리"},
+  {"key": "k597832", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다공 탄성재의 압축 복원을 착용부에 활용 가능"},
+  {"key": "k494a24", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "채널별 프로그램 정량 공급을 플럭스에 적용 가능"},
+  {"key": "k4eff50", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "자동 조절 탭과 고정 경사축은 작용이 다름"},
+  {"key": "k1b269b", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "응고 순서와 절삭 순서는 목적만 유사"}
+]}

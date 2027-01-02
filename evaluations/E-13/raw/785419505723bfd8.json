@@ -1,0 +1,378 @@
+{
+ "doi": "10.1007/s12063-024-00496-y",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:13Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1007/s12063-024-00496-y",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://link.springer.com/10.1007/s12063-024-00496-y"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-09-16T10:22:03Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20241202090134913"
+     },
+     "ttl": 86400,
+     "timestamp": "2024-12-02T08:12:44Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1007",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2024-09-16T10:22:03Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:42:14Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2026-12-30T18:05:13Z",
+     "timestamp": 1798653913282,
+     "version": "4.11.3"
+    },
+    "reference-count": 68,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         9,
+         16
+        ]
+       ],
+       "date-time": "2024-09-16T00:00:00Z",
+       "timestamp": 1726444800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         9,
+         16
+        ]
+       ],
+       "date-time": "2024-09-16T00:00:00Z",
+       "timestamp": 1726444800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100007642",
+      "name": "Università degli Studi di Roma Tor Vergata",
+      "doi-asserted-by": "crossref",
+      "id": [
+       {
+        "id": "10.13039/501100007642",
+        "id-type": "DOI",
+        "asserted-by": "crossref"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Oper Manag Res"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2024,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1007/s12063-024-00496-y",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       16
+      ]
+     ],
+     "date-time": "2024-09-16T10:02:12Z",
+     "timestamp": 1726480932000
+    },
+    "page": "1397-1420",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 24,
+    "title": [
+     "Strategic maintenance planning in the digital era: a hybrid approach merging Reliability-Centered Maintenance with digitalization opportunities"
+    ],
+    "prefix": "10.1007",
+    "volume": "17",
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-0968-9863",
+      "authenticated-orcid": false,
+      "given": "Vito",
+      "family": "Introna",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-2546-4317",
+      "authenticated-orcid": false,
+      "given": "Annalisa",
+      "family": "Santolamazza",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       16
+      ]
+     ]
+    },
+    "container-title": [
+     "Operations Management Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s12063-024-00496-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/article/10.1007/s12063-024-00496-y/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s12063-024-00496-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2024-12-02T08:12:47Z",
+     "timestamp": 1733127167000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://link.springer.com/10.1007/s12063-024-00496-y"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       16
+      ]
+     ]
+    },
+    "references-count": 68,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "496"
+    ],
+    "URL": "https://doi.org/10.1007/s12063-024-00496-y",
+    "relation": {},
+    "ISSN": [
+     "1936-9735",
+     "1936-9743"
+    ],
+    "issn-type": [
+     {
+      "value": "1936-9735",
+      "type": "print"
+     },
+     {
+      "value": "1936-9743",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       16
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "20 November 2023",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "15 May 2024",
+      "order": 2,
+      "name": "revised",
+      "label": "Revised",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "20 May 2024",
+      "order": 3,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "16 September 2024",
+      "order": 4,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Declarations"
+      }
+     },
+     {
+      "value": "All authors declare that this article does not have any academic ethics issues and strictly follows the journal submission rules.",
+      "order": 2,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Ethics approval"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 3,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Consent to participate"
+      }
+     },
+     {
+      "value": "Not applicable.",
+      "order": 4,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Consent for publication"
+      }
+     },
+     {
+      "value": "All authors certify that they have no affiliations with or involvement in any organization or entity with any financial interest or non-financial interest in the subject matter or materials discussed in this manuscript.",
+      "order": 5,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

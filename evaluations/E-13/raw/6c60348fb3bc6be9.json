@@ -1,0 +1,306 @@
+{
+ "doi": "10.1016/j.conbuildmat.2016.09.072",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:57Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.conbuildmat.2016.09.072",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816315124"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-07T18:22:46Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025101405314300000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-15T21:20:54Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-10-14T09:16:50Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-10-29T16:12:59Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:45:57Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       6
+      ]
+     ],
+     "date-time": "2026-11-06T14:38:21Z",
+     "timestamp": 1793975901612,
+     "version": "4.8.0"
+    },
+    "reference-count": 27,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2016-11-01T00:00:00Z",
+       "timestamp": 1477958400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         11,
+         1
+        ]
+       ],
+       "date-time": "2016-11-01T00:00:00Z",
+       "timestamp": 1477958400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Construction and Building Materials"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       11
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.conbuildmat.2016.09.072",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       10,
+       14
+      ]
+     ],
+     "date-time": "2016-10-14T05:16:10Z",
+     "timestamp": 1476422170000
+    },
+    "page": "537-543",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 85,
+    "special_numbering": "C",
+    "title": [
+     "Evaluation of asphalt binder containing castor oil-based bioasphalt using conventional tests"
+    ],
+    "prefix": "10.1016",
+    "volume": "126",
+    "author": [
+     {
+      "given": "Menglan",
+      "family": "Zeng",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Haozhi",
+      "family": "Pan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yu",
+      "family": "Zhao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wei",
+      "family": "Tian",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Construction and Building Materials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816315124?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0950061816315124?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2025-10-15T21:20:57Z",
+     "timestamp": 1760563257000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950061816315124"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       11
+      ]
+     ]
+    },
+    "references-count": 27,
+    "alternative-id": [
+     "S0950061816315124"
+    ],
+    "URL": "https://doi.org/10.1016/j.conbuildmat.2016.09.072",
+    "relation": {},
+    "ISSN": [
+     "0950-0618"
+    ],
+    "issn-type": [
+     {
+      "value": "0950-0618",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       11
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Evaluation of asphalt binder containing castor oil-based bioasphalt using conventional tests",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Construction and Building Materials",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.conbuildmat.2016.09.072",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

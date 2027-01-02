@@ -1,0 +1,28 @@
+{
+ "doi": "10.1109/tbme.2015.2417529",
+ "handle": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:41Z",
+  "body": {
+   "responseCode": 100,
+   "handle": "10.1109/tbme.2015.2417529"
+  }
+ },
+ "crossref": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:41Z",
+  "body": "Resource not found."
+ },
+ "datacite": {
+  "http": 404,
+  "checked_at_utc": "2027-01-01T09:00:43Z",
+  "body": {
+   "errors": [
+    {
+     "status": "404",
+     "title": "The resource you are looking for doesn't exist."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "5052 알루미늄 부품",
+   "type": "PRODUCT",
+   "role": "불규칙 형상과 낮은 강성으로 절삭 중 변형 위험을 가진 가공 대상",
+   "resource_basis": [
+    "ENV-S1-R32",
+    "ENV-S1-R33"
+   ]
+  },
+  {
+   "name": "기존 범용 고정구",
+   "type": "TOOL",
+   "role": "단계별로 교체되며 절삭 하중을 지탱하고 부품을 고정",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R27"
+   ]
+  },
+  {
+   "name": "테이블 인터페이스",
+   "type": "TOOL",
+   "role": "고정구를 연결하고 좌표계의 기준점 제공",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "클램핑 인터페이스",
+   "type": "TOOL",
+   "role": "고정구 교체 후 부품 위치 기준 유지",
+   "resource_basis": [
+    "ENV-S1-R34"
+   ]
+  },
+  {
+   "name": "부품 설정 프로세스",
+   "type": "TOOL",
+   "role": "수동으로 부품의 좌표를 설정하고 공구를 정렬하며 약 25분 소요",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "자동 기준점 인식 시스템",
+   "type": "TOOL",
+   "role": "부품의 기준점을 센서/카메라로 자동 감지하여 좌표 설정 시간 단축",
+   "resource_basis": [
+    "[ENV-S1-R28][부품 설정][추론] 자동 기준점 인식 기술: 부품의 기준점을 자동으로 감지하는 센서/카메라 또는 비접촉식 측정 시스템"
+   ]
+  },
+  {
+   "name": "프리셋 좌표계 시스템",
+   "type": "TOOL",
+   "role": "각 부품/고정구 조합별 좌표를 사전 저장하여 로드 시 설정 속도 향상",
+   "resource_basis": [
+    "[ENV-S1-R28][자동화][추론] 프리셋 좌표계: 각 부품/고정구 조합별 좌표를 사전 저장해 로드 시 설정 속도를 높이는 기능"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부품 설정 프로세스",
+   "object": "5052 알루미늄 부품",
+   "effect": "MIXED",
+   "note": "필요한 좌표 설정 및 공구 정렬과 약 25분의 긴 수동 설정 시간이 함께 발생"
+  },
+  {
+   "subject": "기존 범용 고정구",
+   "object": "5052 알루미늄 부품",
+   "effect": "USEFUL",
+   "note": "절삭 하중을 지탱하며 부품을 고정하여 기하 정밀도 유지 기여"
+  },
+  {
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "USEFUL",
+   "note": "고정구를 연결하고 위치를 결정하여 좌표계 기준점 제공"
+  },
+  {
+   "subject": "클램핑 인터페이스",
+   "object": "기존 범용 고정구",
+   "effect": "USEFUL",
+   "note": "고정구를 테이블에 고정하고 교체 후 위치 편차 최소화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "부품 설정 프로세스",
+   "object": "5052 알루미늄 부품",
+   "action": "좌표 설정 및 공구 정렬 수행",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "설정 소요 시간, 좌표 정확도, 공구 정렬 정확도",
+   "problem_link": "설정 절차가 약 25분 소요되며 5분 이내 목표 미달",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[자동화][추론][M1] 자동 기준점 인식의 반복성: 부품 기준점을 매번 자동 인식해도 인식 오차가 일정 범위 이내 유지되면, 프리셋 좌표 로드 시간이 수동 정렬보다 훨씬 짧아짐(수분 vs. 25분)"
+   ]
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "기존 범용 고정구",
+   "object": "5052 알루미늄 부품",
+   "action": "절삭 하중 지탱하며 부품 고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정 강성, 부품 변형 억제",
+   "problem_link": "부품 기하 정밀도 및 고정 강성 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R4",
+    "ENV-S1-R27",
+    "ENV-S1-R32",
+    "ENV-S1-R33"
+   ],
+   "physics_basis": [
+    "[클램핑][필연][M3] 국소 응력의 분산: 좋은 고정구 설계로 여러 접촉점에서 단위 면적당 응력을 줄이면, 같은 총 클램핑력으로도 알루미늄 부품의 변형이 덜함"
+   ]
+  },
+  {
+   "function_id": "S6-F3",
+   "subject": "테이블 인터페이스",
+   "object": "기존 범용 고정구",
+   "action": "고정구를 연결하고 위치 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "고정구 위치 정확도, 좌표 기준점 안정성",
+   "problem_link": "고정구 교체 후에도 부품 위치 기준 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[기하학][필연] 테이블 좌표계의 원점이 테이블 인터페이스의 기하학적 기준으로 정의되면, 고정구 교체 후에도 같은 좌표계를 유지하려면 고정구가 테이블의 동일한 기하학적 기준과 정렬되어야 한다"
+   ]
+  },
+  {
+   "function_id": "S6-F4",
+   "subject": "클램핑 인터페이스",
+   "object": "5052 알루미늄 부품",
+   "action": "고정구 교체 후 부품 위치 기준 유지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "부품 위치 변경량, 기하 정밀도",
+   "problem_link": "고정구 교체로 인한 부품 위치 변경이 기하 정밀도 저하 원인",
+   "resource_basis": [
+    "ENV-S1-R29",
+    "ENV-S1-R34"
+   ],
+   "physics_basis": [
+    "[자동화][필연][M2,M4] 자동 교환 메커니즘의 정위성: 고정구가 항상 같은 위치에 연결되면 교체 후 부품 위치 기준 변경이 최소화되고 기하 정밀도 유지 가능"
+   ]
+  },
+  {
+   "function_id": "S6-F5",
+   "subject": "부품 설정 프로세스",
+   "object": "5052 알루미늄 부품",
+   "action": "약 25분의 긴 수동 좌표 설정 및 공구 정렬에 소요",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "설정 소요 시간",
+   "problem_link": "긴 가공 준비 시간",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S6-TR1",
+   "target_component": "부품 설정 프로세스",
+   "function_id": "S6-F1",
+   "rule": "D",
+   "reason": "자동 기준점 인식 시스템이 센서/카메라로 부품의 기준점을 자동 감지하고, 프리셋 좌표계 시스템이 저장된 좌표를 즉시 로드하므로, 수동 좌표 설정 및 공구 정렬 단계를 제거해도 필요한 좌표 설정 기능을 5분 이내에 유지한다. 단, 자동 인식 정확도(±0.1mm 이상) 확보와 환경 변화에 따른 주기적 재보정이 전제조건이다.",
+   "replacement_component": "프리셋 좌표계 시스템",
+   "uses_resources": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][부품 설정][추론] 자동 기준점 인식 기술: 부품의 기준점을 자동으로 감지하는 센서/카메라 또는 비접촉식 측정 시스템",
+    "[ENV-S1-R28][자동화][추론] 프리셋 좌표계: 각 부품/고정구 조합별 좌표를 사전 저장해 로드 시 설정 속도를 높이는 기능"
+   ]
+  },
+  {
+   "candidate_id": "S6-TR2",
+   "target_component": "부품 설정 프로세스",
+   "function_id": "S6-F1",
+   "rule": "D",
+   "reason": "자동 기준점 인식 시스템이 프리셋 좌표계 시스템과 함께 부품 기준점 자동 인식 및 좌표 로드를 5분 이내에 수행하므로, 수동 좌표 설정 및 공구 정렬 단계를 제거해도 필요한 설정 기능을 유지한다.",
+   "replacement_component": "자동 기준점 인식 시스템",
+   "uses_resources": [
+    "ENV-S1-R28",
+    "[ENV-S1-R28][부품 설정][추론] 자동 기준점 인식 기술: 부품의 기준점을 자동으로 감지하는 센서/카메라 또는 비접촉식 측정 시스템"
+   ]
+  }
+ ]
+}

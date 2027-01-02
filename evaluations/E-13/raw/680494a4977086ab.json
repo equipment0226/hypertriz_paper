@@ -1,0 +1,529 @@
+{
+ "doi": "10.1016/j.watres.2020.115987",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:46Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.watres.2020.115987",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0043135420305248"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-11T19:57:08Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025092210155800000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-23T03:07:23Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-11T19:57:08Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-07-11T19:57:08Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:51:47Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T10:42:33Z",
+     "timestamp": 1796121753214,
+     "version": "4.11.3"
+    },
+    "reference-count": 84,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2020-10-01T00:00:00Z",
+       "timestamp": 1601510400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/501100004608",
+      "name": "Natural Science Foundation of Jiangsu Province",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "BK20180115"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "BK20180115"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100004608",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100011193",
+      "name": "Nanjing Institute of Geography and Limnology, Chinese Academy of Sciences",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "NIGLAS2017GH07"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "NIGLAS2017GH07"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/501100011193",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/100007540",
+      "name": "Jiangsu Agricultural Science and Technology Innovation Fund",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "CX(17)2015"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "CX(17)2015"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100007540",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     },
+     {
+      "name": "High-level Demonstration Project of Sino-foreign Cooperative Education in Jiangsu Universities"
+     },
+     {
+      "name": "Initial Startup Funding for the High-level Talents",
+      "award": [
+       "JIT-B-201804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "JIT-B-201804"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Research Incubation Project",
+      "award": [
+       "JIT-FHXM-201804"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "JIT-FHXM-201804"
+        ]
+       }
+      ]
+     },
+     {
+      "DOI": "10.13039/501100012221",
+      "name": "Jinling Institute of Technology",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100012221",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Water Research"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.watres.2020.115987",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2020,
+       7,
+       11
+      ]
+     ],
+     "date-time": "2020-07-11T15:57:03Z",
+     "timestamp": 1594483023000
+    },
+    "page": "115987",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 37,
+    "special_numbering": "C",
+    "title": [
+     "Exploring the multiscale hydrologic regulation of multipond systems in a humid agricultural catchment"
+    ],
+    "prefix": "10.1016",
+    "volume": "184",
+    "author": [
+     {
+      "given": "Wenjun",
+      "family": "Chen",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Daniel",
+      "family": "Nover",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Haw",
+      "family": "Yen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yongqiu",
+      "family": "Xia",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bin",
+      "family": "He",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Wei",
+      "family": "Sun",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Joshua",
+      "family": "Viers",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Water Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0043135420305248?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0043135420305248?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       23
+      ]
+     ],
+     "date-time": "2025-09-23T03:07:35Z",
+     "timestamp": 1758596855000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0043135420305248"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "references-count": 84,
+    "alternative-id": [
+     "S0043135420305248"
+    ],
+    "URL": "https://doi.org/10.1016/j.watres.2020.115987",
+    "relation": {},
+    "ISSN": [
+     "0043-1354"
+    ],
+    "issn-type": [
+     {
+      "value": "0043-1354",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2020,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Exploring the multiscale hydrologic regulation of multipond systems in a humid agricultural catchment",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Water Research",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.watres.2020.115987",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2020 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ],
+    "article-number": "115987"
+   }
+  }
+ }
+}

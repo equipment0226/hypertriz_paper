@@ -1,0 +1,11 @@
+{
+ "tc_id": "S8-TC2",
+ "improve_parameter": {
+  "parameter_number": 28,
+  "parameter_name": "Measurement accuracy"
+ },
+ "worsen_parameter": {
+  "parameter_number": 16,
+  "parameter_name": "Duration of action of stationary object"
+ }
+}

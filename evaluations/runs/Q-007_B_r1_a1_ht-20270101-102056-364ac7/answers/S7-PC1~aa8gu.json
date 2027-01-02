@@ -1,0 +1,21 @@
+{
+ "pc_id": "S7-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    32
+   ],
+   "reason": "부품 특성(크기, 형상, 두께)별로 참조면 표준을 다중화하여, 동일 부품류에는 일관된 참조면을 적용하고 부품류 간에는 최적화된 기준을 적용함으로써 자동 좌표 설정과 부품 다양성을 동시에 수용한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    5,
+    12
+   ],
+   "reason": "부품 설계 단계에서 명확한 기하공차 명시(Primary/Secondary/Tertiary 기준)와 운영 단계에서의 자동 인식 및 설정을 체계적으로 분리하여, 설정 기준 명확성과 CAM 자동화 가능성을 함께 확보한다."
+  }
+ ]
+}

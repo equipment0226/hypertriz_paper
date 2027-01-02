@@ -1,0 +1,235 @@
+{
+ "doi": "10.1109/itherm.2016.7517635",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:02Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1109/itherm.2016.7517635",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://ieeexplore.ieee.org/document/7517635/"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-23T19:49:38Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20160725160012001"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-07-25T20:37:41Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1109",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-09-23T19:49:38Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:00:03Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       25
+      ]
+     ],
+     "date-time": "2026-09-25T21:44:48Z",
+     "timestamp": 1790372688826,
+     "version": "4.1.0"
+    },
+    "reference-count": 36,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1109/itherm.2016.7517635",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       7,
+       21
+      ]
+     ],
+     "date-time": "2016-07-21T16:49:30Z",
+     "timestamp": 1469119770000
+    },
+    "page": "847-856",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+     "Thermoelectric-based sustainable self-cooling for fine-grained processor hot spots"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Soochan",
+      "family": "Lee",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dhinakaran",
+      "family": "Pandiyan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "family": "Jae-sun Seo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Patrick E.",
+      "family": "Phelan",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Carole-Jean",
+      "family": "Wu",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "event": {
+     "name": "2016 15th IEEE Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems (ITherm)",
+     "location": "Las Vegas, NV, USA",
+     "start": {
+      "date-parts": [
+       [
+        2016,
+        5,
+        31
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2016,
+        6,
+        3
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2016 15th IEEE Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems (ITherm)"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx7/7510581/7517513/07517635.pdf?arnumber=7517635",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       6,
+       24
+      ]
+     ],
+     "date-time": "2017-06-24T14:57:25Z",
+     "timestamp": 1498316245000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/7517635/"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       5
+      ]
+     ]
+    },
+    "references-count": 36,
+    "URL": "https://doi.org/10.1109/itherm.2016.7517635",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       5
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

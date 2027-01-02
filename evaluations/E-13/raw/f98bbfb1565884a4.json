@@ -1,0 +1,220 @@
+{
+ "doi": "10.3389/fpsyg.2022.794135",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:34Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.3389/fpsyg.2022.794135",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.794135/full"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-02-08T04:54:22Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20220208045416"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-02-08T04:54:22Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.3389",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2022-02-08T04:54:22Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:35Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       10
+      ]
+     ],
+     "date-time": "2026-10-10T00:00:58Z",
+     "timestamp": 1791590458006,
+     "version": "4.3.4"
+    },
+    "reference-count": 68,
+    "publisher": "Frontiers Media SA",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2022,
+         2,
+         8
+        ]
+       ],
+       "date-time": "2022-02-08T00:00:00Z",
+       "timestamp": 1644278400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "frontiersin.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Front. Psychol."
+    ],
+    "DOI": "10.3389/fpsyg.2022.794135",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2022,
+       2,
+       7
+      ]
+     ],
+     "date-time": "2022-02-07T23:54:21Z",
+     "timestamp": 1644278061000
+    },
+    "update-policy": "https://doi.org/10.3389/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 38,
+    "title": [
+     "An Experimental Study on Anchoring Effect of Consumers’ Price Judgment Based on Consumers’ Experiencing Scenes"
+    ],
+    "prefix": "10.3389",
+    "volume": "13",
+    "author": [
+     {
+      "given": "Yi",
+      "family": "Zong",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Xiaojie",
+      "family": "Guo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1965",
+    "published-online": {
+     "date-parts": [
+      [
+       2022,
+       2,
+       8
+      ]
+     ]
+    },
+    "container-title": [
+     "Frontiers in Psychology"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.794135/full",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       1,
+       26
+      ]
+     ],
+     "date-time": "2023-01-26T01:37:18Z",
+     "timestamp": 1674697038000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.794135/full"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2022,
+       2,
+       8
+      ]
+     ]
+    },
+    "references-count": 68,
+    "alternative-id": [
+     "10.3389/fpsyg.2022.794135"
+    ],
+    "URL": "https://doi.org/10.3389/fpsyg.2022.794135",
+    "relation": {},
+    "ISSN": [
+     "1664-1078"
+    ],
+    "issn-type": [
+     {
+      "value": "1664-1078",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2022,
+       2,
+       8
+      ]
+     ]
+    },
+    "article-number": "794135"
+   }
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "doi": "10.1016/j.jbiotec.2016.08.011",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:18Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jbiotec.2016.08.011",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0168165616314675"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-09T04:26:21Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20170412103612000"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-04-12T15:48:19Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-08-20T21:34:11Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:19Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T19:08:50Z",
+     "timestamp": 1796152130193,
+     "version": "4.11.3"
+    },
+    "reference-count": 86,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         10,
+         1
+        ]
+       ],
+       "date-time": "2016-10-01T00:00:00Z",
+       "timestamp": 1475280000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         8,
+         16
+        ]
+       ],
+       "date-time": "2016-08-16T00:00:00Z",
+       "timestamp": 1471305600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "funder": [
+     {
+      "name": "NWO graduate program"
+     },
+     {
+      "DOI": "10.13039/501100003329",
+      "name": "MINECO",
+      "doi-asserted-by": "publisher",
+      "id": [
+       {
+        "id": "10.13039/501100003329",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Biotechnology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jbiotec.2016.08.011",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       8,
+       20
+      ]
+     ],
+     "date-time": "2016-08-20T17:34:07Z",
+     "timestamp": 1471714447000
+    },
+    "page": "110-119",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 507,
+    "special_numbering": "C",
+    "title": [
+     "Bacterial enzymes involved in lignin degradation"
+    ],
+    "prefix": "10.1016",
+    "volume": "236",
+    "author": [
+     {
+      "given": "Gonzalo",
+      "family": "de Gonzalo",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dana I.",
+      "family": "Colpa",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Mohamed H.M.",
+      "family": "Habib",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0001-6346-5014",
+      "authenticated-orcid": false,
+      "given": "Marco W.",
+      "family": "Fraaije",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Biotechnology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0168165616314675?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0168165616314675?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       19
+      ]
+     ],
+     "date-time": "2023-08-19T15:53:01Z",
+     "timestamp": 1692460381000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168165616314675"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "references-count": 86,
+    "alternative-id": [
+     "S0168165616314675"
+    ],
+    "URL": "https://doi.org/10.1016/j.jbiotec.2016.08.011",
+    "relation": {},
+    "ISSN": [
+     "0168-1656"
+    ],
+    "issn-type": [
+     {
+      "value": "0168-1656",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       10
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Bacterial enzymes involved in lignin degradation",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Biotechnology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jbiotec.2016.08.011",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 The Author(s). Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

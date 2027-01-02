@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-041", "verdicts": [
+{"key": "ked0cae", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 센서 보정 기능을 이름 붙인 것"},
+{"key": "k1b5bcd", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "선택적 부가책, 강자성체는 반발 아닌 인력"},
+{"key": "k3de30a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "알려진 결핍관수 관행, 해법 핵심에 맞음"},
+{"key": "kf8d5e0", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "세정 작용의 기본 원리, 쓰임도 맞음"},
+{"key": "k0fc838", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "적응 필터의 오차 되먹임 설명, 방향 맞음"},
+{"key": "kb50cb1", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "수동 구조는 직선과 제동을 구별 못함"},
+{"key": "k9786dd", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "감지 중심이라 되먹임 제동은 불필요"},
+{"key": "k09c9b9", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "마모 패드 교체라는 해법의 할 일"},
+{"key": "kc09aeb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "임계값 선별일 뿐 로그 장벽 미사용"},
+{"key": "k9b7707", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "잔류응력은 절삭 중 탄성변형을 못 줄임"},
+{"key": "k055f67", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저표면에너지로 부착 저감, 방향 맞음"},
+{"key": "kdf8dc5", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "방출·이온강도 설명에는 없어도 됨"},
+{"key": "k3582ca", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "두 슬라이드 위치는 쌍안정 설계 아님"},
+{"key": "k444d71", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "먼저 데워지는 하형과 온도차는 더 커짐"},
+{"key": "kc9af28", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "단계 중첩 없이 각 단계 시간만 단축"},
+{"key": "kf08ed1", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "세립층 모세관력은 물을 끌어들여 역방향"},
+{"key": "k3160f6", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 힌지 설계를 이름 붙인 것"},
+{"key": "k88102c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "생산 수주·대체 일정은 용수 운영과 무관"},
+{"key": "k15091c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "순차 도입·준수율 감사는 해법에 없음"},
+{"key": "kb4722e", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "결합 다리로 점착 증가, 핵심 원리 맞음"},
+{"key": "k9a0559", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "150~180°C 열원으로 230°C 가열은 불가"}
+]}

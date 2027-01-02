@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-021", "verdicts": [
+  {"key": "k26e475", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "내열 높은 재료로 바꿔 허용 온도를 넓히는 작용이 같음"},
+  {"key": "kec54f0", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다점 측정 후 편차 허용 여부를 확인하는 작용이 같음"},
+  {"key": "k9f403f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "권한·수익 분담 협약을 씀. 유산·관광 관리로 같은 분야"},
+  {"key": "k4d2502", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "배분 규칙 사전 공시 작용이 같고 마을에도 성립"},
+  {"key": "k7b6285", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "부하에 따른 ECU 토크 제어가 같고 차량 동력계로 인접"},
+  {"key": "kbf07ff", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "측정값이 한계를 넘으면 단계 대응하는 작용이 같음"},
+  {"key": "kc77810", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "시간대별 순차 급수 작용이 같고 마을에도 적용 가능"},
+  {"key": "kcadcad", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "금형 냉각채널식 온도 제어는 생형사에 옮기기 어려움"},
+  {"key": "k7d00da", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "대입열 조건에서 냉각 완화는 조직 조대화를 키움"},
+  {"key": "kbaa3d8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "충돌부 희생 경질층 작용이 같고 곡관에도 성립"},
+  {"key": "k048c53", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "1~3mm 틈의 소형 윙렛에는 간섭 원리 성립 어려움"},
+  {"key": "k740a49", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "과거 성공 조건을 재적용하는 작용이 생산에도 성립"},
+  {"key": "kbaddd7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "절삭유 마찰 저감이 기구에 쓰임. 같은 절삭 분야"},
+  {"key": "k307f0c", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "응고 순서와 절삭 순서는 강도 유지 목적만 비슷"},
+  {"key": "k63f7c8", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "저속 벨트의 이음 틈 적체에는 완화곡선이 안 맞음"},
+  {"key": "k406762", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "진동에 기댄 선별을 점착토에 무진동으로 옮김"},
+  {"key": "k29c086", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계적 출력 감소가 같고 히터 온도 제어 분야"},
+  {"key": "k869688", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "플라즈마의 습도 보정 까닭은 플럭스에 안 맞음"},
+  {"key": "kcdd9e3", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "열해석으로 조직을 예측하는 작용이 용접에도 성립"},
+  {"key": "kd2e553", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "단일 기기라 채널 혼잡이 없어 엇갈림 효과 미약"},
+  {"key": "k4acf7b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "작업 간섭이 없게 시간·위치를 조율하는 작용이 같음"}
+]}

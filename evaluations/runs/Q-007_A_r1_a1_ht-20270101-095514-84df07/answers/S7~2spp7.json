@@ -1,0 +1,233 @@
+{
+ "scope_id": "S7",
+ "components": [
+  {
+   "name": "부품 (불규칙 형상)",
+   "type": "PRODUCT",
+   "role": "불규칙한 기하학적 특징을 가진 가공 대상으로서 좌표 설정과 공구 정렬의 기준 제공",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "수동 좌표 설정 시스템",
+   "type": "TOOL",
+   "role": "부품의 위치와 방향을 기계 좌표계에 수동으로 정렬 (현재 약 10-15분 소요)",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ]
+  },
+  {
+   "name": "공구 정렬 시스템",
+   "type": "TOOL",
+   "role": "각 절삭 단계에서 공구의 자세와 위치를 수동으로 확인하고 조정",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "고정구 (기존 범용)",
+   "type": "TOOL",
+   "role": "부품을 테이블에 고정하되, 교체 시 부품의 위치 편차 발생",
+   "resource_basis": [
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "자동 좌표/공구 설정 시스템",
+   "type": "TOOL",
+   "role": "[신규 제안] 비전/접촉식 센서의 부품 특징점 자동 인식과 CAM 소프트웨어의 참조면 동적 결정으로 부품 위치, 방향, 공구 경로를 자동으로 설정 (약 1-2분)",
+   "resource_basis": [
+    "ENV-S1-R41",
+    "ENV-S1-R11",
+    "ENV-S1-R30",
+    "ENV-S1-R45",
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "모듈식 정위치 고정구 인터페이스",
+   "type": "TOOL",
+   "role": "[신규 제안] 고정구 교체 후에도 부품의 테이블 상 위치 편차를 ±0.1mm 이내로 유지하는 정위치 기능으로 좌표 재설정 불필요",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "name": "부품 설정 절차 표준화",
+   "type": "TOOL",
+   "role": "부품 특성별 설정 절차를 체계화하여 자동화 및 최적화 기반 제공",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "name": "5축 머시닝센터",
+   "type": "SUPERSYSTEM",
+   "role": "모든 설정 및 절삭 작업을 수용하는 상위 시스템",
+   "resource_basis": [
+    "ENV-S1-R43"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부품 (불규칙 형상)",
+   "object": "수동 좌표 설정 시스템",
+   "effect": "MIXED",
+   "note": "불규칙 형상이 명확한 참조면을 제공하지 않아 수작업 좌표 설정을 어렵게 하지만, 특징점 기반 자동 인식 및 기하학적 기준면 결정으로 좌표 설정이 가능함 (조건: 특징점 3점 이상 명확)"
+  },
+  {
+   "subject": "수동 좌표 설정 시스템",
+   "object": "공구 정렬 시스템",
+   "effect": "USEFUL",
+   "note": "좌표 설정 완료 후 공구 정렬이 순차적으로 수행되어 절삭 정밀도 확보"
+  },
+  {
+   "subject": "고정구 (기존 범용)",
+   "object": "부품 (불규칙 형상)",
+   "effect": "USEFUL",
+   "note": "고정구가 부품을 안정적으로 고정하지만 교체 단계별로 필요 (평균 2회)"
+  },
+  {
+   "subject": "고정구 (기존 범용)",
+   "object": "수동 좌표 설정 시스템",
+   "effect": "HARMFUL",
+   "note": "고정구 교체 시 부품의 테이블 상 위치가 변하므로 좌표 재설정이 필요하여 설정 시간 증가"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-F1",
+   "subject": "수동 좌표 설정 시스템",
+   "object": "부품 (불규칙 형상)",
+   "action": "부품의 위치와 방향을 기계 좌표계에 정렬",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "부품 위치의 좌표계 정렬 정확도 및 설정 소요 시간(현재 약 10-15분)",
+   "problem_link": "고정구 교체와 부품 재설정에 소요되는 긴 가공 준비 시간",
+   "resource_basis": [
+    "ENV-S1-R45",
+    "ENV-S1-R11",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "ENV-S1-R11/R30/R45: 부품의 기하학적 특징점을 3점 이상 인식하면 3D 공간에서 강체의 자세(pose)가 6자유도로 완전히 결정되며, 이를 통해 좌표계 설정에 필요한 계산을 자동으로 수행할 수 있음"
+   ]
+  },
+  {
+   "function_id": "S7-F2",
+   "subject": "공구 정렬 시스템",
+   "object": "수동 좌표 설정 시스템",
+   "action": "좌표 설정 완료 후 각 절삭 단계에서 공구의 자세를 확인하고 조정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "공구의 방향 정확도 및 절삭 품질",
+   "problem_link": "공구 정렬 단계에 소요되는 수작업 시간(약 3-5분)",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R45"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F3",
+   "subject": "고정구 (기존 범용)",
+   "object": "부품 (불규칙 형상)",
+   "action": "부품을 테이블에 고정하여 절삭 안정성 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "부품 고정 안정성",
+   "problem_link": "부품을 안정적으로 고정하면서 불규칙 형상 수용",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-F4",
+   "subject": "고정구 (기존 범용)",
+   "object": "수동 좌표 설정 시스템",
+   "action": "고정구 교체로 인해 부품의 테이블 상 위치 편차 발생으로 좌표 재설정 또는 미세 조정 필요",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "좌표 설정 소요 시간(단계당 5-10분 추가)",
+   "problem_link": "고정구 교체 단계 동안 불가피한 좌표 재설정으로 인한 총 설정 시간 증가",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "ENV-S1-R45"
+   ],
+   "physics_basis": [
+    "ENV-S1-R47/R45: 고정구를 교체할 때 부품의 테이블 상 위치가 변하거나 기준면이 달라지면, 절삭 좌표계를 기계 좌표계(machine coordinate)에 재정렬해야 함"
+   ]
+  },
+  {
+   "function_id": "S7-F5",
+   "subject": "부품 설정 절차 표준화",
+   "object": "수동 좌표 설정 시스템",
+   "action": "부품 특성별 설정 절차를 체계화하여 자동화 및 최적화 기반 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "설정 절차의 일관성과 자동화 수준, 총 설정 시간(목표: 부품당 10분 이내)",
+   "problem_link": "절차 표준화를 통한 총 설정 시간 단축(현재 25분 → 목표 10분)",
+   "resource_basis": [
+    "ENV-S1-R40",
+    "ENV-S1-R42",
+    "ENV-S1-R43"
+   ],
+   "physics_basis": [
+    "ENV-S1-R40/R43: 부품 설정 절차를 단계화하고 각 단계를 자동화하면 설정 시간은 각 단계의 자동화 수준에 따라 선형적으로 감소"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S7-TR1",
+   "target_component": "고정구 (기존 범용)",
+   "function_id": "S7-F4",
+   "rule": "D",
+   "reason": "모듈식 정위치 고정구 인터페이스(ENV-S1-R8)와 빠른 체결 메커니즘(ENV-S1-R47)을 이용하면 고정구 교체 후에도 부품의 테이블 상 위치 편차를 ±0.1mm 이내로 제어할 수 있어 좌표 재설정이 불필요하거나 미세 조정(offset calibration)만으로 필요한 좌표 정렬 기능을 유지한다.",
+   "replacement_component": "모듈식 정위치 고정구 인터페이스",
+   "uses_resources": [
+    "ENV-S1-R8",
+    "ENV-S1-R47"
+   ]
+  },
+  {
+   "candidate_id": "S7-TR2",
+   "target_component": "수동 좌표 설정 시스템",
+   "function_id": "S7-F1",
+   "rule": "D",
+   "reason": "자동 좌표/공구 설정 시스템(CAM 소프트웨어의 자동 참조면 결정 기능 + 비전/접촉식 센서의 부품 특징점 3점 이상 자동 인식, ENV-S1-R41/R30/R11)을 이용하면 수작업 좌표 설정(ENV-S1-R45)을 제거하고 좌표 설정 시간을 90% 이상 단축할 수 있으며(추정 1-2분), 절차 표준화(ENV-S1-R40, R42)에 의해 자동화 복잡도를 제어한다. 조건: 부품 특징점 3점 이상 명확, 센서 인식 정확도 ±0.05~0.1mm 확보 필요.",
+   "replacement_component": "자동 좌표/공구 설정 시스템",
+   "uses_resources": [
+    "ENV-S1-R41",
+    "ENV-S1-R11",
+    "ENV-S1-R30",
+    "ENV-S1-R40",
+    "ENV-S1-R42"
+   ]
+  },
+  {
+   "candidate_id": "S7-TR3",
+   "target_component": "공구 정렬 시스템",
+   "function_id": "S7-F2",
+   "rule": "D",
+   "reason": "자동 좌표/공구 설정 시스템(CAM 소프트웨어의 자동 공구 경로 및 공구 정렬 확인 기능, ENV-S1-R41)이 좌표 자동 설정 완료 후 공구 정렬 단계를 자동으로 수행할 수 있으므로, 수작업 공구 정렬 시스템(ENV-S1-R46)을 제거해도 공구 자세 확인 및 절삭 정밀도 기능을 유지한다. 절차 표준화로 공구 정렬 단계 복잡도 제어(추정 단축: 3-5분 → 1-2분).",
+   "replacement_component": "자동 좌표/공구 설정 시스템",
+   "uses_resources": [
+    "ENV-S1-R41",
+    "ENV-S1-R46"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "pc_id": "S2-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "SPACE",
+   "inventive_principles": [
+    2,
+    3,
+    7
+   ],
+   "reason": "자켓 채널을 공간적으로 분리하여 입구와 출구는 단순한 구조로 유지하고 중앙부에 배플(baffle)이나 가이드를 배치하면, 전체 복잡도 제약을 지키면서 채널 간 열유속 분포의 균일성을 국부적으로 강화할 수 있다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    12,
+    33
+   ],
+   "reason": "자켓의 외부 구조는 단순한 원통형으로 유지하되 내부에만 강화된 채널 구조를 배치하면, 전체 시스템은 제약 범위 내 단순도를 유지하면서 부분적으로 채널 균일성을 달성한다."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "scope_id": "S1-IFR1",
+ "components": [
+  {
+   "name": "배터리",
+   "type": "TOOL",
+   "role": "30일 동안 GPS 수신기, 탐퍼 센서, 통신 모듈에 필요한 전력을 저장하고 공급하는 에너지원",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "GPS 수신기",
+   "type": "TOOL",
+   "role": "위성 신호를 주기적으로 수신하여 자전거의 위치를 정확도 10m 이내로 결정",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "전력 관리 회로",
+   "type": "TOOL",
+   "role": "배터리로부터 에너지를 받아 GPS 수신기와 센서에 필요한 타이밍과 전력 수준을 제어하여 30일 배터리 수명 제약 충족",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ]
+  },
+  {
+   "name": "위성 신호",
+   "type": "SUPERSYSTEM",
+   "role": "GPS 수신기가 위치 결정을 위해 필요한 외부 신호원 제공",
+   "resource_basis": [
+    "ENV-S1-R31"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "배터리",
+   "object": "GPS 수신기",
+   "effect": "MIXED",
+   "note": "배터리가 GPS 수신기에 필요한 에너지를 공급하지만, GPS의 주기적 구동이 배터리를 빠르게 방전시킨다"
+  },
+  {
+   "subject": "배터리",
+   "object": "전력 관리 회로",
+   "effect": "USEFUL",
+   "note": "배터리가 전력 관리 회로에 에너지를 공급하여 최적화된 에너지 할당을 가능하게 한다"
+  },
+  {
+   "subject": "전력 관리 회로",
+   "object": "GPS 수신기",
+   "effect": "USEFUL",
+   "note": "전력 관리 회로가 GPS 수신기의 구동 타이밍과 전력 수준을 제어하여 에너지 소비 최적화"
+  },
+  {
+   "subject": "GPS 수신기",
+   "object": "위성 신호",
+   "effect": "USEFUL",
+   "note": "GPS 수신기가 위성 신호를 수신하여 주기적 위치 결정 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-IFR1-F1",
+   "subject": "GPS 수신기",
+   "object": "위성 신호",
+   "action": "위성 신호를 수신하여 주기적으로 자전거의 위치 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "위치 정확도 및 GPS 수신 주기",
+   "problem_link": "30일 동안 주기적 GPS 수신 유지 필수",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R31"
+   ],
+   "physics_basis": [
+    "[통신][조건부] GPS 위치 정확도 ∝ 신호 처리 시간; 수신 시간 t_rx↑ → 신호 적분 기간↑ → 정확도↑, 동시에 t_rx↑ → 에너지 소비↑ → 배터리 방전 속도↑"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F2",
+   "subject": "전력 관리 회로",
+   "object": "GPS 수신기",
+   "action": "에너지 할당 제어 및 구동 타이밍 최적화로 배터리 수명 연장 시도",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "배터리 방전 속도 및 구동 주기",
+   "problem_link": "배터리 에너지 제약 속에서 GPS 수신 주기와 정확도의 모순 해결 목표",
+   "resource_basis": [
+    "ENV-S1-R18"
+   ],
+   "physics_basis": [
+    "[에너지][필연] 총 에너지 예산(배터리 용량×방전 깊이)은 GPS(수초~분 수신), 통신(알림 전송), 센서(모니터링), MCU(처리) 모듈의 전력 소비 합으로 제약됨"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-F3",
+   "subject": "배터리",
+   "object": "전력 관리 회로",
+   "action": "화학 에너지 저장 및 공급으로 30일 동안 필요한 전력 제공",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "사용 가능한 누적 에너지 양",
+   "problem_link": "30일 배터리 수명 요구조건 충족 필요",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ],
+   "physics_basis": [
+    "[에너지][필연] 총 에너지 예산(배터리 용량×방전 깊이)은 GPS(수초~분 수신), 통신(알림 전송), 센서(모니터링), MCU(처리) 모듈의 전력 소비 합으로 제약됨"
+   ]
+  },
+  {
+   "function_id": "S1-IFR1-FH1",
+   "subject": "GPS 수신기",
+   "object": "배터리",
+   "action": "주기적 신호 수신으로 배터리 에너지 급속 소진",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "배터리 방전 속도",
+   "problem_link": "배터리 용량 제약에서 GPS 주기적 수신의 에너지 소비로 30일 수명 미달 가능성",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "ENV-S1-R11"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-IFR1-TR1",
+   "target_component": "GPS 수신기",
+   "function_id": "S1-IFR1-F1",
+   "rule": "A",
+   "reason": "GPS 수신 기능이 주기적 모니터링 요구에 필수이므로 제거 불가능; 대신 수신 주기 길이나 신호 처리 시간 단축이 필요하지만 IFR의 '정확도 10m 유지' 요구와 물리적 모순",
+   "replacement_component": "",
+   "uses_resources": []
+  },
+  {
+   "candidate_id": "S1-IFR1-TR2",
+   "target_component": "전력 관리 회로",
+   "function_id": "S1-IFR1-F2",
+   "rule": "C",
+   "reason": "기존 자전거(e-bike 등)의 전력 관리 시스템이 저가 MCU 기반 스마트 잠금의 에너지 할당을 대신 수행할 수 있다면 별도 회로 제거 가능; 단, 호환성 검증 및 MCU 펌웨어 통합 필요",
+   "replacement_component": "기존 자전거 전력 관리 시스템",
+   "uses_resources": [
+    "[기존 자전거 전력 관리 시스템]"
+   ]
+  },
+  {
+   "candidate_id": "S1-IFR1-TR3",
+   "target_component": "GPS 수신기",
+   "function_id": "S1-IFR1-FH1",
+   "rule": "D",
+   "reason": "클라우드 기반 셀 기지국 삼각측량 또는 저가 AGPS 캐시 활용이 GPS 칩의 주기적 신호 수신 필요를 대체할 수 있다면 GPS 모듈 구동 빈도 감소; 네트워크 비용과 서버 의존성 증가 검토 필요",
+   "replacement_component": "클라우드 기반 위치 추적 서비스",
+   "uses_resources": [
+    "[클라우드 기반 위치 추적 서비스]"
+   ]
+  }
+ ]
+}

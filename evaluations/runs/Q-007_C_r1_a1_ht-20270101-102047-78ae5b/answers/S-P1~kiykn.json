@@ -1,0 +1,365 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5축 머시닝센터의 고정구 및 부품 설정 시스템",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5축 머시닝센터",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "스핀들",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "테이블",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "절삭 공구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "제어 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "냉각액 공급부",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "5052 알루미늄 합금 부품",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "박벽 구조",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R8",
+   "depth": 1,
+   "name": "불규칙 형상",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 범용 고정구(바이스, 조)",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R11",
+   "depth": 1,
+   "name": "바이스",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R11",
+   "depth": 1,
+   "name": "조(jaw)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R11",
+   "depth": 1,
+   "name": "클램핑 기구",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "",
+   "depth": 0,
+   "name": "상변화식·자성·접착식 고정 기술",
+   "resource_type": "방법",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R15",
+   "depth": 1,
+   "name": "상변화식 고정",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R15",
+   "depth": 1,
+   "name": "자성 고정",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R15",
+   "depth": 1,
+   "name": "접착식 고정",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "",
+   "depth": 0,
+   "name": "절삭 환경",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R19",
+   "depth": 1,
+   "name": "절삭력",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R19",
+   "depth": 1,
+   "name": "진동",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "",
+   "depth": 0,
+   "name": "항공우주 산업의 제약과 요구",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R22",
+   "depth": 1,
+   "name": "설계 기간·비용 제약",
+   "resource_type": "조건",
+   "basis": "explicit",
+   "condition": "부품별 전용 고정구 제작 금지"
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R22",
+   "depth": 1,
+   "name": "정밀도 공차 기준",
+   "resource_type": "조건",
+   "basis": "explicit",
+   "condition": "항공우주 산업 표준"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "5축 머시닝센터의 고정구 및 부품 설정 시스템",
+   "key_problem": "기존 범용 고정구의 클램핑 응력 부족으로 인한 박벽 부품 변형",
+   "ifr": "기존 범용 고정구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭이 진행되는 동안 절삭 공구의 접근과 냉각액 공급을 유지하면서 다양한 불규칙 박벽 부품의 변형을 스스로 없앤다. 그때 부품은 고정된 위치에서 움직이지 않고 절삭으로 완성되는 형상이 설계 기하를 정확히 따른다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "항공우주 제조 설비 운영과 제약 환경",
+     "key_problem": "부품별 전용 고정구 제작이 제약으로 금지된 상황에서 다양한 불규칙 부품을 안정적으로 고정해야 하는 모순",
+     "ifr": "고정구 선택 및 운영 정책이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 설계 기간과 제조 비용 제약을 유지하면서 불규칙한 다양한 부품 형상에 필요한 안정적 클램핑을 스스로 제공한다. 그때 기존 범용 고정구의 제약 내에서도 모든 부품이 동일한 안정성으로 고정된다",
+     "resource_ids": [
+      "R1",
+      "R8",
+      "R11",
+      "R22",
+      "R23"
+     ],
+     "operative_zone": "고정구 설계·선택 의사결정 단계",
+     "operative_time": {
+      "before": "부품 가공 프로세스 계획 수립 시",
+      "during": "",
+      "after": ""
+     },
+     "co_workers": [
+      "항공우주 부품 정밀 가공 공정 엔지니어",
+      "제조 설비 운영 관리자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "기존 범용 고정구와 박벽 부품의 클램핑 계면",
+     "key_problem": "기존 범용 고정구의 조가 불규칙한 부품 형상과 박벽 구조를 충분히 지지하지 못해 절삭 중 부품이 변형됨",
+     "ifr": "기존 범용 고정구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 절삭이 진행되는 동안 절삭 공구와 냉각액 공급의 접근을 유지하면서 다양한 불규칙 형상과 박벽 부품을 균등하고 안정적으로 고정한다. 그때 부품은 고정된 좌표에 남아있고 절삭되는 표면이 설계 기하를 정확히 따른다",
+     "resource_ids": [
+      "R2",
+      "R5",
+      "R7",
+      "R8",
+      "R11",
+      "R19",
+      "R20"
+     ],
+     "operative_zone": "고정구의 조와 부품 접촉면, 절삭력이 가해지는 부품 영역",
+     "operative_time": {
+      "before": "부품을 고정구에 물리기 전 설정 단계",
+      "during": "절삭 공구가 부품을 가공하는 구간",
+      "after": "절삭 종료 후"
+     },
+     "co_workers": [
+      "정밀 절삭 가공 엔지니어",
+      "박벽 금속 구조 역학 설계 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "부품 설정·고정구 교체 프로세스",
+     "key_problem": "부품이 변경될 때마다 좌표 설정·공구 정렬에 약 25분이 소요되고, 고정구 교체로 인한 추가 시간 손실과 유연성 제약",
+     "ifr": "부품 설정 프로세스가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부품을 교체하는 동안 절삭 프로그램의 정확성을 유지하면서 설정 시간을 스스로 최소화한다. 그때 새 부품의 좌표가 자동으로 인식되고 공구 정렬 과정이 불필요해진다",
+     "resource_ids": [
+      "R1",
+      "R4",
+      "R6",
+      "R11",
+      "R13"
+     ],
+     "operative_zone": "머시닝센터의 제어 시스템, 테이블, 고정구 교체 작업 구간",
+     "operative_time": {
+      "before": "다음 부품 설정 전",
+      "during": "부품 교체와 좌표 설정 중",
+      "after": ""
+     },
+     "co_workers": [
+      "5축 CNC 프로그래밍 엔지니어",
+      "정밀 좌표 측정·보정 기술자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "부품별 고정 방식 선택과 준비 단계",
+   "key_problem": "부품별 전용 고정구 제작이 금지된 상황에서 불규칙한 다양한 부품들을 제한된 범용 고정구로 모두 수용해야 하는 모순",
+   "ifr": "고정구 선택·설정 프로세스가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 설계 기간과 비용 제약을 유지하면서 각 부품 형상에 맞게 최적의 클램핑 방식을 스스로 결정·준비한다. 그때 기존 범용 고정구의 제한된 옵션만으로도 모든 부품이 안정적으로 고정될 조건이 확보된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "부품 형상 분석과 최적 고정 방식 선택",
+     "key_problem": "다양한 불규칙 형상의 부품들이 설계·제작 기간과 비용 제약 내의 제한된 고정 옵션만으로는 동등하게 안정적으로 고정될 수 없음",
+     "ifr": "부품 형상 분석 및 고정 방식 선택 프로세스가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 설계·제작 기간과 비용 제약을 유지하면서 각 부품의 불규칙 형상을 분석해 최적의 클램핑 방식을 스스로 제시한다. 그때 기존 범용 고정구만으로도 부품별 요구 안정성이 만족되고 고정구 교체는 최소화된다",
+     "resource_ids": [
+      "R8",
+      "R10",
+      "R11",
+      "R23"
+     ],
+     "operative_zone": "부품 설계 정보 검토와 고정 방식 결정 구간",
+     "operative_time": {
+      "before": "부품 가공 계획 수립 전",
+      "during": "",
+      "after": ""
+     },
+     "co_workers": [
+      "항공우주 설계·제조 공정 연동 엔지니어",
+      "고정구 운영 최적화 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "절삭 부품의 기하 정밀도와 최종 검수",
+   "key_problem": "고정 부족으로 인한 부품 변형이 누적되어 최종 제품의 기하학적 공차 기준을 초과해 불량이 발생할 가능성",
+   "ifr": "절삭 부품의 기하 정밀도 검수 기준이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 항공우주 산업의 정밀도 요구를 충족하면서 고정 변형으로 인한 형상 오차를 스스로 수용 가능한 범위 내로 제한한다. 그때 절삭으로 완성된 모든 부품이 최종 공차 범위를 만족하고 설계 기하가 보전된다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "절삭 부품의 기하 공차 요구와 검수 기준",
+     "key_problem": "고정구 변형으로 인한 부품의 형상 오차가 항공우주 산업의 엄격한 공차 요구를 초과할 가능성",
+     "ifr": "기하 정밀도 검수 기준이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 항공우주 산업의 요구 기준을 유지하면서 절삭 프로세스 중 고정 변형으로 인한 형상 오차를 스스로 제어 가능한 범위로 제한한다. 그때 절삭으로 완성된 모든 부품이 최종 공차 범위를 만족한다",
+     "resource_ids": [
+      "R2",
+      "R5",
+      "R8",
+      "R20",
+      "R24"
+     ],
+     "operative_zone": "절삭이 진행되는 부품 표면과 최종 완성품 기하 검수 단계",
+     "operative_time": {
+      "before": "절삭 프로그램 작성 시 공차 여유 설정",
+      "during": "절삭 중 부품 형상 변형 누적",
+      "after": "완성품 기하 공차 검수"
+     },
+     "co_workers": [
+      "항공우주 부품 정밀 검사 엔지니어",
+      "절삭 공정 변형 해석 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

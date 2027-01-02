@@ -1,0 +1,171 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "로터리 부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "변속 제어를 유발하는 첫 번째 외부 자극",
+   "resource_basis": [
+    "ENV-S1-R13"
+   ]
+  },
+  {
+   "name": "쟁기 부하 변동",
+   "type": "SUPERSYSTEM",
+   "role": "변속 제어를 유발하는 두 번째 외부 자극",
+   "resource_basis": [
+    "ENV-S1-R14"
+   ]
+  },
+  {
+   "name": "엔진 회전수 변화",
+   "type": "TOOL",
+   "role": "부하 변동으로 인한 동적 특성을 신호로 제공",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "[ENV-S1-R11][동역학][추론] 엔진 회전수 변화와 변속기 출력 속도의 차이(슬립각)로부터 클러치 슬립 상태 판별 가능"
+   ]
+  },
+  {
+   "name": "변속 제어 시스템",
+   "type": "TOOL",
+   "role": "부하 변동(엔진 회전수 변화)을 감지하고 100-200ms 응답 시간을 거쳐 습식 클러치 제어 명령 생성",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "[ENV-S1-R8][제어][추론] 변속 제어 시스템의 부하 감지부터 제어 출력까지의 총 응답 시간 100-200ms"
+   ]
+  },
+  {
+   "name": "습식 클러치 1세트",
+   "type": "TOOL",
+   "role": "변속 제어 시스템의 명령에 따라 토크 변화 제어 수행",
+   "resource_basis": [
+    "ENV-S1-R6"
+   ]
+  },
+  {
+   "name": "습식 클러치 2세트",
+   "type": "TOOL",
+   "role": "변속 제어 시스템의 명령에 따라 토크 변화 제어 수행",
+   "resource_basis": [
+    "ENV-S1-R7"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리 부하 변동",
+   "object": "엔진 회전수 변화",
+   "effect": "MIXED",
+   "note": "부하 변동으로 엔진 회전수가 변하여 제어 신호 발생; 동시에 출력 속도 불안정 초래"
+  },
+  {
+   "subject": "쟁기 부하 변동",
+   "object": "엔진 회전수 변화",
+   "effect": "MIXED",
+   "note": "부하 변동으로 엔진 회전수가 변하여 제어 신호 발생; 동시에 출력 속도 불안정 초래"
+  },
+  {
+   "subject": "엔진 회전수 변화",
+   "object": "변속 제어 시스템",
+   "effect": "USEFUL",
+   "note": "부하 변동의 신호를 제어 시스템에 제공"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "습식 클러치 1세트",
+   "effect": "USEFUL",
+   "note": "제어 명령에 따라 클러치 제어"
+  },
+  {
+   "subject": "변속 제어 시스템",
+   "object": "습식 클러치 2세트",
+   "effect": "USEFUL",
+   "note": "제어 명령에 따라 클러치 제어"
+  },
+  {
+   "subject": "습식 클러치 1세트",
+   "object": "습식 클러치 2세트",
+   "effect": "USEFUL",
+   "note": "두 클러치의 제어를 협력하여 토크 리플 완화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "변속 제어 시스템",
+   "object": "엔진 회전수 변화",
+   "action": "부하 변동(로터리 ±25%, 쟁기 ±20%)으로 인한 엔진 회전수 변화를 센서로 감지",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 신호 입력",
+   "problem_link": "부하 변동으로 인한 클러치 결합·분리 필요 횟수 증가 감지",
+   "resource_basis": [
+    "ENV-S1-R8",
+    "ENV-S1-R11",
+    "ENV-S1-R13",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R8/R11/R16: 변속 제어 지연 = 부하 감지 지연(센서 신호) + 연산 지연(제어 알고리즘) + 제어 출력 지연(소레노이드 밸브) ≈ 100-200ms; 이 동안 클러치 결합·분리 제어 명령이 지연되면 필요한 변속을 놓친다"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "변속 제어 시스템",
+   "object": "습식 클러치 1세트",
+   "action": "부하 변동 신호를 기반으로 필요한 클러치 제어 명령 생성 및 출력(100-200ms 응답 지연 포함)",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 제어 명령 타이밍",
+   "problem_link": "제어 응답 지연으로 인한 필요 변속 횟수 증가 또는 누락",
+   "resource_basis": [
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R8/R11/R16: 변속 제어 지연 = 부하 감지 지연(센서 신호) + 연산 지연(제어 알고리즘) + 제어 출력 지연(소레노이드 밸브) ≈ 100-200ms; 이 동안 클러치 결합·분리 제어 명령이 지연되면 필요한 변속을 놓친다"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "습식 클러치 1세트",
+   "object": "습식 클러치 2세트",
+   "action": "제어 시스템의 명령에 따라 2세트 클러치가 단계적으로 협력하여 토크 변화 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 결합·분리 수행 횟수 및 토크 리플",
+   "problem_link": "파워시프트 변속기의 습식 클러치 빈번한 결합·분리로 인한 동력 손실 및 신뢰성 저하 완화",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[제어][필연] ENV-S1-R8/R11/R16: 변속 제어 지연 = 부하 감지 지연(센서 신호) + 연산 지연(제어 알고리즘) + 제어 출력 지연(소레노이드 밸브) ≈ 100-200ms; 이 동안 클러치 결합·분리 제어 명령이 지연되면 필요한 변속을 놓친다"
+   ]
+  },
+  {
+   "function_id": "S1-F4",
+   "subject": "습식 클러치 1세트",
+   "object": "습식 클러치 2세트",
+   "action": "클러치 슬립각 및 슬립 지속 시간에 따른 동력 손실 및 과열 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "클러치 내구성, 변속기 신뢰성, 동력 손실",
+   "problem_link": "클러치 결합·분리 필요 횟수 증가로 인한 동력 손실 및 슬립 열 누적",
+   "resource_basis": [
+    "ENV-S1-R6",
+    "ENV-S1-R7",
+    "ENV-S1-R8"
+   ],
+   "physics_basis": [
+    "[열역학][조건부] ENV-S1-R6/R7/R17: 클러치 슬립 시 동력 손실 P_loss = T_friction × (ω_engine - ω_output); 슬립각이 클수록, 슬립 지속 시간이 길수록 손실 증가 및 클러치 과열 위험"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

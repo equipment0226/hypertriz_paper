@@ -1,0 +1,119 @@
+{
+ "scope_id": "S7-IFR1",
+ "components": [
+  {
+   "name": "부하 감지 신호",
+   "type": "TOOL",
+   "role": "[조건부: 부하 센서 존재 시] 부하 변동 감지 및 제공",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ]
+  },
+  {
+   "name": "엔진 회전수 정보",
+   "type": "TOOL",
+   "role": "엔진 RPM 변화 감지 및 제공",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "변속기 제어 프로그램",
+   "type": "TOOL",
+   "role": "부하 정보와 RPM 변화 기반 선행 제어 명령 로직",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "ENV-S1-R32"
+   ]
+  },
+  {
+   "name": "파워시프트 변속기",
+   "type": "SUPERSYSTEM",
+   "role": "제어 신호 수신 및 동력 전달",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "부하 감지 신호",
+   "object": "변속기 제어 프로그램",
+   "effect": "USEFUL",
+   "note": "[조건부: 부하 센서 존재 시] 부하 신호 제공으로 선행 제어 로직 기초 정보 제공"
+  },
+  {
+   "subject": "엔진 회전수 정보",
+   "object": "변속기 제어 프로그램",
+   "effect": "USEFUL",
+   "note": "RPM 변화로 부하 변동 추론 및 선행 제어 명령 생성"
+  },
+  {
+   "subject": "부하 감지 신호",
+   "object": "변속기 제어 프로그램",
+   "effect": "HARMFUL",
+   "note": "[조건부: 부하 센서 부재 시] 부하 신호 부재로 인한 선행 제어 불가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S7-IFR1-F1",
+   "subject": "변속기 제어 프로그램",
+   "object": "파워시프트 변속기",
+   "action": "과거 부하 정보와 현재 엔진 RPM 변화를 기반으로 선행 제어 명령 준비",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "제어 명령 선행 시간",
+   "problem_link": "부하 변동이 감지되기 전 클러치 제어 명령 선행 필요",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "ENV-S1-R36",
+    "ENV-S1-R32"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-IFR1-F2",
+   "subject": "부하 감지 신호",
+   "object": "변속기 제어 프로그램",
+   "action": "부하 변동 신호 감지 및 제공",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부하 감지 신호 지연",
+   "problem_link": "피드백 제어 지연 우회 및 선행 제어 로직 기초 정보 제공",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S7-IFR1-F3",
+   "subject": "변속기 제어 프로그램",
+   "object": "파워시프트 변속기",
+   "action": "부하 센서 신호 부재로 인한 선행 제어 불가능",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "선행 제어 불가능",
+   "problem_link": "부하 감지 신호 부재로 인한 제어 선행 불가능성",
+   "resource_basis": [
+    "ENV-S1-R45"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S7-IFR1-TR1",
+   "target_component": "부하 감지 신호",
+   "function_id": "S7-IFR1-F2",
+   "rule": "D",
+   "reason": "엔진 회전수 변화와 기존 작업 특성으로부터 부하 변동을 추정할 수 있다면, 별도 부하 센서를 제거하고 변속기 제어 프로그램의 선행 예측 로직만으로 선행 제어 기능을 유지할 수 있다.",
+   "replacement_component": "변속기 제어 프로그램",
+   "uses_resources": [
+    "ENV-S1-R36",
+    "ENV-S1-R35"
+   ]
+  }
+ ]
+}

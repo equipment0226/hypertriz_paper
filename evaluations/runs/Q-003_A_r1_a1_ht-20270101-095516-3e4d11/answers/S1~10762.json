@@ -1,0 +1,133 @@
+{
+ "scope_id": "S1",
+ "components": [
+  {
+   "name": "연마 휠",
+   "type": "TOOL",
+   "role": "롤 표면을 절삭하여 부착된 오염물 제거",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R25"
+   ]
+  },
+  {
+   "name": "롤 표면",
+   "type": "PRODUCT",
+   "role": "연마 및 오염 제거 대상",
+   "resource_basis": [
+    "ENV-S1-R10"
+   ]
+  },
+  {
+   "name": "오염물",
+   "type": "PRODUCT",
+   "role": "연마로 제거될 부착된 금속 입자와 미세 부스러기",
+   "resource_basis": [
+    "ENV-S1-R23",
+    "ENV-S1-R24"
+   ]
+  },
+  {
+   "name": "작업자",
+   "type": "TOOL",
+   "role": "휠 가압력을 수작업으로 제어하여 절삭 깊이 조정",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R54",
+    "ENV-S1-R56"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "effect": "MIXED",
+   "note": "필요한 오염물 제거와 불필요한 과도 거칠기 증가가 함께 발생"
+  },
+  {
+   "subject": "연마 휠",
+   "object": "오염물",
+   "effect": "USEFUL",
+   "note": "절삭으로 부착된 오염물을 제거한다"
+  },
+  {
+   "subject": "작업자",
+   "object": "연마 휠",
+   "effect": "MIXED",
+   "note": "필요한 제어와 피로 누적으로 인한 제어 편차 증가가 함께 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S1-F1",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "접촉 깊이를 유지하며 절삭",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "표면층 제거",
+   "problem_link": "오염물 제거를 위한 주기능",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": [
+    "접촉 깊이 d 일정 기간 유지 시 제거 깊이 = 절삭 면적 × 깊이 계수 × 시간"
+   ]
+  },
+  {
+   "function_id": "S1-F2",
+   "subject": "연마 휠",
+   "object": "롤 표면",
+   "action": "과도한 접촉으로 표면 거칠기 증가",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "표면 거칠기(Ra 값)",
+   "problem_link": "표면 거칠기가 기준 Ra ≤ 0.6 μm을 초과하는 주요 원인",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R10",
+    "ENV-S1-R46"
+   ],
+   "physics_basis": [
+    "접촉 깊이 d ↑ → 절삭 깊이 ↑ → 표면 거칠기 Ra↑"
+   ]
+  },
+  {
+   "function_id": "S1-F3",
+   "subject": "작업자",
+   "object": "롤 표면",
+   "action": "피로 누적으로 휠 가압력 제어 편차 증가하여 거칠기 편차 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "제어 정밀도",
+   "problem_link": "연마 초반 ±10% → 후반 피로 누적 ±25%로 거칠기 편차 증가 및 길이 방향 불균일 유발",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R54",
+    "ENV-S1-R56"
+   ],
+   "physics_basis": [
+    "연마 시간 길수록(120분) 작업자 피로 누적 → 제어 편차 증가 ±10%→±25%"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S1-TR1",
+   "target_component": "작업자",
+   "function_id": "S1-F3",
+   "rule": "C",
+   "reason": "피드백 기반 자동 제어 시스템이 피로 없이 일정한 제어 정밀도(±5% 이상)를 유지할 수 있으므로, 작업자의 수작업 휠 가압력 제어를 제거하고 자동화 제어로 대체하면 제어 편차 악화 기능을 제거하면서 절삭 깊이 조정 기능(S1-F1의 부분)을 유지할 수 있다.",
+   "replacement_component": "자동 제어 시스템",
+   "uses_resources": [
+    "ENV-S1-R33",
+    "연마 과정의 제어와 피드백 시스템이 제어 루프 구현"
+   ]
+  }
+ ]
+}

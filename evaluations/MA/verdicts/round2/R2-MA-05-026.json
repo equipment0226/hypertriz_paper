@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-026", "verdicts": [
+{"key": "k4f4435", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "접지 방전은 같으나 기류 속 분말엔 안 통함"},
+{"key": "k9adf8d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가열 증발로 편차 축소, 사형 표층에도 성립"},
+{"key": "k8b1c58", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "차압 연동 에어펄스 동일, 같은 반도체 산업"},
+{"key": "k954a08", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "마찰·센서 피드백 장력 조절, 권취에 성립"},
+{"key": "kefee6f", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "다단 선별은 같으나 점착 토괴엔 미성립"},
+{"key": "k1b5ad9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "황토 절단면 계절 시공, 토질·기후 조건 맞음"},
+{"key": "kc3b3e2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "흡입·펄스 병용 동일, 같은 필터 세정 계열"},
+{"key": "kc549ed", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "단계 다짐으로 편차 저감, 사형에도 성립"},
+{"key": "k56df49", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "조건부 제습제 가열 재생이 동일하게 적용"},
+{"key": "kb1aeae", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "슈퍼캡 피크 분담 원리는 소형에도 성립"},
+{"key": "k951f16", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "위치 사전 저장·호출 동일, 반복정위 확보 전제"},
+{"key": "k9af2ff", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "간격 간섭은 같으나 매질·Re·크기가 어긋남"},
+{"key": "kb1d042", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "저전력 감시 후 고속 샘플링, 그대로 성립"},
+{"key": "k4c3da5", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "포화 카트리지 슬라이드 교체가 동일"},
+{"key": "k62322b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "압력 변화율 누설 감지, 진공 배관에도 성립"},
+{"key": "k581b3c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "속도 제어는 같으나 연속 투입엔 단계화 불가"},
+{"key": "k4efcb7", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "조합별 무게중심 계산 동일, 비행체 인접 분야"},
+{"key": "ka80aa1", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "외형 보존 내부 보강 동일, 같은 토성 보존"},
+{"key": "k775453", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "분자 변색과 탄소분 혼입은 작용이 다름"},
+{"key": "kcd4e1b", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "임팩터는 충돌 포집용, 감속 곡관과 다름"},
+{"key": "ke50994", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "관성분리는 같으나 덕트 없는 바람엔 미성립"}
+]}

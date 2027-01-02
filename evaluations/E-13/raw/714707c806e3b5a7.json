@@ -1,0 +1,250 @@
+{
+ "doi": "10.1002/pen.760130110",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:04Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1002/pen.760130110",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.760130110"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-11-01T21:57:14Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025102102452700780"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-10-21T15:11:12Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1002",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-07-04T03:13:33Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:41:05Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       27
+      ]
+     ],
+     "date-time": "2026-12-27T05:08:35Z",
+     "timestamp": 1798348115162,
+     "version": "4.11.3"
+    },
+    "reference-count": 17,
+    "publisher": "Wiley",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2004,
+         8,
+         25
+        ]
+       ],
+       "date-time": "2004-08-25T00:00:00Z",
+       "timestamp": 1093392000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 11559,
+      "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Polymer Engineering &amp;amp; Sci"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1973,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1002/pen.760130110",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2004,
+       12,
+       29
+      ]
+     ],
+     "date-time": "2004-12-29T00:18:40Z",
+     "timestamp": 1104279520000
+    },
+    "page": "59-64",
+    "source": "Crossref",
+    "is-referenced-by-count": 1069,
+    "title": [
+     "Kinetics and thermal characterization of thermoset cure"
+    ],
+    "prefix": "10.1002",
+    "volume": "13",
+    "author": [
+     {
+      "given": "M. R.",
+      "family": "Kamal",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "S.",
+      "family": "Sourour",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2004,
+       8,
+       25
+      ]
+     ]
+    },
+    "container-title": [
+     "Polymer Engineering &amp; Science"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fpen.760130110",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://4spepublications.onlinelibrary.wiley.com/doi/pdf/10.1002/pen.760130110",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       21
+      ]
+     ],
+     "date-time": "2025-10-21T15:11:15Z",
+     "timestamp": 1761059475000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.760130110"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1973,
+       1
+      ]
+     ]
+    },
+    "references-count": 17,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1973,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1002/pen.760130110"
+    ],
+    "URL": "https://doi.org/10.1002/pen.760130110",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+     "0032-3888",
+     "1548-2634"
+    ],
+    "issn-type": [
+     {
+      "value": "0032-3888",
+      "type": "print"
+     },
+     {
+      "value": "1548-2634",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1973,
+       1
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

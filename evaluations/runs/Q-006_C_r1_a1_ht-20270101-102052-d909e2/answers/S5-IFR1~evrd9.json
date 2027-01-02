@@ -1,0 +1,139 @@
+{
+ "scope_id": "S5-IFR1",
+ "components": [
+  {
+   "name": "온도 센서",
+   "type": "TOOL",
+   "role": "반응기 내 국부 위치의 온도를 감지하며, 센서 응답 지연(Δt_sensor) 특성을 가짐",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "[ENV-S1-R15][제어][필연] 온도 센서의 응답 시간 특성(센서 신호의 지연 Δt_sensor)"
+   ]
+  },
+  {
+   "name": "제어 알고리즘",
+   "type": "TOOL",
+   "role": "지연된 센서 신호에 기반해 피드백 제어 신호를 생성하되, 총 지연을 고려한 선결(feedforward) 또는 예측 기능 수행",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "[ENV-S1-R19][제어][조건부] 제어 알고리즘의 PI/PID 파라미터(비례 계수 Kp, 미분 계수 Kd; 현재 ON/OFF인지 비례 제어인지에 따라 필요성 결정)"
+   ]
+  },
+  {
+   "name": "히터 제어 모듈",
+   "type": "TOOL",
+   "role": "제어 알고리즘의 신호에 따라 히터 전력을 조절하되, 히터 열 응답 지연(Δt_heater) 특성을 가짐",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "[ENV-S1-R20][제어][필연] 히터 요소의 열 응답 특성(전력 변화 후 온도 변화까지의 지연 Δt_heater)"
+   ]
+  },
+  {
+   "name": "외부 히터 요소",
+   "type": "TOOL",
+   "role": "제어 모듈의 신호에 따라 열 입력하되, 응답 지연을 가지고 있음",
+   "resource_basis": [
+    "ENV-S1-R16"
+   ]
+  },
+  {
+   "name": "반응기 내 혼합물",
+   "type": "SUPERSYSTEM",
+   "role": "제어되는 환경; 온도가 센서 피드백으로 돌아옴; 벽 근처에서 비균등 온도 특성",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "온도 센서",
+   "object": "반응기 내 혼합물",
+   "effect": "USEFUL",
+   "note": "국부 위치의 온도를 감지하여 피드백 제공; 동시에 센서 응답 지연 발생"
+  },
+  {
+   "subject": "제어 알고리즘",
+   "object": "히터 제어 모듈",
+   "effect": "MIXED",
+   "note": "지연을 고려한 제어 신호 생성으로 오버슈트 억제 시도 vs 타이밍 오판 시 설정점 미달 또는 과달성"
+  },
+  {
+   "subject": "히터 제어 모듈",
+   "object": "외부 히터 요소",
+   "effect": "USEFUL",
+   "note": "제어 신호에 따라 히터 전력 조절; 동시에 히터 열 응답 지연 존재"
+  },
+  {
+   "subject": "온도 센서",
+   "object": "제어 알고리즘",
+   "effect": "HARMFUL",
+   "note": "지연된 피드백 신호로 인해 제어 알고리즘이 과거 온도 상태에 기반해 제어하므로 오버슈트 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-IFR1-F1",
+   "subject": "제어 알고리즘",
+   "object": "히터 제어 모듈",
+   "action": "지연된 센서 신호와 총 지연 Δt_total(센서+처리+히터 응답)을 명시적으로 고려하여 설정점 도달 전에 미리 제어 신호를 약화하는 선결 또는 예측적 제어 수행",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "히터 제어 신호의 타이밍 및 강도",
+   "problem_link": "센서 신호의 지연 및 제어 신호의 타이밍으로 인한 히터 출력 오버슈트 및 온도 진동 제한",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "[제어][필연] 센서 신호 지연이 폐회로 안정성에 미치는 영향: 제어 신호가 현재 온도(T_now)가 아니라 과거 온도(T_now-Δt_total)에 기반하므로 과거 상태에 대한 과도한(또는 부족한) 제어(overshoot 또는 undershoot) 발생; 총 지연이 클수록 불안정 위험 증가"
+   ]
+  },
+  {
+   "function_id": "S5-IFR1-F2",
+   "subject": "온도 센서",
+   "object": "반응기 내 혼합물",
+   "action": "국부 위치의 온도를 감지하여 제어 피드백 신호 제공; 센서 응답 지연(Δt_sensor) 특성으로 인해 신호가 실제 온도보다 지연됨",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "피드백 신호 (온도 편차 e(t))",
+   "problem_link": "지연된 피드백이 제어 불안정성의 주 원인; 센서 자체의 지연은 불가피하지만 인식·보상 필요",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-IFR1-F3",
+   "subject": "히터 제어 모듈",
+   "object": "외부 히터 요소",
+   "action": "제어 신호에 따라 히터 전력을 ON/OFF 또는 비례 제어하되, 히터 열 응답 지연(Δt_heater) 특성으로 인해 실제 온도 변화가 지연됨",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "외부 히터 출력",
+   "problem_link": "제어 신호 발생부터 열이 혼합물에 도달할 때까지 총 지연을 정확히 파악해야 제어 안정성 유지",
+   "resource_basis": [
+    "ENV-S1-R20"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-IFR1-F4",
+   "subject": "제어 알고리즘",
+   "object": "외부 히터 요소",
+   "action": "과거 온도 신호에 기반한 제어로 인해 오버슈트 발생; 설정점에 도달하기 전에 이미 히터가 최대 출력 상태에 있다가 설정점을 초과한 후에야 OFF 신호 발생",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "온도 상승 속도 및 오버슈트 폭",
+   "problem_link": "총 지연 Δt_total의 물리적 모순 (오버슈트 억제 vs 노이즈 필터링)에 의해 제어 불안정 악화",
+   "resource_basis": [
+    "ENV-S1-R19"
+   ],
+   "physics_basis": [
+    "[제어][필연] 미분 제어 항의 오버슈트 억제 메커니즘: 미분 항 D_term=Kd·(de/dt)에서 온도 상승 속도가 클 때 de/dt>0이 되어 제어 신호를 감소시키므로 오버슈트 완화 가능; 하지만 Kd가 너무 크면 노이즈 증폭"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

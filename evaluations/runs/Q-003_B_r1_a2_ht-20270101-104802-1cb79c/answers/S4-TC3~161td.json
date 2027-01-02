@@ -1,0 +1,11 @@
+{
+ "tc_id": "S4-TC3",
+ "improve_parameter": {
+  "parameter_number": 30,
+  "parameter_name": "External harm affects the object"
+ },
+ "worsen_parameter": {
+  "parameter_number": 36,
+  "parameter_name": "Device complexity"
+ }
+}

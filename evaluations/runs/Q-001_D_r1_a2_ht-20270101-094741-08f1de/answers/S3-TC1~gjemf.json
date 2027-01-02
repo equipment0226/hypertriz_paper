@@ -1,0 +1,11 @@
+{
+ "tc_id": "S3-TC1",
+ "improve_parameter": {
+  "parameter_number": 19,
+  "parameter_name": "Use of energy by moving object"
+ },
+ "worsen_parameter": {
+  "parameter_number": 21,
+  "parameter_name": "Power"
+ }
+}

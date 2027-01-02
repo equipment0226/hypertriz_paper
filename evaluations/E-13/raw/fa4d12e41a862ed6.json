@@ -1,0 +1,317 @@
+{
+ "doi": "10.1038/nrn3963",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:02Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1038/nrn3963",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://www.nature.com/articles/nrn3963"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-04-18T18:10:12Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20220419190314707"
+     },
+     "ttl": 86400,
+     "timestamp": "2022-04-19T17:18:01Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1038",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2021-12-02T08:24:15Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:55:04Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2026-12-31T11:24:26Z",
+     "timestamp": 1798716266280,
+     "version": "4.11.3"
+    },
+    "reference-count": 86,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "7",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         6,
+         17
+        ]
+       ],
+       "date-time": "2015-06-17T00:00:00Z",
+       "timestamp": 1434499200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         6,
+         17
+        ]
+       ],
+       "date-time": "2015-06-17T00:00:00Z",
+       "timestamp": 1434499200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nat Rev Neurosci"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       7
+      ]
+     ]
+    },
+    "DOI": "10.1038/nrn3963",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       17
+      ]
+     ],
+     "date-time": "2015-06-17T03:51:14Z",
+     "timestamp": 1434513074000
+    },
+    "page": "430-439",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 703,
+    "title": [
+     "Rethinking segregation and integration: contributions of whole-brain modelling"
+    ],
+    "prefix": "10.1038",
+    "volume": "16",
+    "author": [
+     {
+      "given": "Gustavo",
+      "family": "Deco",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Giulio",
+      "family": "Tononi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Melanie",
+      "family": "Boly",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Morten L.",
+      "family": "Kringelbach",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       17
+      ]
+     ]
+    },
+    "container-title": [
+     "Nature Reviews Neuroscience"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/nrn3963.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/nrn3963",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/nrn3963.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       4,
+       19
+      ]
+     ],
+     "date-time": "2022-04-19T13:18:16Z",
+     "timestamp": 1650374296000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/nrn3963"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       17
+      ]
+     ]
+    },
+    "references-count": 86,
+    "journal-issue": {
+     "issue": "7",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        7
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "BFnrn3963"
+    ],
+    "URL": "https://doi.org/10.1038/nrn3963",
+    "relation": {},
+    "ISSN": [
+     "1471-003X",
+     "1471-0048"
+    ],
+    "issn-type": [
+     {
+      "value": "1471-003X",
+      "type": "print"
+     },
+     {
+      "value": "1471-0048",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       17
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "17 June 2015",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors declare no competing financial interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

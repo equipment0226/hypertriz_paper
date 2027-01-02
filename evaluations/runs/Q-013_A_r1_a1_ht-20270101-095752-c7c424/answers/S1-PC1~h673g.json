@@ -1,0 +1,30 @@
+{
+ "pc_id": "S1-PC1",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15,
+    34
+   ],
+   "reason": "항상 필요한 기능(도난 감지+경보)은 저전력으로 항상 구동, 필요시에만 필요한 기능(GPS+앱 알림)은 도난 감지 후 또는 사용자 요청 시에만 활성화하여 기능 수행 시점을 구분한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5,
+    6
+   ],
+   "reason": "기본 기기(도난 감지+경보)는 저전력 설계로 30일 배터리 유지, 앱과의 원거리 연동(GPS+서버)은 부가 기능으로 선택적 활성화하여 필수 기능과 부가 기능의 에너지 소비를 분리한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    31
+   ],
+   "reason": "고위험 환경(야간, 외진 곳)에서는 GPS 주기적 활성화, 저위험 환경(낮, 번화가)에서는 GPS 비활성화로 환경에 따른 기능 수준을 차등화한다."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{"batch_id": "R1-MA-05-035", "verdicts": [
+  {"key": "k7938fa", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "FEM 조건표 원리 같음, 용접 이웃 공정"},
+  {"key": "k2748f7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "황토 나지 유기물 혼합 보수 원리 성립"},
+  {"key": "k2a3cb9", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다웰 정렬 후 체결 원리가 침대에도 성립"},
+  {"key": "kb98efe", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "저점도 수계는 곧 섞여 선혼합 이득 없음"},
+  {"key": "kb2641a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "광신호 진입 식별 유도는 보행에도 성립"},
+  {"key": "k0abf38", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "과거 성공 설정 재사용 원리가 적용 가능"},
+  {"key": "k3ba2a7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "용수 현황 공개 작용 같고 마을에도 가능"},
+  {"key": "k30ccf9", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "쐐기·스프링 작용 동일, 착용구 이웃 분야"},
+  {"key": "ke00d69", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "가동 전 신호 측정과 임계 설정 작용 같음"},
+  {"key": "k58fd2a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "타이머 다단 압력 프로필 작용이 같음"},
+  {"key": "kf0eaf3", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "제동 때 동압이 안 늘어 수동 감응 불성립"},
+  {"key": "kc310b5", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "급랭 분사와 자력식 밸브 조절은 다른 작용"},
+  {"key": "kfe8e53", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "토벽 매립은 굴착이 커 조립 이점 불성립"},
+  {"key": "k6a7047", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "편차 고려 계산 뒤 실증하는 절차가 같음"},
+  {"key": "kdea45a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "큰 돌기의 와류 효과는 미세 조직에 안 됨"},
+  {"key": "kf5d939", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "첨가로 상 제어는 같으나 세라믹 기구 불통"},
+  {"key": "kdd818e", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "축 토크 감지 선행 연료 제어 작용 같음"},
+  {"key": "k601749", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "예약 통제 없이 자발 준수에만 의존함"},
+  {"key": "k5c7388", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "직렬 플랩 효과가 일체형 구간 분할엔 없음"},
+  {"key": "k8f0e37", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "신호 범위·고착 감지와 기록 작용이 같음"}
+]}

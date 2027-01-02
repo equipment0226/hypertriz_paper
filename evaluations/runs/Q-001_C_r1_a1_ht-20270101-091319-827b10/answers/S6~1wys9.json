@@ -1,0 +1,67 @@
+{
+ "scope_id": "S6",
+ "components": [
+  {
+   "name": "송풍기",
+   "type": "TOOL",
+   "role": "기류를 일정한 속도(30m/s)로 공급하고 출사 구조 및 임펠러 형상에 따라 속도 프로파일을 결정",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "[ENV-S1-R15][송풍기][명시] 기류 공급원; 일정 속도 30m/s 설정"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "PRODUCT",
+   "role": "곡관으로 이송되는 유체이며, 송풍기의 속도 프로파일에 따라 초기 조건이 결정",
+   "resource_basis": [
+    "ENV-S1-R10",
+    "[ENV-S1-R10][기류][필연] 송풍기에서 출사된 기류; 속도 프로파일"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "송풍기",
+   "object": "기류",
+   "effect": "MIXED",
+   "note": "송풍기가 기류를 공급하고 필요한 이송 처리량을 유지하는 동시에, 출사 구조와 임펠러 형상에 따른 일정한 속도 프로파일이 곡관 입구에서의 속도 분포 불균형을 초래할 가능성"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S6-F1",
+   "subject": "송풍기",
+   "object": "기류",
+   "action": "기류를 일정한 속도(30m/s)로 공급하고 속도 프로파일 설정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기류의 속도 및 속도 프로파일",
+   "problem_link": "이송 처리량 유지를 위한 필수 기능",
+   "resource_basis": [
+    "ENV-S1-R15",
+    "ENV-S1-R10"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S6-F2",
+   "subject": "송풍기",
+   "object": "기류",
+   "action": "일정한 속도 프로파일 설정에서 곡관 입구 속도 분포 불균형 초래",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "곡관 입구에서의 속도 분포 균형성",
+   "problem_link": "일정한 송풍 속도가 곡관 내 속도 분포 불균형을 초래할 가능성",
+   "resource_basis": [
+    "ENV-S1-R15"
+   ],
+   "physics_basis": [
+    "[기류 출사][필연] ENV-S1-R15: 송풍기 출사구에서 기류는 원형 또는 직사각형 단면에서 나가며, 초기 속도 프로파일은 송풍기 설계에 따라 결정됨"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

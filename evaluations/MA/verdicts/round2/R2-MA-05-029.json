@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-029", "verdicts": [
+  {"key": "k8a8ac3", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "60~70% 성공 기준은 계약 목표와 안 맞음"},
+  {"key": "k96dbf9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성층이 접촉면을 넓혀 압력을 낮춤"},
+  {"key": "k0ea0ea", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 울타리 설치 작업을 이름 붙인 것"},
+  {"key": "kef3405", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "대학 기술이전 내용이라 예산 조례와 무관"},
+  {"key": "k4d2a35", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 임계값 개방 제어라 오차 피드백 아님"},
+  {"key": "k882cdf", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "위치 편차를 재서 액추에이터로 보정함"},
+  {"key": "k11fb2d", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "분주 없이도 설명 동일, 방향 모순은 없음"},
+  {"key": "k884018", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "대기 중 커패시터 예충전 용도와 일치"},
+  {"key": "kfb25b6", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "급랭 구간을 두고 마르텐사이트 감소를 기대"},
+  {"key": "k1787ea", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 PTFE·도전 코팅이며 DLC는 안 씀"},
+  {"key": "k5361bb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "가이드 안내 해법에 멘토·기록지 구조 없음"},
+  {"key": "kb25bd7", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "옥외 가옥 간격으로는 건조 습도곡선 제어 불가"},
+  {"key": "k2c4dfd", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "벽을 격자로 비우면 I가 줄어 강성 저하"},
+  {"key": "k240e77", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 분할 클램프 설계를 그대로 명명"},
+  {"key": "k644560", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "도착 순서를 강제할 뿐 순서 복원은 안 함"},
+  {"key": "k7b2ed4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 능동 역위상 제어, 션트 소산 아님"},
+  {"key": "k4637e0", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "건조한 얇은 혼합층에 90% 감쇠 기대는 불가"},
+  {"key": "k4e799a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로컬 셀 DB 캐시와 갱신 구조에 해당"},
+  {"key": "k0a6aa3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "발포 개스킷으로 접촉면 넓혀 응력 완화"},
+  {"key": "k8f3971", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "고염 세제에선 반발이 차폐, 침전도 못 막음"},
+  {"key": "ka24721", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "비교기 인터럽트로 MCU를 깨우는 핵심 원리"}
+]}

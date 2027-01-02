@@ -1,0 +1,820 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "산업 환경",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "중력 필드",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-1-1",
+   "parent_id": "R1-1",
+   "depth": 2,
+   "name": "중력 가속도",
+   "resource_type": "물리상수",
+   "basis": "inferred",
+   "condition": "곡관의 기울기와 함께 작용"
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 공압 이송 시스템",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "공기 공급부",
+   "resource_type": "구성요소",
+   "basis": "inferred",
+   "condition": "곡관 부위로의 유동 생성에 필수"
+  },
+  {
+   "resource_id": "R2-1-1",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "공기 압력",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-1-2",
+   "parent_id": "R2-1",
+   "depth": 2,
+   "name": "공기 유량",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "입자 피더",
+   "resource_type": "구성요소",
+   "basis": "inferred",
+   "condition": "입자 부유 밀도 제어에 필수"
+  },
+  {
+   "resource_id": "R2-2-1",
+   "parent_id": "R2-2",
+   "depth": 2,
+   "name": "입자 공급 속도",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-2-2",
+   "parent_id": "R2-2",
+   "depth": 2,
+   "name": "입자 부유 밀도",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "공압 이송 시스템의 곡관 부위",
+   "resource_type": "목표시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "곡관 구조",
+   "resource_type": "구성요소",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1-1",
+   "parent_id": "R3-1",
+   "depth": 2,
+   "name": "곡관 부품",
+   "resource_type": "구성요소",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "유동 채널",
+   "resource_type": "공간",
+   "basis": "inferred",
+   "condition": "기-고 2상 유동의 통로"
+  },
+  {
+   "resource_id": "R3-2-1",
+   "parent_id": "R3-2",
+   "depth": 2,
+   "name": "내부 흐름 경로",
+   "resource_type": "기하",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "곡관",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "기하학적 특성",
+   "resource_type": "기하",
+   "basis": "inferred",
+   "condition": "속도 분포의 불균일성에 직결"
+  },
+  {
+   "resource_id": "R4-1-1",
+   "parent_id": "R4-1",
+   "depth": 2,
+   "name": "곡률 반경",
+   "resource_type": "치수",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1-2",
+   "parent_id": "R4-1",
+   "depth": 2,
+   "name": "파이프 내부 직경",
+   "resource_type": "치수",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1-3",
+   "parent_id": "R4-1",
+   "depth": 2,
+   "name": "곡각(90°)",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "재질 및 강도",
+   "resource_type": "재료특성",
+   "basis": "inferred",
+   "condition": "침식 저항성에 영향"
+  },
+  {
+   "resource_id": "R4-2-1",
+   "parent_id": "R4-2",
+   "depth": 2,
+   "name": "벽 두께",
+   "resource_type": "치수",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-2-2",
+   "parent_id": "R4-2",
+   "depth": 2,
+   "name": "강도/경도",
+   "resource_type": "물성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-3",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "내부 표면 특성",
+   "resource_type": "표면",
+   "basis": "inferred",
+   "condition": "입자 충돌 에너지 흡수에 영향"
+  },
+  {
+   "resource_id": "R4-3-1",
+   "parent_id": "R4-3",
+   "depth": 2,
+   "name": "표면 거칠기",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-3-2",
+   "parent_id": "R4-3",
+   "depth": 2,
+   "name": "항침식 코팅",
+   "resource_type": "재료",
+   "basis": "conditional",
+   "condition": "선택적 구현 요소, 코팅이 있으면 존재"
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "관벽",
+   "resource_type": "부품표면",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "침식 현상",
+   "resource_type": "현상",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5-1-1",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "침식 강도(마모율)",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": "직관의 3~5배로 관측됨"
+  },
+  {
+   "resource_id": "R5-1-2",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "침식 깊이",
+   "resource_type": "치수",
+   "basis": "inferred",
+   "condition": "벽 두께 감소를 초래"
+  },
+  {
+   "resource_id": "R5-1-3",
+   "parent_id": "R5-1",
+   "depth": 2,
+   "name": "침식 위치 분포",
+   "resource_type": "공간",
+   "basis": "explicit",
+   "condition": "외벽에 집중되는 국부 침식"
+  },
+  {
+   "resource_id": "R5-2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "손상 누적",
+   "resource_type": "현상",
+   "basis": "inferred",
+   "condition": "연속 운전 또는 장기 운전에 따라 진행"
+  },
+  {
+   "resource_id": "R5-2-1",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "남은 벽 두께",
+   "resource_type": "치수",
+   "basis": "inferred",
+   "condition": "침식으로 인한 두께 감소"
+  },
+  {
+   "resource_id": "R5-2-2",
+   "parent_id": "R5-2",
+   "depth": 2,
+   "name": "벽 파손 및 구멍",
+   "resource_type": "현상",
+   "basis": "conditional",
+   "condition": "침식이 임계점을 넘으면 발생"
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "석탄 입자",
+   "resource_type": "재료",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "입자의 물리적 특성",
+   "resource_type": "물성",
+   "basis": "inferred",
+   "condition": "침식 강도 결정에 영향"
+  },
+  {
+   "resource_id": "R6-1-1",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "입자 크기 분포",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1-2",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "입자 밀도",
+   "resource_type": "물성",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-1-3",
+   "parent_id": "R6-1",
+   "depth": 2,
+   "name": "입자 형태",
+   "resource_type": "기하",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "입자의 운동 에너지",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "벽 침식의 직접 원인"
+  },
+  {
+   "resource_id": "R6-2-1",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "입자 속도",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2-2",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "입자의 운동 에너지(Ek = ½mv²)",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "곡관 외벽 충돌 시 침식 유발"
+  },
+  {
+   "resource_id": "R6-2-3",
+   "parent_id": "R6-2",
+   "depth": 2,
+   "name": "입자의 원심 가속도(곡관 내)",
+   "resource_type": "장",
+   "basis": "inferred",
+   "condition": "곡관 외벽으로의 편향력 생성"
+  },
+  {
+   "resource_id": "R6-3",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "입자 파손 현상",
+   "resource_type": "현상",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-3-1",
+   "parent_id": "R6-3",
+   "depth": 2,
+   "name": "파손된 입자/미세입자 생성",
+   "resource_type": "부산물",
+   "basis": "explicit",
+   "condition": "침식의 2차 원인이 될 수 있음"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기-고 2상 유동",
+   "resource_type": "현상",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "속도 분포의 불균일성",
+   "resource_type": "현상",
+   "basis": "explicit",
+   "condition": "key_problem의 근본 원인"
+  },
+  {
+   "resource_id": "R7-1-1",
+   "parent_id": "R7-1",
+   "depth": 2,
+   "name": "곡관 외벽의 고속 유동 영역",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": "원심력으로 인한 입자 집중"
+  },
+  {
+   "resource_id": "R7-1-2",
+   "parent_id": "R7-1",
+   "depth": 2,
+   "name": "곡관 내벽의 저속 유동 영역",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-1-3",
+   "parent_id": "R7-1",
+   "depth": 2,
+   "name": "기-고 슬립 속도",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "기체와 입자의 속도 차이"
+  },
+  {
+   "resource_id": "R7-2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "유동 특성",
+   "resource_type": "현상",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-2-1",
+   "parent_id": "R7-2",
+   "depth": 2,
+   "name": "부유 밀도(부피 농도)",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-2-2",
+   "parent_id": "R7-2",
+   "depth": 2,
+   "name": "기-고 밀도비",
+   "resource_type": "정보",
+   "basis": "inferred",
+   "condition": "입자 침강 경향성 영향"
+  },
+  {
+   "resource_id": "R7-3",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "에너지 특성",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-3-1",
+   "parent_id": "R7-3",
+   "depth": 2,
+   "name": "유동의 운동 에너지",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "입자 운동 에너지의 원천"
+  },
+  {
+   "resource_id": "R7-3-2",
+   "parent_id": "R7-3",
+   "depth": 2,
+   "name": "압력 강하",
+   "resource_type": "정보",
+   "basis": "explicit",
+   "condition": "에너지 손실 지표"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "공압 이송 시스템의 곡관 부위",
+   "key_problem": "곡관 부위 관벽의 국부적 침식 및 마모",
+   "ifr": "관벽이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 기-고 2상 유동 동안 이송 기능을 유지하면서 속도 분포의 불균일성으로 인한 국부적 침식을 스스로 방어한다. 그때 벽의 침식은 곡관 전체에 균등하게 분포되어 일부 벽에 집중적인 손상이 없다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "기존 공압 이송 시스템 전체와 산업 환경",
+     "key_problem": "공기 공급 압력과 입자 피더의 불안정성으로 곡관 입구에 도달하는 입자의 분포가 불균형할 가능성",
+     "ifr": "공기 공급부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관으로의 공기 공급 동안 전체 이송 유량을 유지하면서 입자의 불균형한 분포를 스스로 없앤다. 그때 곡관 입구에 도달하는 입자는 단면 전체에 균등하게 분포된다.",
+     "resource_ids": [
+      "R2",
+      "R2-1",
+      "R2-1-1",
+      "R2-1-2",
+      "R2-2",
+      "R2-2-1",
+      "R2-2-2",
+      "R3",
+      "R3-2"
+     ],
+     "operative_zone": "곡관 입구(inlet)의 단면",
+     "operative_time": {
+      "before": "입자가 피더를 떠나기 전",
+      "during": "입자가 공기와 함께 곡관 입구에 도달하는 동안",
+      "after": "입자가 곡관 내로 진입한 뒤"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "입자 분산 및 부유 밀도 제어 전문가"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "공압 이송 시스템의 곡관 부위",
+     "key_problem": "곡관 부위 관벽의 국부적 침식 및 마모",
+     "ifr": "관벽이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 기-고 2상 유동 동안 이송 기능을 유지하면서 속도 분포의 불균일성으로 인한 국부적 침식을 스스로 방어한다. 그때 벽의 침식은 곡관 전체에 균등하게 분포되어 일부 벽에 집중적인 손상이 없다.",
+     "resource_ids": [
+      "R2",
+      "R2-1",
+      "R2-2",
+      "R3",
+      "R3-1",
+      "R3-2",
+      "R4",
+      "R4-1",
+      "R4-2",
+      "R4-3",
+      "R5",
+      "R5-1",
+      "R5-2",
+      "R6",
+      "R6-1",
+      "R6-2",
+      "R6-3",
+      "R7",
+      "R7-1",
+      "R7-2",
+      "R7-3"
+     ],
+     "operative_zone": "곡관의 내벽 표면, 특히 외측 벽(outer bend)에서의 침식 부위",
+     "operative_time": {
+      "before": "입자가 곡관의 곡선 구간에 도달하기 전",
+      "during": "입자가 곡관을 통과하며 벽과 충돌하는 동안(연속 운전 또는 수초~수분)",
+      "after": "침식이 누적되어 벽이 점진적으로 얇아지고 파손되는 단계"
+     },
+     "co_workers": [
+      "기-고 2상 유동 동역학 전문가",
+      "곡관 침식 메커니즘 연구자",
+      "분체 수송 시스템 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "곡관 구조와 기-고 2상 유동의 상호작용(입자 충돌)",
+     "key_problem": "기-고 2상 유동의 속도 분포 불균일성이 입자의 원심력으로 외벽에의 고속 충돌을 야기",
+     "ifr": "곡관이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 기-고 유동이 곡관을 통과하는 동안 이송 기능을 유지하면서 입자의 고속 충돌로 인한 침식을 스스로 완화한다. 그때 입자는 곡관의 외벽이 아닌 중심부를 따라 흐르거나 충돌 에너지가 산란된다.",
+     "resource_ids": [
+      "R4",
+      "R4-1",
+      "R4-1-1",
+      "R4-1-2",
+      "R4-3",
+      "R4-3-1",
+      "R4-3-2",
+      "R5",
+      "R5-1",
+      "R5-1-3",
+      "R6",
+      "R6-2",
+      "R6-2-2",
+      "R6-2-3",
+      "R7",
+      "R7-1",
+      "R7-1-1"
+     ],
+     "operative_zone": "곡관의 외벽 표면(high-velocity impact zone), 특히 곡관의 90도 방향에서의 충돌 부위",
+     "operative_time": {
+      "before": "입자가 곡관의 곡율 변화 지점에 접근하기 전",
+      "during": "입자가 원심력의 영향을 받아 외벽에 충돌하는 동안",
+      "after": "충돌 후 침식 손상이 누적되어 벽의 강도가 저하되는 단계"
+     },
+     "co_workers": [
+      "곡관 침식 메커니즘 연구자",
+      "기-고 2상 유동 동역학 전문가",
+      "입자 충돌 에너지 해석 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "석탄 입자가 곡관에 들어가는 경계(피더 출구~곡관 입구)",
+   "key_problem": "입자가 불균형하게 분포되어 곡관의 일부 벽에 집중적으로 충돌할 가능성",
+   "ifr": "입자 피더가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 공기 공급 동안 곡관 입구에서 부유 밀도를 유지하면서 입자의 불균형한 분포를 스스로 없앤다. 그때 곡관 입구에 들어오는 입자는 단면 전체에 균등하게 섞여 분포된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "입자 피더에서 곡관 입구까지의 유동 경계",
+     "key_problem": "입자가 공기로부터 충분히 부유되지 않아 불균형한 분포로 곡관 입구에 도달",
+     "ifr": "입자 공급부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 피더 출구에서 곡관 입구까지의 거리를 유지하면서 입자의 완전한 부유와 균등한 분포를 스스로 이룬다. 그때 입자는 모두 기체에 의해 떠받쳐져 단면에 균등하게 분산된다.",
+     "resource_ids": [
+      "R2",
+      "R2-1",
+      "R2-1-1",
+      "R2-1-2",
+      "R2-2",
+      "R2-2-1",
+      "R2-2-2",
+      "R6",
+      "R6-1",
+      "R6-2"
+     ],
+     "operative_zone": "피더 출구에서 곡관 입구까지의 초기 유동 구간(transition zone)",
+     "operative_time": {
+      "before": "공기를 공급하기 전, 피더에 입자가 로딩된 상태",
+      "during": "공기가 입자를 밀어내며 곡관 입구까지 이동하는 동안",
+      "after": "입자가 곡관으로 완전히 진입한 뒤"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "입자 분산 및 부유 제어 전문가",
+      "입자 로딩 및 피더 최적화 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "공기 공급과 입자 운반의 상호작용",
+     "key_problem": "공기 압력과 유량이 부족하여 입자가 제대로 부유되지 못함 또는 과도한 부유 밀도로 인한 입자 침강",
+     "ifr": "공기 공급부가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 피더에서 출발하는 동안 이송 기능을 유지하면서 입자 부유의 불안정성을 스스로 없앤다. 그때 공기는 모든 입자를 떠받쳐 유동시킨다.",
+     "resource_ids": [
+      "R2-1",
+      "R2-1-1",
+      "R2-1-2",
+      "R6",
+      "R6-1",
+      "R6-2",
+      "R7",
+      "R7-2",
+      "R7-3"
+     ],
+     "operative_zone": "피더 출구~곡관 입구 사이의 유동 채널(전체 단면)",
+     "operative_time": {
+      "before": "공기 공급을 시작하기 전",
+      "during": "공기가 입자를 운반하는 동안",
+      "after": "입자가 곡관 입구에 도달한 뒤"
+     },
+     "co_workers": [
+      "공압 이송 시스템 설계 엔지니어",
+      "입자 부유 밀도 최적화 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "곡관의 기하학적 설계(곡률 반경, 직경, 곡각)",
+   "key_problem": "곡관의 곡률 반경이 작거나 부적절하여 속도 분포의 불균일성이 심함",
+   "ifr": "곡관의 기하학적 형태가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 기-고 유동 동안 이송 유량을 유지하면서 속도 분포의 불균일성을 스스로 완화한다. 그때 유동은 곡관 내 균등한 속도 프로파일을 유지한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "곡관의 기하학적 특성과 유동의 관계",
+     "key_problem": "곡관의 곡률 반경/직경 비(R/D)가 최적이 아니어서 외벽과 내벽의 속도 차이가 심함",
+     "ifr": "곡관의 기하학이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 동안 이송 기능을 유지하면서 속도 분포의 비균일성을 스스로 없앤다. 그때 곡관 내 모든 지점에서 기-고 유동의 속도는 거의 균등하다.",
+     "resource_ids": [
+      "R4",
+      "R4-1",
+      "R4-1-1",
+      "R4-1-2",
+      "R4-1-3",
+      "R7",
+      "R7-1",
+      "R7-1-1",
+      "R7-1-2"
+     ],
+     "operative_zone": "곡관 내부의 전체 유동 채널(내벽에서 외벽까지)",
+     "operative_time": {
+      "before": "곡관을 설계하는 단계",
+      "during": "곡관을 통과하는 유동의 흐름",
+      "after": "유동이 곡관을 빠져나가 직관 부위로 돌아가는 단계"
+     },
+     "co_workers": [
+      "곡관 유동 설계 엔지니어",
+      "기-고 2상 유동 동역학 전문가",
+      "파이프라인 설계 및 최적화 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "곡관의 원심력과 입자 편향",
+     "key_problem": "곡관의 외벽으로 원심력에 의해 입자가 편향되어 외벽에 집중됨",
+     "ifr": "곡관의 곡률 설계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 동안 이송 유량을 유지하면서 외벽으로의 입자 편향을 스스로 완화한다. 그때 입자는 곡관의 중심부를 따라 흐르거나 외벽으로의 충돌 에너지가 흡수된다.",
+     "resource_ids": [
+      "R4",
+      "R4-1",
+      "R4-1-1",
+      "R6",
+      "R6-2",
+      "R6-2-3",
+      "R7",
+      "R7-1"
+     ],
+     "operative_zone": "곡관의 외벽과 내벽 사이의 유동 전단층(shear zone)",
+     "operative_time": {
+      "before": "입자가 곡관의 곡선 구간에 들어가기 전",
+      "during": "입자가 원심력의 영향을 받아 외벽 방향으로 편향되는 동안",
+      "after": "입자가 곡관을 빠져나가 직관 부위에 도달한 뒤"
+     },
+     "co_workers": [
+      "곡관 유동 설계 엔지니어",
+      "입자 원심력 거동 분석 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "곡관의 내부 표면 특성(재질, 강도, 항침식 코팅)",
+   "key_problem": "곡관 벽의 재질 강도가 약해 침식으로 쉽게 손상되거나 코팅이 벗겨짐",
+   "ifr": "곡관의 내부 표면 특성이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 기-고 유동 동안 이송 기능을 유지하면서 입자 충돌로 인한 침식을 스스로 방어한다. 그때 벽의 침식은 최소화되거나 입자 충돌 에너지가 효율적으로 흡수된다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "곡관의 내부 표면 재질과 항침식 특성",
+     "key_problem": "곡관 벽의 재질 강도가 약하거나 항침식 코팅이 없어 입자 충돌로 쉽게 침식됨",
+     "ifr": "곡관의 내부 표면이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 동안 이송 기능을 유지하면서 입자 충돌로 인한 침식을 스스로 방어한다. 그때 벽의 표면은 입자의 충돌 에너지를 효율적으로 흡수하거나 산란시킨다.",
+     "resource_ids": [
+      "R4",
+      "R4-2",
+      "R4-2-1",
+      "R4-2-2",
+      "R4-3",
+      "R4-3-2",
+      "R5",
+      "R5-1",
+      "R5-1-1",
+      "R6",
+      "R6-2",
+      "R6-2-2"
+     ],
+     "operative_zone": "곡관의 내부 표면, 특히 외벽(high-impact zone)",
+     "operative_time": {
+      "before": "곡관을 제조하는 단계 또는 항침식 코팅을 적용하기 전",
+      "during": "곡관이 운전되는 동안 입자 충돌을 수용하는 기간",
+      "after": "코팅이 부분적으로 마모되거나 기질 벽이 노출되는 단계"
+     },
+     "co_workers": [
+      "항침식 재료 전문가",
+      "곡관 침식 저항성 설계 엔지니어",
+      "표면 코팅 기술 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "코팅층과 기질 벽의 상호작용",
+     "key_problem": "항침식 코팅이 벗겨지면 기질 벽이 노출되어 침식이 급속도로 진행됨",
+     "ifr": "항침식 코팅이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 곡관을 통과하는 동안 이송 기능을 유지하면서 입자 충돌로 인한 코팅 손상을 스스로 최소화한다. 그때 코팅은 점진적으로 마모되지 않고 기질 벽이 보호되거나 코팅이 탄력적으로 복구된다.",
+     "resource_ids": [
+      "R4",
+      "R4-2",
+      "R4-2-2",
+      "R4-3",
+      "R4-3-2",
+      "R5",
+      "R5-1",
+      "R5-2",
+      "R6",
+      "R6-2",
+      "R6-2-2"
+     ],
+     "operative_zone": "곡관의 내부 코팅층(coating layer)과 그 아래 기질 벽",
+     "operative_time": {
+      "before": "코팅이 설치되거나 강화되는 단계",
+      "during": "운전 중 코팅이 점진적으로 마모되는 동안",
+      "after": "코팅이 완전히 벗겨지거나 기질 벽이 노출된 뒤"
+     },
+     "co_workers": [
+      "항침식 재료 전문가",
+      "표면 코팅 내구성 연구자",
+      "곡관 유지보수 및 수명 예측 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

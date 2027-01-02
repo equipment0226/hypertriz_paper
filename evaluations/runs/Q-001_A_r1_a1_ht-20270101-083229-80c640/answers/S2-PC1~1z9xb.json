@@ -1,0 +1,23 @@
+{
+ "pc_id": "S2-PC1",
+ "selections": [
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    1,
+    6,
+    17
+   ],
+   "reason": "공기 압력을 높이지 않고도 피더 입구의 기하를 최적화하거나 입구 단면을 구조적으로 설계하면 속도 분포를 자연스럽게 균일화하면서 에너지 소비를 절감할 수 있다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    15,
+    19
+   ],
+   "reason": "초기 운영 단계(시동 시)에는 높은 압력으로 속도 분포를 빠르게 균일화한 후, 안정화 단계에서는 압력을 낮춰 에너지 효율을 유지하면 두 요구를 시점별로 충족한다."
+  }
+ ]
+}

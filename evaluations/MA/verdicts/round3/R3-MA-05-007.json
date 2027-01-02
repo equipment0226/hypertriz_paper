@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-007", "verdicts": [
+  {"key": "k9254db", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "누설 감지는 압력 선행 준비 설명에 불필요"},
+  {"key": "ka04705", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "미크론 이하 팽창으로 간극 채움 기대는 무리"},
+  {"key": "k7034ed", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "접착 결합을 모세관 흡수력 증가로 잘못 설명"},
+  {"key": "k2d8d94", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "재현 위치결정 후 오프셋 재사용이 해법 핵심"},
+  {"key": "k48511c", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "균열·조밀층 수분 거동 기대가 모세관 원리와 어긋남"},
+  {"key": "k9d6b1b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 센서 없는 기계식 토크 클러치"},
+  {"key": "kca0b87", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "로프 설계에 이름 붙임, 거리 완충은 타당"},
+  {"key": "kb4e566", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "칼만 필터·반복 측정의 잡음 감소 근거"},
+  {"key": "ka24108", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵생성 장벽 없이도 DRX·냉각 설명은 동일"},
+  {"key": "kfcdfd3", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "토루 보수법을 빌린 설계 서술, 효과 아님"},
+  {"key": "k4c52d0", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "고정 임계값 규칙뿐, 최적 이득 계산 없음"},
+  {"key": "k0d62eb", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "해법은 PTFE·에폭시이며 DLC는 안 씀"},
+  {"key": "k1389cf", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "슬롯·예압 마찰 설명에 접촉역학 불필요"},
+  {"key": "kb498dd", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "분사 시점 변경은 도착 시각·활성도를 못 바꿈"},
+  {"key": "kb32ae8", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "공항 사례를 빌린 갭 축소 설계 서술"},
+  {"key": "k940398", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "2차 아크 때는 아직 오스테나이트라 뜨임 불가"},
+  {"key": "k1ae041", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "모래 멀칭은 덮은 채 침투를 늘림, 개방 전제 틀림"},
+  {"key": "k3ce713", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "곡면 패드·다점 압박의 면압 분산에 부합"},
+  {"key": "kcd1d19", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "출구 측정으로는 같은 기판을 수 초 내 보정 불가"},
+  {"key": "k691fc4", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "우선순위식이 가장 긴 큐에 0을 줘 방향 반대"},
+  {"key": "k584f5d", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "GB/T 17775에는 색차·형태 임계값이 없음"}
+]}

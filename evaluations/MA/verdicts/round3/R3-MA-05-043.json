@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-043", "verdicts": [
+  {"key": "kfab47a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "충격 집중부에만 희생층을 덧대는 작용이 같음"},
+  {"key": "k2376f2", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "절단 시도로는 프레임 고유주파수가 안 변함"},
+  {"key": "k5f4810", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "하중 방향만 보강해 경량화하는 작용을 살림"},
+  {"key": "kb3cd73", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "편차 반영 해석과 실측 검증 절차가 같음"},
+  {"key": "k3a2351", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 침강·여과로 탁도를 낮추는 작용 동일"},
+  {"key": "k9016ec", "relevant": 0, "transfer_ok": 0, "cross_field": 1, "note": "다공 분산 접촉은 안 쓰고 목적만 비슷함"},
+  {"key": "k0c0612", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "염분 있는 습윤 점토에선 전하 반발이 안 섬"},
+  {"key": "k2571ec", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "위치 선택 무게중심 계산 동일, 같은 항공우주"},
+  {"key": "k61528a", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 고용·분산·관찰 동일, 같은 관광 보전"},
+  {"key": "ke4f458", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "검사-단면분석-조건조정 반복 루프가 같음"},
+  {"key": "k720b86", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "염류 환경의 판축 성벽엔 SAP 혼입이 안 맞음"},
+  {"key": "kad6a1d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡면으로 감싸 가압해 압력 분산하는 작용 동일"},
+  {"key": "kc2aaaa", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초소형 세라믹 봉지로 체적을 줄이는 작용 동일"},
+  {"key": "k655580", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "고정 메모리 순환 버퍼 작용이 그대로 같음"},
+  {"key": "k858c46", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "기류 속 입자는 작업대식 접촉 방전이 어려움"},
+  {"key": "k99ad17", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "황토 나지 유기물 혼합 조건이 그대로 맞음"},
+  {"key": "k19a05c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "연속 흐름 벨트에선 물품별 감속이 성립 안 함"},
+  {"key": "ka76887", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "냉각 가스로 입자를 플라즈마에서 떼는 작용"},
+  {"key": "kb979e4", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "용접 열변형 보상 조건이 생형 주형과 어긋남"},
+  {"key": "k590287", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "과거 성공 조건을 조회해 재사용하는 작용 동일"},
+  {"key": "kb2b02d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "우선순위를 공개하는 부족 시 배분 규칙 동일"}
+]}

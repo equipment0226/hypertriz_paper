@@ -1,0 +1,22 @@
+{"batch_id": "R2-MA-05-028", "verdicts": [
+  {"key": "k5d535d", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "분기별 압력 조절 작용이 같고 클램핑에 성립"},
+  {"key": "k8b6014", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "드리프트 선형 보정 공통, 반응기에도 가능"},
+  {"key": "k464fca", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "경화는 강성 불변, 박벽 변형 못 줄임; 금속가공"},
+  {"key": "k796325", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "단계 분리 병렬 흐름 동일, 금속가공 라인"},
+  {"key": "k13ebd8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "순응 패드의 응력 분산 원리가 동일"},
+  {"key": "kaa2f2f", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "클릭 체결 작용 동일, 조립 확인에 유효"},
+  {"key": "k3db141", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "적체 원인은 이음부 갭, 같은 벨트 컨베이어"},
+  {"key": "k32da38", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "착용 전 길이 조절 후 마찰 고정이 동일"},
+  {"key": "kc3576a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "광학 신호 경로 유도, 보행자에도 성립"},
+  {"key": "k252764", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "LDO는 220V 상용전원 히터에 적용 불가"},
+  {"key": "k300a14", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "속도별 흐름 분리 작용이 같고 보행에 가능"},
+  {"key": "kb68322", "relevant": 0, "transfer_ok": 0, "cross_field": 0, "note": "극저온 재경화는 드레싱과 작용이 다름"},
+  {"key": "ka7ac0f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 고용 분산·감시 동일, 같은 관광 보전"},
+  {"key": "k2b44cb", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "V형 고정 가이드의 측방 제어가 동일"},
+  {"key": "k645a4b", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "사업 전 규칙 합의·문서화 작용 동일"},
+  {"key": "k5c3cc8", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "다단 침강·여과 작용 공통, 수처리 분야"},
+  {"key": "k9381e7", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "개별 케이싱 제거와 통합 패키징 공통"},
+  {"key": "k1c4332", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "주민 사업 실적을 정책 근거화, 같은 지역개발"},
+  {"key": "k38315f", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "높이별 콘텐츠로 분산 유도, 이웃 유산 분야"},
+  {"key": "kaf496c", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "분리 벨트 이음부엔 완화곡선 적용 불가"}
+]}

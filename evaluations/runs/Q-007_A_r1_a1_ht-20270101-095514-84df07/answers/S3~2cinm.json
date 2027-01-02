@@ -1,0 +1,131 @@
+{
+ "scope_id": "S3",
+ "components": [
+  {
+   "name": "조(jaw)",
+   "type": "TOOL",
+   "role": "부품과 접촉하여 부품을 고정하고 절삭력을 지탱하는 역할 수행",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "부품",
+   "type": "PRODUCT",
+   "role": "고정되고 절삭되는 대상",
+   "resource_basis": [
+    "ENV-S1-R30"
+   ]
+  },
+  {
+   "name": "절삭 시스템",
+   "type": "SUPERSYSTEM",
+   "role": "부품에 절삭력을 제공하고 동적 하중 변화를 야기",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "조",
+   "object": "부품",
+   "effect": "MIXED",
+   "note": "부품을 고정하는 유용한 접촉과 함께, 조와 부품의 불완전 밀착으로 인한 응력 집중이 동시에 발생"
+  },
+  {
+   "subject": "절삭 시스템",
+   "object": "부품",
+   "effect": "HARMFUL",
+   "note": "절삭 중 절삭력이 동적으로 변하면서 초기 설정된 클램핑 응력 분포가 왜곡되고 응력 재집중 가능"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S3-F1",
+   "subject": "조",
+   "object": "부품",
+   "action": "부품 고정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "고정점 수 및 고정력",
+   "problem_link": "부품 변형을 방지하기 위해 유지해야 할 고정 기능",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R30"
+   ],
+   "physics_basis": [
+    "[헤르츠 응력][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-F2",
+   "subject": "조",
+   "object": "부품",
+   "action": "응력 분산",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "응력 분포의 균등도",
+   "problem_link": "클램핑 응력을 부품 표면에 균등하게 분산시켜야 하나 불완전 밀착으로 불가능",
+   "resource_basis": [
+    "ENV-S1-R36",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": [
+    "[헤르츠 응력][필연]",
+    "[탄성 변형을 통한 접촉 면적 증가][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-F3",
+   "subject": "조의 평면 접촉면",
+   "object": "부품",
+   "action": "응력 집중 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응력 집중도",
+   "problem_link": "클램핑 응력이 부품 표면에 불균등하게 분포하여 국부적 변형 발생",
+   "resource_basis": [
+    "ENV-S1-R30",
+    "ENV-S1-R36"
+   ],
+   "physics_basis": [
+    "[탄성 변형을 통한 접촉 면적 증가][필연]"
+   ]
+  },
+  {
+   "function_id": "S3-F4",
+   "subject": "조의 표면 거칠기",
+   "object": "실제 접촉 면적",
+   "action": "미시적 응력 집중",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "단위 면적당 응력",
+   "problem_link": "조와 부품 표면의 높은 거칠기로 명목 접촉 면적의 1-10%만 실제 접촉하여 응력 집중",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[실제 접촉 면적의 거칠기 의존성][추론]"
+   ]
+  },
+  {
+   "function_id": "S3-F5",
+   "subject": "절삭력 동적 변화",
+   "object": "클램핑 응력 분포",
+   "action": "응력 재분포",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응력 분포 시간 변화",
+   "problem_link": "절삭 중 절삭력 방향 및 크기 변화로 초기 설정된 응력 분포가 왜곡되고 특정 부위에서 응력 재집중 가능성",
+   "resource_basis": [],
+   "physics_basis": [
+    "[절삭 중 응력 동적 변화][조건부]"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

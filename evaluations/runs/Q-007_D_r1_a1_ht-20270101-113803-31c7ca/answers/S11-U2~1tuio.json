@@ -1,0 +1,22 @@
+{
+ "unique_id": "S11-U2",
+ "generalized_function": "자동 센서 측정으로 위치 편차 계산 후 좌표 자동 보정",
+ "cases": [
+  {
+   "leading_area": "로봇공학",
+   "title": "자동 교정 시스템(auto-calibration system)",
+   "transferred_feature": "프로브가 참조 위치 스캔 → 편차 계산 → 로봇 좌표 자동 보정",
+   "adaptation_note": "고정구 교체 후 5축 머시닝센터 프로브로 기준점 3-4개 자동 스캔. 위치 편차 계산 후 테이블 좌표 자동 보정. 프로브 스캔 2-3분 소요",
+   "source": ""
+  },
+  {
+   "leading_area": "자동화 검사",
+   "title": "비전 기반 정렬 시스템(vision-based alignment)",
+   "transferred_feature": "카메라가 부품 위치 스캔 → 기준과 비교 → 로봇/테이블 자동 조정",
+   "adaptation_note": "로케이팅 특성점이 모든 고정구에 일관되게 설계되어야 함. 자동 스캔이 모든 부품 설정 단계에서 필수. 프로브 스캔 비용 증가, 첫 부품 불량 위험 감소",
+   "source": ""
+  }
+ ],
+ "goal_change": "±0.1mm → ±0.05mm, 부품당 25분 → 15분(자동 스캔으로 수동 설정 15분 → 3분 단축)",
+ "obstacle": "프로브 자동 스캔 2-3분 추가 시간, 로케이팅 특성점 일관된 설계, 검사 기계 고비용"
+}

@@ -1,0 +1,11 @@
+{
+ "tc_id": "S4-TC3",
+ "improve_parameter": {
+  "parameter_number": 39,
+  "parameter_name": "Productivity"
+ },
+ "worsen_parameter": {
+  "parameter_number": 25,
+  "parameter_name": "Loss of time"
+ }
+}

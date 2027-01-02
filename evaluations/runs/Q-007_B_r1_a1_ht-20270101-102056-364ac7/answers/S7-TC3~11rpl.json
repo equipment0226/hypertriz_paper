@@ -1,0 +1,11 @@
+{
+ "tc_id": "S7-TC3",
+ "improve_parameter": {
+  "parameter_number": 25,
+  "parameter_name": "Loss of time"
+ },
+ "worsen_parameter": {
+  "parameter_number": 27,
+  "parameter_name": "Reliability"
+ }
+}

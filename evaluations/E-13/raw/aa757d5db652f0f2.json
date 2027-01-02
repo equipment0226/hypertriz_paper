@@ -1,0 +1,355 @@
+{
+ "doi": "10.1371/journal.pone.0124498",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:41Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1371/journal.pone.0124498",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://dx.plos.org/10.1371/journal.pone.0124498"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-23T10:50:22Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20170311111329"
+     },
+     "ttl": 86400,
+     "timestamp": "2017-03-11T19:19:49Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1371",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-10-23T10:50:22Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:42Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2026-10-15T13:57:06Z",
+     "timestamp": 1792072626145,
+     "version": "4.4.0"
+    },
+    "reference-count": 114,
+    "publisher": "Public Library of Science (PLoS)",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         4,
+         21
+        ]
+       ],
+       "date-time": "2015-04-21T00:00:00Z",
+       "timestamp": 1429574400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "www.plosone.org"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "PLoS ONE"
+    ],
+    "DOI": "10.1371/journal.pone.0124498",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       4,
+       21
+      ]
+     ],
+     "date-time": "2015-04-21T17:49:54Z",
+     "timestamp": 1429638594000
+    },
+    "page": "e0124498",
+    "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 50,
+    "title": [
+     "Palaeoloxodon and Human Interaction: Depositional Setting, Chronology and Archaeology at the Middle Pleistocene Ficoncella Site (Tarquinia, Italy)"
+    ],
+    "prefix": "10.1371",
+    "volume": "10",
+    "author": [
+     {
+      "given": "Daniele",
+      "family": "Aureli",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Antonio",
+      "family": "Contardi",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Biagio",
+      "family": "Giaccio",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Brian",
+      "family": "Jicha",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Cristina",
+      "family": "Lemorini",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Sergio",
+      "family": "Madonna",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Donatella",
+      "family": "Magri",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Federica",
+      "family": "Marano",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Salvatore",
+      "family": "Milli",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Valerio",
+      "family": "Modesti",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Maria Rita",
+      "family": "Palombo",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Roxane",
+      "family": "Rocca",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "340",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       4,
+       21
+      ]
+     ]
+    },
+    "container-title": [
+     "PLOS ONE"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://dx.plos.org/10.1371/journal.pone.0124498",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       8
+      ]
+     ],
+     "date-time": "2024-06-08T14:34:09Z",
+     "timestamp": 1717857249000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://dx.plos.org/10.1371/journal.pone.0124498"
+     }
+    },
+    "subtitle": [],
+    "editor": [
+     {
+      "given": "Nuno",
+      "family": "Bicho",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "editor"
+       }
+      ]
+     }
+    ],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       4,
+       21
+      ]
+     ]
+    },
+    "references-count": 114,
+    "journal-issue": {
+     "issue": "4",
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        4,
+        21
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.1371/journal.pone.0124498",
+    "relation": {},
+    "ISSN": [
+     "1932-6203"
+    ],
+    "issn-type": [
+     {
+      "value": "1932-6203",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       4,
+       21
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

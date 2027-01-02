@@ -1,0 +1,23 @@
+{"batch_id": "R2-MA-05-034", "verdicts": [
+{"key": "k936780", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "DGPS가 기준국 차분으로 공통 오차를 줄임"},
+{"key": "kd055b4", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "피드백 제어를 온도 보정 방향대로 씀"},
+{"key": "kfc2765", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "내부 모형 예측 보상을 해법이 쓰지 않음"},
+{"key": "kff272e", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "합작 지분 해석차는 부처 MOU 설명에 불필요"},
+{"key": "k59237a", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "위치 표준화로 비교·편차 추적, 해법 핵심"},
+{"key": "k7847de", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "계면활성 작용이 세정력 설명의 바탕"},
+{"key": "k81386d", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "압력 분산은 마찰 고정 주장과 맞지 않음"},
+{"key": "k791ce2", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 측정 주기·임계값 설계를 옮긴 것"},
+{"key": "k9d7d36", "is_effect": 0, "relevant": 0, "consistent": 0, "principle_ok": 0, "note": "리플로우 사례 서술, 2도 편차에 과한 조정"},
+{"key": "ke0080a", "is_effect": 0, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "균열 속 섬유 팽창은 조이지 않고 벌림"},
+{"key": "k2f321d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "케이크층 형성이 필터 포집·압손을 설명"},
+{"key": "kcac282", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "충전율·점도 효과는 함수율 유지에 안 쓰임"},
+{"key": "k68d3cf", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "고무 완충재의 충격 완화를 설명함"},
+{"key": "kfab8ae", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "반복 위치 보증으로 재측정 생략, 해법 핵심"},
+{"key": "k1c3afc", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지지 영역 정적 안정은 비행체와 무관"},
+{"key": "ke58914", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "일반 PID만 쓰고 비선형 상쇄는 없음"},
+{"key": "k966bf5", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 일정 예약 할 일에 이름 붙인 것"},
+{"key": "k35d2ab", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "위상 펼침은 정수비 권취와 전혀 다름"},
+{"key": "k0a1cca", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "DIN 2353은 24도 콘, 각도 서술이 틀림"},
+{"key": "k1420c3", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 토크 제한·리브 설계를 적은 것"},
+{"key": "k1be7be", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 50ms 지연 목표를 효과로 적음"}
+]}

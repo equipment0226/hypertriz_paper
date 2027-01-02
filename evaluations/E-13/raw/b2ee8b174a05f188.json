@@ -1,0 +1,225 @@
+{
+ "doi": "10.1207/s15327108ijap0901_2",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:24Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1207/s15327108ijap0901_2",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "http://www.tandfonline.com/doi/abs/10.1207/s15327108ijap0901_2"
+     },
+     "ttl": 86400,
+     "timestamp": "2011-09-20T00:07:44Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2011091807575000184"
+     },
+     "ttl": 86400,
+     "timestamp": "2016-12-18T12:09:52Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1080",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-12-18T12:09:52Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:04:25Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       19
+      ]
+     ],
+     "date-time": "2026-12-19T08:40:12Z",
+     "timestamp": 1797669612574,
+     "version": "4.11.3"
+    },
+    "reference-count": 3,
+    "publisher": "Informa UK Limited",
+    "issue": "1",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "The International Journal of Aviation Psychology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1999,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1207/s15327108ijap0901_2",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2005,
+       11,
+       9
+      ]
+     ],
+     "date-time": "2005-11-09T11:53:58Z",
+     "timestamp": 1131537238000
+    },
+    "page": "19-32",
+    "source": "Crossref",
+    "is-referenced-by-count": 833,
+    "title": [
+     "The Evolution of Crew Resource Management Training in Commercial Aviation"
+    ],
+    "prefix": "10.1080",
+    "volume": "9",
+    "author": [
+     {
+      "given": "Robert L.",
+      "family": "Helmreich",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ashleigh C.",
+      "family": "Merritt",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "John A.",
+      "family": "Wilhelm",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "301",
+    "container-title": [
+     "The International Journal of Aviation Psychology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://www.tandfonline.com/doi/pdf/10.1207/s15327108ijap0901_2",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2016,
+       12,
+       18
+      ]
+     ],
+     "date-time": "2016-12-18T07:09:51Z",
+     "timestamp": 1482044991000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "http://www.tandfonline.com/doi/abs/10.1207/s15327108ijap0901_2"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       1999,
+       1
+      ]
+     ]
+    },
+    "references-count": 3,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1999,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1207/s15327108ijap0901_2"
+    ],
+    "URL": "https://doi.org/10.1207/s15327108ijap0901_2",
+    "relation": {},
+    "ISSN": [
+     "1050-8414",
+     "1532-7108"
+    ],
+    "issn-type": [
+     {
+      "value": "1050-8414",
+      "type": "print"
+     },
+     {
+      "value": "1532-7108",
+      "type": "electronic"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       1999,
+       1
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

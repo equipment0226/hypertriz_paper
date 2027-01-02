@@ -1,0 +1,106 @@
+{
+ "scope_id": "S2",
+ "components": [
+  {
+   "name": "공기 공급부",
+   "type": "TOOL",
+   "role": "공기 압력과 유량으로 기류 속도 분포 결정",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ]
+  },
+  {
+   "name": "기류",
+   "type": "TOOL",
+   "role": "기류 속도 분포로 입자 운반 및 분포 결정",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R73",
+    "ENV-S1-R66"
+   ]
+  },
+  {
+   "name": "부유 입자",
+   "type": "PRODUCT",
+   "role": "기류에 의해 운반되고 분포가 결정되는 대상",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "공기 공급부",
+   "object": "기류",
+   "effect": "USEFUL",
+   "note": "공기 압력과 유량이 기류 속도 분포를 결정하여 입자 운반을 가능하게 함"
+  },
+  {
+   "subject": "기류",
+   "object": "부유 입자",
+   "effect": "MIXED",
+   "note": "기류 속도 분포의 불균일성으로 인해 필요한 입자 운반(USEFUL)과 불균등한 분포(HARMFUL)가 동시에 발생"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S2-F1",
+   "subject": "공기 공급부",
+   "object": "기류",
+   "action": "기류 속도 분포 결정",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "기류 속도, 속도 분포",
+   "problem_link": "기류 속도 분포의 최적화로 입자 분포 불균형 완화",
+   "resource_basis": [
+    "ENV-S1-R9",
+    "ENV-S1-R25",
+    "ENV-S1-R26"
+   ],
+   "physics_basis": [
+    "[유동역학][필연] ENV-S1-R25/R65/R73/R66: 송풍기 출력 압력 ΔP[Pa]에서 파이프 내 기류 평균 속도 V_avg[m/s]는 V_avg = √(2ΔP/ρ_air)로 근사되며, 레이놀즈 수 Re = ρ_air · V_avg · D / η로부터 유동 체제가 결정된다"
+   ]
+  },
+  {
+   "function_id": "S2-F2",
+   "subject": "기류",
+   "object": "부유 입자",
+   "action": "속도 분포의 불균일성으로 입자를 불균등하게 분포",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 분포 균일성",
+   "problem_link": "곡관 입구의 입자 분포 불균형",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R73",
+    "ENV-S1-R66",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": [
+    "[유동-입자 상호작용][필연] ENV-S1-R65/R6/R46/R52/R75/R76: 곡관 입구의 기류 속도 분포가 외측 고속과 내측 저속으로 불균일할 때, 내측 기류 속도가 특정 입자의 침강 속도보다 낮으면 입자는 기류로부터 슬립되어 침강한다"
+   ]
+  },
+  {
+   "function_id": "S2-F3",
+   "subject": "기류",
+   "object": "부유 입자",
+   "action": "기류 속도로 입자를 곡관 입구로 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "입자 수송량, 운반 속도",
+   "problem_link": "전체 이송 유량 유지 필요",
+   "resource_basis": [
+    "ENV-S1-R65",
+    "ENV-S1-R73",
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}

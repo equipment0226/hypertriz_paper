@@ -1,0 +1,159 @@
+{
+ "scope_id": "S12-IFR1",
+ "components": [
+  {
+   "name": "로터리",
+   "type": "SUPERSYSTEM",
+   "role": "작업 부하 변동 제공",
+   "resource_basis": [
+    "ENV-S1-R46"
+   ]
+  },
+  {
+   "name": "제어 밸브",
+   "type": "TOOL",
+   "role": "로터리 부하 신호를 받아 유압 액추에이터의 유량/압력 제어",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "[ENV-S1-R57][제어응답][필연] 제어 밸브의 응답 시간: 제어신호 입력에서 목표 압력/유량까지 t_delay"
+   ]
+  },
+  {
+   "name": "압력 센서",
+   "type": "TOOL",
+   "role": "클러치 결합 상태와 토크 제어 신호의 근거 피드백 제공",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "[피드백지연누적][조건부] 압력센서신호처리"
+   ]
+  },
+  {
+   "name": "유압 액추에이터",
+   "type": "TOOL",
+   "role": "제어 밸브 신호를 받아 피스톤을 움직여 클러치 마찰 플레이트를 점진적으로 접촉",
+   "resource_basis": [
+    "ENV-S1-R63",
+    "[ENV-S1-R63][제어][필연] 클러치 결합 시간: 변속 과정에서 유압 액추에이터의 피스톤이 마찰 플레이트를 점진적으로 접촉시키는 시간"
+   ]
+  },
+  {
+   "name": "클러치 마찰 플레이트",
+   "type": "TOOL",
+   "role": "액추에이터의 피스톤 움직임에 따라 토크를 전달",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R57",
+    "ENV-S1-R63"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "로터리",
+   "object": "제어 밸브",
+   "effect": "MIXED",
+   "note": "로터리의 부하 변동이 센서를 통해 제어 신호로 변환되지만, 제어 응답 지연(t_delay)으로 인해 급격한 변동을 완전히 추적하지 못함"
+  },
+  {
+   "subject": "제어 밸브",
+   "object": "유압 액추에이터",
+   "effect": "USEFUL",
+   "note": "제어 밸브가 부하 신호에 따라 유량과 압력을 제어하여 액추에이터의 피스톤 속도 결정"
+  },
+  {
+   "subject": "압력 센서",
+   "object": "제어 밸브",
+   "effect": "USEFUL",
+   "note": "압력 센서의 피드백이 제어 루프의 기반이 되어 밸브의 제어 신호 생성"
+  },
+  {
+   "subject": "유압 액추에이터",
+   "object": "클러치 마찰 플레이트",
+   "effect": "USEFUL",
+   "note": "액추에이터의 피스톤 움직임이 클러치 접촉강도를 결정하고 토크 전달 수준 결정"
+  },
+  {
+   "subject": "로터리",
+   "object": "클러치 마찰 플레이트",
+   "effect": "HARMFUL",
+   "note": "로터리의 급격한 부하 변동이 제어 응답 지연으로 인해 제어 명령을 거치지 않은 채 토크 변화 요구로 직결되어 슬립 유발"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-IFR1-F1",
+   "subject": "제어 밸브",
+   "object": "유압 액추에이터",
+   "action": "부하 신호에 따라 유량과 압력 제어",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "액추에이터 피스톤 속도, 클러치 결합 시간",
+   "problem_link": "로터리 부하변동속도가 제어응답속도보다 빠를 때 제어 명령 부족으로 인한 기어비 설정 불완전",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R58",
+    "ENV-S1-R60"
+   ],
+   "physics_basis": [
+    "[유압응답특성][필연] 액추에이터 속도 = (제어밸브 유량)/(액추에이터면적)",
+    "[제어추적한계][추론] 로터리 부하변동 주기가 유압제어 응답시간과 비슷하거나 짧을 때 제어명령이 부하변동을 따라가지 못함"
+   ]
+  },
+  {
+   "function_id": "S12-IFR1-F2",
+   "subject": "유압 액추에이터",
+   "object": "클러치 마찰 플레이트",
+   "action": "제어 신호에 따라 피스톤으로 점진적 접촉 시행",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 접촉강도, 결합 시간",
+   "problem_link": "제어 지연으로 인한 클러치 결합 시간 목표값 이탈 및 토크 손실 증가",
+   "resource_basis": [
+    "ENV-S1-R57",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[유압응답특성][필연] 액추에이터 속도 = (제어밸브 유량)/(액추에이터면적); 제어밸브 응답지연으로 인해 부하 변동을 t_delay만큼 뒤따라감"
+   ]
+  },
+  {
+   "function_id": "S12-IFR1-F3",
+   "subject": "압력 센서",
+   "object": "제어 밸브",
+   "action": "클러치 상태의 압력 신호 감지 및 피드백",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "제어 신호 입력의 정확성",
+   "problem_link": "피드백 신호 처리 지연이 총 제어 지연에 포함",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "[피드백지연누적][조건부] 압력센서신호처리"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-IFR1-F4",
+   "subject": "로터리",
+   "object": "클러치 마찰 플레이트",
+   "action": "제어 응답 지연으로 인해 제어되지 않은 부하 변동이 토크 변화로 직결",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "클러치 슬립량, 동작 속도 안정성",
+   "problem_link": "로터리 부하변동 주기<200ms일 때 제어밸브 응답시간 t_delay로 인해 급격한 토크 요구가 즉시 반영되어 과도슬립 발생",
+   "resource_basis": [
+    "ENV-S1-R46",
+    "ENV-S1-R57",
+    "ENV-S1-R60",
+    "ENV-S1-R63"
+   ],
+   "physics_basis": [
+    "[제어추적한계][추론] 로터리 부하변동 주기(수십~수백ms)가 유압제어 응답시간(100~300ms)과 비슷하거나 짧을 때 제어명령이 부하변동을 따라가지 못해 과도슬립 또는 급격한 결합발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

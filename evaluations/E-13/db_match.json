@@ -1,0 +1,29 @@
+{
+ "db_distinct_dois": {
+  "business": 634,
+  "engineering": 0
+ },
+ "regular20": {
+  "in_db|A": 30,
+  "in_db|B": 1,
+  "not_in_db|A": 8,
+  "not_in_db|B": 226,
+  "not_in_db|C": 184,
+  "not_in_db|D": 1,
+  "_in_db_total": 31,
+  "_not_in_db_total": 419,
+  "_share_A_in_db": 0.9677,
+  "_share_A_not_in_db": 0.0191
+ },
+ "Q-018": {
+  "in_db|A": 17,
+  "in_db|C": 1,
+  "not_in_db|A": 3,
+  "not_in_db|B": 67,
+  "not_in_db|C": 45,
+  "_in_db_total": 18,
+  "_not_in_db_total": 115,
+  "_share_A_in_db": 0.9444,
+  "_share_A_not_in_db": 0.0261
+ }
+}

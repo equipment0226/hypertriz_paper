@@ -1,0 +1,599 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기를 통한 트랙터 동력전달계",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "장치",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력급 트랙터 엔진",
+   "resource_type": "엔진",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "작업기구",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "작업기구",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "습식 클러치 세트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "파워시프트 변속기의 필수 요소"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "마찰 플레이트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 동작의 필수 요소"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "유압 액추에이터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 제어의 필수 요소"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "클러치 유체",
+   "resource_type": "재료",
+   "basis": "inferred",
+   "condition": "습식 클러치 작동 매체"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "변속 기어셋",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "다중 변속비 구현의 필수 요소"
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R10",
+   "depth": 2,
+   "name": "기어 치수 및 배열",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": "기어 효율과 토크 용량 결정"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "유압 제어계",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "클러치와 변속기 제어의 필수 요소"
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "유압 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "제어 유압 공급의 필수 요소"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "제어 밸브",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "클러치 토크 제어의 필수 요소"
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R12",
+   "depth": 2,
+   "name": "압력 센서",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "클러치 상태 피드백의 필수 요소"
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "출력축",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "동력 전달의 필수 요소"
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "크랭크축 출력",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "엔진 동력 공급의 필수 요소"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "엔진 제어 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "출력 변조의 필수 요소"
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터 (회전 블레이드)",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "로터리 변동 부하",
+   "resource_type": "힘",
+   "basis": "explicit",
+   "condition": "흙 저항의 변동으로 인한 동적 부하"
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R20",
+   "depth": 2,
+   "name": "부하 크기 변화",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": "작업 조건에 따라 변동"
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R20",
+   "depth": 2,
+   "name": "부하 변화 속도",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": "흙 특성과 깊이에 따라 변동"
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "쟁기날",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "쟁기 변동 부하",
+   "resource_type": "힘",
+   "basis": "explicit",
+   "condition": "흙 저항의 변동으로 인한 동적 부하"
+  },
+  {
+   "resource_id": "R25",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "부하 크기 변화",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": "작업 조건에 따라 변동"
+  },
+  {
+   "resource_id": "R26",
+   "parent_id": "R24",
+   "depth": 2,
+   "name": "부하 변화 주기",
+   "resource_type": "성분",
+   "basis": "inferred",
+   "condition": "흙 구조와 깊이에 따라 변동"
+  },
+  {
+   "resource_id": "R27",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "동력 전달 연쇄",
+   "resource_type": "구조",
+   "basis": "inferred",
+   "condition": "엔진→변속기→작업기구 연결"
+  },
+  {
+   "resource_id": "R28",
+   "parent_id": "R27",
+   "depth": 2,
+   "name": "클러치 결합 시간",
+   "resource_type": "시간",
+   "basis": "inferred",
+   "condition": "변속 중 토크 손실 발생 구간"
+  },
+  {
+   "resource_id": "R29",
+   "parent_id": "R27",
+   "depth": 2,
+   "name": "클러치 분리 시간",
+   "resource_type": "시간",
+   "basis": "inferred",
+   "condition": "변속 중 토크 손실 발생 구간"
+  },
+  {
+   "resource_id": "R30",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "에너지 손실",
+   "resource_type": "현상",
+   "basis": "inferred",
+   "condition": "습식 클러치의 유체 마찰과 슬립으로 인한 열 발생"
+  },
+  {
+   "resource_id": "R31",
+   "parent_id": "R30",
+   "depth": 2,
+   "name": "슬립 에너지",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "클러치 결합/분리 시 드라이브 샤프트와 드리븐 샤프트의 속도 차이로 발생"
+  },
+  {
+   "resource_id": "R32",
+   "parent_id": "R30",
+   "depth": 2,
+   "name": "마찰열",
+   "resource_type": "에너지",
+   "basis": "inferred",
+   "condition": "습식 클러치 유체의 마찰 손실"
+  },
+  {
+   "resource_id": "R33",
+   "parent_id": "",
+   "depth": 0,
+   "name": "작업 환경",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R34",
+   "parent_id": "R33",
+   "depth": 1,
+   "name": "흙의 특성 변동",
+   "resource_type": "조건",
+   "basis": "explicit",
+   "condition": "수분, 경도, 구조의 변동"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "파워시프트 변속기를 통한 트랙터 동력전달계",
+   "key_problem": "로터리 및 쟁기 작업 중 부하 변동으로 인한 작업 속도 불안정 및 변속 신뢰성 저하",
+   "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리/쟁기가 부하를 받는 동안 엔진의 최대 출력을 활용하면서 부하 변동에도 작업 속도가 일정한 상태를 스스로 유지한다. 그때 동력은 변속기를 통해 부드럽게 전달되고 클러치는 항상 최적의 결합도를 유지한다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "엔진 출력 제어와 변속기 입력의 경계",
+     "key_problem": "엔진 출력이 부하 변동에 즉시 대응하지 못해 작업 속도가 흔들림",
+     "ifr": "트랙터 엔진이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 부하를 받는 동안 변속기 입력 속도를 유지하면서 부하 증가 시 동력을 스스로 보상한다. 그때 엔진은 동력을 최대한 활용하고 부하에 앞서서 토크를 높인다",
+     "resource_ids": [
+      "R3",
+      "R17",
+      "R18",
+      "R20",
+      "R24"
+     ],
+     "operative_zone": "엔진 출력축에서 변속기 입력축까지",
+     "operative_time": {
+      "before": "부하가 증가하기 전",
+      "during": "로터리/쟁기가 부하를 받을 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "농업용 엔진 제어 전문가",
+      "트랙터 파워 트레인 동역학 연구자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "파워시프트 변속기를 통한 트랙터 동력전달계",
+     "key_problem": "습식 클러치의 빈번한 결합/분리로 인한 동력 손실 및 신뢰성 저하",
+     "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리/쟁기가 부하를 받는 동안 엔진 동력을 활용하면서 부하 변동에도 작업 속도가 일정한 상태를 스스로 유지한다. 그때 변속기는 필요한 만큼만 변속하고 클러치는 항상 최적 상태를 유지한다",
+     "resource_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R10",
+      "R12",
+      "R16",
+      "R17",
+      "R20",
+      "R24",
+      "R27",
+      "R28",
+      "R29",
+      "R30"
+     ],
+     "operative_zone": "변속기 내부의 클러치와 기어셋이 있는 공간",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "로터리/쟁기 작업 중 부하가 변할 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "파워시프트 변속기 설계 전문가",
+      "농업기계 동력전달 시스템 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "습식 클러치의 결합 상태와 토크 전달",
+     "key_problem": "클러치 결합/분리 시 슬립으로 인한 동력 손실과 변속 불안정",
+     "ifr": "습식 클러치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속 중에도 기어를 원활히 전환하면서 토크 손실을 최소화하고 슬립을 스스로 제거한다. 그때 동력은 끊임없이 흐르고 클러치는 필요한 순간에만 슬립하여 쇼크를 흡수한다",
+     "resource_ids": [
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R14",
+      "R15",
+      "R28",
+      "R29",
+      "R31",
+      "R32"
+     ],
+     "operative_zone": "클러치 마찰 플레이트와 유압 액추에이터 사이",
+     "operative_time": {
+      "before": "변속이 필요해지기 전",
+      "during": "클러치가 결합되거나 분리될 때",
+      "after": "새로운 기어비가 설정된 후"
+     },
+     "co_workers": [
+      "습식 클러치 제어 전문가",
+      "자동변속기 유압 시스템 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리 및 쟁기 부하가 변속기에 들어오는 경계",
+   "key_problem": "부하 변동이 변속기에 급격히 피드백되어 클러치 결합/분리를 반복 유발",
+   "ifr": "로터리 및 쟁기의 변동 부하가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 작업이 진행되는 동안 변속기에 들어오는 부하 신호를 완화하면서 부하 변동으로 인한 속도 불안정을 스스로 제거한다. 그때 부하의 큰 변동은 부드러운 변화로 바뀌고 변속기는 안정적인 입력을 받는다",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "작업 부하의 근원과 동력계의 경계",
+     "key_problem": "작업 환경의 흙 특성이 변하면서 부하가 급격히 변동할 가능성",
+     "ifr": "작업 환경의 흙이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 삽입되는 동안 작업 깊이와 속도를 유지하면서 흙의 저항 변동을 스스로 완화한다. 그때 로터리는 일정한 깊이를 유지하고 흙은 균일하게 토출된다",
+     "resource_ids": [
+      "R20",
+      "R21",
+      "R22",
+      "R24",
+      "R25",
+      "R26",
+      "R33",
+      "R34"
+     ],
+     "operative_zone": "로터리/쟁기가 흙과 만나는 면",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "로터리/쟁기가 흙과 접촉하여 부하를 받을 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "농업용 작업기 설계 전문가",
+      "흙 역학 및 저항 특성 연구자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리 및 쟁기에서 변속기로 들어오는 부하 신호의 경계",
+     "key_problem": "급격한 부하 변동이 변속기 입력으로 직접 전달되어 클러치 제어를 불안정하게 함",
+     "ifr": "로터리 및 쟁기의 부하가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 작업이 진행되는 동안 변속기에 들어오는 동력 신호를 안정화하면서 급격한 부하 변동을 스스로 필터링한다. 그때 부하의 스파이크는 완화되고 변속기는 부드러운 입력만 받는다",
+     "resource_ids": [
+      "R4",
+      "R5",
+      "R16",
+      "R20",
+      "R24",
+      "R27",
+      "R28",
+      "R29"
+     ],
+     "operative_zone": "로터리/쟁기의 출력축과 변속기 입력축의 경계",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "로터리/쟁기가 부하를 받을 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "트랙터 동력전달 시스템 엔지니어",
+      "부하 변동 댐핑 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "로터리의 부하 변동 주기와 변속기의 응답 속도",
+     "key_problem": "로터리 부하가 변하는 속도가 변속기 제어보다 빨라 추적 불가능할 가능성",
+     "ifr": "로터리의 부하 변동이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 회전하는 동안 부하의 주기적 변동을 변속기가 인지할 수 있는 시간 스케일로 스스로 완화한다. 그때 로터리 부하의 고주파 변동은 저주파로 변환되고 변속기는 여유 있게 대응한다",
+     "resource_ids": [
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R14",
+      "R15"
+     ],
+     "operative_zone": "로터 회전과 변속기 제어 밸브의 연동",
+     "operative_time": {
+      "before": "로터리가 회전을 시작하기 전",
+      "during": "로터리가 부하를 받으며 회전할 때",
+      "after": "로터리 회전이 멈춘 후"
+     },
+     "co_workers": [
+      "로터리 기계 설계 전문가",
+      "제어 시스템 동역학 연구자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "습식 클러치의 결합/분리 제어 신호",
+   "key_problem": "부하 변동으로 인한 빈번한 제어 명령이 클러치를 과도하게 작동시켜 신뢰성 저하",
+   "ifr": "습식 클러치의 제어 신호가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 작업 중 부하 변동이 있어도 변속이 필요한 순간만 명령을 받으면서 불필요한 클러치 작동을 스스로 제거한다. 그때 제어 명령은 명확하고 클러치는 필요할 때만 움직인다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "변속기 제어 신호와 부하 피드백의 관계",
+     "key_problem": "부하 센서의 신호가 변속 명령을 과도하게 촉발하여 변속이 자주 일어남",
+     "ifr": "변속기 제어계가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 작업이 진행되는 동안 부하 신호를 받으면서 필요한 변속만 선택하고 불필요한 변속 명령을 스스로 필터링한다. 그때 제어 로직은 부하를 인식하지만 제어 요청은 명확한 필요 시점에만 발생한다",
+     "resource_ids": [
+      "R12",
+      "R14",
+      "R15",
+      "R20",
+      "R24",
+      "R27"
+     ],
+     "operative_zone": "제어 밸브와 압력 센서 사이의 피드백 루프",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "작업 중 부하가 변할 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "트랙터 제어 시스템 엔지니어",
+      "적응 제어 알고리즘 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "제어 밸브의 응답성과 부하 변동 속도의 불일치",
+     "key_problem": "제어 밸브가 부하 변동을 따라가지 못해 과도한 변속이 발생할 가능성",
+     "ifr": "제어 밸브가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 신호가 들어오는 동안 부하의 일시적 변동과 지속적 변동을 구분하면서 일시적 변동에는 스스로 반응하지 않는다. 그때 밸브는 신호를 받지만 동작 필요가 명확한 경우만 열린다",
+     "resource_ids": [
+      "R14",
+      "R15",
+      "R20",
+      "R24"
+     ],
+     "operative_zone": "제어 밸브 내부의 스풀(spool) 움직임",
+     "operative_time": {
+      "before": "부하 신호가 들어오기 전",
+      "during": "부하 신호가 변할 때",
+      "after": "부하가 안정된 후"
+     },
+     "co_workers": [
+      "유압 밸브 설계 전문가",
+      "신호 처리 및 필터링 전문가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "엔진 출력 제어와 로터리 부하 수요의 불일치",
+   "key_problem": "엔진이 로터리의 급격한 부하 변화에 즉시 대응하지 못해 작업 속도가 흔들림",
+   "ifr": "트랙터 엔진의 출력 제어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 부하를 받는 동안 필요한 동력을 예측하면서 동력 부족으로 인한 속도 저하를 스스로 방지한다. 그때 엔진은 로터리 부하 신호를 선행으로 수신하고 동력을 미리 높인다",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "엔진 출력 제어와 로터리 부하 요구의 경계",
+     "key_problem": "로터리 부하 변동이 엔진 제어에 피드백되지 않아 동력 공급이 뒤따라감",
+     "ifr": "엔진의 연료 공급 및 출력 제어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 작업을 하는 동안 부하 신호를 받으면서 동력 공급 부족을 스스로 보상한다. 그때 엔진은 부하 신호를 인식하고 토크는 필요한 만큼 즉시 높아진다",
+     "resource_ids": [
+      "R3",
+      "R17",
+      "R18",
+      "R20",
+      "R24"
+     ],
+     "operative_zone": "로터리 부하 센서에서 엔진 제어 시스템까지",
+     "operative_time": {
+      "before": "작업을 시작하기 전",
+      "during": "로터리/쟁기가 부하를 받을 때",
+      "after": "작업이 완료된 후"
+     },
+     "co_workers": [
+      "농업용 엔진 제어 전문가",
+      "트랙터 동력 수요 예측 시스템 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "로터리 부하 변동 신호와 엔진 연료 분사의 시간 차이",
+     "key_problem": "로터리 부하가 증가했을 때 엔진이 여전히 기존 출력을 유지하고 있어 속도가 떨어짐",
+     "ifr": "엔진 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 회전하는 동안 부하 신호를 수신하면서 연료 분사 지연을 스스로 단축한다. 그때 부하 신호는 연료 분사 명령에 선행하고 엔진의 토크는 즉시 높아진다",
+     "resource_ids": [
+      "R18",
+      "R20",
+      "R24"
+     ],
+     "operative_zone": "로터리 부하 센서와 엔진 연료 분사 제어기",
+     "operative_time": {
+      "before": "부하가 변하기 전",
+      "during": "부하가 증가할 때",
+      "after": "새로운 부하 수준에 적응한 후"
+     },
+     "co_workers": [
+      "엔진 연료 분사 시스템 엔지니어",
+      "실시간 제어 시스템 전문가"
+     ]
+    }
+   ]
+  }
+ ]
+}

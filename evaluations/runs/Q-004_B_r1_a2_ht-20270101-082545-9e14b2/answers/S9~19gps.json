@@ -1,0 +1,119 @@
+{
+ "scope_id": "S9",
+ "components": [
+  {
+   "name": "엔진 제어부",
+   "type": "TOOL",
+   "role": "부하 토크 변동으로 인한 엔진 회전수 편차를 감지해 연료 분사 명령으로 피드백하는 제어기로, 목표 RPM과 현재 RPM의 편차를 기준으로 출력 토크를 조절. 단, 스로틀 응답 속도와 연료 분사 명령 전달의 지연 시간(수백ms)으로 인해 급격한 부하 변동에는 완전히 대응하지 못함",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  },
+  {
+   "name": "출력 RPM",
+   "type": "PRODUCT",
+   "role": "엔진이 출력하는 회전수로, 부하 변동에도 일정하게 유지되어야 할 제어 대상",
+   "resource_basis": [
+    "ENV-S1-R36"
+   ]
+  },
+  {
+   "name": "목표 RPM",
+   "type": "TOOL",
+   "role": "엔진 제어부가 참조하는 목표 회전수 설정값, 편차 감지 기준",
+   "resource_basis": [
+    "ENV-S1-R23"
+   ]
+  },
+  {
+   "name": "출력 토크",
+   "type": "TOOL",
+   "role": "엔진 제어부가 연료 분사를 제어하여 변화시키는 동력량으로, 부하 토크와의 동력 평형을 이루어 출력 RPM을 유지하거나 변화시킴",
+   "resource_basis": [
+    "ENV-S1-R22"
+   ]
+  },
+  {
+   "name": "부하",
+   "type": "SUPERSYSTEM",
+   "role": "작업 기구(로터리, 쟁기)의 변동하는 저항력으로, 엔진이 극복해야 할 외부 요소",
+   "resource_basis": []
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "엔진 제어부",
+   "object": "출력 토크",
+   "effect": "USEFUL",
+   "note": "엔진 제어부가 연료 분사 명령을 통해 출력 토크를 증가시켜 부하 변동에 대응하고 RPM 저하를 완화한다"
+  },
+  {
+   "subject": "부하",
+   "object": "출력 RPM",
+   "effect": "HARMFUL",
+   "note": "부하 토크 증가는 출력 토크와의 불균형으로 인해 새 평형점으로 출력 RPM의 저하를 초래한다"
+  },
+  {
+   "subject": "출력 토크",
+   "object": "출력 RPM",
+   "effect": "USEFUL",
+   "note": "출력 토크 증가는 부하 토크와의 동력 평형을 회복하여 출력 RPM의 복원을 초래한다"
+  },
+  {
+   "subject": "출력 RPM",
+   "object": "엔진 제어부",
+   "effect": "USEFUL",
+   "note": "현재 출력 RPM의 편차 신호는 엔진 제어부의 피드백이 되어 연료 분사 제어 명령을 생성한다"
+  },
+  {
+   "subject": "목표 RPM",
+   "object": "엔진 제어부",
+   "effect": "USEFUL",
+   "note": "목표 RPM 설정값이 엔진 제어부의 제어 기준이 되어 편차 계산의 기준점을 제공한다"
+  },
+  {
+   "subject": "엔진 제어부",
+   "object": "출력 RPM",
+   "effect": "MIXED",
+   "note": "엔진 제어부는 피드백 제어를 통해 출력 RPM을 목표값에 복원하려 하지만, 스로틀 응답 지연(수백ms)으로 인해 부하가 1초 미만에 급격히 변하는 경우(특히 로터리 걸림)에는 완전히 대응하지 못하고, 부하가 최대에 근접할 때 연료 분사 포화로 인해 제어 효과가 제한된다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S9-F1",
+   "subject": "엔진 제어부",
+   "object": "출력 RPM",
+   "action": "부하 변동에도 목표 회전수를 일정하게 유지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "회전수(RPM)",
+   "problem_link": "부하 급증으로 인한 엔진 회전수 급감",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R36",
+    "ENV-S1-R23",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[피드백 제어 기전][추론] RPM이 목표값 아래로 내려가면 엔진 제어부가 RPM 편차를 감지해 연료 분사 증가 명령 → 출력 토크 증가 → RPM 복원; 스로틀 응답 지연(수백ms) 때문에 급격한 RPM 강하 동안 제어가 완전히 따라가지 못함"
+   ]
+  },
+  {
+   "function_id": "S9-F2",
+   "subject": "부하",
+   "object": "출력 RPM",
+   "action": "부하 토크 증가로 인한 회전수 강하",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "회전수(RPM)",
+   "problem_link": "부하 급증으로 인한 엔진 회전수 급감",
+   "resource_basis": [],
+   "physics_basis": [
+    "[동력평형][필연] 엔진 동력 = 출력 토크 × 2π×RPM/60 = 부하 토크 × 2π×RPM/60 + 기계 손실; 부하 토크 증가 또는 연료 분사 일정 → 같은 RPM 유지 불가능하며 새 평형점으로 RPM 저하"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

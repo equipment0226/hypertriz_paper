@@ -1,0 +1,66 @@
+{
+ "parts": [],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C4",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C5",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C6",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C2",
+   "closest": "S5-U1-C1",
+   "verdict": "stay",
+   "difference": "절삭 속도/깊이/절삭유 최적화가 절삭 경로 최적화보다 구현이 간단하고 기존 설비에서 즉시 적용 가능한 경우"
+  },
+  {
+   "child_id": "S5-U1-C3",
+   "closest": "S5-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C4",
+   "closest": "S5-U1-C1",
+   "verdict": "stay",
+   "difference": "부품 냉각으로 인한 일시적 강성 증가가 절삭 경로 최적화와 독립적으로 작용하며 물리적 메커니즘이 상이한 경우"
+  },
+  {
+   "child_id": "S5-U1-C5",
+   "closest": "S5-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S5-U1-C6",
+   "closest": "S5-IFR1-U1-C1",
+   "verdict": "move",
+   "difference": "환경 제어(온도/습도)가 절삭 경로 최적화보다 사전적이고 비용이 낮으며, 실시간 변형 모니터링보다 구현이 단순한 경우"
+  }
+ ]
+}

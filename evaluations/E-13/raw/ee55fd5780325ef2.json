@@ -1,0 +1,363 @@
+{
+ "doi": "10.1016/j.jmatprotec.2016.10.023",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:57Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.jmatprotec.2016.10.023",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0924013616303727"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-07T04:55:53Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2023072019253500000"
+     },
+     "ttl": 86400,
+     "timestamp": "2023-07-21T10:03:10Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2016-10-29T15:15:17Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-03-17T18:25:49Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:47:58Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       6
+      ]
+     ],
+     "date-time": "2026-12-06T07:59:22Z",
+     "timestamp": 1796543962121,
+     "version": "4.11.3"
+    },
+    "reference-count": 36,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         3,
+         1
+        ]
+       ],
+       "date-time": "2017-03-01T00:00:00Z",
+       "timestamp": 1488326400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2017,
+         11,
+         5
+        ]
+       ],
+       "date-time": "2017-11-05T00:00:00Z",
+       "timestamp": 1509840000000
+      },
+      "content-version": "am",
+      "delay-in-days": 249,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+     }
+    ],
+    "funder": [
+     {
+      "DOI": "10.13039/100006168",
+      "name": "U.S. Department of Energy’s National Nuclear Security Administration",
+      "doi-asserted-by": "publisher",
+      "award": [
+       "DE-AC04-94AL85000"
+      ],
+      "award-info": [
+       {
+        "award-number": [
+         "DE-AC04-94AL85000"
+        ]
+       }
+      ],
+      "id": [
+       {
+        "id": "10.13039/100006168",
+        "id-type": "DOI",
+        "asserted-by": "publisher"
+       }
+      ]
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Journal of Materials Processing Technology"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2017,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jmatprotec.2016.10.023",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       10,
+       29
+      ]
+     ],
+     "date-time": "2016-10-29T11:15:16Z",
+     "timestamp": 1477739716000
+    },
+    "page": "1-12",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 157,
+    "special_numbering": "C",
+    "title": [
+     "High-throughput stochastic tensile performance of additively manufactured stainless steel"
+    ],
+    "prefix": "10.1016",
+    "volume": "241",
+    "author": [
+     {
+      "given": "Bradley C.",
+      "family": "Salzbrenner",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jeffrey M.",
+      "family": "Rodelas",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jonathan D.",
+      "family": "Madison",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Bradley H.",
+      "family": "Jared",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Laura P.",
+      "family": "Swiler",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yu-Lin",
+      "family": "Shen",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Brad L.",
+      "family": "Boyce",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Materials Processing Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0924013616303727?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0924013616303727?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       21
+      ]
+     ],
+     "date-time": "2023-07-21T06:03:37Z",
+     "timestamp": 1689919417000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0924013616303727"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       3
+      ]
+     ]
+    },
+    "references-count": 36,
+    "alternative-id": [
+     "S0924013616303727"
+    ],
+    "URL": "https://doi.org/10.1016/j.jmatprotec.2016.10.023",
+    "relation": {},
+    "ISSN": [
+     "0924-0136"
+    ],
+    "issn-type": [
+     {
+      "value": "0924-0136",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2017,
+       3
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "High-throughput stochastic tensile performance of additively manufactured stainless steel",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Journal of Materials Processing Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.jmatprotec.2016.10.023",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "© 2016 Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

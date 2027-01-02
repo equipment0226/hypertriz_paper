@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-009", "verdicts": [
+  {"key": "k304e0f", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "팽창 불일치 열응력으로 박리 저감을 설명"},
+  {"key": "k47c4ed", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "슬라이드 낱말만 같고 스위칭 제어는 안 씀"},
+  {"key": "ka8eb7d", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "거칠기 측정 후 압력 보정은 오차 피드백"},
+  {"key": "k3fcc9b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "진동 다짐은 안 쓰며 형광 추적과 무관"},
+  {"key": "kbcd2c1", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 검증·선택표에 이름을 붙인 것"},
+  {"key": "k9da2ba", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "클러치 토크 전달과 여유가 마찰에 의존"},
+  {"key": "ka9e11c", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "주문·납기 운영은 배합 병렬평가와 무관"},
+  {"key": "k41a645", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "저수지 측정·공개 절차를 그대로 적음"},
+  {"key": "k9d7be9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "체결면 마찰이 수평하중 전달에 관여"},
+  {"key": "k3af578", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "계면 입자 간 측방력은 흙 박리와 다름"},
+  {"key": "k40adc9", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "염 첨가의 미셀 성장이 거품 거동에 영향"},
+  {"key": "k5ffcff", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "하중셀 압력 제어가 오차 피드백에 해당"},
+  {"key": "k1baaa8", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "습기 탈착 설명에 열살균 효과는 불필요"},
+  {"key": "k7a144c", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "핵심은 시간 단계 압박, 피드백은 부차적"},
+  {"key": "k44f74c", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "표면장력 저하로 모세관 압력을 약화"},
+  {"key": "k54bec7", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "교반 증속으로 사각지대 감소, 방향 맞음"},
+  {"key": "k3472bd", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "멘토 방문 점검이 보고 신뢰 유지에 쓰임"},
+  {"key": "k2a54e3", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "절삭점 분산에 의한 국부 압력 저하 설명"},
+  {"key": "k04c46e", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 적립·배분 설계를 다시 적은 것"},
+  {"key": "kaafbd5", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "초음파 진동으로 필요 압력·발열 감소"},
+  {"key": "kcb7969", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 0, "note": "드래그 식에서 입자 부피분율이 빠져 틀림"}
+]}

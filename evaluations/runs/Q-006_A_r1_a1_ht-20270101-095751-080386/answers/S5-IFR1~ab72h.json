@@ -1,0 +1,140 @@
+{
+ "scope_id": "S5-IFR1",
+ "components": [
+  {
+   "name": "온도 피드백 신호",
+   "type": "TOOL",
+   "role": "온도 센서에서 읽은 반응기 내 온도를 제어 알고리즘에 전달",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R20"
+   ]
+  },
+  {
+   "name": "제어 알고리즘",
+   "type": "TOOL",
+   "role": "피드백 신호와 프리페이싱 모델을 기반으로 히터 제어 신호를 생성",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R38",
+    "ENV-S1-R39"
+   ]
+  },
+  {
+   "name": "히터 출력",
+   "type": "PRODUCT",
+   "role": "제어 신호에 따라 변하는 열 공급량으로 반응기 온도에 영향",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "히터 동적 응답",
+   "type": "TOOL",
+   "role": "제어 신호 변화에 대한 히터의 열 출력 응답 특성(dead time, 시상수)",
+   "resource_basis": [
+    "ENV-S1-R35",
+    "[ENV-S1-R35][제어이론][조건부] 히터 제어 신호의 응답 지연(dead time Θ): 히터 소자의 열 응답 + 제어기 계산 시간 + 신호 전달 시간"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "온도 피드백 신호",
+   "object": "제어 알고리즘",
+   "effect": "USEFUL",
+   "note": "피드백 신호가 온도 편차를 감지하고 제어 신호 보정에 사용된다"
+  },
+  {
+   "subject": "제어 알고리즘",
+   "object": "히터 출력",
+   "effect": "USEFUL",
+   "note": "제어 알고리즘이 생성한 신호가 히터 출력을 조절한다"
+  },
+  {
+   "subject": "히터 출력",
+   "object": "히터 동적 응답",
+   "effect": "HARMFUL",
+   "note": "히터 출력 변화에 대한 느린 응답으로 인한 제어 지연"
+  },
+  {
+   "subject": "제어 알고리즘",
+   "object": "히터 동적 응답",
+   "effect": "MIXED",
+   "note": "피드백 제어와 프리페이싱이 히터의 동적 특성을 보상하지만 두 신호가 상충할 수 있음"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S5-IFR1-F1",
+   "subject": "온도 피드백 신호",
+   "object": "제어 알고리즘",
+   "action": "온도 편차를 감지하여 제어 신호 생성에 반영",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "온도 편차(°C)",
+   "problem_link": "피드백만으로는 히터의 동적 특성을 충분히 보상할 수 없음",
+   "resource_basis": [
+    "ENV-S1-R19",
+    "ENV-S1-R20"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-IFR1-F2",
+   "subject": "제어 알고리즘",
+   "object": "히터 출력",
+   "action": "PID 제어 신호를 생성하여 히터 출력 조절",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "히터 출력(W)",
+   "problem_link": "기본 PID 제어는 선제적 보상 없이 피드백만 기반",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R38",
+    "ENV-S1-R39"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S5-IFR1-F3",
+   "subject": "히터 출력",
+   "object": "히터 동적 응답",
+   "action": "제어 신호 변화에 대한 히터의 느린 응답 및 지연",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "응답 지연시간(초)",
+   "problem_link": "히터의 dead time과 열 시상수로 인한 제어 지연",
+   "resource_basis": [
+    "ENV-S1-R33",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[히터 동적 응답][조건부] ENV-S1-R35/ENV-S1-R33: 제어 신호 변화 → 히터 열 공급 변화의 1차 지연 또는 dead time; Q_out(t) = Q_max·(1 - exp(-t/τ_heater)) 형태로 즉각적 응답 불가능; dead time Θ 존재 시 응답 더 지연"
+   ]
+  },
+  {
+   "function_id": "S5-IFR1-F4",
+   "subject": "제어 알고리즘",
+   "object": "히터 동적 응답",
+   "action": "프리페이싱 항을 추가하여 히터의 동적 특성 미리 보상",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "CORRECTIVE",
+   "parameter_affected": "응답 지연 보상(초)",
+   "problem_link": "프리페이싱으로 피드백 지연을 선제적으로 보상",
+   "resource_basis": [
+    "ENV-S1-R20",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[프리페이싱 제어][조건부] ENV-S1-R35: 히터의 dead time과 시상수를 알고 역 모델을 제어 신호에 적용하면, 원래 느린 응답을 미리 보상하여 유효 응답 속도를 높일 수 있음"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

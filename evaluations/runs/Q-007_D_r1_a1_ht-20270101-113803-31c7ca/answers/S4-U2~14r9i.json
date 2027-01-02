@@ -1,0 +1,22 @@
+{
+ "unique_id": "S4-U2",
+ "generalized_function": "운영 중 오류 데이터 수집하여 판정 기준 자동으로 조정",
+ "cases": [
+  {
+   "leading_area": "인공지능",
+   "title": "머신러닝 모델 자동 개선(machine learning model improvement)",
+   "transferred_feature": "실제 운영 데이터에서 오류 패턴 수집 → 판정 기준 자동 학습 및 가중치 조정",
+   "adaptation_note": "고정구 선택 알고리즘에 피드백 모듈 추가. 부품 불합격/공구 손상 사례 자동 수집. 초기 정확도 80% 이상 확보 후 운영 시작. 과도한 파라미터 변화로 불안정성 방지",
+   "source": ""
+  },
+  {
+   "leading_area": "제조업",
+   "title": "적응형 제어 시스템(adaptive control system)",
+   "transferred_feature": "절삭력/불합격률 피드백으로 절삭 조건(속도/깊이) 자동 조절",
+   "adaptation_note": "형상 분석 알고리즘 내부에 학습 모듈 포함. 특수 형상 사례 기록 유지. 폐기된 규칙 버전 관리로 필요시 복원 가능. 부품당 3-5분 설정 시간 단축",
+   "source": ""
+  }
+ ],
+ "goal_change": "그대로 ±0.1mm(알고리즘 학습으로 부품당 25분 → 22분, 3분 단축)",
+ "obstacle": "초기 정확도 80% 이상 확보, 과도한 파라미터 변화 불안정성, 폐기된 규칙 복원 필요시 버전 관리"
+}

@@ -1,0 +1,12 @@
+{
+ "pc_id": "S1-PC2",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    15
+   ],
+   "reason": "승온 단계에서 히터 출력을 높여 목표 온도에 빠르게 도달하고, 온도 안정화 구간에서 출력을 낮춰 벽 근처 국부 과열을 억제한다."
+  }
+ ]
+}

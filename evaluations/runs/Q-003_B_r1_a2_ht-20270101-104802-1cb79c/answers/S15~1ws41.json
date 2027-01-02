@@ -1,0 +1,84 @@
+{
+ "scope_id": "S15",
+ "components": [
+  {
+   "name": "교정 롤",
+   "type": "TOOL",
+   "role": "스트립을 일정한 접촉 압력으로 교정하는 요소",
+   "resource_basis": [
+    "ENV-S1-R81"
+   ]
+  },
+  {
+   "name": "스트립",
+   "type": "PRODUCT",
+   "role": "교정되는 대상; 롤과의 마찰에 의해 미세 부산물 발생",
+   "resource_basis": [
+    "ENV-S1-R94",
+    "ENV-S1-R58"
+   ]
+  },
+  {
+   "name": "스트립 생산 라인",
+   "type": "SUPERSYSTEM",
+   "role": "스트립과 교정 롤을 일정한 접촉 압력과 속도로 접촉시키는 상위시스템",
+   "resource_basis": [
+    "ENV-S1-R64"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교정 롤",
+   "object": "스트립",
+   "effect": "USEFUL",
+   "note": "접촉 압력으로 스트립의 기하를 교정한다"
+  },
+  {
+   "subject": "스트립",
+   "object": "교정 롤",
+   "effect": "HARMFUL",
+   "note": "스트립과 롤의 접촉 마찰에 의해 스트립 부산물(금속 입자)이 발생하고 롤 표면에 부착되어 오염물 층을 형성한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S15-F1",
+   "subject": "교정 롤",
+   "object": "스트립",
+   "action": "접촉 압력으로 스트립의 기하를 교정함",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "스트립의 기하 정확도",
+   "problem_link": "스트립 교정 기능을 유지하면서 롤 표면 오염물 누적 속도 제한 필요",
+   "resource_basis": [
+    "ENV-S1-R81",
+    "ENV-S1-R94"
+   ],
+   "physics_basis": [
+    "ENV-S1-R94/R81: 스트립-롤 접촉 압력과 교정 기능 - 접촉 압력은 스트립의 기하 교정 정도를 결정하며, 일정 수준 이상의 압력 필요"
+   ]
+  },
+  {
+   "function_id": "S15-F2",
+   "subject": "스트립",
+   "object": "교정 롤",
+   "action": "마찰에 의해 미세 부산물을 발생시켜 롤 표면에 오염물을 누적시킴",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "롤 표면 오염물 누적 속도 및 연마 필요 주기",
+   "problem_link": "주기적 연마로 인한 생산 중단 횟수 증가 및 롤 교체 비용; [부산물 발생 불가피][필연] ENV-S1-R58: 스트립과 롤의 접촉 자체에서 미세 부산물 발생은 제거할 수 없음",
+   "resource_basis": [
+    "ENV-S1-R58",
+    "ENV-S1-R67",
+    "ENV-S1-R64"
+   ],
+   "physics_basis": [
+    "[마찰·부산물][필연] ENV-S1-R94/R58/R64: 접촉 압력 p↑ & 스트립-롤 상대 속도 v↑ → 마찰 강도 ∝ p·v↑ → 부산물 발생량 Q_debris↑"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

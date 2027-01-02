@@ -1,0 +1,481 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "트랙터 동력전달계(엔진-파워시프트 변속기-최종감속기-작업기)",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "300마력 엔진",
+   "resource_type": "동력원",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "파워시프트 변속기",
+   "resource_type": "기계",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "습식 클러치 제1조",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "습식 클러치 제2조",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "유압 제어 시스템",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치의 결합·분리를 제어하기 위해 필수"
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "R4",
+   "depth": 2,
+   "name": "클러치 1 마찰판",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 기본 구조 필수요소"
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "R4",
+   "depth": 2,
+   "name": "클러치 1 유압 실린더",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 제어 필수요소"
+  },
+  {
+   "resource_id": "R9",
+   "parent_id": "R5",
+   "depth": 2,
+   "name": "클러치 2 마찰판",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 기본 구조 필수요소"
+  },
+  {
+   "resource_id": "R10",
+   "parent_id": "R5",
+   "depth": 2,
+   "name": "클러치 2 유압 실린더",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 제어 필수요소"
+  },
+  {
+   "resource_id": "R11",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "유압 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "습식 클러치 작동 에너지 공급 필수"
+  },
+  {
+   "resource_id": "R12",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "유압 오일",
+   "resource_type": "유체",
+   "basis": "inferred",
+   "condition": "유압 시스템 작동 필수"
+  },
+  {
+   "resource_id": "R13",
+   "parent_id": "R6",
+   "depth": 2,
+   "name": "제어 밸브",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "클러치 작동 명령 및 제어 필수"
+  },
+  {
+   "resource_id": "R14",
+   "parent_id": "",
+   "depth": 0,
+   "name": "로터리",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R15",
+   "parent_id": "R14",
+   "depth": 1,
+   "name": "로터리 드라이브 샤프트",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R16",
+   "parent_id": "R14",
+   "depth": 1,
+   "name": "로터리 칼날",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R17",
+   "parent_id": "R15",
+   "depth": 2,
+   "name": "로터리 토크 요구",
+   "resource_type": "작용",
+   "basis": "explicit",
+   "condition": "토양 저항에 따라 변동(명시)"
+  },
+  {
+   "resource_id": "R18",
+   "parent_id": "R16",
+   "depth": 2,
+   "name": "로터리와 토양의 마찰·저항",
+   "resource_type": "환경작용",
+   "basis": "explicit",
+   "condition": "밭 부하 변동의 주요 요인(명시된 70-80% 소비)"
+  },
+  {
+   "resource_id": "R19",
+   "parent_id": "",
+   "depth": 0,
+   "name": "쟁기",
+   "resource_type": "작업기",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R20",
+   "parent_id": "R19",
+   "depth": 1,
+   "name": "쟁기 드라이브",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R21",
+   "parent_id": "R19",
+   "depth": 1,
+   "name": "쟁기 칼날",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R22",
+   "parent_id": "R20",
+   "depth": 2,
+   "name": "쟁기 토크 요구",
+   "resource_type": "작용",
+   "basis": "explicit",
+   "condition": "토양 저항에 따라 변동(명시)"
+  },
+  {
+   "resource_id": "R23",
+   "parent_id": "R21",
+   "depth": 2,
+   "name": "쟁기와 토양의 마찰·저항",
+   "resource_type": "환경작용",
+   "basis": "explicit",
+   "condition": "부하 변동으로 작업 속도 흔들림 원인(명시)"
+  },
+  {
+   "resource_id": "R24",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기계-유압식 CVT",
+   "resource_type": "대안 변속기",
+   "basis": "explicit",
+   "condition": "평가 대상"
+  },
+  {
+   "resource_id": "R25",
+   "parent_id": "R24",
+   "depth": 1,
+   "name": "고압 유압 펌프",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "CVT 변위 제어 방식 필수"
+  },
+  {
+   "resource_id": "R26",
+   "parent_id": "R24",
+   "depth": 1,
+   "name": "유압 모터",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "CVT 출력 제어 필수"
+  },
+  {
+   "resource_id": "R27",
+   "parent_id": "R25",
+   "depth": 2,
+   "name": "고압 부품 가공 정밀도",
+   "resource_type": "특성",
+   "basis": "explicit",
+   "condition": "높은 정밀도 요구(명시)"
+  },
+  {
+   "resource_id": "R28",
+   "parent_id": "R26",
+   "depth": 2,
+   "name": "변위 제어 밸브",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "연속 변속 구현 필수"
+  },
+  {
+   "resource_id": "R29",
+   "parent_id": "",
+   "depth": 0,
+   "name": "밭 (토양 환경)",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": ""
+  },
+  {
+   "resource_id": "R30",
+   "parent_id": "R29",
+   "depth": 1,
+   "name": "토양 저항력 변동",
+   "resource_type": "환경작용",
+   "basis": "explicit",
+   "condition": "밭의 부하가 계속 변함(명시)"
+  },
+  {
+   "resource_id": "R31",
+   "parent_id": "R29",
+   "depth": 1,
+   "name": "지형의 고르지 못함",
+   "resource_type": "환경특성",
+   "basis": "conditional",
+   "condition": "부하 변동의 원인 가능성"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "파워시프트 변속기",
+   "key_problem": "밭의 부하 변동으로 습식 클러치 작동이 빈번해져 동력 손실 증가 및 작업 속도 흔들림",
+   "ifr": "파워시프트 변속기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리와 쟁기의 부하가 변동하는 동안 엔진 출력을 수신하고 변속기 출력을 일정하게 유지하면서 습식 클러치의 작동 빈도와 동력 손실을 스스로 줄인다. 그때 변속기는 부하 변동을 흡수하고 최종 출력 토크를 안정화한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "파워시프트 변속기 내부 습식 클러치 두 세트와 유압 제어",
+     "key_problem": "밭의 부하 변동으로 파워시프트 변속기의 습식 클러치 1·2가 자주 결합·분리되어 동력 손실 증가 및 신뢰성 저하",
+     "ifr": "파워시프트 변속기의 유압 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동이 일어나는 동안 두 습식 클러치의 결합·분리 타이밍을 스스로 조정하여 부하 변동에 선제적으로 대응하고 동력 손실을 최소화한다. 그때 유압 밸브는 부하 신호를 앞서 감지하고 클러치 작동을 부드럽게 제어한다.",
+     "resource_ids": [
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12",
+      "R13"
+     ],
+     "operative_zone": "습식 클러치 1·2의 결합·분리 제어 지점",
+     "operative_time": {
+      "before": "부하가 급격히 변하기 직전, 제어 밸브가 미리 유압 압력을 조정할 수 있는 시간",
+      "during": "로터리·쟁기 부하가 변동하고 있는 동안, 클러치가 작동하는 시간",
+      "after": "부하 변동이 안정화된 후, 출력 토크가 목표값으로 복귀하는 시간"
+     },
+     "co_workers": [
+      "파워시프트 변속기 설계 엔지니어",
+      "유압 제어 시스템 전문가",
+      "습식 클러치 동특성 분석가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "유압 오일과 제어 밸브의 제어 응답",
+     "key_problem": "제어 밸브의 응답 속도 한계와 유압 오일의 압축성으로 인한 제어 지연",
+     "ifr": "제어 밸브가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하 변동이 감지되는 시점에 유압 오일의 흐름을 스스로 즉각 변화시켜 클러치 작동 명령을 빠르게 전달한다. 그때 유압 오일은 밸브 명령에 최소 지연으로 응답하여 클러치를 제어한다.",
+     "resource_ids": [
+      "R6",
+      "R12",
+      "R13"
+     ],
+     "operative_zone": "제어 밸브에서 클러치 유압 실린더까지의 유압 경로",
+     "operative_time": {
+      "before": "부하 변동 신호 감지 전",
+      "during": "밸브가 명령을 내리고 유압이 전달되는 시간(밀리초 단위)",
+      "after": "클러치 작동이 완료된 후"
+     },
+     "co_workers": [
+      "유압 제어 동특성 전문가",
+      "실린더·밸브 응답 속도 측정 기술자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "로터리 부하 변동 단계",
+   "key_problem": "로터리가 토양 저항에 따라 요구 토크를 불규칙적으로 변동시켜 변속기에 부하 충격을 전달",
+   "ifr": "로터리가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 흙을 파고 있는 동안 변속기에 요구하는 토크를 스스로 완화하여 부하 변동의 폭을 줄인다. 그때 로터리는 토양 저항에 자동으로 적응하고 변속기에 전달하는 부하 변동은 감소한다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "로터리와 토양 저항의 경계",
+     "key_problem": "토양의 불균일한 저항 때문에 로터리 토크 요구가 급격히 변동",
+     "ifr": "토양 저항이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 로터리가 흙을 파고 있는 동안 로터리 칼날의 깊이나 각도를 스스로 조정하여 저항을 일정하게 유지한다. 그때 로터리는 딱딱한 흙과 부드러운 흙에 같은 깊이를 유지하지 못하지만, 변속기에 전달하는 토크는 비교적 일정하다.",
+     "resource_ids": [
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R29",
+      "R30",
+      "R31"
+     ],
+     "operative_zone": "로터리 칼날과 토양이 접촉하는 부분",
+     "operative_time": {
+      "before": "로터리가 흙에 들어가기 전, 깊이를 설정할 시간",
+      "during": "로터리가 흙을 파고 있는 동안",
+      "after": "로터리가 흙에서 나온 후"
+     },
+     "co_workers": [
+      "농업기계 로터리 설계 엔지니어",
+      "토양 물리학 및 저항 특성 연구자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "로터리 드라이브와 변속기 출력의 경계",
+     "key_problem": "로터리가 토양 저항 변동을 그대로 변속기에 전달",
+     "ifr": "로터리 드라이브가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속기에서 수신한 토크를 토양 저항에 맞게 조절하여 변속기에 역반력되는 부하 변동을 스스로 완화한다. 그때 로터리 칼날 깊이가 변동하지만 변속기 입력 측에서 느끼는 부하 변동의 폭은 줄어든다.",
+     "resource_ids": [
+      "R14",
+      "R15",
+      "R17",
+      "R3"
+     ],
+     "operative_zone": "로터리 드라이브 샤프트와 파워시프트 변속기의 연결점",
+     "operative_time": {
+      "before": "회전 시작 전",
+      "during": "로터리가 회전하는 동안",
+      "after": "회전 정지 후"
+     },
+     "co_workers": [
+      "파워시프트 변속기 출력 토크 설계 엔지니어",
+      "로터리 구동 기계 동특성 분석가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "쟁기 부하 변동 단계",
+   "key_problem": "쟁기가 토양 저항에 따라 요구 토크를 불규칙적으로 변동시켜 변속기에 부하 충격을 전달",
+   "ifr": "쟁기가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 흙을 뒤집고 있는 동안 변속기에 요구하는 토크를 스스로 완화하여 부하 변동의 폭을 줄인다. 그때 쟁기는 토양 저항에 자동으로 적응하고 변속기에 전달하는 부하 변동은 감소한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "쟁기 드라이브와 변속기 출력의 경계",
+     "key_problem": "쟁기가 토양 저항 변동을 그대로 변속기에 전달하여 작업 속도 변동 유발",
+     "ifr": "쟁기 드라이브가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속기에서 수신한 토크를 토양 저항에 맞게 조절하여 변속기에 역반력되는 부하 변동을 스스로 완화한다. 그때 쟁기 작업 깊이가 변동하지만 변속기 입력 측에서 느끼는 부하 변동의 폭은 줄어든다.",
+     "resource_ids": [
+      "R19",
+      "R20",
+      "R22",
+      "R3"
+     ],
+     "operative_zone": "쟁기 드라이브와 파워시프트 변속기의 연결점",
+     "operative_time": {
+      "before": "작업 시작 전",
+      "during": "쟁기가 흙을 뒤집는 동안",
+      "after": "작업 완료 후"
+     },
+     "co_workers": [
+      "파워시프트 변속기 출력 토크 설계 엔지니어",
+      "쟁기 구동 기계 동특성 분석가"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT3",
+   "is_original": false,
+   "target": "엔진 출력 제어",
+   "key_problem": "엔진이 변속기의 부하 변동에 즉각 대응하지 못하여 출력 토크를 일정하게 유지하지 못함",
+   "ifr": "엔진이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 부하가 변동하는 동안 변속기의 부하 신호를 감지하고 연료 분사량을 스스로 조정하여 출력 토크를 안정화한다. 그때 엔진은 부하 신호에 즉각 반응하여 토크를 목표값으로 유지한다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "엔진과 파워시프트 변속기의 제어 신호 경계",
+     "key_problem": "엔진이 변속기의 클러치 작동 변화를 감지하지 못해 토크 제어를 하지 못함",
+     "ifr": "엔진의 제어 시스템이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속기 출력 토크나 부하 신호를 수신하는 동안 연료 분사 타이밍과 양을 스스로 조정하여 부하에 맞춘 토크를 제공한다. 그때 엔진은 부하 신호를 기반으로 즉각 토크를 변화시킨다.",
+     "resource_ids": [
+      "R2",
+      "R3"
+     ],
+     "operative_zone": "엔진 제어와 변속기 제어 신호 채널",
+     "operative_time": {
+      "before": "부하 변동 신호가 들어오기 전",
+      "during": "부하가 변동하고 있는 동안",
+      "after": "부하가 안정화된 후"
+     },
+     "co_workers": [
+      "엔진 제어 시스템 엔지니어",
+      "부하 응답 동특성 연구자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "엔진 연료 분사 제어와 출력 토크",
+     "key_problem": "엔진 출력이 변속기 요구 토크 변동에 느리게 반응",
+     "ifr": "엔진의 연료 분사 제어가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 변속기로부터 부하 신호를 수신하는 동안 연료 분사량을 스스로 즉각 조정하여 토크 변동에 선제적으로 대응한다. 그때 엔진 출력 토크는 변속기 요구에 앞서 변화하여 속도 변동을 줄인다.",
+     "resource_ids": [
+      "R2"
+     ],
+     "operative_zone": "엔진 제어 시스템과 연료 분사 노즐",
+     "operative_time": {
+      "before": "부하 변동 신호 감지 전",
+      "during": "신호를 기반으로 토크를 조정하는 시간(밀리초 단위)",
+      "after": "토크 조정 완료 후"
+     },
+     "co_workers": [
+      "디젤 엔진 연료 분사 제어 전문가",
+      "엔진-변속기 통합 제어 시스템 엔지니어"
+     ]
+    }
+   ]
+  }
+ ]
+}

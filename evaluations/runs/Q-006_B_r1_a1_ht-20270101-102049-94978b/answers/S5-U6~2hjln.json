@@ -1,0 +1,22 @@
+{
+ "unique_id": "S5-U6",
+ "generalized_function": "미분항(Kd) 제거 또는 선택적 활성화로 제어 구조 단순화하여 안정성 여유 확보",
+ "cases": [
+  {
+   "leading_area": "산업용 PLC 온도 제어",
+   "title": "기본 PI 제어(Kd=0) 설정",
+   "transferred_feature": "산업 환경에서 PI 제어(비례-적분)는 고속 노이즈에 덜 민감하고 튜닝이 간단해서, 적분 항(Ki)만으로 정상상태 오차 제거 가능",
+   "adaptation_note": "반응기의 PID 파라미터를 PI 제어(Kd=0)로 설정하고, Kp와 Ki만 튜닝. Anti-windup 로직 추가(예: 오차 누적이 임계값 초과 시 적분 정지) 구현하여 오버슈트 방지. 초기 가열 구간에서는 PI 구조로도 충분한 응답성 확보 검증 필수",
+   "source": ""
+  },
+  {
+   "leading_area": "제약 공정의 검증된 PLC 제어",
+   "title": "FDA 승인 제약 합성의 PI 제어 프로토콜",
+   "transferred_feature": "FDA 승인 제약 공정(예: 에탄올 침전 반응)에서는 검증된 PI 제어(또는 단순 히터 ON/OFF 제어)를 사용하여 안정성과 재현성을 우선하고, 미분항으로 인한 불필요한 복잡성 제거",
+   "adaptation_note": "현재 PID 제어를 PI 제어로 단순화하고, Anti-windup 로직(오차 임계값 ±0.5°C)을 구현. 초기 테스트에서 PI 제어만으로 목표값 근처 도달(±1°C) 가능한지 검증 후, 필요시 구간별로 선택적으로 Kd 활성화(예: 초기 가열 단계에서만 PI, 목표값 근처에서는 PI 유지)",
+   "source": ""
+  }
+ ],
+ "goal_change": "제어 안정성 향상으로 오버슈트 억제, 에너지 소비 감소(구조 단순화)",
+ "obstacle": "PI 제어 파라미터(Kp, Ki) 재튜닝 필수; Anti-windup 구현으로 알고리즘 복잡도 증가 우려"
+}

@@ -1,0 +1,210 @@
+{
+ "scope_id": "S12",
+ "components": [
+  {
+   "name": "제어 센서",
+   "type": "TOOL",
+   "role": "부하 신호를 감지해서 제어 밸브에 명령 전달",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ]
+  },
+  {
+   "name": "제어 밸브",
+   "type": "TOOL",
+   "role": "부하 신호에 따라 유압 흐름을 제어해서 클러치 실린더 피스톤 움직임",
+   "resource_basis": [
+    "ENV-S1-R91"
+   ]
+  },
+  {
+   "name": "클러치 1 유압 실린더",
+   "type": "TOOL",
+   "role": "유압을 기계적 힘으로 변환해서 클러치 1 판을 제어",
+   "resource_basis": [
+    "ENV-S1-R87"
+   ]
+  },
+  {
+   "name": "클러치 2 유압 실린더",
+   "type": "TOOL",
+   "role": "유압을 기계적 힘으로 변환해서 클러치 2 판을 제어",
+   "resource_basis": [
+    "ENV-S1-R89"
+   ]
+  },
+  {
+   "name": "클러치 판",
+   "type": "TOOL",
+   "role": "유압 제어에 따라 토크를 전달하거나 차단",
+   "resource_basis": [
+    "ENV-S1-R52",
+    "ENV-S1-R53",
+    "ENV-S1-R86",
+    "ENV-S1-R88"
+   ]
+  },
+  {
+   "name": "유압 펌프",
+   "type": "TOOL",
+   "role": "유압 에너지를 공급하여 제어 시스템 구동",
+   "resource_basis": [
+    "ENV-S1-R82"
+   ]
+  },
+  {
+   "name": "유압 오일",
+   "type": "TOOL",
+   "role": "유압 에너지를 제어 시스템을 통해 전달하는 매개",
+   "resource_basis": [
+    "ENV-S1-R67",
+    "ENV-S1-R69",
+    "ENV-S1-R90"
+   ]
+  },
+  {
+   "name": "부하 (로터리/쟁기)",
+   "type": "SUPERSYSTEM",
+   "role": "부하 신호의 원천 제공",
+   "resource_basis": [
+    "ENV-S1-R92",
+    "ENV-S1-R94"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "제어 센서",
+   "object": "부하",
+   "effect": "USEFUL",
+   "note": "부하 신호를 감지하지만, 감지 지연(15~50ms)으로 인해 완전한 선제적 감지가 불가능"
+  },
+  {
+   "subject": "제어 밸브",
+   "object": "유압 오일",
+   "effect": "MIXED",
+   "note": "유압 흐름을 제어해서 클러치 타이밍 조정(유용)하지만, 밸브 개폐로 인한 유압 로스 발생(유해)"
+  },
+  {
+   "subject": "클러치 1 유압 실린더",
+   "object": "클러치 판",
+   "effect": "USEFUL",
+   "note": "유압을 기계적 힘으로 변환해서 클러치 판 제어"
+  },
+  {
+   "subject": "클러치 2 유압 실린더",
+   "object": "클러치 판",
+   "effect": "USEFUL",
+   "note": "유압을 기계적 힘으로 변환해서 클러치 판 제어"
+  },
+  {
+   "subject": "유압 펌프",
+   "object": "유압 오일",
+   "effect": "MIXED",
+   "note": "필요한 유압 에너지 공급(유용)하지만, 높은 펌프 압력은 배관·밸브의 점성 저항으로 유압 로스 증가(유해)"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S12-F1",
+   "subject": "제어 센서",
+   "object": "부하",
+   "action": "부하 신호 수집 및 감지",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "AUXILIARY",
+   "parameter_affected": "부하 신호 감지 속도 및 정확도",
+   "problem_link": "제어 응답 시간(70~150ms)과 부하 변동 주기(200ms 미만)의 불일치",
+   "resource_basis": [
+    "ENV-S1-R28"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F2",
+   "subject": "제어 밸브",
+   "object": "유압 오일",
+   "action": "부하 신호에 따라 유압 흐름 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "유압 흐름율 및 응답 속도",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R91"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F3",
+   "subject": "클러치 1 유압 실린더",
+   "object": "클러치 판",
+   "action": "유압을 기계적 힘으로 변환해서 클러치 1 판의 결합·분리 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 1 판의 결합·분리 타이밍",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R87"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F4",
+   "subject": "클러치 2 유압 실린더",
+   "object": "클러치 판",
+   "action": "유압을 기계적 힘으로 변환해서 클러치 2 판의 결합·분리 제어",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "클러치 2 판의 결합·분리 타이밍",
+   "problem_link": "",
+   "resource_basis": [
+    "ENV-S1-R89"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S12-F5",
+   "subject": "유압 펌프",
+   "object": "유압 오일",
+   "action": "펌프 압력 증가로 인한 유압 로스(열 발생)",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "동력 손실 및 유압 오일 온도",
+   "problem_link": "빠른 제어 응답을 위한 펌프 압력 증가는 동시에 유압 로스(열 발생)를 증가시키므로, 동력 손실과 제어 응답성의 동시 최적화 불가능",
+   "resource_basis": [
+    "ENV-S1-R82",
+    "ENV-S1-R14"
+   ],
+   "physics_basis": [
+    "[유압 로스][필연] ENV-S1-R14/R90/R91: 펌프 토출 압력 ↑ → 배관 및 밸브의 점성 저항 ↑ → 유압 로스(열) ↑; 제어 응답 속도와 에너지 효율의 양립 문제 발생"
+   ]
+  },
+  {
+   "function_id": "S12-F6",
+   "subject": "제어 센서",
+   "object": "제어 밸브",
+   "action": "부하 신호를 앞서 감지해서 제어 밸브에 명령 전달",
+   "kind": "USEFUL",
+   "level": "INSUFFICIENT",
+   "rank": "BASIC",
+   "parameter_affected": "클러치 판의 결합·분리 타이밍 및 동력 손실",
+   "problem_link": "부하 변동으로 작업 속도 흔들림; 제어 응답 시간(70~150ms)과 부하 변동 주기(200ms 미만)의 불일치로 선제적 대응 불완전",
+   "resource_basis": [
+    "ENV-S1-R28",
+    "ENV-S1-R91",
+    "ENV-S1-R14",
+    "ENV-S1-R87",
+    "ENV-S1-R89"
+   ],
+   "physics_basis": [
+    "[제어][추론] ENV-S1-R28/R91: 부하 신호 감지 지연 + 제어 밸브 응답 지연 = 총 제어 응답 시간; 부하 변동 주기보다 응답 시간이 작아야 선제적 대응 가능",
+    "[유압 로스][필연] ENV-S1-R14/R90/R91: 펌프 토출 압력 ↑ → 배관 및 밸브의 점성 저항 ↑ → 유압 로스(열) ↑; 제어 응답 속도와 에너지 효율의 양립 문제 발생"
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

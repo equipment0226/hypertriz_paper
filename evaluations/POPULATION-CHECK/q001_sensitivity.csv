@@ -1,0 +1,3 @@
+set,questions,raw_ideas,unique_after_merge,final_solutions,adopted_references,relaxed_matched,strict_matched,relaxed_pct,strict_pct
+20 regular runs,20,43273,1644,1565,129,85,20,65.9,15.5
+without Q-001,19,41228,1590,1511,123,81,20,65.9,16.3

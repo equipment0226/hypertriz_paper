@@ -1,0 +1,130 @@
+{
+ "scope_id": "S8",
+ "components": [
+  {
+   "name": "기류",
+   "type": "SUPERSYSTEM",
+   "role": "입자를 운반하고 원심력 및 횡방향 압력 불균형 유도",
+   "resource_basis": [
+    "[기류] 입자를 운반하는 기류"
+   ]
+  },
+  {
+   "name": "곡관",
+   "type": "TOOL",
+   "role": "곡선 경로와 곡률 제공, 이차 유동의 근본 원인",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "[ENV-S1-R37][기하학][명시] 곡률 반지름과 딘 수의 관계 (Dn = Re·√(d/D))"
+   ]
+  },
+  {
+   "name": "이차 순환 유동",
+   "type": "TOOL",
+   "role": "원심력과 횡방향 압력 불균형에 의해 형성되어 입자를 외벽으로 편향",
+   "resource_basis": [
+    "ENV-S1-R62",
+    "[ENV-S1-R62][유동 해석][필연] 이차 순환 유동의 강도와 외벽 근처 저속 영역의 크기; 딘 수에 비례"
+   ]
+  },
+  {
+   "name": "외벽 근처 저속 영역",
+   "type": "TOOL",
+   "role": "[조건부] 이차 순환 유동에 의해 유도되는 외벽 근처의 저속 영역; 입자 침착의 기본 환경",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "[ENV-S1-R55][유동 해석][필연] 벽 근처 저속 영역의 속도 특성과 침착 조건; 외벽에 가까울수록 속도 감소"
+   ]
+  },
+  {
+   "name": "석탄 입자",
+   "type": "PRODUCT",
+   "role": "이차 순환 유동의 영향을 받아 외벽 근처 저속 영역으로 쏠려 침착되는 대상",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "[입자 거동][조건부] ENV-S1-R5/ENV-S1-R12/ENV-S1-R32: 침착 속도는 입자 크기, 밀도, 기류 속도, 저속 영역의 크기에 비선형적으로 의존"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "이차 순환 유동",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "이차 순환 유동이 입자를 외벽으로 쏠려 보내 벽 근처 저속 영역으로 집중시킨다"
+  },
+  {
+   "subject": "외벽 근처 저속 영역",
+   "object": "석탄 입자",
+   "effect": "HARMFUL",
+   "note": "저속 영역이 입자의 침착 속도를 촉진하는 환경을 제공한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-F1",
+   "subject": "기류",
+   "object": "석탄 입자",
+   "action": "입자 운반",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "운반 거리 및 하루 이송량 유지",
+   "problem_link": "곡관 막힘 저감을 위해 유지되어야 할 입자 운반 기능",
+   "resource_basis": [
+    "ENV-S1-R5"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S8-F2",
+   "subject": "이차 순환 유동",
+   "object": "석탄 입자",
+   "action": "외벽 방향 편향",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자의 외벽 근처 집중도",
+   "problem_link": "딘 이차 유동이 입자를 외벽으로 쏠려 보내 침착 영역을 확대",
+   "resource_basis": [
+    "ENV-S1-R62",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[유동 해석][필연] ENV-S1-R62/ENV-S1-R37: 곡관에서 원심력 f_c = ρ·u²·(d/R)와 횡방향 압력 불균형에 의해 딘 이차 유동이 형성되고, 강도는 딘 수 Dn = Re·√(d/D)에 비례"
+   ]
+  },
+  {
+   "function_id": "S8-F3",
+   "subject": "외벽 근처 저속 영역",
+   "object": "석탄 입자",
+   "action": "침착 환경 제공",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "입자 침착 속도",
+   "problem_link": "외벽 근처의 저속 영역이 입자 침착을 촉진하고 누적 침석을 유도",
+   "resource_basis": [
+    "ENV-S1-R55",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[입자 거동][필연] ENV-S1-R55/ENV-S1-R5/ENV-S1-R32: 외벽 근처의 저속 영역에서 입자의 원심력 F_c ≈ m_p·v²·(d/R)이 유동 항력 F_drag보다 크면 입자가 벽으로 침착된다"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-TR1",
+   "target_component": "이차 순환 유동",
+   "function_id": "S8-F2",
+   "rule": "C",
+   "reason": "곡관 내부 구조 개선(예: 유동 분산 요소, 스태틱 믹서 등)으로 이차 순환 유동을 약화시키면 입자의 외벽 편향을 감소시킬 수 있고, 동시에 저속 영역의 크기를 줄여 침착을 감소시킬 수 있다.",
+   "replacement_component": "곡관",
+   "uses_resources": [
+    "ENV-S1-R37",
+    "[유동 해석][필연] ENV-S1-R62/ENV-S1-R37: 곡관에서 원심력 f_c = ρ·u²·(d/R)와 횡방향 압력 불균형에 의해 딘 이차 유동이 형성되고, 강도는 딘 수 Dn = Re·√(d/D)에 비례한다 (d: 관경, D: 곡률 직경)"
+   ]
+  }
+ ]
+}

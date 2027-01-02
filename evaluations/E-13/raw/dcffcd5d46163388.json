@@ -1,0 +1,235 @@
+{
+ "doi": "10.1136/bjsports-2015-094867",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:29Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1136/bjsports-2015-094867",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2015-094867"
+     },
+     "ttl": 86400,
+     "timestamp": "2020-09-26T07:46:36Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025080115250342000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-08-01T22:25:09Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1136",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2020-09-26T07:46:36Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:03:30Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2025-08-01T22:40:09Z",
+     "timestamp": 1754088009605,
+     "version": "3.41.2"
+    },
+    "reference-count": 9,
+    "publisher": "BMJ",
+    "issue": "11",
+    "content-domain": {
+     "domain": [
+      "bmj.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Br J Sports Med"
+    ],
+    "accepted": {
+     "date-parts": [
+      [
+       2015,
+       4,
+       10
+      ]
+     ]
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1136/bjsports-2015-094867",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       15
+      ]
+     ],
+     "date-time": "2015-05-15T03:45:28Z",
+     "timestamp": 1431661528000
+    },
+    "page": "702-702",
+    "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Increased life expectancy for physically active Norwegians"
+    ],
+    "prefix": "10.1136",
+    "volume": "49",
+    "author": [
+     {
+      "given": "Eivind",
+      "family": "Berge",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "239",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       15
+      ]
+     ]
+    },
+    "container-title": [
+     "British Journal of Sports Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://syndication.highwire.org/content/doi/10.1136/bjsports-2015-094867",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2025-08-01T22:25:09Z",
+     "timestamp": 1754087109000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://bjsm.bmj.com/lookup/doi/10.1136/bjsports-2015-094867"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       15
+      ]
+     ]
+    },
+    "references-count": 9,
+    "journal-issue": {
+     "issue": "11",
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        5,
+        15
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "10.1136/bjsports-2015-094867"
+    ],
+    "URL": "https://doi.org/10.1136/bjsports-2015-094867",
+    "relation": {},
+    "ISSN": [
+     "0306-3674",
+     "1473-0480"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0306-3674"
+     },
+     {
+      "type": "electronic",
+      "value": "1473-0480"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       5,
+       15
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

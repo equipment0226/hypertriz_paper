@@ -1,0 +1,21 @@
+{
+ "pc_id": "S13-IFR1-PC1",
+ "selections": [
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    17
+   ],
+   "reason": "거칠기 수준에 따라 판정 방식을 달리하여, 명확히 합격 또는 불합격인 롤은 빠른 판정으로 월 처리량을 달성하고, 기준 근처인 롤만 정교한 판정으로 부당한 폐기와 재작업을 방지한다."
+  },
+  {
+   "separation_key": "SYSTEM_LEVEL",
+   "inventive_principles": [
+    1,
+    5
+   ],
+   "reason": "전체 거칠기 검사 프로세스는 판정 일관성을 유지하면서, 명확한 합격품에 대해서는 빠른 판정 단계와 기준 근처 제품에 대해서는 정교한 판정 단계로 분할하여 정확도와 판정 속도의 모순을 구별한다."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "resource_catalog": [
+  {
+   "resource_id": "R1",
+   "parent_id": "",
+   "depth": 0,
+   "name": "저가형 IoT 스마트 자전거 잠금장치",
+   "resource_type": "시스템",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2",
+   "parent_id": "",
+   "depth": 0,
+   "name": "기존 자전거 잠금장치",
+   "resource_type": "제품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3",
+   "parent_id": "",
+   "depth": 0,
+   "name": "자전거",
+   "resource_type": "제품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4",
+   "parent_id": "",
+   "depth": 0,
+   "name": "말레이시아 자전거 이용자",
+   "resource_type": "사람",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R5",
+   "parent_id": "",
+   "depth": 0,
+   "name": "IoT 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6",
+   "parent_id": "",
+   "depth": 0,
+   "name": "GPS 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7",
+   "parent_id": "",
+   "depth": 0,
+   "name": "배터리 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R8",
+   "parent_id": "",
+   "depth": 0,
+   "name": "모바일 네트워크",
+   "resource_type": "상위시스템",
+   "basis": "inferred",
+   "condition": "말레이시아 지역의 셀룰러 네트워크 커버리지"
+  },
+  {
+   "resource_id": "R1-1",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "잠금 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R1-2",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "GPS 수신기 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "GPS 정확도 10m 목표 달성 필수"
+  },
+  {
+   "resource_id": "R1-3",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "배터리 셀",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "30일 수명 목표 달성 필수"
+  },
+  {
+   "resource_id": "R1-4",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "마이크로컨트롤러",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "저전력 모드 필수"
+  },
+  {
+   "resource_id": "R1-5",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "무선 통신 모듈",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "블루투스 또는 셀룰러 기술"
+  },
+  {
+   "resource_id": "R1-6",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "탐퍼 센서",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "침입/절단 감지, 2초 응답 목표"
+  },
+  {
+   "resource_id": "R1-7",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "알람/스피커",
+   "resource_type": "부품",
+   "basis": "conditional",
+   "condition": "경보 출력 방식에 따라 필요할 수 있음"
+  },
+  {
+   "resource_id": "R1-8",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "케이싱",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "방수·내구성, 500g 무게 제약"
+  },
+  {
+   "resource_id": "R1-9",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "충전 포트",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "배터리 재충전을 위해 필수"
+  },
+  {
+   "resource_id": "R1-10",
+   "parent_id": "R1",
+   "depth": 1,
+   "name": "전력 관리 회로",
+   "resource_type": "부품",
+   "basis": "inferred",
+   "condition": "배터리 수명 연장 필수"
+  },
+  {
+   "resource_id": "R2-1",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "자물쇠 기구",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R2-2",
+   "parent_id": "R2",
+   "depth": 1,
+   "name": "열쇠 또는 조합 메커니즘",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-1",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "프레임",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": "잠금장치 부착점 제공"
+  },
+  {
+   "resource_id": "R3-2",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "체인",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R3-3",
+   "parent_id": "R3",
+   "depth": 1,
+   "name": "휠",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R4-1",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "스마트폰 소유",
+   "resource_type": "자산",
+   "basis": "explicit",
+   "condition": "모니터링 앱 설치 및 실행 필요"
+  },
+  {
+   "resource_id": "R4-2",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "모바일 네트워크 접근",
+   "resource_type": "서비스",
+   "basis": "explicit",
+   "condition": "4G/LTE 또는 5G 커버리지 필요"
+  },
+  {
+   "resource_id": "R4-3",
+   "parent_id": "R4",
+   "depth": 1,
+   "name": "도난 인식 역량",
+   "resource_type": "능력",
+   "basis": "explicit",
+   "condition": "알림 수신 및 즉각 대응 능력"
+  },
+  {
+   "resource_id": "R5-1",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "센서 기술",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": "침입 감지 센서"
+  },
+  {
+   "resource_id": "R5-2",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "저전력 통신 프로토콜",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": "배터리 수명 30일 목표에 기여"
+  },
+  {
+   "resource_id": "R5-3",
+   "parent_id": "R5",
+   "depth": 1,
+   "name": "클라우드/서버 플랫폼",
+   "resource_type": "인프라",
+   "basis": "inferred",
+   "condition": "모니터링 데이터 저장 및 알림 전송"
+  },
+  {
+   "resource_id": "R6-1",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "GPS 칩셋",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R6-2",
+   "parent_id": "R6",
+   "depth": 1,
+   "name": "위성 신호 처리",
+   "resource_type": "기술",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-1",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "리튬 이온 배터리 셀",
+   "resource_type": "부품",
+   "basis": "explicit",
+   "condition": ""
+  },
+  {
+   "resource_id": "R7-2",
+   "parent_id": "R7",
+   "depth": 1,
+   "name": "배터리 관리 시스템",
+   "resource_type": "기술",
+   "basis": "inferred",
+   "condition": "충전 보호, 방전 제어 필수"
+  }
+ ],
+ "problem_sets": [
+  {
+   "set_id": "BASE",
+   "is_original": true,
+   "target": "저가형 IoT 스마트 자전거 잠금장치",
+   "key_problem": "기존 자전거 잠금장치의 도난 모니터링 기능 부재",
+   "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 공공장소에 주차된 동안 합법적 소유자의 접근성을 유지하면서 도난 모니터링 기능 부재를 스스로 없앤다. 그때 장치는 침입을 감지하면 즉시 사용자에게 알리고 위치를 추적한다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "자전거 보안 시스템과 사용자 모니터링 환경",
+     "key_problem": "사용자가 도난을 즉시 인지하지 못할 가능성",
+     "ifr": "모바일 네트워크가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 도난 발생 직후 사용자의 앱 알림 전달 능력을 유지하면서 알림 지연을 스스로 없앤다. 그때 신호는 즉시 전달된다.",
+     "resource_ids": [
+      "R8",
+      "R4",
+      "R4-1",
+      "R4-2",
+      "R5-3"
+     ],
+     "operative_zone": "사용자 디바이스와 클라우드 서버 간의 통신 경로",
+     "operative_time": {
+      "before": "자전거를 주차하고 모니터링을 시작할 때",
+      "during": "모니터링이 활성화된 동안",
+      "after": "침입 알림을 사용자가 수신한 후"
+     },
+     "co_workers": [
+      "모바일 네트워크 인프라 설계자",
+      "실시간 알림 시스템 개발자"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "저가형 IoT 스마트 자전거 잠금장치",
+     "key_problem": "도난 모니터링 기능 부재로 인한 사후 추적 불가능",
+     "ifr": "저가형 IoT 스마트 자전거 잠금장치가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 공공장소에 주차된 동안 기존 잠금 기능을 유지하면서 도난 감지 및 GPS 추적이 불가능한 상태를 스스로 없앤다. 그때 장치는 물리적 침입을 감지하고 위치 정보를 전송한다.",
+     "resource_ids": [
+      "R1",
+      "R1-1",
+      "R1-2",
+      "R1-3",
+      "R1-4",
+      "R1-5",
+      "R1-6",
+      "R1-8",
+      "R1-9",
+      "R1-10",
+      "R6-1",
+      "R6-2"
+     ],
+     "operative_zone": "자전거 프레임에 부착된 잠금장치와 주변 공간",
+     "operative_time": {
+      "before": "사용자가 자전거를 떠나기 전 장치를 활성화할 때",
+      "during": "자전거가 주차된 상태로 모니터링되는 동안",
+      "after": "도난 시도가 감지되거나 도난이 발생한 후"
+     },
+     "co_workers": [
+      "스마트 자물쇠 설계 엔지니어",
+      "IoT 저전력 시스템 아키텍트",
+      "GPS 포지셔닝 기술 전문가"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "물리적 잠금과 전자 모니터링 기능의 결합",
+     "key_problem": "저가 목표(RM215 미만)에서 강도(500N)와 기능(GPS, 배터리 30일)을 동시 달성 어려움",
+     "ifr": "잠금 기구가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 주차된 동안 저가 구현을 유지하면서 기능 부족으로 인한 모니터링 불가능을 스스로 없앤다. 그때 기구는 500N 이상의 절단 저항성을 가지면서도 저가 부품으로 구성된다.",
+     "resource_ids": [
+      "R1-1",
+      "R1-2",
+      "R1-3",
+      "R1-5",
+      "R1-6",
+      "R1-10",
+      "R5-2",
+      "R7-1"
+     ],
+     "operative_zone": "잠금장치의 자물쇠 부위와 전자 부품 통합점",
+     "operative_time": {
+      "before": "부품 구매 및 조립 단계",
+      "during": "자전거 주차 및 모니터링 기간",
+      "after": "도난 시도 감지 시"
+     },
+     "co_workers": [
+      "저가형 자물쇠 재료 선택 엔지니어",
+      "부품 비용 최적화 전문가",
+      "임베디드 시스템 저전력 설계자"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT1",
+   "is_original": false,
+   "target": "도난 인식 및 대응의 사용자-앱-서버 경계",
+   "key_problem": "모니터링 알림 지연 또는 미전달 가능성",
+   "ifr": "모바일 네트워크가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 침입 감지 직후 사용자에게 알림을 전송할 때까지 네트워크 지연을 스스로 없앤다. 그때 알림은 2초 이내에 도달한다.",
+   "scopes": [
+    {
+     "scope_level": "SUPER",
+     "scope_definition": "말레이시아 지역 모바일 네트워크 인프라",
+     "key_problem": "지역별 네트워크 커버리지 음영 구간 존재 가능성",
+     "ifr": "모바일 네트워크가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 주차된 지역에서 신호 수신 가능성을 유지하면서 알림 미전달 구간을 스스로 없앤다. 그때 신호는 약한 신호 구간에서도 전송 가능하다.",
+     "resource_ids": [
+      "R8",
+      "R4-2",
+      "R5-3"
+     ],
+     "operative_zone": "말레이시아의 주요 자전거 주차 지역",
+     "operative_time": {
+      "before": "자전거를 주차하기 전",
+      "during": "주차 중 모니터링 기간",
+      "after": "침입 감지 후"
+     },
+     "co_workers": [
+      "말레이시아 모바일 통신사 인프라 담당자",
+      "네트워크 신호 강도 분석 엔지니어"
+     ]
+    },
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "도난 인식 및 대응의 사용자-앱-서버 경계",
+     "key_problem": "모니터링 알림 지연 또는 미전달",
+     "ifr": "클라우드 플랫폼이 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 침입 신호 수신 직후 사용자에게 알림을 전송할 때까지 서버 처리 시간을 유지하면서 알림 지연을 스스로 없앤다. 그때 알림은 즉시 전송된다.",
+     "resource_ids": [
+      "R5-3",
+      "R4",
+      "R4-1",
+      "R4-3"
+     ],
+     "operative_zone": "사용자의 모바일 앱과 백엔드 서버 간의 통신",
+     "operative_time": {
+      "before": "모니터링 시작 시",
+      "during": "침입 감지 발생 시",
+      "after": "사용자 알림 수신 후"
+     },
+     "co_workers": [
+      "클라우드 알림 시스템 개발자",
+      "모바일 앱 푸시 알림 엔지니어"
+     ]
+    }
+   ]
+  },
+  {
+   "set_id": "ALT2",
+   "is_original": false,
+   "target": "잠금장치-자전거 결합점의 물리적 침입 감지",
+   "key_problem": "도난 시도 감지 실패 또는 오경보 발생 가능성",
+   "ifr": "탐퍼 센서가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 주차된 동안 정상 작동 상태를 유지하면서 침입을 감지하지 못하는 상태를 스스로 없앤다. 그때 센서는 절단, 파괴, 이동을 2초 이내에 감지한다.",
+   "scopes": [
+    {
+     "scope_level": "TARGET",
+     "scope_definition": "잠금장치-자전거 결합점의 물리적 침입 감지",
+     "key_problem": "도난 시도 감지 실패 또는 오경보 발생",
+     "ifr": "탐퍼 센서가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 자전거가 주차된 동안 정상 작동을 유지하면서 침입을 감지하지 못하는 상태를 스스로 없앤다. 그때 센서는 절단, 파괴, 비정상 이동을 2초 이내에 감지한다.",
+     "resource_ids": [
+      "R1-6",
+      "R1-1",
+      "R3-1",
+      "R3-2"
+     ],
+     "operative_zone": "잠금장치가 자전거 프레임과 접촉하는 영역",
+     "operative_time": {
+      "before": "잠금장치 설치 완료 직후",
+      "during": "자전거가 주차된 동안",
+      "after": "침입 시도 감지 시"
+     },
+     "co_workers": [
+      "센서 기술 선택 엔지니어",
+      "물리적 침입 감지 알고리즘 개발자"
+     ]
+    },
+    {
+     "scope_level": "SUB",
+     "scope_definition": "마이크로컨트롤러와 센서의 신호 처리",
+     "key_problem": "침입 감지 후 2초 이내 반응 달성 어려움",
+     "ifr": "마이크로컨트롤러가 시스템을 복잡하게 만들지 않고 유해한 영향 없이, 저전력 모드에서 배터리 30일 수명을 유지하면서 센서 신호 지연을 스스로 없앤다. 그때 제어기는 침입 신호를 받으면 즉시 깨어나 2초 이내에 알림을 발송한다.",
+     "resource_ids": [
+      "R1-4",
+      "R1-6",
+      "R1-5",
+      "R1-10",
+      "R5-2"
+     ],
+     "operative_zone": "마이크로컨트롤러의 인터럽트 처리 회로",
+     "operative_time": {
+      "before": "저전력 대기 모드 중",
+      "during": "침입 감지 신호 수신 직후",
+      "after": "알림 발송 완료 후"
+     },
+     "co_workers": [
+      "초저전력 임베디드 시스템 설계자",
+      "센서 신호 처리 엔지니어"
+     ]
+    }
+   ]
+  }
+ ]
+}

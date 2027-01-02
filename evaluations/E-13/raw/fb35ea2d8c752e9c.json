@@ -1,0 +1,290 @@
+{
+ "doi": "10.1016/j.msea.2015.05.108",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:39Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.msea.2015.05.108",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0921509315300526"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-09-22T04:55:03Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "20190427132252000"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-04-27T17:43:49Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2015-06-05T15:27:35Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2019-04-27T17:43:49Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:49:40Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       16
+      ]
+     ],
+     "date-time": "2026-10-16T14:20:35Z",
+     "timestamp": 1792160435540,
+     "version": "4.4.0"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         7,
+         1
+        ]
+       ],
+       "date-time": "2015-07-01T00:00:00Z",
+       "timestamp": 1435708800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Materials Science and Engineering: A"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       7
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.msea.2015.05.108",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       6,
+       5
+      ]
+     ],
+     "date-time": "2015-06-05T11:27:34Z",
+     "timestamp": 1433503654000
+    },
+    "page": "225-234",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 108,
+    "special_numbering": "C",
+    "title": [
+     "Work hardening behavior involving the substructural evolution of an austenite–ferrite Fe–Mn–Al–C steel"
+    ],
+    "prefix": "10.1016",
+    "volume": "640",
+    "author": [
+     {
+      "given": "Leifeng",
+      "family": "Zhang",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Renbo",
+      "family": "Song",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Chao",
+      "family": "Zhao",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Fuqiang",
+      "family": "Yang",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Materials Science and Engineering: A"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509315300526?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509315300526?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       27
+      ]
+     ],
+     "date-time": "2019-04-27T13:44:01Z",
+     "timestamp": 1556372641000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0921509315300526"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       7
+      ]
+     ]
+    },
+    "references-count": 48,
+    "alternative-id": [
+     "S0921509315300526"
+    ],
+    "URL": "https://doi.org/10.1016/j.msea.2015.05.108",
+    "relation": {},
+    "ISSN": [
+     "0921-5093"
+    ],
+    "issn-type": [
+     {
+      "value": "0921-5093",
+      "type": "print"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       7
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "Work hardening behavior involving the substructural evolution of an austenite–ferrite Fe–Mn–Al–C steel",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Materials Science and Engineering: A",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.msea.2015.05.108",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2015 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

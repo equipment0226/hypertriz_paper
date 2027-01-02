@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-006", "verdicts": [
+  {"key": "k9e4ec0", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "실시간 혼잡 정보로 분산 유도 동일, 관광지 운영은 같은 산업"},
+  {"key": "k16cc3c", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "경도구배 세라믹 복합층 동일, 고체이송 배관이라 같은 제품군"},
+  {"key": "k3c9f52", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "슬롯 교체 패드 동일, 사지 착용 조건 맞음, 이웃 분야"},
+  {"key": "kcf46de", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "정기 측정-등급-공시 작용 동일, 품질관리는 타 분야"},
+  {"key": "k2ec950", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "마찰 장력 제한과 PLC 보정 공통, 권취에 적용 가능"},
+  {"key": "k53cb4a", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "선행 신호 피드포워드와 피드백 보정 동일"},
+  {"key": "kff74b8", "relevant": 1, "transfer_ok": 0, "cross_field": 0, "note": "밸브 피드백은 같으나 흡착 증가로 관절토크 감소 불성립"},
+  {"key": "kded050", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "기준으로 후속 사업을 정하는 작용 동일, 같은 유산보존"},
+  {"key": "k9bbbe6", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "상대 토크 변화율 정규화와 선제 분사 동일"},
+  {"key": "k58553c", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "액상 분산 안정화 원리는 건식 플럭스 혼합에 안 맞음"},
+  {"key": "k00f417", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "습도 제어는 같으나 반응성 부산물 진공 배기엔 부적합"},
+  {"key": "k6c1332", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "미세 갭 부양 원리는 고속 기류 속 입자에 불성립"},
+  {"key": "k15bbcc", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "드리프트 보정 작용 동일, 실험 반응기에도 성립"},
+  {"key": "k938df7", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "직선과 제동이 같은 속도라 필요한 하중차가 안 생김"},
+  {"key": "k877221", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "초기 보정 후 주기 갱신 구조 동일, 기준선 학습에 적용"},
+  {"key": "kc8c0ff", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "곡면에 의한 중력 중심복원 동일, 벨트에도 성립"},
+  {"key": "k15437a", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "개시 전 교반으로는 가열 중 온도구배를 못 줄임"},
+  {"key": "k044496", "relevant": 1, "transfer_ok": 1, "cross_field": 1, "note": "예비-최종 단계 압축 동일, 수작업 다짐에도 성립"},
+  {"key": "k6380bc", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "초음파 음향 유동 동일, 같은 교반반응 분야"},
+  {"key": "kdb28b0", "relevant": 1, "transfer_ok": 0, "cross_field": 1, "note": "이동 토치라 같은 위치의 전류 단계 조절이 성립 안 함"},
+  {"key": "kf706b2", "relevant": 1, "transfer_ok": 1, "cross_field": 0, "note": "클립-슬릿 맞물림 동일, 같은 IMU 착용 분야"}
+]}

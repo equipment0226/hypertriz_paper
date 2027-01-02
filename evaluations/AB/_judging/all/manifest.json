@@ -1,0 +1,81 @@
+{
+ "questions": {
+  "Q-004": {
+   "work": "../main/work/Q-004/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "A_r2",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-001": {
+   "work": "../main/work/Q-001/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "A_r2",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-003": {
+   "work": "../main/work/Q-003/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-007": {
+   "work": "../add1/work/Q-007/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-006": {
+   "work": "../add1/work/Q-006/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  },
+  "Q-013": {
+   "work": "../add1/work/Q-013/v1",
+   "version": 1,
+   "sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "BASE"
+   ]
+  }
+ },
+ "held": {},
+ "notes": {
+  "Q-004": "",
+  "Q-001": "",
+  "Q-003": "",
+  "Q-007": "",
+  "Q-006": "",
+  "Q-013": ""
+ }
+}

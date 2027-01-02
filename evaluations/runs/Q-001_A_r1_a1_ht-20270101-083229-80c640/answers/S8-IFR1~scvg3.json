@@ -1,0 +1,125 @@
+{
+ "scope_id": "S8-IFR1",
+ "components": [
+  {
+   "name": "항침식 코팅",
+   "type": "TOOL",
+   "role": "기질을 덮어 입자 충돌 에너지를 흡수하여 침식 방어",
+   "resource_basis": [
+    "ENV-S1-R37"
+   ]
+  },
+  {
+   "name": "관벽",
+   "type": "PRODUCT",
+   "role": "곡관 유로를 형성하여 기본 이송 기능 수행",
+   "resource_basis": [
+    "ENV-S1-R5",
+    "ENV-S1-R14",
+    "ENV-S1-R35"
+   ]
+  },
+  {
+   "name": "입자",
+   "type": "SUPERSYSTEM",
+   "role": "곡관을 통과하며 충돌을 일으키는 외부 요소",
+   "resource_basis": [
+    "ENV-S1-R47"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "항침식 코팅",
+   "object": "관벽",
+   "effect": "USEFUL",
+   "note": "코팅이 기질을 보호하며 입자 충돌 에너지를 흡수하여 침식 방어"
+  },
+  {
+   "subject": "입자",
+   "object": "항침식 코팅",
+   "effect": "HARMFUL",
+   "note": "입자의 운동 에너지에 의해 코팅이 부분적으로 벗겨짐"
+  },
+  {
+   "subject": "입자",
+   "object": "관벽",
+   "effect": "HARMFUL",
+   "note": "코팅이 벗겨진 부위의 기질에 직접 충돌하여 침식 가속화"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S8-IFR1-F1",
+   "subject": "항침식 코팅",
+   "object": "관벽",
+   "action": "기질을 덮어 입자 충돌 에너지를 흡수하며 침식 저항",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "침식 저항성",
+   "problem_link": "코팅 벗겨짐으로 인한 기질 노출 및 침식 가속화 방지",
+   "resource_basis": [
+    "ENV-S1-R37",
+    "ENV-S1-R5"
+   ],
+   "physics_basis": [
+    "[환경][필연] 기질의 침식 저항성은 강도/경도에 비례하며 경도 2배 증가 시 침식 저항성 약 2배 증가"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F2",
+   "subject": "입자",
+   "object": "관벽",
+   "action": "기질에 충돌하여 침식 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "기질 침식 깊이",
+   "problem_link": "코팅 벗겨짐 후 노출 부위의 침식 가속화",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "ENV-S1-R5",
+    "ENV-S1-R35"
+   ],
+   "physics_basis": [
+    "[환경][필연] 기질의 침식 저항성은 강도/경도에 비례"
+   ]
+  },
+  {
+   "function_id": "S8-IFR1-F3",
+   "subject": "입자",
+   "object": "항침식 코팅",
+   "action": "코팅 벗겨짐 엣지에서 응력 집중으로 인한 연쇄 벗겨짐 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "코팅 접착력/안정성",
+   "problem_link": "노출 부위 주변의 응력 집중으로 인한 연쇄적 코팅 벗겨짐",
+   "resource_basis": [
+    "ENV-S1-R47",
+    "ENV-S1-R5",
+    "ENV-S1-R37"
+   ],
+   "physics_basis": [
+    "[코팅][필연] 코팅 벗겨짐의 엣지 효과로 인한 응력 집중",
+    "[코팅][조건부] 코팅 파손 후 연쇄적 벗겨짐"
+   ]
+  }
+ ],
+ "trimming_candidates": [
+  {
+   "candidate_id": "S8-IFR1-TR1",
+   "target_component": "항침식 코팅",
+   "function_id": "S8-IFR1-F1",
+   "rule": "B",
+   "reason": "코팅 벗겨짐이 피할 수 없는 악순환이라면, 기질 자체의 강도/경도를 증가시켜 노출 상태에서도 입자 충돌에 저항할 수 있다. 코팅 부재 상태에서도 필요한 침식 저항성(F1)을 유지하며, 연쇄적 코팅 벗겨짐(F3)을 원천 차단한다.",
+   "replacement_component": "관벽",
+   "uses_resources": [
+    "ENV-S1-R5",
+    "ENV-S1-R35",
+    "[ENV-S1-R35][재료][명시] 기질의 강도/경도(예: 강철 200-600 HV); 경도 증가로 침식 저항성 향상"
+   ]
+  }
+ ]
+}

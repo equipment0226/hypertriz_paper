@@ -1,0 +1,40 @@
+{
+ "pc_id": "S15-PC2",
+ "selections": [
+  {
+   "separation_key": "TIME",
+   "inventive_principles": [
+    10,
+    15,
+    19
+   ],
+   "reason": "롤의 오염 누적 상태에 따라 스트립 생산 속도를 동적으로 조정(누적 적을 때 빠름 → 누적 많을 때 느림)하여, 월 처리량과 오염 제한을 시간 분리로 양립한다."
+  },
+  {
+   "separation_key": "CONDITION",
+   "inventive_principles": [
+    3,
+    32,
+    40
+   ],
+   "reason": "스트립 생산 라인의 구간이나 롤의 상태에 따라 서로 다른 생산 속도를 적용하여, 오염이 많은 구간은 속도를 낮추고 적은 구간은 높인다."
+  },
+  {
+   "separation_key": "SATISFY",
+   "inventive_principles": [
+    39,
+    36,
+    24
+   ],
+   "reason": "윤활층 강화, 스트립 부산물 제거 기술, 또는 비접촉식 교정 기술 도입으로 동일 속도에서도 오염 누적을 제한하면, 두 요구를 동시에 충족한다."
+  },
+  {
+   "separation_key": "BYPASS",
+   "inventive_principles": [
+    1,
+    28
+   ],
+   "reason": "스트립 제조 공정 개선으로 부산물 발생 자체를 근본적으로 감소시키거나, 자동화된 부산물 제거 기술을 도입하면 모순이 불필요해진다."
+  }
+ ]
+}

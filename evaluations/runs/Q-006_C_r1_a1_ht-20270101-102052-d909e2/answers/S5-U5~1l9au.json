@@ -1,0 +1,22 @@
+{
+ "unique_id": "S5-U5",
+ "generalized_function": "이산 ON/OFF 제어에서 연속 비례(PWM) 제어로 전환하여 설정점 근처 진동 억제",
+ "cases": [
+  {
+   "leading_area": "냉장고 기술",
+   "title": "인버터 냉동 제어의 ON/OFF → 가변 속도 전환",
+   "transferred_feature": "기존 ON/OFF 냉각(온도 ±2°C 진동) 대신 인버터 컴프레서(가변 속도, 연속 제어)로 부드러운 온도 유지",
+   "adaptation_note": "PWM 제어의 최소 출력값(dead-band, 예: 20%) 설정; 히터 저전력 구간 특성 사전 측정; 스위칭 빈도 제한으로 히터 수명 보호",
+   "source": ""
+  },
+  {
+   "leading_area": "산업용 히터",
+   "title": "저항 히터의 PWM 비례 제어",
+   "transferred_feature": "기존 단순 ON/OFF 대신 PWM 펄스폭 변조로 부분 전력 운전; 설정점 근처 부드러운 피드백",
+   "adaptation_note": "히터 전력 응답 비선형성 검토(저전력에서 불균일); 최소 스위칭 주기 설정; 제어기의 PWM 지원 확인",
+   "source": ""
+  }
+ ],
+ "goal_change": "설정점 주변 온도 변동 ±3°C(ON/OFF) → ±0.5°C(PWM 부분 전력)",
+ "obstacle": "히터 저전력 비선형성; 스위칭 빈도 증가로 인한 히터 수명 단축 우려"
+}

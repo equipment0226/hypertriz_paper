@@ -1,0 +1,11 @@
+{
+ "tc_id": "S8-TC1",
+ "improve_parameter": {
+  "parameter_number": 14,
+  "parameter_name": "Strength"
+ },
+ "worsen_parameter": {
+  "parameter_number": 32,
+  "parameter_name": "Ease of manufacture"
+ }
+}

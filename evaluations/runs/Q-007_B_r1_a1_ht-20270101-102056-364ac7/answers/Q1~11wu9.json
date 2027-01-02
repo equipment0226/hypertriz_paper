@@ -1,0 +1,234 @@
+{
+ "parts": [
+  {
+   "child_id": "S7-U4-C1",
+   "has": [
+    "스테레오 카메라가 부품 여러 각도 촬영하여 포인트 클라우드 생성",
+    "ICP 정렬이 포인트 클라우드를 부품 3D 모델과 일치",
+    "특징점 검출(SIFT/ORB)이 기준면 자동 선택",
+    "3점 이상 기준점이 부품 6자유도 결정",
+    "거리 센서가 기준점-스핀들 거리 측정하여 공구 오프셋 자동 설정",
+    "신뢰도 검증 시스템이 설정 오류 사전 차단"
+   ]
+  },
+  {
+   "child_id": "S2-U1-C1",
+   "has": [
+    "ToF 센서가 부품 두께 측정",
+    "두께-절삭조건 룩업 테이블이 최적 조건 자동 검색",
+    "절삭 조건(RPM, feed, ap)이 절삭력 또는 진동 제어",
+    "CAM이 절삭 조건을 자동 입력",
+    "CNC 프로그램 자동 생성이 설정 시간 단축",
+    "부품 단계별 고정구 교체 시 동일 절차 반복"
+   ]
+  },
+  {
+   "child_id": "S11-U1-C1",
+   "has": [
+    "부품 설계도에 Primary/Secondary/Tertiary Datum 명시",
+    "부품 특성(대칭성, 주가공면, 불규칙도)에 따른 5~10개 타입 분류",
+    "타입별 기준면 선택 규칙이 CAM에 입력",
+    "비전/프로브 인식 특징점에서 타입별 기준면 우선순위 자동 로드",
+    "Primary/Secondary/Tertiary Datum 자동 선택",
+    "Working Coordinate System 자동 계산으로 5축 좌표계 설정"
+   ]
+  },
+  {
+   "child_id": "S3-U1-C1",
+   "has": [
+    "조의 거칠기를 Ra 1.6-3.2 μm에서 Ra 0.4 μm 이하로 개선",
+    "2단계 연삭(미립자+초정밀 버핑)이 거칠기 개선",
+    "실제 접촉 면적이 명목의 30-70%로 증가",
+    "단위 면적당 응력이 약 50% 감소",
+    "부품 탄성 변형 ΔL이 약 1/3로 감소",
+    "월 1회 점검, 6-12개월 재연삭으로 거칠기 특성 유지"
+   ]
+  },
+  {
+   "child_id": "S7-U2-C1",
+   "has": [
+    "비전 센서가 부품 특징점 자동 인식",
+    "카메라 캘리브레이션(Tsai/Zhang)이 2D 픽셀→3D 좌표 변환",
+    "기준면 자동 피팅(최소제곱법/RANSAC)이 기준면 결정",
+    "4×4 강체 변환 행렬이 로컬→절대 좌표 변환",
+    "좌표 및 공구 길이 오프셋 CAM 자동 입력",
+    "부품당 설정 시간 1-2분으로 단축"
+   ]
+  },
+  {
+   "child_id": "S1-U7-C1",
+   "has": [
+    "소프트 로보틱/스프링+댐퍼/에어 스프링/탄성 재료 4가지 구조 선택",
+    "부품 로딩 시 유연한 고정 메커니즘이 자동 정합",
+    "탄성 변형(1-2mm)이 부품 형상 적응",
+    "댐퍼가 과도한 진동 제어(감쇠 비 0.5-0.7)",
+    "절삭 중 복원력이 일정한 기계장 유지",
+    "정기 유지보수(필터 교체, 압력 조정)로 성능 유지"
+   ]
+  },
+  {
+   "child_id": "S1-U1-C1",
+   "has": [
+    "탄성 패드(우레탄 또는 실리콘고무)를 조 접촉면에 부착",
+    "절삭력의 20-50%가 탄성 패드에 흡수",
+    "탄성 변형량 δ=F/(E_pad×A)가 수십 μm 변형",
+    "부품 탄성 변형 ΔL이 감소",
+    "부품 불규칙 형상에 탄성 패드가 자동 적응",
+    "72시간 절삭유 노출 후 경도 저하 모니터링으로 성능 유지"
+   ]
+  }
+ ],
+ "pairs": [],
+ "versions": [
+  {
+   "child_id": "S7-U4-C2",
+   "closest": "S7-U4-C1",
+   "verdict": "stay",
+   "difference": "부품 특성이 크게 다를 때 선택형 자동화가 설정 속도 개선"
+  },
+  {
+   "child_id": "S7-U4-C3",
+   "closest": "S7-U4-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C4",
+   "closest": "S11-U1-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C5",
+   "closest": "S7-U4-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C6",
+   "closest": "S7-U4-C1",
+   "verdict": "stay",
+   "difference": "복잡 형상에서 비대칭 특징 우선화가 인식 속도와 정확도 개선"
+  },
+  {
+   "child_id": "S7-U4-C7",
+   "closest": "S7-U4-C1",
+   "verdict": "stay",
+   "difference": "부품 특징이 불명확할 때 기준 마킹 포인트가 신뢰도 향상"
+  },
+  {
+   "child_id": "S7-U4-C8",
+   "closest": "S7-U4-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U4-C9",
+   "closest": "S7-U4-C1",
+   "verdict": "stay",
+   "difference": "반사가 많은 알루미늄 부품에서 편광 필터가 신호 강화"
+  },
+  {
+   "child_id": "S7-U4-C10",
+   "closest": "S7-U4-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C2",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "부품 변형이 심할 때 여러 단계 절삭으로 절삭력 분산"
+  },
+  {
+   "child_id": "S2-U1-C3",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "공진 주파수 일치 시 RPM 변조로 회피"
+  },
+  {
+   "child_id": "S2-U1-C4",
+   "closest": "S1-U6-C4",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S2-U1-C5",
+   "closest": "S2-U1-C1",
+   "verdict": "stay",
+   "difference": "불규칙 형상에서 절삭 방향 변경이 국부 응력 완화"
+  },
+  {
+   "child_id": "S11-U1-C2",
+   "closest": "S11-U1-C1",
+   "verdict": "stay",
+   "difference": "설계-CAM 단계 병합이 초기 투자 기간 단축"
+  },
+  {
+   "child_id": "S11-U1-C3",
+   "closest": "S11-U1-C1",
+   "verdict": "stay",
+   "difference": "상위 20% 부품부터 진행으로 초기 ROI 빠름"
+  },
+  {
+   "child_id": "S11-U1-C4",
+   "closest": "S11-U1-C1",
+   "verdict": "stay",
+   "difference": "기존 부품이 표준에 맞을 때 불일치 부품 선별로 비용 절감"
+  },
+  {
+   "child_id": "S11-U1-C5",
+   "closest": "S11-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S3-U1-C2",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": "불규칙 형상에서 곡면 기하가 거칠기 개선보다 효과적"
+  },
+  {
+   "child_id": "S3-U1-C3",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": "절삭유 반응성 높을 때 코팅층이 거칠기 유지보다 효과적"
+  },
+  {
+   "child_id": "S3-U1-C4",
+   "closest": "S3-U1-C1",
+   "verdict": "stay",
+   "difference": "거칠기 저하가 느릴 때 초기 포장 보호가 정기 재처리보다 비용 효율적"
+  },
+  {
+   "child_id": "S3-U1-C5",
+   "closest": "S1-U1-C1",
+   "verdict": "move",
+   "difference": ""
+  },
+  {
+   "child_id": "S7-U2-C2",
+   "closest": "S7-U2-C1",
+   "verdict": "stay",
+   "difference": "반사가 많은 부품에서 터치 프로브가 비전 센서보다 신뢰도 높음"
+  },
+  {
+   "child_id": "S1-U1-C2",
+   "closest": "S1-U1-C1",
+   "verdict": "gone",
+   "difference": ""
+  },
+  {
+   "child_id": "S1-U1-C3",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "탄성 패드 손상이 잦을 때 교체 가능한 외부 요소가 유지 비용 절감"
+  },
+  {
+   "child_id": "S1-U1-C4",
+   "closest": "S1-U1-C1",
+   "verdict": "stay",
+   "difference": "불규칙 형상 부품에서 돌기/점조 구조가 3차원 점·선 접촉으로 응력 분산 개선"
+  }
+ ]
+}

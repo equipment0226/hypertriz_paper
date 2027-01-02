@@ -1,0 +1,13 @@
+﻿question,run,raw_ideas,solutions,merged,not grouped,several,missing,excluded in grouping,unmatched_entries,families_lost,resolved,ids_listed_by_server,same_idea_count,notes
+Q-007,A,176,24,166,10,0,0,0,0,0,1,24,24,
+Q-007,B,134,22,131,3,0,0,0,0,0,1,22,22,
+Q-007,C,192,19,184,8,0,0,0,0,0,1,19,19,
+Q-007,D,112,42,109,3,0,0,0,0,0,1,42,42,"review-all~1htdw: entries used in two families (kept in the first): ['E60']; review-all~1htdw: family 27 gives no solution, its entries are all in earlier families; review-all~1htdw: entries used in two families (kept in the first): ['E64']; review-all~1htdw: family 31 gives no solution, its entries are all in earlier families; review-all~1htdw: entries used in two families (kept in the first): ['E74']; review-all~1htdw: family 40 gives no solution, its entries are all in earlier families"
+Q-006,A,105,23,88,16,0,0,1,0,0,1,23,23,
+Q-006,B,71,26,60,7,0,0,4,0,0,1,24,19,
+Q-006,C,121,44,97,23,0,0,1,0,0,1,43,43,"review-all~1vmzb: entries used in two families (kept in the first): ['E106']; review-all~1vmzb: family 40 gives no solution, its entries are all in earlier families; review-all~1vmzb: entries used in two families (kept in the first): ['E108']; review-all~1vmzb: family 41 gives no solution, its entries are all in earlier families"
+Q-006,D,70,19,64,5,0,0,1,0,0,1,19,19,
+Q-013,A,182,24,150,32,0,0,0,0,0,1,21,20,"review-all~afa57: entries used in two families (kept in the first): ['E77']; review-all~afa57: entries used in two families (kept in the first): ['E33']; review-all~afa57: entries used in two families (kept in the first): ['E71', 'E72']; review-all~afa57: family 13 goes on without its lead; review-all~afa57: entries used in two families (kept in the first): ['E5']; review-all~afa57: family 19 gives no solution, its entries are all in earlier families; review-all~afa57: entries used in two families (kept in the first): ['E16', 'E88']; review-all~afa57: family 20 gives no solution, its entries are all in earlier families"
+Q-013,B,109,18,106,3,0,0,0,0,0,1,18,18,
+Q-013,C,153,40,139,12,0,0,2,0,0,1,38,36,
+Q-013,D,136,17,130,6,0,0,0,0,0,1,17,17,

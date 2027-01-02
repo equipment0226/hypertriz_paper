@@ -1,0 +1,310 @@
+{
+ "doi": "10.1016/j.biomaterials.2008.09.023",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:45Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.1016/j.biomaterials.2008.09.023",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://linkinghub.elsevier.com/retrieve/pii/S0142961208006820"
+     },
+     "ttl": 86400,
+     "timestamp": "2018-12-25T08:24:07Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2025092517264600000"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-26T15:04:40Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.1016",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2018-12-25T08:24:07Z"
+    },
+    {
+     "index": 1001,
+     "type": "10320/headers",
+     "data": {
+      "format": "string",
+      "value": "Link: <https://dul.usage.elsevier.com/doi/>; rel=dul"
+     },
+     "ttl": 86400,
+     "timestamp": "2025-09-26T15:04:40Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T08:44:46Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       28
+      ]
+     ],
+     "date-time": "2025-10-28T18:20:14Z",
+     "timestamp": 1761675614948,
+     "version": "3.44.0"
+    },
+    "reference-count": 31,
+    "publisher": "Elsevier BV",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2009,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2009-01-01T00:00:00Z",
+       "timestamp": 1230768000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2009,
+         1,
+         1
+        ]
+       ],
+       "date-time": "2009-01-01T00:00:00Z",
+       "timestamp": 1230768000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "clinicalkey.com",
+      "clinicalkey.com.au",
+      "clinicalkey.es",
+      "clinicalkey.jp",
+      "elsevier.com",
+      "sciencedirect.com"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [
+     "Biomaterials"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2009,
+       1
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.biomaterials.2008.09.023",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2008,
+       10,
+       6
+      ]
+     ],
+     "date-time": "2008-10-06T04:10:31Z",
+     "timestamp": 1223266231000
+    },
+    "page": "35-44",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+     "The impact of primary and secondary ligand coupling on extracellular matrix characteristics and formation of endothelial capillaries"
+    ],
+    "prefix": "10.1016",
+    "volume": "30",
+    "author": [
+     {
+      "given": "Manuela",
+      "family": "Herklotz",
+      "sequence": "first",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Carsten",
+      "family": "Werner",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Tilo",
+      "family": "Pompe",
+      "sequence": "additional",
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Biomaterials"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0142961208006820?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0142961208006820?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       26
+      ]
+     ],
+     "date-time": "2025-09-26T15:04:44Z",
+     "timestamp": 1758899084000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0142961208006820"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2009,
+       1
+      ]
+     ]
+    },
+    "references-count": 31,
+    "journal-issue": {
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        1
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0142961208006820"
+    ],
+    "URL": "https://doi.org/10.1016/j.biomaterials.2008.09.023",
+    "relation": {},
+    "ISSN": [
+     "0142-9612"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0142-9612"
+     }
+    ],
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2009,
+       1
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+     },
+     {
+      "value": "The impact of primary and secondary ligand coupling on extracellular matrix characteristics and formation of endothelial capillaries",
+      "name": "articletitle",
+      "label": "Article Title"
+     },
+     {
+      "value": "Biomaterials",
+      "name": "journaltitle",
+      "label": "Journal Title"
+     },
+     {
+      "value": "https://doi.org/10.1016/j.biomaterials.2008.09.023",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+     },
+     {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+     },
+     {
+      "value": "Copyright © 2008 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+     }
+    ]
+   }
+  }
+ }
+}

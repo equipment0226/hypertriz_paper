@@ -1,0 +1,22 @@
+{
+ "unique_id": "S3-U5",
+ "generalized_function": "부품 기능에 맞는 차별적 재료와 구조 선택으로 전체 케이싱 무게 30-40g 감소",
+ "cases": [
+  {
+   "leading_area": "항공우주",
+   "title": "Boeing 787 Dreamliner 복합재 동체",
+   "transferred_feature": "기능별 최적 재료 구분(강도 필요 부분은 두꺼운 구조, 비강도 부분은 얇은 구조)으로 항공기 무게 20% 감소",
+   "adaptation_note": "탄소섬유 복합재 대신 저가 니켈 도금과 PPS 얇은 케이싱 조합; 기계부와 전자부 분리 설계는 동일 원리",
+   "source": ""
+  },
+  {
+   "leading_area": "모바일",
+   "title": "Apple iPhone 항공기급 알루미늄 프레임",
+   "transferred_feature": "알루미늄 합금 선택과 두께 설계로 스마트폰 무게 200g 이내 유지, 내구성 확보",
+   "adaptation_note": "알루미늄 합금을 케이싱 재료로 검토 가능; 니켈도금 대신 음극 산화(anodizing)로 내구성 확보 가능",
+   "source": ""
+  }
+ ],
+ "goal_change": "500g 목표 유지(케이싱 30-40g 절감으로 배터리 용량 확보 기초 제공)",
+ "obstacle": "니켈도금 공정 확보 비용(RM5-10 추가) + PPS 케이싱 IP67 수준 방수 성능 검증 필수"
+}

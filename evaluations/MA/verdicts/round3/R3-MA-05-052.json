@@ -1,0 +1,23 @@
+{"batch_id": "R3-MA-05-052", "verdicts": [
+  {"key": "k356932", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "수분 유지로 발아를 노리는 작동을 설명함"},
+  {"key": "k3e5a8c", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "원본 성벽에 무늬·돌기 추가는 최소개입에 반함"},
+  {"key": "k623c9f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "경쟁기업 협력 이론, 주민 거버넌스와 대상 불일치"},
+  {"key": "k7c2331", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "지지면 전도 안정은 비행체 무게중심 맞춤과 무관"},
+  {"key": "kb1c845", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "증속으로 유체에 일을 더해 순환시키는 원리"},
+  {"key": "k5a91db", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "CRC 오류 시 재전송 설계와 일치"},
+  {"key": "ka88e2b", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "브랜드 신뢰·애착 경로는 해법에 안 쓰임"},
+  {"key": "k4867d8", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "각운동량 자세 변경은 플랩 공력과 무관"},
+  {"key": "kadb043", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "단계·층위별 권한 분리가 해법 구조를 설명"},
+  {"key": "k617c13", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 데이터 처리 설계를 이름 붙인 것"},
+  {"key": "k986d1a", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 0, "note": "경질플라스틱 μ값 틀림, 접촉면엔 고무 패드"},
+  {"key": "kb6754b", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "탄성 차이로 압력 분포를 정하는 설계와 맞음"},
+  {"key": "k1b5fd5", "is_effect": 1, "relevant": 0, "consistent": 1, "principle_ok": 1, "note": "계획 속 1회 모의훈련뿐, 작동 방식과 무관"},
+  {"key": "ke642b4", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "현장 권한 위임은 해법에 없음"},
+  {"key": "k3cb230", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "해법의 용수 배분 계획을 적은 것"},
+  {"key": "kd0cd55", "is_effect": 1, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "냉각 응답을 읽어 상태 판단 후 토치 기동"},
+  {"key": "k9c96d5", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "부서별 순차 도입·감사 구조는 해법에 없음"},
+  {"key": "k951a53", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "경계층은 3차원 흐름이라 역전달 조건 아님"},
+  {"key": "kd7c1a6", "is_effect": 1, "relevant": 1, "consistent": 0, "principle_ok": 1, "note": "초발수는 물 부착 감소, 공기 천이 조절 못 함"},
+  {"key": "k927b66", "is_effect": 0, "relevant": 1, "consistent": 1, "principle_ok": 1, "note": "분할 클램핑 설계를 효과처럼 적은 것"},
+  {"key": "k3fae3f", "is_effect": 1, "relevant": 0, "consistent": 0, "principle_ok": 1, "note": "뜨임 온도대에선 핀닝·세립화 기대 불가"}
+]}

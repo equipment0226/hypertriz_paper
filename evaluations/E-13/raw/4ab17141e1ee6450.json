@@ -1,0 +1,204 @@
+{
+ "doi": "10.2514/6.2008-2854",
+ "handle": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:03Z",
+  "body": {
+   "responseCode": 1,
+   "handle": "10.2514/6.2008-2854",
+   "values": [
+    {
+     "index": 1,
+     "type": "URL",
+     "data": {
+      "format": "string",
+      "value": "https://arc.aiaa.org/doi/10.2514/6.2008-2854"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-04-14T05:35:23Z"
+    },
+    {
+     "index": 700050,
+     "type": "700050",
+     "data": {
+      "format": "string",
+      "value": "2021041321522600517"
+     },
+     "ttl": 86400,
+     "timestamp": "2021-04-14T05:35:23Z"
+    },
+    {
+     "index": 100,
+     "type": "HS_ADMIN",
+     "data": {
+      "format": "admin",
+      "value": {
+       "handle": "0.na/10.2514",
+       "index": 200,
+       "permissions": "111111110010"
+      }
+     },
+     "ttl": 86400,
+     "timestamp": "2013-10-10T22:51:38Z"
+    }
+   ]
+  }
+ },
+ "crossref": {
+  "http": 200,
+  "checked_at_utc": "2027-01-01T09:05:04Z",
+  "body": {
+   "status": "ok",
+   "message-type": "work",
+   "message-version": "1.0.0",
+   "message": {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       24
+      ]
+     ],
+     "date-time": "2026-09-24T06:55:56Z",
+     "timestamp": 1790232956926,
+     "version": "4.1.0"
+    },
+    "publisher-location": "Reston, Virigina",
+    "reference-count": 24,
+    "publisher": "American Institute of Aeronautics and Astronautics",
+    "content-domain": {
+     "domain": [
+      "arc.aiaa.org"
+     ],
+     "crossmark-restriction": true
+    },
+    "short-container-title": [],
+    "published-print": {
+     "date-parts": [
+      [
+       2008,
+       5,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.2514/6.2008-2854",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2012,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2012-12-17T15:46:17Z",
+     "timestamp": 1355759177000
+    },
+    "update-policy": "https://doi.org/10.2514/aiaa_crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 8,
+    "title": [
+     "A review of engine noise source diagnostic methods for static engine tests, with phased arrays and polar correlation techniques"
+    ],
+    "prefix": "10.2514",
+    "author": [
+     {
+      "given": "Brian",
+      "family": "Tester",
+      "sequence": "first",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stewart",
+      "family": "Glegg",
+      "sequence": "additional",
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "1387",
+    "published-online": {
+     "date-parts": [
+      [
+       2008,
+       11,
+       4
+      ]
+     ]
+    },
+    "event": {
+     "name": "14th AIAA/CEAS Aeroacoustics Conference (29th AIAA Aeroacoustics Conference)",
+     "location": "Vancouver, British Columbia, Canada"
+    },
+    "container-title": [
+     "14th AIAA/CEAS Aeroacoustics Conference (29th AIAA Aeroacoustics Conference)"
+    ],
+    "original-title": [],
+    "link": [
+     {
+      "URL": "http://arc.aiaa.org/doi/pdf/10.2514/6.2008-2854",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       2,
+       3
+      ]
+     ],
+     "date-time": "2022-02-03T14:48:16Z",
+     "timestamp": 1643899696000
+    },
+    "score": 1,
+    "resource": {
+     "primary": {
+      "URL": "https://arc.aiaa.org/doi/10.2514/6.2008-2854"
+     }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+     "date-parts": [
+      [
+       2008,
+       5,
+       5
+      ]
+     ]
+    },
+    "references-count": 24,
+    "alternative-id": [
+     "10.2514/6.2008-2854",
+     "10.2514/MAERO08"
+    ],
+    "URL": "https://doi.org/10.2514/6.2008-2854",
+    "relation": {},
+    "subject": [],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       5,
+       5
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

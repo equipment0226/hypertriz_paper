@@ -1,0 +1,101 @@
+{
+ "scope_id": "S4-IFR1",
+ "components": [
+  {
+   "name": "교반 축",
+   "type": "TOOL",
+   "role": "프로펠러를 300 rpm으로 구동하여 일정한 회전 속도 유지; 설치 정도에 따라 회전 안정성 결정",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "[ENV-S1-R14][기하학][추론] 교반 축의 직경·재질과 설치 정도에 따른 진동 특성"
+   ]
+  },
+  {
+   "name": "교반 프로펠러",
+   "type": "TOOL",
+   "role": "회전 동력을 받아 일정한 유동을 생성하여 혼합물의 열 균일화 수행",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "[ENV-S1-R13][유동 혼합][추론] 교반 프로펠러의 회전 속도와 생성하는 유동의 강도(전단 속도, 혼합 시간)"
+   ]
+  },
+  {
+   "name": "혼합물의 열 상태",
+   "type": "PRODUCT",
+   "role": "교반 프로펠러의 유동에 의해 열 균일화 과정을 거치는 대상",
+   "resource_basis": [
+    "ENV-S1-R22",
+    "[ENV-S1-R22][유동][조건부] 혼합물 점도: 교반 시 유동저항 증가로 혼합 효율 결정; 반응 진행에 따른 중합도 증가로 점도 변화"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "교반 축",
+   "object": "교반 프로펠러",
+   "effect": "MIXED",
+   "note": "필요한 회전 동력 전달과 축의 불균형으로 인한 진동이 함께 발생하여 프로펠러 회전의 안정성을 좌우"
+  },
+  {
+   "subject": "교반 프로펠러",
+   "object": "혼합물의 열 상태",
+   "effect": "MIXED",
+   "note": "필요한 일정한 유동 생성과 프로펠러 회전 불안정성으로 인한 유동 강도 변동이 함께 나타남"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S4-IFR1-F1",
+   "subject": "교반 축",
+   "object": "교반 프로펠러",
+   "action": "회전 동력 전달",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "프로펠러 회전 속도 및 안정성",
+   "problem_link": "일정한 300 rpm 회전 속도 유지",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": []
+  },
+  {
+   "function_id": "S4-IFR1-F2",
+   "subject": "교반 프로펠러",
+   "object": "혼합물의 열 상태",
+   "action": "일정한 유동 생성 및 혼합",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "AUXILIARY",
+   "parameter_affected": "혼합 강도 및 열 균일화",
+   "problem_link": "혼합물 전체의 균등한 가열",
+   "resource_basis": [
+    "ENV-S1-R13",
+    "ENV-S1-R22"
+   ],
+   "physics_basis": [
+    "[유동][조건부] 교반 프로펠러 300 rpm: 혼합 시간 τ_m ~ 20-30초 (특성길이 5 cm, 운동점수 기반); 반응 시간 (2시간) 대비 Fo ~ 288"
+   ]
+  },
+  {
+   "function_id": "S4-IFR1-F3",
+   "subject": "교반 프로펠러",
+   "object": "혼합물의 열 상태",
+   "action": "회전 불안정성으로 인한 유동 강도 변동 유발",
+   "kind": "HARMFUL",
+   "level": "",
+   "rank": "",
+   "parameter_affected": "혼합 강도의 간헐적 변동",
+   "problem_link": "교반 축의 불균형 또는 설치 오차로 인한 회전 불안정성",
+   "resource_basis": [
+    "ENV-S1-R14",
+    "ENV-S1-R13"
+   ],
+   "physics_basis": [
+    "[기하학/혼합][조건부] ENV-S1-R14: 교반 축의 불균형이나 설치 오차가 있으면, 프로펠러의 회전 운동이 불안정해져 유동 강도 변동이 생긴다."
+   ]
+  }
+ ],
+ "trimming_candidates": []
+}

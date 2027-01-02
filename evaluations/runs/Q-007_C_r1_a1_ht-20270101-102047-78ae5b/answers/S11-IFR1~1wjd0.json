@@ -1,0 +1,48 @@
+{
+ "scope_id": "S11-IFR1",
+ "components": [
+  {
+   "name": "테이블 인터페이스",
+   "type": "TOOL",
+   "role": "고정구의 연결 기준이 되는 기하학적 기준(핸드셜 면, 로케이팅 핀 위치 등)을 제공하여 좌표계의 원점과 축 방향을 정의",
+   "resource_basis": [
+    "ENV-S1-R29"
+   ]
+  },
+  {
+   "name": "제어 시스템",
+   "type": "TOOL",
+   "role": "테이블 인터페이스의 기하학적 기준을 자동으로 인식하여 고정구 교체 후에도 좌표 재설정 없이 기존 좌표계를 유지",
+   "resource_basis": [
+    "ENV-S1-R11"
+   ]
+  }
+ ],
+ "interaction_cells": [
+  {
+   "subject": "제어 시스템",
+   "object": "테이블 인터페이스",
+   "effect": "USEFUL",
+   "note": "제어 시스템이 테이블 인터페이스의 기하학적 기준을 자동으로 인식하여 고정구 교체 후에도 좌표 재설정 없이 기존 좌표계를 유지하는 기능을 제공한다"
+  }
+ ],
+ "function_edges": [
+  {
+   "function_id": "S11-IFR1-F1",
+   "subject": "제어 시스템",
+   "object": "테이블 인터페이스",
+   "action": "기하학적 기준을 자동으로 인식하고 좌표 재설정 불필요 구현",
+   "kind": "USEFUL",
+   "level": "NORMAL",
+   "rank": "BASIC",
+   "parameter_affected": "좌표 재설정 필요 여부 및 설정 시간",
+   "problem_link": "고정구 교체 후 좌표 설정 및 공구 정렬에 필요한 추가 시간",
+   "resource_basis": [
+    "ENV-S1-R11",
+    "ENV-S1-R29"
+   ],
+   "physics_basis": []
+  }
+ ],
+ "trimming_candidates": []
+}
