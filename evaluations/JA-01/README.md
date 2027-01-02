@@ -70,3 +70,7 @@ strict에서 복수 발상 경로가 합쳐진 고유해는 441건이다. 대표
 
     python -B evaluations/JA-01/build.py verify
     python -B evaluations/JA-01/profiles.py
+
+## 공통 KPI 평가와 출처별 교차표
+
+[판정표·근거·추출 및 재현 규칙](JA02.md)에서 문헌 채택안, 문헌 대응 AI안, 문헌 외 AI안의 세 집단을 비교한다. 새 판정은 기존 평가와 분리했다.
